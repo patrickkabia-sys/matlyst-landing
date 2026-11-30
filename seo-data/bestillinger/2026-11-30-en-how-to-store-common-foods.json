@@ -1,0 +1,24 @@
+{
+  "dato": "2026-11-30",
+  "sprak": "en",
+  "emne_id": "e-dacfd2d867b71cf8",
+  "slug": "how-to-store-common-foods",
+  "emne": "A practical guide to organized storage for common foods.",
+  "vinkel": "Show the reader how to turn source-based storage guidance into a simple kitchen check.",
+  "appkoblinger": [
+    "import"
+  ],
+  "kilde_ider": [
+    "usda-fsis",
+    "fda"
+  ],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/en.json"
+  }
+}
