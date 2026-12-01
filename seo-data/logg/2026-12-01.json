@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-01",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 41,
+    "bestillinger": 9
+  },
+  "sprak": "nb",
+  "slug": "handleliste-fra-middager",
+  "bestilling_id": "2026-12-01-nb-handleliste-fra-middager"
+}
