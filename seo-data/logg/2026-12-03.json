@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-03",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 41,
+    "bestillinger": 10
+  },
+  "sprak": "da",
+  "slug": "enkel-fleksibel-madplan",
+  "bestilling_id": "2026-12-03-da-enkel-fleksibel-madplan"
+}
