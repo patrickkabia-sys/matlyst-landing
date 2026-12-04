@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-04",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 41,
+    "bestillinger": 11
+  },
+  "sprak": "da",
+  "slug": "indkobsliste-fra-middage",
+  "bestilling_id": "2026-12-04-da-indkobsliste-fra-middage"
+}

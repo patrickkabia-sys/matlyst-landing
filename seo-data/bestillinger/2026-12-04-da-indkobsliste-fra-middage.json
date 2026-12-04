@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-04",
+  "sprak": "da",
+  "emne_id": "e-f94d7133c24e1304",
+  "slug": "indkobsliste-fra-middage",
+  "emne": "En praktisk guide til indkøbslister bygget på planlagte middage.",
+  "vinkel": "Vis, hvordan læseren kan samle de nødvendige varer uden at købe det, der allerede er hjemme.",
+  "appkoblinger": [
+    "handleliste"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/da.json"
+  }
+}
