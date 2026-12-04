@@ -144,9 +144,8 @@ test('steg 2 viser til knappen med appens ord, og koden er ikke lenger bare for 
   }
 });
 
-// ⚠️ Denne er RØD med vilje så lenge knappeteksten for sv, da eller en ikke er
-// kjent. Erstatt TODO_KNAPP_* i scripts/vervekort/tekster.mjs med appens ord
-// ordrett (lib/sprak/<kode>/tekster.json i app-repoet) og kjør generer.mjs.
+// Vakten avviser gjeninnførte plassholdere i både kilden og de fire sidene.
+// Knappeteksten skal følge auth.harVervekode i appens språkkataloger.
 test('ingen TODO_KNAPP-plassholder står igjen i tekstene eller sidene', () => {
   const igjen = [];
   for (const lang of SPRAK) {

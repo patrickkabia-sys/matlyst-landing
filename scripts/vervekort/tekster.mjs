@@ -4,18 +4,14 @@
 // Språkrapporten med begrunnelser og kilder: docs/sprak/2026-11-14-vervekort.md.
 // Jusvurderingen av forhåndsvisningskortet: docs/vervekort-jus.md.
 //
-// Fakta sidene lover, slått opp i app-repoet 2026-11-14 (origin/master e25ea0ffd):
-// - Fra 1.13.0 åpner knappen «Har du en vervekode?» kodefeltet når kontoen lages,
-//   og koden virker også med Apple og Google (koordinator 2026-11-14; knappen finnes
-//   ikke i app-katalogen på master ennå). Derfor ikke lenger «med e-post».
-// - ⚠️ KNAPP-plassholdere: knappeteksten i sv, da og en er ikke kjent. Den MÅ være
-//   appens ord ordrett. test/vervekort.test.mjs er rød så lenge TODO_KNAPP_ står
-//   igjen, så grenen kan ikke merges ved en feil.
+// Knappeteksten er kontrollert mot appens auth.harVervekode i nb/sv/da/en
+// på origin/master 2e1ac73e9, lest 2026-12-04. Steget gjelder registrering
+// med e-post, Apple og Google. Ingen knapp-plassholdere står igjen.
 // - Vennen får BONUS_IMPORTER = 5 bonusimporter (lib/vervebonus.ts), oppå
 //   månedskvoten (bonusPott legges til, tilgjengeligeImporter). Ververen får ingenting.
 //
 // sv og da har nøytral tittel («Matlyst: receptappen/opskriftsappen», CEO 2026-11-14)
-// til Henriette har lest; nb og en beholder «Du er invitert …».
+// nb og en beholder «Du er invitert …».
 // ⚠️ Ingen tekst her taler på vegne av den som deler lenka, og ingen er en ferdig
 // delingstekst. Kortet beskriver hvor lenka går (PR 20b, docs/vervekort-jus.md).
 

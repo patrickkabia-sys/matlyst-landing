@@ -3,19 +3,41 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { legal, liste } from './juridisk-tekster.mjs';
-import { SIDEGRUPPER, SPRAKREKKEFOLGE, alternativerFor, byggLocalePageMap, filForSti, gruppeForSti } from './locale-sider.mjs';
+import { STIL } from './skall-paa.mjs';
+import { SIDEGRUPPER, SPRAKREKKEFOLGE, alternativerFor, filForSti, gruppeForSti } from './locale-sider.mjs';
 import { lokaleImportGuider } from './import-guider-lokale.mjs';
 import { engelskeFunksjonssider, kildesider } from './undersider-alle-sprak.mjs';
-import { amerikanskeAppsider } from './en-appsider.mjs';
+import { amerikanskeAppsider as tynneAmerikanskeAppsider } from './en-appsider.mjs';
+import { RIK_DATO, RIKE, medRik, rikeAdresser, utvid } from './rike-sider-register.mjs';
+const amerikanskeAppsider = utvid('en', tynneAmerikanskeAppsider);
+const rikeSider = RIKE.en;
 import { svenskeAppsider, danskeAppsider } from './nordiske-appsider.mjs';
 import { appCta } from './app-cta.mjs';
+import { sprakvelger as skallSprakvelger } from './skall.mjs';
 import { middagssider } from './middagssider.mjs';
-import { bloggArtikler, artikkelMain, artikkelSchema, indeksMain, indeksMeta, BLOGGROT } from './blogg.mjs';
+import {
+  SITEMAPER as GUIDE_SITEMAPER,
+  blokk as guideBlokk,
+  filFor as guideFilFor,
+  guider,
+  settInn as settInnGuidelenker,
+} from './guidelenker.mjs';
+import {
+  autoArtikkelMain,
+  autoArtikkelSchema,
+  autoArtikler,
+  bloggArtikler,
+  artikkelMain,
+  artikkelSchema,
+  indeksMain,
+  indeksMeta,
+  BLOGGROT,
+} from './blogg.mjs';
 
 // Produktsidene med skjermbilde-CTA erstatter de tynne funksjonssidene på samme sti.
 const appsider = {
-  sv: [...svenskeAppsider, ...middagssider.sv],
-  da: [...danskeAppsider, ...middagssider.da],
+  sv: utvid('sv', [...svenskeAppsider, ...middagssider.sv]),
+  da: utvid('da', [...danskeAppsider, ...middagssider.da]),
   en: [...amerikanskeAppsider, ...middagssider.en],
 };
 const appsideStier = Object.fromEntries(Object.entries(appsider).map(([lang, sider]) => [lang, new Set(sider.map((v) => v.path))]));
@@ -131,8 +153,9 @@ ${alternateLinks(sti)}
 <meta name="twitter:description" content="${esc(description)}">
 <meta name="twitter:image" content="${base}${image}">
 <meta name="twitter:image:alt" content="${esc(description)}">
-<link rel="icon" type="image/png" href="/images/icon.png">
-<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
+${STIL}
 ${schema ? `<script type="application/ld+json">${json(schema)}</script>` : ''}
 ${brukerSprakredirect ? '<script src="/locale.js" defer></script>' : ''}
 </head>`;
@@ -141,8 +164,8 @@ ${brukerSprakredirect ? '<script src="/locale.js" defer></script>' : ''}
 function storeButtons(lang) {
   const c = common[lang];
   return `<div class="store-badges">
-<a class="btn-store" href="${c.appStore}" rel="noopener"><img src="/images/appstore-badge.svg" alt="Download on the App Store"></a>
-<a class="btn-store" href="${c.play}" rel="noopener"><img src="/images/googleplay-badge-en.png" alt="Get it on Google Play"></a>
+<a class="btn-store" href="${c.appStore}" rel="noopener"><img src="/images/appstore-badge.svg" width="120" height="40" alt="Download on the App Store"></a>
+<a class="btn-store" href="${c.play}" rel="noopener"><img src="/images/googleplay-badge-en.png" width="134" height="40" alt="Get it on Google Play"></a>
 </div>`;
 }
 
@@ -305,7 +328,7 @@ const featurePages = {
     ['haandskrevne-opskrifter/','Scan håndskrevne opskrifter','Fotografér et opskriftskort, og gør teksten søgbar i din opskriftssamling.','Fra opskriftskort til digital kogebog','Fotoimporten tolker titel, ingredienser og trin. Kontrollér resultatet før lagring, især ved svær håndskrift og mængder.','Fotoimport kræver Matlyst Pro. Den oprindelige kilde kan beskrives på opskriften.','Bliver al håndskrift læst korrekt?','Nej. Resultatet afhænger af billedet og håndskriften og skal altid kontrolleres.'],
     ['opskrifter-ud-fra-ingredienser/','Opskrifter ud fra ingredienser','Find opskrifter i din egen samling, der passer til de ingredienser, du har derhjemme.','Søg med det, du har derhjemme','Skriv ingredienser, eller brug Spisekammeret. Matlyst sammenligner med opskrifterne, du allerede har gemt.','Forslagene er hjælp. Kontrollér mængder, holdbarhed og om varerne kan bruges.','Laver søgningen nye opskrifter?','Nej. Den matcher din egen samling. Spørg Matlyst kan lave eller tilpasse en ret.'],
     ['middagsforslag/','Hvad skal jeg lave til aftensmad?','Få middagsforslag fra egne opskrifter, og brug Spørg Matlyst til at tilpasse en ret.','Middagsforslag med sammenhæng','På Forsiden vises forslag fra din opskriftssamling. Spisekammeret kan hjælpe med at fremhæve retter, der passer til det, du har.','Spørg Matlyst kan lave eller ændre opskrifter. Funktionen følger appens Pro-gate.','Hvor kommer forslagene fra?','Fra opskrifter, du har gemt, og oplysninger i Spisekammeret.'],
-    ['madplan-app/','Madplan-app med indkøbsliste','Planlæg ugens aftensmad med egne opskrifter, og send ingredienserne til indkøbslisten.','Planlæg ugen selv','Vælg en opskrift til hver dag, du vil planlægge. Du bestemmer selv, hvad der skal på bordet hver dag.','Madplanen og den almindelige indkøbsliste kan bruges uden Pro. Deling i en husstand kræver Pro.','Er madplanen og indkøbslisten gratis?','Madplanen og den almindelige indkøbsliste kan bruges uden Pro. Du vælger selv opskrifter og dage.'],
+    ['madplan-app/','Madplan-app: ugens madplan med dine opskrifter','Planlæg ugens aftensmad med egne opskrifter, og send ingredienserne til indkøbslisten.','Planlæg ugen selv','Vælg en opskrift til hver dag, du vil planlægge. Du bestemmer selv, hvad der skal på bordet hver dag.','Madplanen og den almindelige indkøbsliste kan bruges uden Pro. Deling i en husstand kræver Pro.','Er madplanen og indkøbslisten gratis?','Madplanen og den almindelige indkøbsliste kan bruges uden Pro. Du vælger selv opskrifter og dage.'],
     ['skift-fra-paprika/','Alternativ til Paprika Recipe Manager','Flyt dine opskrifter med Matlysts import, og kontrollér hvert resultat, før du gemmer det.','Skift uden løfter om en magisk flytning','Matlyst kan importere links og filer, som appen understøtter. Det konkrete forløb afhænger af eksporten fra din nuværende app.','Matlyst har ingen tilknytning til Paprika og garanterer ikke, at alle felter kan flyttes automatisk.','Er der en direkte forbindelse til Paprika?','Nej. Brug de eksport- og importmuligheder, som tjenesterne tilbyder.'],
     ['opskrifts-app/','App til egne opskrifter','Saml egne og importerede opskrifter i mapper med favoritter, noter og kilde.','Din digitale kogebog','Gem familieopskrifter, links og retter, du laver ofte, på samme sted. Mapper og søgning holder samlingen anvendelig.','Du bestemmer over indholdet. Kilden vises på importerede opskrifter, når den findes.','Kan jeg skrive mine egne opskrifter ind?','Ja. Du kan skrive en opskrift selv eller importere fra en understøttet kilde.'],
     ['gem-opskrifter-fra-instagram/','Gem opskrifter fra Instagram','Del en offentlig reel med Matlyst, og kontrollér opskriften, før du gemmer den.','Fra reel til opskrift','Brug Instagrams delingsmenu, og vælg Matlyst. Når indholdet kan læses, får du ingredienser og trin i en redigerbar opskrift.','Kilden følger med. Privat eller utilgængeligt indhold kan ikke altid importeres.','Har Matlyst tilknytning til Instagram?','Nej. Matlyst bruger det link eller den deling, du selv sender.'],
@@ -516,10 +539,10 @@ function avmeldPage(lang, row) {
 const veiledninger = {
   en: [{
     path: 'import-recipes/',
-    title: 'Import recipes from social media and websites',
-    description: 'Import recipes from Instagram, TikTok, YouTube, recipe websites, Pinterest links, photos, text or a Paprika export file with Matlyst.',
+    title: 'Recipe extractor: import from a link or website',
+    description: 'A recipe extractor for links, posts, photos, and text. Import from Instagram, TikTok, YouTube, recipe websites, Pinterest links, or a Paprika file.',
     eyebrow: 'Recipe import',
-    h1: 'Import recipes from social media, websites and apps',
+    h1: 'Import recipes from links, websites, and social media',
     lead: 'Found something you want to cook? Share the link, video, photo, text or export file with Matlyst and turn it into a recipe with organised ingredients and instructions.',
     forst: 'Before your first import, open Matlyst once and accept the AI notice. Matlyst uses AI to read and translate recipes.',
     stegTittel: 'Save your first recipe',
@@ -557,10 +580,10 @@ const veiledninger = {
     cta: 'Start with one recipe',
   }, {
     path: 'import-recipes-from-photos/',
-    title: 'Import recipes from photos and cookbooks',
-    description: 'Turn photos of cookbook pages, handwritten recipe cards, magazines and screenshots into organised ingredients and instructions with Matlyst.',
+    title: 'Scan recipes from photos and cookbooks',
+    description: 'Scan a cookbook page, handwritten recipe card or screenshot and turn it into an editable recipe with ingredients and steps. Photo import is a Pro feature.',
     eyebrow: 'Photo recipe import',
-    h1: 'Import recipes from photos, cookbooks and screenshots',
+    h1: 'Scan handwritten recipes, cookbooks, and screenshots',
     lead: 'Photograph a cookbook page, handwritten family recipe, magazine clipping or screenshot. Matlyst turns the visible text into an editable recipe with separate ingredients and instructions.',
     forst: 'Photo import is a Matlyst Pro feature. Before your first import, open Matlyst and accept the AI notice. Use a clear, well-lit image and keep the full recipe inside the frame.',
     stegTittel: 'How to scan a recipe',
@@ -660,10 +683,10 @@ const veiledninger = {
     cta: 'Save your next TikTok recipe',
   }, {
     path: 'import-recipes-from-paprika/',
-    title: 'How to import recipes from Paprika',
-    description: 'Move recipes from Paprika to Matlyst with a Paprika export file. Choose what to import and keep recognised ingredients, instructions, images and folders.',
+    title: 'Export recipes from Paprika, import into Matlyst',
+    description: 'Export your recipes from Paprika and import the file into Matlyst. Choose what to bring over and keep ingredients, instructions, images, and folders.',
     eyebrow: 'Move your recipe collection',
-    h1: 'Import your Paprika recipes into Matlyst',
+    h1: 'Export from Paprika, import into Matlyst',
     lead: 'You do not need to rebuild your recipe collection by hand. Export it from Paprika, open the file in Matlyst and choose the recipes you want to bring with you.',
     forst: 'Keep a copy of your original export until you have checked the imported recipes. Matlyst reads the file you select and shows the recipes before they are saved to your collection.',
     stegTittel: 'How to move recipes from Paprika',
@@ -694,17 +717,27 @@ const veiledninger = {
   }],
 };
 
-function guidePage(lang, v) {
+// Et element i schemas er enten et navn ('howto', 'faq', 'article') eller et ferdig objekt (familiene, scripts/familier/skjema.mjs).
+function skjemaFor(skjema, kjente) {
+  if (skjema !== null && typeof skjema === 'object' && !Array.isArray(skjema)) return skjema;
+  if (typeof skjema === 'string' && Object.hasOwn(kjente, skjema)) return kjente[skjema];
+  throw new Error(`Ukjent skjema i schemas: ${JSON.stringify(skjema)}`);
+}
+
+// `topp` (valgfritt, HTML) står i heroen rett under ingressen, for eksempel kalkulatorkortet. En side med topp får ingen innholdsfortegnelse-markør.
+// Eksportert så testene kan kalle den. Skriptet skriver sidene ved import, så tester importerer det bare i en isolert kopi.
+export function guidePage(lang, v) {
   const faq = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:v.faq.map(([q,a]) => ({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
   const howTo = {'@context':'https://schema.org','@type':'HowTo',name:v.stegTittel,step:v.steg.map(([name,text],i) => ({'@type':'HowToStep',position:i+1,name,text:text.replace(/<[^>]+>/gu,'')}))};
+  const artikkel = {'@context':'https://schema.org','@type':'Article',headline:v.title,description:v.description,image:[`${base}/images/og.jpg`],inLanguage:lang,datePublished:v.publisert,dateModified:v.publisert,mainEntityOfPage:`${base}/${lang}/${v.path}`,author:{'@type':'Organization',name:'Matlyst',url:base},publisher:{'@type':'Organization',name:'Matlyst',url:base}};
   const crumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
     {'@type':'ListItem',position:1,name:common[lang].home,item:`${base}/${lang}/`},
     {'@type':'ListItem',position:2,name:v.h1,item:`${base}/${lang}/${v.path}`},
   ]};
-  return `${head({lang,path:v.path,title:`${v.title} | Matlyst`,description:v.description,schema:[crumbs,howTo,faq]})}<body data-locale="${lang}">
-${nav(lang,v.path)}<main id="hovedinnhold"><header class="locale-page-hero"><p class="eyebrow">${v.eyebrow}</p><h1 class="disp">${v.h1}</h1><p class="lead">${v.lead}</p></header>
-<section class="prose locale-prose">${(v.ideer ?? []).map(([h, liste]) => `<h2>${h}</h2><ul class="ide-liste">${liste.map(([navn, tekst]) => `<li><strong>${navn}.</strong> ${tekst}</li>`).join('')}</ul>`).join('\n')}<h2>${v.stegTittel}</h2><p>${v.forst}</p><ol>${v.steg.map(([h,p]) => `<li><strong>${h}.</strong> ${p}</li>`).join('')}</ol><p>${v.alternativ}</p><p>${v.grense}</p>
-${v.seksjoner.map(([h,body]) => `<h2>${h}</h2>${body}`).join('\n')}</section>
+  return `${head({lang,path:v.path,title:`${v.title} | Matlyst`,description:v.description,schema:[crumbs,...(v.schemas ?? ['howto','faq']).map((skjema) => skjemaFor(skjema, { howto: howTo, faq, article: artikkel }))]})}<body data-locale="${lang}">
+${nav(lang,v.path)}<main id="hovedinnhold"><header class="locale-page-hero"><p class="eyebrow">${v.eyebrow}</p><h1 class="disp">${v.h1}</h1><p class="lead">${v.lead}</p>${v.topp ?? ''}</header>
+<section class="${v.rik && !v.topp ? 'prose locale-prose has-toc' : 'prose locale-prose'}">${v.rik ? v.rik : `${(v.ideer ?? []).map(([h, liste]) => `<h2>${h}</h2><ul class="ide-liste">${liste.map(([navn, tekst]) => `<li><strong>${navn}.</strong> ${tekst}</li>`).join('')}</ul>`).join('\n')}<h2>${v.stegTittel}</h2><p>${v.forst}</p><ol>${v.steg.map(([h,p]) => `<li><strong>${h}.</strong> ${p}</li>`).join('')}</ol><p>${v.alternativ}</p><p>${v.grense}</p>
+${v.seksjoner.map(([h,body]) => `<h2>${h}</h2>${body}`).join('\n')}`}</section>
 ${v.bilde ? appCta(lang, v, storeButtons(lang)) : ''}<section class="faq"><h2>${v.faqTittel}</h2>${v.faq.map(([q,a],i) => `<details${i === 0 ? ' open' : ''}><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
 <section class="page-cta"><h2 class="disp">${v.cta}</h2>${storeButtons(lang)}</section></main>${footer(lang)}<script src="/site.js" defer></script></body></html>`;
 }
@@ -746,21 +779,7 @@ function write(path, content) {
   if (SPRAK.some((sprak) => path.startsWith(`../${sprak}/`)) && path.endsWith('index.html')) lokaleSider.push(content);
 }
 
-const sprakvelgerMeta = Object.freeze({
-  nb: { etikett: 'NO', navn: 'Norsk', gruppe: 'Språk' },
-  sv: { etikett: 'SV', navn: 'Svenska', gruppe: 'Språk' },
-  da: { etikett: 'DA', navn: 'Dansk', gruppe: 'Sprog' },
-  en: { etikett: 'EN', navn: 'English', gruppe: 'Language' },
-});
-
-function sprakvelger(gruppe, aktivtSprak, plassering) {
-  const lenker = Object.entries(gruppe.sider).map(([sprak, href]) => {
-    const meta = sprakvelgerMeta[sprak];
-    const aktiv = sprak === aktivtSprak ? ' aria-current="page"' : '';
-    return `<a href="${href}" lang="${sprak}" hreflang="${sprak}" aria-label="${meta.navn}"${aktiv}>${meta.etikett}</a>`;
-  }).join('');
-  return `<span class="language-switcher language-switcher-${plassering}" role="navigation" aria-label="${sprakvelgerMeta[aktivtSprak].gruppe}">${lenker}</span>`;
-}
+const sprakvelger = (gruppe, aktivtSprak, plassering) => skallSprakvelger(aktivtSprak, plassering === 'top' ? 'topp' : 'bunn', gruppe.sider);
 
 function medSprakvelgere(html, gruppe, aktivtSprak) {
   let neste = html.replace(/\s*<div class="language-switcher-standalone language-switcher-standalone-(?:top|bottom)">\s*<\/div>/gu, '');
@@ -777,7 +796,7 @@ function medSprakvelgere(html, gruppe, aktivtSprak) {
     neste = neste.replace('</head>', '<script src="/language-switcher.js" defer></script>\n</head>');
   }
 
-  const topp = `<!-- språkvelger:topp -->${sprakvelger(gruppe, aktivtSprak, 'top')}<!-- /språkvelger:topp -->`;
+  const topp = sprakvelger(gruppe, aktivtSprak, 'top');
   const toppMonster = /<!-- språkvelger:topp -->[\s\S]*?<!-- \/språkvelger:topp -->/u;
   if (toppMonster.test(neste)) {
     neste = neste.replace(toppMonster, topp);
@@ -789,7 +808,7 @@ function medSprakvelgere(html, gruppe, aktivtSprak) {
     neste = neste.replace(/<body([^>]*)>/u, `<body$1>\n<div class="language-switcher-standalone language-switcher-standalone-top">${topp}</div>`);
   }
 
-  const bunn = `<!-- språkvelger:bunn -->${sprakvelger(gruppe, aktivtSprak, 'bottom')}<!-- /språkvelger:bunn -->`;
+  const bunn = sprakvelger(gruppe, aktivtSprak, 'bottom');
   const bunnMonster = /<!-- språkvelger:bunn -->[\s\S]*?<!-- \/språkvelger:bunn -->/u;
   if (bunnMonster.test(neste)) {
     neste = neste.replace(bunnMonster, bunn);
@@ -806,7 +825,10 @@ function medSprakvelgere(html, gruppe, aktivtSprak) {
 }
 
 for (const lang of SPRAK) {
-  write(`../${lang}/index.html`, home(lang));
+  // Forsiden på sv, da og en bygges av scripts/forside.mjs (samme generator som den norske). Den skrives ikke her,
+  // men tas med i språksitemapen.
+  const forsidefil = fileURLToPath(new URL(`../${lang}/index.html`, import.meta.url));
+  if (existsSync(forsidefil)) lokaleSider.push(readFileSync(forsidefil, 'utf8'));
   // Juridiske sider: HTML-en er fasit etter juss-PR-ene, som retter direkte i fila.
   // legalPage() lager bare en side som ikke finnes ennå; en eksisterende side skrives
   // aldri over (det rullet tilbake juss-rettelser 2026-10-28), men tas med i sitemapen.
@@ -818,8 +840,8 @@ for (const lang of SPRAK) {
     else write(sti, legalPage(lang,key));
   }
   for (const row of featurePages[lang] ?? []) if (!appsideStier[lang]?.has(row[0])) write(`../${lang}/${row[0]}index.html`, featurePage(lang,row));
-  for (const v of veiledninger[lang] ?? []) write(`../${lang}/${v.path}index.html`, guidePage(lang,v));
-  for (const v of lokaleImportGuider[lang] ?? []) write(`../${lang}/${v.path}index.html`, guidePage(lang,v));
+  for (const v of veiledninger[lang] ?? []) write(`../${lang}/${v.path}index.html`, guidePage(lang, medRik(lang, v)));
+  for (const v of lokaleImportGuider[lang] ?? []) write(`../${lang}/${v.path}index.html`, guidePage(lang, medRik(lang, v)));
   for (const v of appsider[lang] ?? []) write(`../${lang}/${v.path}index.html`, guidePage(lang,v));
   for (const row of sourcePages[lang] ?? []) write(`../${lang}/${row[0]}index.html`, sourcePage(lang,row));
   for (const row of supportPages[lang] ?? []) {
@@ -840,6 +862,10 @@ ${nav(lang,rel(indeks.path))}${indeksMain(lang)}${footer(lang)}<script src="/sit
   for (const a of bloggArtikler(lang)) {
     write(`../${lang}/${rel(a.path)}index.html`, `${head({lang,path:rel(a.path),title:`${a.title} | Matlyst`,description:a.description,image:`/images/blogg/${lang}/${a.tema}/${a.karusell.bilder[0]}`,schema:artikkelSchema(a)})}<body data-locale="${lang}">
 ${nav(lang,rel(a.path))}${artikkelMain(a, storeButtons(lang))}${footer(lang)}<script src="/site.js" defer></script></body></html>`);
+  }
+  for (const a of autoArtikler(lang)) {
+    write(`../${lang}/${rel(a.path)}index.html`, `${head({lang,path:rel(a.path),title:`${a.title} | Matlyst`,description:a.description,schema:autoArtikkelSchema(a)})}<body data-locale="${lang}">
+${nav(lang,rel(a.path))}${autoArtikkelMain(a, storeButtons(lang))}${footer(lang)}<script src="/site.js" defer></script></body></html>`);
   }
 }
 
@@ -899,6 +925,9 @@ const sistEndretSide = {
   'https://matlyst-app.no/en/delete-account/': '2026-10-27',
   ...Object.fromEntries(Object.entries(appsider).flatMap(([lang, sider]) => sider.map((v) => [`https://matlyst-app.no/${lang}/${v.path}`, '2026-10-28']))),
   ...Object.fromEntries(['sv', 'da', 'en'].flatMap((lang) => [BLOGGROT[lang], ...bloggArtikler(lang).map((a) => a.path)].map((sti) => [`https://matlyst-app.no${sti}`, '2026-10-28']))),
+  ...Object.fromEntries(rikeAdresser().map((sti) => [`https://matlyst-app.no${sti}`, RIK_DATO])),
+  'https://matlyst-app.no/en/mealime-alternative/': '2026-11-20',
+  ...Object.fromEntries(['sv', 'da', 'en'].flatMap((lang) => autoArtikler(lang).map((a) => [`https://matlyst-app.no${a.path}`, a.auto.publisert]))),
 };
 for (const lang of SPRAK) {
   const unikeSider = [...new Map(lokaleSider.map((html) => [html.match(/<link rel="canonical" href="([^"]+)">/u)?.[1], html])).values()];
@@ -914,16 +943,32 @@ for (const lang of SPRAK) {
   write(`../sitemap-${lang}.xml`, ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">', ...urls, '</urlset>'].join('\n') + '\n');
 }
 
-// Automatisk språk bygges direkte fra den samme sidetabellen som hreflang.
-const sidekart = byggLocalePageMap();
-const kartTekst = Object.keys(sidekart).sort()
-  .map((sti) => `    ${JSON.stringify(sti)}: ${JSON.stringify(sidekart[sti]).replaceAll(',', ', ').replaceAll(':', ': ')},`)
-  .join('\n');
-const localeFil = fileURLToPath(new URL('../locale.js', import.meta.url));
-const localeKilde = readFileSync(localeFil, 'utf8');
-const nyLocale = localeKilde.replace(/var LOCALE_PAGE_MAP = Object\.freeze\(\{[\s\S]*?\}\);/u, `var LOCALE_PAGE_MAP = Object.freeze({\n${kartTekst}\n  });`);
-if (nyLocale === localeKilde && !localeKilde.includes(kartTekst)) throw new Error('Fant ikke LOCALE_PAGE_MAP i locale.js');
-writeFileSync(localeFil, nyLocale);
+const alleAutoArtikler = ['nb', 'sv', 'da', 'en'].flatMap((lang) => autoArtikler(lang));
+if (alleAutoArtikler.length > 0) {
+  const språkfiler = Object.fromEntries(['nb', 'sv', 'da', 'en'].map((lang) => [
+    lang,
+    JSON.parse(readFileSync(new URL(`../seo-data/sprak/${lang}.json`, import.meta.url), 'utf8')),
+  ]));
+  const tittel = språkfiler.nb.autoBlogg.llmsTittel;
+  const linjer = ['nb', 'sv', 'da', 'en'].flatMap((lang) => {
+    const artikler = alleAutoArtikler.filter((artikkel) => artikkel.lang === lang);
+    if (artikler.length === 0) return [];
+    return [
+      `### ${språkfiler[lang].autoBlogg.llmsSprak}`,
+      '',
+      ...artikler.map((artikkel) => `- [${artikkel.title}](${base}${artikkel.path}): ${artikkel.description}`),
+      '',
+    ];
+  });
+  const seksjon = `## ${tittel}\n\n${linjer.join('\n').trim()}\n`;
+  const llmsFil = fileURLToPath(new URL('../llms.txt', import.meta.url));
+  const llms = readFileSync(llmsFil, 'utf8');
+  const monster = new RegExp(`\\n## ${tittel.replace(/[.*+?^${}()|[\]\\]/gu, '\\$&')}\\n[\\s\\S]*?(?=\\n## |$)`, 'u');
+  const nesteLlms = monster.test(llms)
+    ? llms.replace(monster, `\n${seksjon.trimEnd()}\n`)
+    : llms.replace('\n## Personvern / Privacy\n', `\n${seksjon}\n## Personvern / Privacy\n`);
+  writeFileSync(llmsFil, nesteLlms);
+}
 
 const norskeAvsnitt = {
   'importera-recept/': 'Send en lenke eller del innholdet til Matlyst. Appen tolker ingredienser og fremgangsmåte og viser kilden på oppskriften.',
@@ -998,6 +1043,22 @@ paastander.push("| Bildeimport krever Pro | `app/(tabs)/legg-til.tsx:879` (`kild
 paastander.push('| Ingen reklame, ingen annonsenettverk | `package.json` har ingen annonse-SDK (bare RevenueCat, PostHog, Sentry og Expo) |');
 paastander.push('| 5,0 i App Store (12 vurderinger, Norge, per 5. oktober 2026) | Ikke i koden: tallet er oppgitt av Patrick 2026-10-05 og bekreftet med iTunes-oppslag (id 6762563515, country=no: snitt 5, 12 vurderinger) 2026-10-05. Står på `sv/index.html`, `da/index.html` og i JSON-LD på `index.html` (`ratingCount` 12) |');
 write('../qa/sv-da/produktpaastander.md', paastander.join('\n') + '\n');
+
+for (const [lang, sitemapNavn] of Object.entries(GUIDE_SITEMAPER)) {
+  const liste = guider(lang);
+  const autoStier = new Set(autoArtikler(lang).map((artikkel) => artikkel.path));
+  const sitemap = readFileSync(new URL(`../${sitemapNavn}`, import.meta.url), 'utf8');
+  const stier = [...sitemap.matchAll(/<loc>https:\/\/matlyst-app\.no([^<]+)<\/loc>/gu)]
+    .map((treff) => treff[1]);
+  for (const sti of stier) {
+    if (autoStier.has(sti)) continue;
+    const fil = guideFilFor(sti);
+    if (!existsSync(fil)) continue;
+    const html = readFileSync(fil, 'utf8');
+    if (!html.includes('</footer>')) continue;
+    writeFileSync(fil, settInnGuidelenker(html, guideBlokk(lang, liste), sti));
+  }
+}
 
 write('../qa/sv-da/juridiske-kilder.md', [
   '# Juridiske kilder for sv/da', '',

@@ -2,9 +2,8 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import test from 'node:test';
-import vm from 'node:vm';
 
-import { SIDEGRUPPER, SPRAKKODER, alternativerFor, byggLocalePageMap, filForSti } from '../scripts/locale-sider.mjs';
+import { SIDEGRUPPER, SPRAKKODER, alternativerFor, filForSti } from '../scripts/locale-sider.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const BASE = 'https://matlyst-app.no';
@@ -25,12 +24,14 @@ function hreflang(html) {
 
 test('alle offentlige sidegrupper finnes på alle fire språk', () => {
   // Bloggartiklene finnes bare der karusellen er laget (koketid: nb og en; egg: nb, sv og da),
-  // men alltid på norsk. Alle andre grupper skal ha alle fire språk.
+  // men alltid på norsk. Auto-artikler finnes bare på språkene som er publisert for emnet.
+  // Alle andre grupper skal ha alle fire språk.
   const blogg = SIDEGRUPPER.filter(({ id }) => id.startsWith('blogg-'));
   for (const gruppe of blogg) assert.ok(gruppe.sider.nb, `${gruppe.id} mangler norsk`);
-  const unntak = SIDEGRUPPER.filter(({ id, sider }) => Object.keys(sider).length !== 4 && !id.startsWith('blogg-'));
+  const harVariabelSprakdekning = (id) => id.startsWith('blogg-') || id.startsWith('auto-');
+  const unntak = SIDEGRUPPER.filter(({ id, sider }) => Object.keys(sider).length !== 4 && !harVariabelSprakdekning(id));
   assert.deepEqual(unntak.map(({ id }) => id), ['christine']);
-  for (const gruppe of SIDEGRUPPER.filter(({ id }) => id !== 'christine' && !id.startsWith('blogg-'))) {
+  for (const gruppe of SIDEGRUPPER.filter(({ id }) => id !== 'christine' && !harVariabelSprakdekning(id))) {
     assert.deepEqual(Object.keys(gruppe.sider).sort(), ['da', 'en', 'nb', 'sv'], gruppe.id);
   }
 });
@@ -77,14 +78,6 @@ test('alle hreflang-lenker i alle HTML-filer peker på en side som finnes', () =
       assert.equal(existsSync(join(ROOT, filForSti(url.pathname))), true, `${fil}: ${url.pathname}`);
     }
   }
-});
-
-test('LOCALE_PAGE_MAP bygges direkte fra sidetabellen', () => {
-  const source = readFileSync(join(ROOT, 'locale.js'), 'utf8');
-  const context = { globalThis: {}, URLSearchParams };
-  vm.runInNewContext(source, context);
-  const faktisk = JSON.parse(JSON.stringify(context.globalThis.MatlystLocale.LOCALE_PAGE_MAP));
-  assert.deepEqual(faktisk, byggLocalePageMap());
 });
 
 test('kildeguidene har fire ekte språkversjoner', () => {

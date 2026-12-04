@@ -2,14 +2,14 @@
   "nb": {
     "koketid": {
       "etikett": "Koketider",
-      "ingress": "Smilende egg tar 8 minutter. Her er koketidene for egg, ris, pasta, poteter og grønnsaker, regnet fra vannet koker.",
+      "ingress": "Smilende egg tar 7 til 8 minutter, sier MatPrat (2026). Poteter koker i 15 til 25 minutter (2019). Her er koketidene for egg, poteter og ris, og hvor lenge poteter står i ovnen.",
       "sider": [
         {
           "type": "forside",
           "tittel": "Hvor lenge skal det <em>koke</em>?",
-          "under": "Egg, ris, pasta og grønnsaker. Tiden regnes fra vannet koker.",
+          "under": "Egg, poteter og ris. Tallene er fra MatPrat.",
           "fra": "smilende egg",
-          "til": "<b>8</b> min"
+          "til": "<b>7–8</b> min"
         },
         {
           "type": "tabell",
@@ -17,69 +17,57 @@
           "rader": [
             [
               "bløtkokt",
-              "<b>6</b> min"
+              "<b>5–6</b> min"
             ],
             [
               "smilende",
-              "<b>8</b> min"
+              "<b>7–8</b> min"
             ],
             [
               "hardkokt",
-              "<b>10</b> min"
+              "<b>9–11</b> min"
             ]
           ],
-          "notis": "Store egg rett fra kjøleskapet, lagt i kokende vann. Avkjøl i kaldt vann etterpå."
+          "notis": "Kalde, store og ferske egg trenger litt lengre tid. Avkjøl eggene raskt i kaldt vann."
         },
         {
           "type": "tabell",
-          "tittel": "Ris, pasta og poteter",
+          "tittel": "Poteter og ris",
           "rader": [
             [
-              "pasta",
-              "<b>8–12</b> min"
+              "poteter",
+              "<b>15–25</b> min"
             ],
             [
-              "jasminris",
-              "<b>10–12</b> min"
+              "hvit ris, sjekk etter",
+              "<b>18</b> min"
             ],
             [
               "fullkornsris",
-              "<b>25–30</b> min"
+              "<b>30–40</b> min"
             ],
             [
-              "quinoa",
-              "<b>12–15</b> min"
-            ],
-            [
-              "poteter",
-              "<b>18–22</b> min"
+              "villris",
+              "<b>45–50</b> min"
             ]
           ],
-          "notis": "Pasta: se pakken. Ris: la den stå under lokk i 10 minutter etter koking."
+          "notis": "Ris: sett på lokk, og la lokket stå på gjennom hele koketiden."
         },
         {
           "type": "tabell",
-          "tittel": "Grønnsaker",
+          "tittel": "Poteter i ovnen",
           "rader": [
             [
-              "brokkoli",
-              "<b>3–4</b> min"
+              "bakt potet, 220 °C",
+              "<b>1–1½</b> time"
             ],
             [
-              "grønne bønner",
-              "<b>4–5</b> min"
+              "saltbakt, 200 °C",
+              "<b>40</b> min"
             ],
             [
-              "blomkål",
-              "<b>5–7</b> min"
-            ],
-            [
-              "gulrot i skiver",
-              "<b>6–8</b> min"
-            ],
-            [
-              "frosne erter",
-              "<b>2–3</b> min"
+              "hasselback, 225 °C",
+              "<b>40</b> min"
             ]
           ]
         },
@@ -87,7 +75,7 @@
           "type": "logo",
           "prikk": "klokke",
           "tittel": "Eller følg <em>steget</em>.",
-          "under": "Kokemodus i Matlyst viser ett steg om gangen, så du ser hva som skjer nå."
+          "under": "Kokemodus i Matlyst viser stegene som en sjekkliste, så du ser hva som skjer nå."
         }
       ],
       "bilder": [
@@ -100,7 +88,7 @@
     },
     "kjernetemp": {
       "etikett": "Steketermometer",
-      "ingress": "Kylling er ferdig på 75 grader, laks på 50. Her er kjernetemperaturene for storfe, lam, svin, kylling og fisk, så du slipper å skjære i kjøttet for å sjekke.",
+      "ingress": "Kylling er ferdig på 75 grader, sier Mattilsynet (2023). Lam er medium på 60 til 65 grader, sier MatPrat (2020), og fisk i ovn er ferdig på ca. 60 (2026). Her er kjernetemperaturene for storfe, lam, svin, kylling og fisk, så du slipper å skjære i kjøttet for å sjekke.",
       "sider": [
         {
           "type": "forside",
@@ -115,23 +103,23 @@
           "rader": [
             [
               "storfe, rødt",
-              "<b>52</b> °C"
+              "<b>55–60</b> °C"
             ],
             [
               "storfe, medium",
-              "<b>58</b> °C"
+              "<b>60</b> °C"
             ],
             [
               "storfe, gjennomstekt",
               "<b>70</b> °C"
             ],
             [
-              "lam, rosa",
-              "<b>60</b> °C"
+              "lam, medium",
+              "<b>60–65</b> °C"
             ],
             [
               "lam, gjennomstekt",
-              "<b>70</b> °C"
+              "<b>75</b> °C"
             ]
           ]
         },
@@ -140,27 +128,27 @@
           "tittel": "Svin, kylling og fisk",
           "rader": [
             [
-              "svinekjøtt",
-              "<b>65–70</b> °C"
+              "svinefilet, medium",
+              "<b>65</b> °C"
+            ],
+            [
+              "svinefilet, gjennomstekt",
+              "<b>75</b> °C"
             ],
             [
               "kylling",
               "<b>75</b> °C"
             ],
             [
-              "kjøttdeig og farse",
-              "<b>75</b> °C"
+              "kjøttdeig og hamburger",
+              "over <b>70</b> °C"
             ],
             [
-              "laks",
-              "<b>50</b> °C"
-            ],
-            [
-              "torsk og hvit fisk",
-              "<b>50</b> °C"
+              "fisk i ovn",
+              "ca. <b>60</b> °C"
             ]
           ],
-          "notis": "La kjøttet hvile i 10 minutter. Temperaturen stiger et par grader mens det hviler, så ta det ut litt før."
+          "notis": "Kyllingfilet stiger 1 til 3 grader mens den hviler, sier MatPrat (2026). Tallene er veiledende."
         },
         {
           "type": "logo",
@@ -170,7 +158,7 @@
             75
           ],
           "tittel": "Eller følg <em>steget</em>.",
-          "under": "Kokemodus i Matlyst viser ett steg om gangen, i stor skrift."
+          "under": "Kokemodus i Matlyst viser stegene som en sjekkliste, i stor skrift."
         }
       ],
       "bilder": [
@@ -293,45 +281,29 @@
     },
     "rester": {
       "etikett": "Rester",
-      "ingress": "Kokt ris holder ett døgn. Kylling, pasta og gryte to til tre. Her er hvor lenge restene holder i kjøleskapet, og hvordan du får dem til å holde lenger.",
+      "ingress": "Restemat holder seg i to til fire dager i kjøleskapet, sier Mattilsynet (2026). For kokt ris og pasta sier MatPrat (2022) to til tre dager. Her er hvor lenge restene holder i kjøleskapet, og hvordan du får dem til å holde lenger.",
       "sider": [
         {
           "type": "forside",
           "tittel": "Hvor lenge holder <em>restene</em>?",
           "under": "Det du har laget selv og satt i kjøleskapet, ikke det med dato på.",
-          "fra": "kokt ris",
-          "til": "<b>1</b> døgn"
+          "fra": "restemat",
+          "til": "<b>2–4</b> dager"
         },
         {
           "type": "tabell",
           "tittel": "I kjøleskapet",
           "rader": [
             [
-              "kokt ris",
-              "<b>1</b> døgn"
+              "restemat",
+              "<b>2–4</b> dager"
             ],
             [
-              "kokt fisk",
-              "<b>1–2</b> dager"
-            ],
-            [
-              "kokt kylling",
-              "<b>2–3</b> dager"
-            ],
-            [
-              "kokt pasta",
-              "<b>2–3</b> dager"
-            ],
-            [
-              "kokte poteter",
-              "<b>2–3</b> dager"
-            ],
-            [
-              "suppe og gryte",
+              "kokt ris og pasta",
               "<b>2–3</b> dager"
             ]
           ],
-          "notis": "Veiledende tider. Lukter eller ser det feil ut, kast det."
+          "notis": "Veiledende tider: restemat fra Mattilsynet (2026), kokt ris og pasta fra MatPrat (2022) når restene er kjølt raskt ned. Lukter eller ser det feil ut, kast det."
         },
         {
           "type": "tabell",
@@ -339,19 +311,11 @@
           "rader": [
             [
               "kjøleskapet",
-              "<b>4</b> °C"
+              "under <b>4</b> °C"
             ],
             [
-              "inn i kjøleskapet innen",
+              "kjøl ned fra 60 til 10 °C innen",
               "<b>2</b> timer"
-            ],
-            [
-              "varm opp til",
-              "rykende varmt"
-            ],
-            [
-              "varm opp",
-              "<b>én</b> gang"
             ]
           ],
           "notis": "Ris skal kjøles raskt. Del store porsjoner i mindre bokser, så blir de kalde fortere."
@@ -372,14 +336,14 @@
     },
     "fryser": {
       "etikett": "Fryseren",
-      "ingress": "Kjøttdeig holder tre måneder i fryseren, storfe et helt år. Her er tidene for kjøtt, fisk, bakst og rester, og hva du aldri bør fryse.",
+      "ingress": "Kjøttdeig holder fire måneder i fryseren og storfe 10 til 12 måneder, ifølge MatPrat (2023). Her er tidene for kjøtt, fisk, bakst og rester, og hva du aldri bør fryse.",
       "sider": [
         {
           "type": "forside",
           "tittel": "Hvor lenge i <em>fryseren</em>?",
           "under": "Og hva som aldri bør fryses.",
           "fra": "kjøttdeig",
-          "til": "<b>3</b> mnd"
+          "til": "<b>4</b> mnd"
         },
         {
           "type": "tabell",
@@ -387,19 +351,19 @@
           "rader": [
             [
               "storfe",
-              "<b>12</b> mnd"
+              "<b>10–12</b> mnd"
             ],
             [
               "kylling",
-              "<b>12</b> mnd"
+              "<b>4</b> mnd"
             ],
             [
-              "svin",
+              "magert svin",
               "<b>6</b> mnd"
             ],
             [
               "kjøttdeig",
-              "<b>3</b> mnd"
+              "<b>4</b> mnd"
             ],
             [
               "mager fisk",
@@ -410,27 +374,23 @@
               "<b>3</b> mnd"
             ]
           ],
-          "notis": "Tidene er veiledende for best kvalitet ved -18 °C."
+          "notis": "Mattilsynet (2026) sier at fryseren skal være -18 °C eller kaldere, og at kvaliteten blir dårligere etter 3 til 12 måneder, avhengig av varen. Tidene i tabellen er veiledende og kommer fra MatPrat (2023)."
         },
         {
           "type": "tabell",
           "tittel": "Bakst og middagsrester",
           "rader": [
             [
-              "brød og boller",
-              "<b>3</b> mnd"
+              "brød og rundstykker",
+              "<b>6–7</b> mnd"
             ],
             [
-              "kaker og småkaker",
-              "<b>3</b> mnd"
+              "kaker og søt bakst",
+              "<b>3–6</b> mnd"
             ],
             [
               "suppe og gryte",
-              "<b>3</b> mnd"
-            ],
-            [
-              "kokt ris",
-              "<b>1</b> mnd"
+              "<b>3–6</b> mnd"
             ]
           ],
           "notis": "Tin i kjøleskapet, ikke på benken."
@@ -478,14 +438,14 @@
     },
     "airfryer": {
       "etikett": "Airfryer",
-      "ingress": "Ovnsoppskrift i airfryeren? Ta 20 grader ned og 20 prosent av tiden. Her er regelen og noen eksempler.",
+      "ingress": "Fra 175 °C og 20 minutter i varmluftsovn blir det 165 °C og 16 minutter i airfryeren, ifølge Arla (2026). Her er regelen og noen eksempler.",
       "sider": [
         {
           "type": "forside",
           "tittel": "Ovnsoppskrift i <em>airfryeren</em>?",
-          "under": "Regelen som gjør om tid og temperatur.",
-          "fra": "200 °C ovn",
-          "til": "<b>180</b> °C"
+          "under": "Arlas tabell for tid og temperatur.",
+          "fra": "175 °C ovn",
+          "til": "<b>165</b> °C"
         },
         {
           "type": "tabell",
@@ -493,19 +453,19 @@
           "rader": [
             [
               "temperatur",
-              "<b>20</b> °C lavere"
+              "<b>10–25</b> °C lavere"
             ],
             [
               "tid",
               "<b>20</b> % kortere"
             ],
             [
-              "halvveis",
-              "rist kurven"
+              "rist kurven",
+              "<b>2–3</b> ganger"
             ],
             [
-              "kurven",
-              "ett lag"
+              "tabellen",
+              "tommelfingerregel"
             ]
           ]
         },
@@ -514,29 +474,29 @@
           "tittel": "Eksempler",
           "rader": [
             [
-              "200 °C, 25 min",
-              "<b>180</b> °C, <b>20</b> min"
+              "175 °C, 20 min",
+              "<b>165</b> °C, <b>16</b> min"
             ],
             [
-              "220 °C, 30 min",
-              "<b>200</b> °C, <b>24</b> min"
+              "190 °C, 30 min",
+              "<b>175</b> °C, <b>24</b> min"
             ],
             [
               "kyllinglår",
               "til <b>75</b> °C inni"
             ]
           ],
-          "notis": "Airfryere er ulike. Sjekk første gang litt før tiden er ute."
+          "notis": "Tabellen er en tommelfingerregel, sier Arla. Det kommer an på ovnen og airfryeren."
         },
         {
           "type": "logo",
           "prikk": "termometer",
           "grader": [
             20,
-            180
+            165
           ],
           "tittel": "Eller følg <em>steget</em>.",
-          "under": "Kokemodus i Matlyst viser ett steg om gangen, i stor skrift."
+          "under": "Kokemodus i Matlyst viser stegene som en sjekkliste, i stor skrift."
         }
       ],
       "bilder": [
@@ -1276,7 +1236,7 @@
   "sv": {
     "kjernetemp": {
       "etikett": "Stektermometer",
-      "ingress": "Kyckling är klar vid 75 grader, lax vid 50. Här är innertemperaturerna för nöt, lamm, fläsk, kyckling och fisk, så slipper du skära i köttet för att kolla.",
+      "ingress": "Kyckling är klar vid 75 grader, enligt Mattilsynet (2023). Lamm är medium vid 60 till 65 grader, enligt MatPrat (2020), och fisk i ugn är klar vid ca 60 (2026). Här är innertemperaturerna för nöt, lamm, fläsk, kyckling och fisk, så slipper du skära i köttet för att kolla.",
       "sider": [
         {
           "type": "forside",
@@ -1291,23 +1251,23 @@
           "rader": [
             [
               "nöt, blodigt",
-              "<b>52</b> °C"
+              "<b>55–60</b> °C"
             ],
             [
               "nöt, medium",
-              "<b>58</b> °C"
+              "<b>60</b> °C"
             ],
             [
               "nöt, genomstekt",
               "<b>70</b> °C"
             ],
             [
-              "lamm, rosa",
-              "<b>60</b> °C"
+              "lamm, medium",
+              "<b>60–65</b> °C"
             ],
             [
               "lamm, genomstekt",
-              "<b>70</b> °C"
+              "<b>75</b> °C"
             ]
           ]
         },
@@ -1316,27 +1276,27 @@
           "tittel": "Fläsk, kyckling och fisk",
           "rader": [
             [
-              "fläskkött",
-              "<b>65–70</b> °C"
+              "fläskfilé, medium",
+              "<b>65</b> °C"
+            ],
+            [
+              "fläskfilé, genomstekt",
+              "<b>75</b> °C"
             ],
             [
               "kyckling",
               "<b>75</b> °C"
             ],
             [
-              "köttfärs",
-              "<b>75</b> °C"
+              "köttfärs och hamburgare",
+              "över <b>70</b> °C"
             ],
             [
-              "lax",
-              "<b>50</b> °C"
-            ],
-            [
-              "torsk och vit fisk",
-              "<b>50</b> °C"
+              "fisk i ugn",
+              "ca <b>60</b> °C"
             ]
           ],
-          "notis": "Låt köttet vila i 10 minuter. Temperaturen stiger ett par grader medan det vilar, så ta ut det lite tidigare."
+          "notis": "Kycklingfilé stiger 1 till 3 grader medan den vilar, enligt MatPrat (2026). Siffrorna är vägledande."
         },
         {
           "type": "logo",
@@ -1346,7 +1306,7 @@
             75
           ],
           "tittel": "Eller följ <em>steget</em>.",
-          "under": "Matlagningsläget i Matlyst visar ett steg i taget, i stor text."
+          "under": "Matlagningsläget i Matlyst visar stegen som en checklista, i stor text."
         }
       ],
       "bilder": [
@@ -1469,45 +1429,29 @@
     },
     "rester": {
       "etikett": "Rester",
-      "ingress": "Kokt ris håller ett dygn. Kyckling, pasta och gryta två till tre. Här ser du hur länge resterna håller i kylen, och hur du får dem att hålla längre.",
+      "ingress": "Enligt den norska livsmedelsmyndigheten Mattilsynet (2026) håller matrester två till fyra dagar i kylen. För kokt ris och pasta anger MatPrat (2022) två till tre dagar. Här ser du hur länge resterna håller i kylen, och hur du får dem att hålla längre.",
       "sider": [
         {
           "type": "forside",
           "tittel": "Hur länge håller <em>resterna</em>?",
           "under": "Det du har lagat själv och ställt i kylen, inte det som har datum.",
-          "fra": "kokt ris",
-          "til": "<b>1</b> dygn"
+          "fra": "matrester",
+          "til": "<b>2–4</b> dagar"
         },
         {
           "type": "tabell",
           "tittel": "I kylskåpet",
           "rader": [
             [
-              "kokt ris",
-              "<b>1</b> dygn"
+              "matrester",
+              "<b>2–4</b> dagar"
             ],
             [
-              "kokt fisk",
-              "<b>1–2</b> dagar"
-            ],
-            [
-              "kokt kyckling",
-              "<b>2–3</b> dagar"
-            ],
-            [
-              "kokt pasta",
-              "<b>2–3</b> dagar"
-            ],
-            [
-              "kokt potatis",
-              "<b>2–3</b> dagar"
-            ],
-            [
-              "soppa och gryta",
+              "kokt ris och pasta",
               "<b>2–3</b> dagar"
             ]
           ],
-          "notis": "Ungefärliga tider. Luktar eller ser det konstigt ut, släng det."
+          "notis": "Ungefärliga tider: matrester enligt Mattilsynet (2026), kokt ris och pasta enligt MatPrat (2022) när resterna har kylts ner snabbt. Luktar eller ser det konstigt ut, släng det."
         },
         {
           "type": "tabell",
@@ -1515,19 +1459,11 @@
           "rader": [
             [
               "kylskåpet",
-              "<b>4</b> °C"
+              "under <b>4</b> °C"
             ],
             [
-              "in i kylen inom",
+              "kyl ner från 60 till 10 °C inom",
               "<b>2</b> timmar"
-            ],
-            [
-              "värm tills det är",
-              "rykande hett"
-            ],
-            [
-              "värm upp",
-              "bara <b>en</b> gång"
             ]
           ],
           "notis": "Ris ska kylas snabbt. Dela stora portioner i mindre burkar, så kallnar de fortare."
@@ -1548,14 +1484,14 @@
     },
     "fryser": {
       "etikett": "Frysen",
-      "ingress": "Köttfärs håller tre månader i frysen, nötkött ett helt år. Här är tiderna för kött, fisk, bakverk och rester, och vad du aldrig ska frysa.",
+      "ingress": "Köttfärs håller fyra månader i frysen och nötkött 10 till 12 månader, enligt MatPrat (2023). Här är tiderna för kött, fisk, bakverk och rester, och vad du aldrig ska frysa.",
       "sider": [
         {
           "type": "forside",
           "tittel": "Hur länge i <em>frysen</em>?",
           "under": "Och vad som aldrig bör frysas.",
           "fra": "köttfärs",
-          "til": "<b>3</b> mån"
+          "til": "<b>4</b> mån"
         },
         {
           "type": "tabell",
@@ -1563,19 +1499,19 @@
           "rader": [
             [
               "nötkött",
-              "<b>12</b> mån"
+              "<b>10–12</b> mån"
             ],
             [
               "kyckling",
-              "<b>12</b> mån"
+              "<b>4</b> mån"
             ],
             [
-              "fläsk",
+              "magert fläskkött",
               "<b>6</b> mån"
             ],
             [
               "köttfärs",
-              "<b>3</b> mån"
+              "<b>4</b> mån"
             ],
             [
               "mager fisk",
@@ -1586,27 +1522,23 @@
               "<b>3</b> mån"
             ]
           ],
-          "notis": "Tiderna gäller bästa kvalitet vid -18 °C."
+          "notis": "Enligt Mattilsynet (2026) ska frysen hålla -18 °C eller kallare, och kvaliteten blir sämre efter 3 till 12 månader, beroende på varan. Tiderna i tabellen är ungefärliga och kommer från MatPrat (2023)."
         },
         {
           "type": "tabell",
           "tittel": "Bakverk och rester",
           "rader": [
             [
-              "bröd och bullar",
-              "<b>3</b> mån"
+              "bröd och frallor",
+              "<b>6–7</b> mån"
             ],
             [
-              "kakor och småkakor",
-              "<b>3</b> mån"
+              "kakor och söta bakverk",
+              "<b>3–6</b> mån"
             ],
             [
               "soppa och gryta",
-              "<b>3</b> mån"
-            ],
-            [
-              "kokt ris",
-              "<b>1</b> mån"
+              "<b>3–6</b> mån"
             ]
           ],
           "notis": "Tina i kylskåpet, inte på bänken."
@@ -1654,14 +1586,14 @@
     },
     "airfryer": {
       "etikett": "Airfryer",
-      "ingress": "Ugnsrecept i airfryern? Sänk värmen med 20 grader och korta tiden med 20 procent. Här är regeln och några exempel.",
+      "ingress": "Från 175 °C och 20 minuter i varmluftsugn blir det 165 °C och 16 minuter i airfryern, enligt Arla (2026). Här är regeln och några exempel.",
       "sider": [
         {
           "type": "forside",
           "tittel": "Ugnsrecept i <em>airfryern</em>?",
-          "under": "Regeln som räknar om tid och temperatur.",
-          "fra": "200 °C ugn",
-          "til": "<b>180</b> °C"
+          "under": "Arlas tabell för tid och temperatur.",
+          "fra": "175 °C ugn",
+          "til": "<b>165</b> °C"
         },
         {
           "type": "tabell",
@@ -1669,19 +1601,19 @@
           "rader": [
             [
               "temperatur",
-              "<b>20</b> °C lägre"
+              "<b>10–25</b> °C lägre"
             ],
             [
               "tid",
               "<b>20</b> % kortare"
             ],
             [
-              "halvvägs",
-              "skaka korgen"
+              "skaka korgen",
+              "<b>2–3</b> gånger"
             ],
             [
-              "korgen",
-              "ett lager"
+              "tabellen",
+              "tumregel"
             ]
           ]
         },
@@ -1690,29 +1622,29 @@
           "tittel": "Exempel",
           "rader": [
             [
-              "200 °C, 25 min",
-              "<b>180</b> °C, <b>20</b> min"
+              "175 °C, 20 min",
+              "<b>165</b> °C, <b>16</b> min"
             ],
             [
-              "220 °C, 30 min",
-              "<b>200</b> °C, <b>24</b> min"
+              "190 °C, 30 min",
+              "<b>175</b> °C, <b>24</b> min"
             ],
             [
               "kycklinglår",
               "till <b>75</b> °C inuti"
             ]
           ],
-          "notis": "Ingen airfryer är den andra lik. Kolla lite före tiden första gången."
+          "notis": "Tabellen är en tumregel, säger Arla. Det beror på ugnen och airfryern."
         },
         {
           "type": "logo",
           "prikk": "termometer",
           "grader": [
             20,
-            180
+            165
           ],
           "tittel": "Eller följ <em>steget</em>.",
-          "under": "Matlagningsläget i Matlyst visar ett steg i taget, i stor text."
+          "under": "Matlagningsläget i Matlyst visar stegen som en checklista, i stor text."
         }
       ],
       "bilder": [
@@ -1881,7 +1813,7 @@
   "da": {
     "kjernetemp": {
       "etikett": "Stegetermometer",
-      "ingress": "Kylling er færdig ved 75 grader, laks ved 50. Her er kernetemperaturerne for okse, lam, svin, kylling og fisk, så du slipper for at skære i kødet for at tjekke.",
+      "ingress": "Kylling er færdig ved 75 grader, siger Mattilsynet (2023). Lam er medium ved 60 til 65 grader, siger MatPrat (2020), og fisk i ovn er færdig ved ca. 60 (2026). Her er kernetemperaturerne for okse, lam, svin, kylling og fisk, så du slipper for at skære i kødet for at tjekke.",
       "sider": [
         {
           "type": "forside",
@@ -1896,23 +1828,23 @@
           "rader": [
             [
               "okse, rød",
-              "<b>52</b> °C"
+              "<b>55–60</b> °C"
             ],
             [
               "okse, medium",
-              "<b>58</b> °C"
+              "<b>60</b> °C"
             ],
             [
               "okse, gennemstegt",
               "<b>70</b> °C"
             ],
             [
-              "lam, rosa",
-              "<b>60</b> °C"
+              "lam, medium",
+              "<b>60–65</b> °C"
             ],
             [
               "lam, gennemstegt",
-              "<b>70</b> °C"
+              "<b>75</b> °C"
             ]
           ]
         },
@@ -1921,27 +1853,27 @@
           "tittel": "Svin, kylling og fisk",
           "rader": [
             [
-              "svinekød",
-              "<b>65–70</b> °C"
+              "svinefilet, medium",
+              "<b>65</b> °C"
+            ],
+            [
+              "svinefilet, gennemstegt",
+              "<b>75</b> °C"
             ],
             [
               "kylling",
               "<b>75</b> °C"
             ],
             [
-              "hakket kød og fars",
-              "<b>75</b> °C"
+              "hakket kød og hamburger",
+              "over <b>70</b> °C"
             ],
             [
-              "laks",
-              "<b>50</b> °C"
-            ],
-            [
-              "torsk og hvid fisk",
-              "<b>50</b> °C"
+              "fisk i ovn",
+              "ca. <b>60</b> °C"
             ]
           ],
-          "notis": "Lad kødet hvile i 10 minutter. Temperaturen stiger et par grader, mens det hviler, så tag det ud lidt før."
+          "notis": "Kyllingefilet stiger 1 til 3 grader, mens den hviler, ifølge MatPrat (2026). Tallene er vejledende."
         },
         {
           "type": "logo",
@@ -1951,7 +1883,7 @@
             75
           ],
           "tittel": "Eller følg <em>trinnet</em>.",
-          "under": "Madlavningstilstanden i Matlyst viser ét trin ad gangen, med stor skrift."
+          "under": "Madlavningstilstanden i Matlyst viser trinnene som en tjekliste, med stor skrift."
         }
       ],
       "bilder": [
@@ -2074,45 +2006,29 @@
     },
     "rester": {
       "etikett": "Rester",
-      "ingress": "Kogte ris holder et døgn. Kylling, pasta og gryderet to til tre dage. Her kan du se, hvor længe resterne holder i køleskabet, og hvordan de holder længere.",
+      "ingress": "Ifølge den norske fødevaremyndighed Mattilsynet (2026) holder madrester to til fire dage i køleskabet. For kogte ris og pasta angiver MatPrat (2022) to til tre dage. Her kan du se, hvor længe resterne holder i køleskabet, og hvordan de holder længere.",
       "sider": [
         {
           "type": "forside",
           "tittel": "Hvor længe holder <em>resterne</em>?",
           "under": "Det, du selv har lavet og sat i køleskabet, ikke det med dato på.",
-          "fra": "kogte ris",
-          "til": "<b>1</b> døgn"
+          "fra": "madrester",
+          "til": "<b>2–4</b> dage"
         },
         {
           "type": "tabell",
           "tittel": "I køleskabet",
           "rader": [
             [
-              "kogte ris",
-              "<b>1</b> døgn"
+              "madrester",
+              "<b>2–4</b> dage"
             ],
             [
-              "kogt fisk",
-              "<b>1–2</b> dage"
-            ],
-            [
-              "kogt kylling",
-              "<b>2–3</b> dage"
-            ],
-            [
-              "kogt pasta",
-              "<b>2–3</b> dage"
-            ],
-            [
-              "kogte kartofler",
-              "<b>2–3</b> dage"
-            ],
-            [
-              "suppe og gryderet",
+              "kogte ris og pasta",
               "<b>2–3</b> dage"
             ]
           ],
-          "notis": "Vejledende tider. Lugter eller ser det forkert ud, så smid det ud."
+          "notis": "Vejledende tider: madrester ifølge Mattilsynet (2026), kogte ris og pasta ifølge MatPrat (2022), når resterne er kølet hurtigt ned. Lugter eller ser det forkert ud, så smid det ud."
         },
         {
           "type": "tabell",
@@ -2123,16 +2039,8 @@
               "højst <b>5</b> °C"
             ],
             [
-              "i køleskabet inden for",
+              "køl ned fra 60 til 10 °C inden for",
               "<b>2</b> timer"
-            ],
-            [
-              "varm op, til det er",
-              "rygende varmt"
-            ],
-            [
-              "varm op",
-              "kun <b>én</b> gang"
             ]
           ],
           "notis": "Ris skal køles hurtigt ned. Del store portioner i mindre bøtter, så bliver de hurtigere kolde."
@@ -2153,14 +2061,14 @@
     },
     "fryser": {
       "etikett": "Fryseren",
-      "ingress": "Hakket kød holder tre måneder i fryseren, oksekød et helt år. Her er tiderne for kød, fisk, bagværk og rester, og hvad du aldrig bør fryse.",
+      "ingress": "Hakket kød holder fire måneder i fryseren og oksekød 10 til 12 måneder ifølge MatPrat (2023). Her er tiderne for kød, fisk, bagværk og rester, og hvad du aldrig bør fryse.",
       "sider": [
         {
           "type": "forside",
           "tittel": "Hvor længe i <em>fryseren</em>?",
           "under": "Og hvad du aldrig bør fryse.",
           "fra": "hakket kød",
-          "til": "<b>3</b> mdr."
+          "til": "<b>4</b> mdr."
         },
         {
           "type": "tabell",
@@ -2168,19 +2076,19 @@
           "rader": [
             [
               "oksekød",
-              "<b>12</b> mdr."
+              "<b>10–12</b> mdr."
             ],
             [
               "kylling",
-              "<b>12</b> mdr."
+              "<b>4</b> mdr."
             ],
             [
-              "svinekød",
+              "magert svinekød",
               "<b>6</b> mdr."
             ],
             [
               "hakket kød",
-              "<b>3</b> mdr."
+              "<b>4</b> mdr."
             ],
             [
               "mager fisk",
@@ -2191,27 +2099,23 @@
               "<b>3</b> mdr."
             ]
           ],
-          "notis": "Tiderne er vejledende for bedste kvalitet ved -18 °C."
+          "notis": "Ifølge Mattilsynet (2026) skal fryseren være -18 °C eller koldere, og kvaliteten bliver dårligere efter 3 til 12 måneder, afhængigt af varen. Tiderne i tabellen er vejledende og kommer fra MatPrat (2023)."
         },
         {
           "type": "tabell",
           "tittel": "Bagværk og rester",
           "rader": [
             [
-              "brød og boller",
-              "<b>3</b> mdr."
+              "brød og rundstykker",
+              "<b>6–7</b> mdr."
             ],
             [
-              "kager og småkager",
-              "<b>3</b> mdr."
+              "kager og sødt bagværk",
+              "<b>3–6</b> mdr."
             ],
             [
               "suppe og gryderet",
-              "<b>3</b> mdr."
-            ],
-            [
-              "kogte ris",
-              "<b>1</b> md."
+              "<b>3–6</b> mdr."
             ]
           ],
           "notis": "Tø op i køleskabet, ikke på køkkenbordet."
@@ -2259,14 +2163,14 @@
     },
     "airfryer": {
       "etikett": "Airfryer",
-      "ingress": "Ovnopskrift i airfryeren? Skru 20 grader ned, og skær 20 procent af tiden. Her er reglen og et par eksempler.",
+      "ingress": "Fra 175 °C og 20 minutter i varmluftsovn bliver det 165 °C og 16 minutter i airfryeren, ifølge Arla (2026). Her er reglen og et par eksempler.",
       "sider": [
         {
           "type": "forside",
           "tittel": "Ovnopskrift i <em>airfryeren</em>?",
-          "under": "Reglen, der omregner tid og temperatur.",
-          "fra": "200 °C ovn",
-          "til": "<b>180</b> °C"
+          "under": "Arlas tabel for tid og temperatur.",
+          "fra": "175 °C ovn",
+          "til": "<b>165</b> °C"
         },
         {
           "type": "tabell",
@@ -2274,19 +2178,19 @@
           "rader": [
             [
               "temperatur",
-              "<b>20</b> °C lavere"
+              "<b>10–25</b> °C lavere"
             ],
             [
               "tid",
               "<b>20</b> % kortere"
             ],
             [
-              "halvvejs",
-              "ryst kurven"
+              "ryst kurven",
+              "<b>2–3</b> gange"
             ],
             [
-              "kurven",
-              "ét lag"
+              "tabellen",
+              "tommelfingerregel"
             ]
           ]
         },
@@ -2295,29 +2199,29 @@
           "tittel": "Eksempler",
           "rader": [
             [
-              "200 °C, 25 min.",
-              "<b>180</b> °C, <b>20</b> min."
+              "175 °C, 20 min.",
+              "<b>165</b> °C, <b>16</b> min."
             ],
             [
-              "220 °C, 30 min.",
-              "<b>200</b> °C, <b>24</b> min."
+              "190 °C, 30 min.",
+              "<b>175</b> °C, <b>24</b> min."
             ],
             [
               "kyllingelår",
               "<b>75</b> °C inderst"
             ]
           ],
-          "notis": "Airfryere er forskellige. Tjek maden lidt før tid første gang."
+          "notis": "Tabellen er en tommelfingerregel, siger Arla. Det afhænger af ovnen og airfryeren."
         },
         {
           "type": "logo",
           "prikk": "termometer",
           "grader": [
             20,
-            180
+            165
           ],
           "tittel": "Eller følg <em>trinnet</em>.",
-          "under": "Madlavningstilstanden i Matlyst viser ét trin ad gangen, med stor skrift."
+          "under": "Madlavningstilstanden i Matlyst viser trinnene som en tjekliste, med stor skrift."
         }
       ],
       "bilder": [

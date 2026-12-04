@@ -3,9 +3,17 @@
   "private": true,
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "test:forside": "for l in nb sv da en; do FORSIDE_SPRAK=$l playwright test forside --workers=8 || exit 1; done",
+    "revisjon": "playwright test revisjon.spec --pass-with-no-tests",
+    "seo": "node seo-motor/kjor.mjs",
+    "skall": "node scripts/skall-paa.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0"
+  },
+  "dependencies": {
+    "google-auth-library": "^11.3.4",
+    "zod": "^4.6.7"
   }
 }

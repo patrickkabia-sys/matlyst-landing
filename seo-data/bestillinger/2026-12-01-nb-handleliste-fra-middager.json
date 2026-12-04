@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-01",
+  "sprak": "nb",
+  "emne_id": "e-17a59d70e7909fe0",
+  "slug": "handleliste-fra-middager",
+  "emne": "En praktisk veiledning om handlelister bygget fra planlagte middager.",
+  "vinkel": "Vis hvordan leseren kan samle nødvendige varer uten å kjøpe det som allerede finnes hjemme.",
+  "appkoblinger": [
+    "handleliste"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/nb.json"
+  }
+}

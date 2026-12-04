@@ -13,10 +13,9 @@ test('den norske importsiden bruker ikke tankestrek som skilletegn', () => {
 });
 
 test('sitemap viser publiseringsdatoen for den oppdaterte importsiden', () => {
-  assert.match(
-    sitemap,
-    /<loc>https:\/\/matlyst-app\.no\/importer-oppskrifter\/<\/loc>\s*<lastmod>2026-10-27<\/lastmod>/u,
-  );
+  // Datoen er innholdsdatoen fra scripts/lastmod-kart.json; formatet og at den ikke ligger etter i tid er det som sjekkes her.
+  const dato = /<loc>https:\/\/matlyst-app\.no\/importer-oppskrifter\/<\/loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/u.exec(sitemap)?.[1];
+  assert.ok(dato && dato >= '2026-10-27', `lastmod ${dato}`);
 });
 
 test('den norske importsiden består grunnleggende HTML-kvalitetsregler', () => {
@@ -39,7 +38,11 @@ test('importsiden opplyser at bildeimport krever Pro', () => {
 
 test('skip-lenken peker på et hovedlandemerke som omslutter sideinnholdet', () => {
   assert.match(importerSide, /<main id="hovedinnhold">\s*<header class="locale-page-hero">/u);
-  assert.match(importerSide, /<section class="page-cta">[\s\S]*<\/section><\/main>\s*<footer>/u);
+  assert.match(importerSide, /<section class="page-cta">[\s\S]*<\/section><\/main>\s*<!-- skall:bunn -->/u);
+  const start = importerSide.indexOf('<section class="page-cta">');
+  assert.ok(start > -1, 'section.page-cta finnes');
+  const cta = importerSide.slice(start, importerSide.indexOf('</section>', start));
+  assert.ok(cta.includes('data-hent="side-cta"'), 'B1: nedlastingsboksen bevares inne i section.page-cta');
 });
 
 test('delingsbildet har alternativtekst i Open Graph og Twitter', () => {

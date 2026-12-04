@@ -49,7 +49,7 @@ test('engelsk personvern og vilkår har ingen USA- eller UK-avsnitt (bølge 2), 
 test('engelske sider har engelsk sitemap i robots.txt', () => {
   assert.match(les('robots.txt'), /^Sitemap: https:\/\/matlyst-app\.no\/sitemap-en\.xml$/mu);
   const xml = les('sitemap-en.xml');
-  for (const sti of ['en/', 'en/import-recipes/', 'en/import-recipes-from-photos/', 'en/import-recipes-from-instagram/', 'en/import-recipes-from-paprika/', 'en/import-recipes-from-tiktok/', 'en/privacy/', 'en/terms/']) {
+  for (const sti of ['en/', 'en/import-recipes/', 'en/import-recipes-from-photos/', 'en/import-recipes-from-instagram/', 'en/import-recipes-from-paprika/', 'en/mealime-alternative/', 'en/import-recipes-from-tiktok/', 'en/privacy/', 'en/terms/']) {
     assert.match(xml, new RegExp(`<loc>https://matlyst-app\\.no/${sti}</loc>`, 'u'), sti);
   }
   assert.doesNotMatch(xml, /en\/unsubscribe/u);
@@ -113,7 +113,8 @@ test('engelsk TikTok-side svarer på søkeintensjonen uten å love videotranskri
   assert.match(html, /<h1 class="disp">Turn a TikTok into a recipe you can actually cook<\/h1>/u);
   assert.match(html, /It does not transcribe speech or text shown only inside the video\./u);
   assert.match(html, /href="\/en\/import-recipes\/"/u);
-  assert.doesNotMatch(html, /best recipe app|number one recipe app/iu);
+  // Bare sidens eget innhold: guidehyllen i bunnen lenker til sammenligningssidene (/en/best-recipe-app/), som er nøytrale og ikke et løfte om Matlyst.
+  assert.doesNotMatch(html.match(/<main[\s\S]*?<\/main>/u)[0], /best recipe app|number one recipe app/iu);
 
   const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gu)]
     .flatMap(([, raw]) => {
@@ -133,15 +134,19 @@ function besok(url, { sprak = ['en-US'], lagret = null, agent = 'Mozilla/5.0' } 
   const lager = new Map(lagret ? [['matlyst-sprak', lagret]] : []);
   const omdirigert = [];
   let vedLast = null;
-  const document = { readyState: 'loading', cookie: '' };
+  const fil = [pathname.endsWith('/') ? `${pathname.slice(1)}index.html` : null, `${pathname.slice(1)}.html`, pathname === '/index.html' ? 'index.html' : null]
+    .find((f) => f && existsSync(join(ROOT, f)));
+  const lenker = fil ? [...readFileSync(join(ROOT, fil), 'utf8').matchAll(/<link rel="alternate" hreflang="([^"]*)" href="([^"]*)"/gu)]
+    .map(([, hreflang, href]) => ({ getAttribute: (n) => (n === 'hreflang' ? hreflang : href) })) : [];
+  const document = { readyState: 'loading', cookie: '', querySelectorAll: () => lenker };
   const window = {
     document,
-    location: { pathname, search, hash, replace: (til) => omdirigert.push(til) },
+    location: { pathname, search, hash, href: new URL(url, 'https://matlyst-app.no').href, replace: (til) => omdirigert.push(til) },
     navigator: { languages: sprak, language: sprak[0], userAgent: agent },
     localStorage: { getItem: (k) => lager.get(k) ?? null, setItem: (k, v) => lager.set(k, v) },
     addEventListener: (navn, handler) => { if (navn === 'load') vedLast = handler; },
   };
-  vm.runInNewContext(les('locale.js'), { window, URLSearchParams });
+  vm.runInNewContext(les('locale.js'), { window, URLSearchParams, URL });
   vedLast?.();
   return { til: omdirigert[0] ?? null, lagret: lager.get('matlyst-sprak') ?? null };
 }

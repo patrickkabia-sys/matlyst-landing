@@ -21,53 +21,272 @@ Fakta (kontrollert mot appens kode 5. oktober 2026):
 
 Matlyst henter oppskriften fra lenken, videoen eller bildet du deler, oversetter den til norsk og gjør målene metriske. Du planlegger uka i Ukemeny, sender ingrediensene til Handlelisten og holder oversikt i Spiskammeret. Med Spør Matlyst kan du bytte ingredienser, tilpasse porsjoner eller stille spørsmål om oppskriften.
 
-- [Forside](https://matlyst-app.no/): hva Matlyst er, på norsk
-- [Importer oppskrifter](https://matlyst-app.no/importer-oppskrifter/): lenke, video og bilde
-- [Ukemeny](https://matlyst-app.no/ukemeny/): planlegg uka med egne oppskrifter
-- [Handleliste](https://matlyst-app.no/handleliste/): ingredienser fra oppskriftene
-- [Personvern](https://matlyst-app.no/personvern.html): personvernerklæringen
+- [Matlyst: oppskriftsappen for iPhone og Android](https://matlyst-app.no/): Oppskriftsappen som oversetter og tilpasser oppskriftene dine. Importer fra en lenke, en video eller et bilde, også av håndskrevne oppskrifter. Planlegg uka og send ukas ingredienser til handlelista. Ingen reklame, ingen salg av data. Gratis å prøve på App Store og Google Play.
+- [Airfryer: tid og temperatur for vanlig mat](https://matlyst-app.no/airfryer/): Tid og temperatur i airfryer for kylling, laks, pommes frites, bacon og mer, med kilde og år. Omregner fra ovn, kjernetemperaturer og to kilder side om side der de er uenige.
+- [Beste handleliste-app: sju apper sammenlignet](https://matlyst-app.no/beste-handleliste-app/): Hvilken handleliste-app passer dere? Sju apper sammenlignet på deling i familien, norsk språk, gratisversjon, sortering etter hylle og handleliste fra oppskrifter. Med kilde og dato.
+- [Beste oppskriftsapp: sju apper sammenlignet](https://matlyst-app.no/beste-oppskriftsapp/): Hvilken oppskriftsapp passer deg? Sju apper sammenlignet på norsk språk, gratisversjon, import fra nettsider og sosiale medier, ukemeny og deling. Med kilde og dato.
+- [Beste ukemeny-app og middagsplanlegger](https://matlyst-app.no/beste-ukemeny-app/): Hvilken middagsplanlegger passer dere? Sju ukemeny-apper sammenlignet på norsk språk, gratisversjon, handleliste fra uka, deling og om appen lager planen for deg. Med kilde og dato.
+- [Flytt oppskrifter fra Paprika til Matlyst](https://matlyst-app.no/bytt-fra-paprika/): Flytt oppskriftene fra Paprika til Matlyst: eksporter filen fra Paprika, importer den i Matlyst, velg oppskriftene og kontroller resultatet.
+- [Enkel middag: 14 raske retter på under 30 minutter](https://matlyst-app.no/enkel-middag/): Enkel og rask middag til travle hverdager: 14 retter på under 30 minutter, og tips som gjør kvelden lettere.
+- [Erstatning: hva kan jeg bruke i stedet?](https://matlyst-app.no/erstatning/): Mangler du egg, smør, bakepulver eller gjær? Sidene gir bytter med forhold fra Idun, MatPrat, melk.no og andre norske kilder, og hva som endrer seg.
+- [Finn oppskriftene dine — søk og filtrer](https://matlyst-app.no/finn-oppskrifter/): Søk i din egen oppskriftssamling på ingrediens, tag eller kilde, og filtrer på måltid, kjøkken og kosthold. Finn alltid tilbake til den rette oppskriften.
+- [Hvor lenge kan mat ligge i fryseren? Tabell med kilder](https://matlyst-app.no/frysing/): Hvor lenge holder kjøtt, fisk, brød, ost og rester seg i fryseren? Tider fra MatPrat (2023), med Mattilsynets råd om frysing og tining.
+- [Handleliste-app: lages fra oppskriftene dine](https://matlyst-app.no/handleliste/): Handleliste-app som lages fra oppskriftene dine. Like varer slås sammen og sorteres etter hylle. Gratis å komme i gang, deling med husstanden krever Pro.
+- [Skann håndskrevne oppskrifter og kokebøker](https://matlyst-app.no/handskrevne-oppskrifter/): Ta bilde av et håndskrevet oppskriftskort, en kokebokside eller et skjermbilde, og få en ryddig oppskrift du kan søke i. Bildeimport krever Pro.
+- [Hvor lenge holder maten seg i kjøleskapet? Tabell med kilder](https://matlyst-app.no/holdbarhet/): Hvor lenge holder egg, kjøttdeig, kylling, ris og rester seg i kjøleskapet? Tider med kilde og lesedato på hvert tall, og Mattilsynets råd først.
+- [Hva kan jeg lage med det jeg har?](https://matlyst-app.no/hva-kan-jeg-lage/): Velg varen du har til overs, fra kjøttdeig og kylling til poteter, ris og brød, og se hvilke typer retter som passer og hvordan resten oppbevares.
+- [Lagre oppskrifter fra Alletiders Kogebog](https://matlyst-app.no/importer-fra-alletiders-kokebok/): Slik lagrer du en oppskrift fra Alletiders Kogebog i Matlyst med kilden bevart.
+- [Lagre oppskrifter fra DR Mad](https://matlyst-app.no/importer-fra-dr-mat/): Slik lagrer du en oppskrift fra DR Mad i Matlyst med kilden bevart.
+- [Lagre oppskrifter fra Köket.se](https://matlyst-app.no/importer-fra-koket/): Slik lagrer du en oppskrift fra Köket.se i Matlyst med kilden bevart.
+- [Lagre oppskrifter fra Landleys Kök](https://matlyst-app.no/importer-fra-landleys-kok/): Slik lagrer du en oppskrift fra Landleys Kök i Matlyst med kilden bevart.
+- [Lagre Matprat-oppskrifter i Matlyst](https://matlyst-app.no/importer-fra-matprat/): Ta vare på favorittoppskriftene dine fra Matprat i Matlyst. Lim inn lenken, så hentes ingredienser og steg strukturert, klare for ukeplan og handleliste.
+- [Importer oppskrift fra lenke, YouTube og nettsider](https://matlyst-app.no/importer-oppskrifter/): Importer oppskrifter fra en lenke, YouTube, Instagram, TikTok, nettsider og Paprika. Samle dem på ett sted og finn dem igjen. Bildeimport krever Pro.
+- [Julebord hjemme: plan, mengder og handleliste](https://matlyst-app.no/julebord/): Plan for julebord hjemme fra tre uker før: tidslinje, mengder per gjest til koldtbord og buffet, handleliste og kjøling. Tall med kilde og dato.
+- [Julemiddag: plan, mengder og handleliste](https://matlyst-app.no/julemiddag/): Plan for julemiddagen fra tre uker før julaften: tidslinje, mengder ut fra antall gjester, handleliste og kjøling. Veiledende tall med kilde og dato.
+- [Kjernetemperatur: tabell for kjøtt og fisk](https://matlyst-app.no/kjernetemperatur/): Kjernetemperatur for kylling, kalkun, svin, storfe, lam, kjøttdeig og fisk i én tabell. Mattilsynet først, så MatPrat med årstall. 14 råvarer, alle tall med kilde.
+- [Lagre oppskrifter fra Instagram og reels](https://matlyst-app.no/lagre-oppskrifter-fra-instagram/): Del et Instagram-innlegg eller en reel med Matlyst, så blir oppskriften i bildeteksten til ingredienser og steg. Slik gjør du, og hva om teksten mangler.
+- [Slik lagrer du oppskrifter fra TikTok](https://matlyst-app.no/lagre-oppskrifter-fra-tiktok/): Gjør en TikTok-oppskrift om til ingredienser og steg. Del videoen med Matlyst, sjekk utkastet og lag maten fra en oppskrift du finner igjen. Gratis å prøve.
+- [Mealime-alternativ: slik tar du oppskriftene med deg](https://matlyst-app.no/mealime-alternativ/): Mealimes publiserte oppskrifter kan fortsatt hentes inn i Matlyst med lenke, én og én (testet 20. november 2026). Finn oppskriften, lim inn lenken og sjekk utkastet.
+- [Hvor mye mat per person? Kalkulator og tabell](https://matlyst-app.no/mengde-per-person/): Hvor mye mat per person? Kalkulator for voksne og barn og tabell for 23 retter og råvarer, fra ris og pasta til ribbe og koldtbord, med kilde på hvert tall.
+- [Middagstips: 22 middagsforslag til hverdagen](https://matlyst-app.no/middagsforslag/): Middagsforslag når du står fast: raske retter, fisk, vegetar og familiefavoritter. Og en enkel måte å slippe spørsmålet hver dag.
+- [Nyttårsmiddag: kalkun, tider og mengder](https://matlyst-app.no/nyttarsmiddag/): Plan for nyttårsmiddag med kalkun fra tre uker før: tining, steketid, kjernetemperatur, mengder per gjest og handleliste. Tall med kilde og dato.
+- [Om Matlyst: hvem som lager appen](https://matlyst-app.no/om/): Matlyst er laget av Patrick Kabia, kjøletekniker av yrke. Se hvem som står bak, hvordan tallene på sidene får kilde og dato, og hvordan du tar kontakt.
+- [Digital oppskriftsbok og oppskriftsapp](https://matlyst-app.no/oppskriftsbok-app/): Digital oppskriftsbok som samler oppskrifter fra nettsider, Instagram, TikTok og bilder. Søk, regn om porsjoner og planlegg uka. Gratis å komme i gang.
+- [For matskapere og bloggere](https://matlyst-app.no/skapere/): Hva skjer når en bruker importerer oppskriften din til Matlyst: hva som lagres, hvem som ser det, at kilden vises, og hvordan du sperrer nettstedet eller kontoen din for import med én e-post.
+- [Spiskammer-app: se hva du har og lag mat av det](https://matlyst-app.no/spiskammer-app/): En spiskammer-app som viser hva du har, hvor mange dager som er igjen og hvilke lagrede oppskrifter som bruker det. Legg inn varer raskt og kast mindre mat.
+- [Steketid: hvor lenge skal maten stekes?](https://matlyst-app.no/steketid/): Steketid for ribbe, pinnekjøtt, kalkun, lammelår, svinestek, roastbiff, kylling, laks, bakt potet og egg. 12 retter med tid fra MatPrat (med årstall), og kalkulator for kalkun.
+- [Tøm kjøleskapet med lagrede oppskrifter](https://matlyst-app.no/tom-kjoleskapet/): Match Spiskammer med din egen oppskriftsamling og bruk mer av maten du allerede har.
+- [Ukemeny-app: planlegg middagene for uka](https://matlyst-app.no/ukemeny/): Planlegg middagene for uka med oppskrifter du allerede liker. Ukemenyen sender ingrediensene til én handleliste sortert etter butikkens avdelinger. Gratis.
+- [Ukemenyer: sju middager med handleliste](https://matlyst-app.no/ukemenyer/): Ferdige ukemenyer med sju middager, rester planlagt inn i uka og én handleliste etter hylle: for familien, billig, vegetar, for én og husmannskost.
+
+## Norsk: Blogg
+
+- [Kjøkkentips fra Matlyst](https://matlyst-app.no/blogg/): Kjøkkentips fra Matlyst: koketider, kjernetemperatur, rester, fryser, airfryer og eggtest, med tabeller du kan slå opp i.
+- [Doble en oppskrift: dette må du passe på](https://matlyst-app.no/blogg/doble-oppskrift/): Skal du lage dobbel porsjon? Mel og smør ganger du med to, men salt, krydder og steketid gjør du ikke. Her er hva du må passe på.
+- [Er egget ferskt? Slik tester du med et glass vann](https://matlyst-app.no/blogg/er-egget-ferskt/): Legg egget i et glass vann. Synker det, er det ferskt. Flyter det, er det gammelt. Her er testen, og hvordan egg holder seg best.
+- [Erstatte egg i baking: dette kan du bruke i stedet](https://matlyst-app.no/blogg/erstatte-egg/): Tom for egg midt i baksten? Banan, eplemos, linfrø eller kikertvann kan ta jobben, men ikke i alt.
+- [Kjernetemperatur for lam, storfe, svin og kylling](https://matlyst-app.no/blogg/kjernetemperatur/): Lam er medium ved 60 til 65 grader og gjennomstekt ved 75, sier MatPrat. Her er kjernetemperaturene for lam, storfe, svin, kylling og fisk.
+- [Koketid for poteter, egg og ris](https://matlyst-app.no/blogg/koketider/): Poteter koker i 15 til 25 minutter, smilende egg i 7 til 8, sier MatPrat. Her er koketidene for egg, poteter og ris, og hvor lenge poteter står i ovnen.
+- [Hvor lenge kan mat ligge i fryseren?](https://matlyst-app.no/blogg/mat-i-fryseren/): Kjøttdeig holder fire måneder i fryseren og storfe 10 til 12 måneder, ifølge MatPrat (2023).
+- [Ovnsoppskrift i airfryer: slik regner du om tid og temperatur](https://matlyst-app.no/blogg/ovnsoppskrift-i-airfryer/): Fra 175 °C og 20 minutter i varmluftsovn blir det 165 °C og 16 minutter i airfryeren, ifølge Arla (2026). Her er regelen og noen eksempler.
+- [Hvor lenge holder rester i kjøleskapet?](https://matlyst-app.no/blogg/rester-i-kjoleskapet/): Restemat holder seg i to til fire dager i kjøleskapet, sier Mattilsynet (2026). For kokt ris og pasta sier MatPrat (2022) to til tre dager.
+- [Hvordan velge en oppskriftsapp](https://matlyst-app.no/blogg/velg-oppskriftsapp/): Ti ting å se etter i en oppskriftsapp, en test på ti minutter du kan kjøre på alle apper, og feilene folk gjør når de velger. Ingen rangering, bare kriterier.
+
+## Norsk: Verktøy
+
+- [Dl til gram: kalkulator og tabell for 29 varer](https://matlyst-app.no/verktoy/dl-til-gram/): Hva veier 1 dl? Regn om dl, ss, ts og gram for 29 varer, fra mel og sukker til smør og melk, med kilde på hvert tall.
+- [Enhetsomregner for mat: dl, ml, cups, gram og °F](https://matlyst-app.no/verktoy/enhetsomregner/): Gratis enhetsomregner for matlaging: dl til ml, cups til ml, unser til gram, pund til kilo, °F til °C og mer, med tabeller og tips til kjøkkenet.
+
+## Norsk: Personvern og vilkår
+
+- [Personvern — Matlyst](https://matlyst-app.no/personvern.html): Personvernerklæring for Matlyst: hvilke data vi samler, hvordan de brukes, og dine rettigheter.
+- [Slett konto — Matlyst](https://matlyst-app.no/slett-konto.html): Slik sletter du Matlyst-kontoen din og alle tilknyttede data, direkte i appen eller ved å kontakte oss.
+- [Brukervilkår — Matlyst](https://matlyst-app.no/vilkar.html): Brukervilkår for Matlyst: bruk av tjenesten, immaterielle rettigheter, abonnement og ansvar.
 
 ## Dansk
 
 Matlyst henter opskriften fra det link, den video eller det billede, du deler, oversætter den til dansk og bruger metriske mål. I appen planlægger du ugen i Madplan, sender ingredienserne til Indkøbslisten og holder styr på varerne i Spisekammeret. Spørg Matlyst kan bytte ingredienser og tilpasse portioner, og svarene kommer på dansk.
 
-- [Forside](https://matlyst-app.no/da/): Matlyst på dansk
-- [Importér opskrifter](https://matlyst-app.no/da/importer-opskrifter/): link, video og foto
-- [Madplan](https://matlyst-app.no/da/madplan-app/): planlæg ugens aftensmad
-- [Indkøbsliste](https://matlyst-app.no/da/indkoebsliste-app/): ingredienser fra opskrifterne
-- [Middagsforslag og Spørg Matlyst](https://matlyst-app.no/da/middagsforslag/): forslag fra egne opskrifter
-- [Spisekammer](https://matlyst-app.no/da/spisekammer-app/): overblik over varerne derhjemme
-- [Privatlivspolitik](https://matlyst-app.no/da/privatliv/): privatliv og samtykke
+- [Opskriftsapp til hverdagen | Matlyst Danmark](https://matlyst-app.no/da/): Opskriftsappen, der oversætter og tilpasser dine opskrifter. Importér fra nettet, Instagram, TikTok eller et foto, planlæg ugens aftensmad, og lav en indkøbsliste.
+- [Airfryer: tid og temperatur for kylling, laks, bacon og mere](https://matlyst-app.no/da/airfryer/): Tid og temperatur i airfryer for kyllingebryst, kyllingelår, hel kylling, laks, pommes frites, bacon, frikadeller, æg, andebryst og flæskesteg, plus omregning fra ovn. Tal fra Madens Verden, Arla og Danish Crown.
+- [Gem opskrifter fra Alletiders Kogebog](https://matlyst-app.no/da/alletiders-kogebog/): Sådan gemmer du en opskrift fra Alletiders Kogebog i Matlyst med kilden bevaret.
+- [Bedste indkøbsliste-app: seks apps sammenlignet](https://matlyst-app.no/da/bedste-indkoebsliste-app/): Hvilken indkøbsliste-app passer til din husstand? Seks apps sammenlignet på deling, gratisversion, sortering efter afdeling og lister ud fra opskrifter. Med kilde og dato.
+- [Bedste madplan-app: syv apps sammenlignet](https://matlyst-app.no/da/bedste-madplan-app/): Hvilken madplan-app passer til din uge? Syv apps sammenlignet på gratisversion, indkøbsliste ud fra planen, deling og om appen laver planen for dig.
+- [Bedste opskriftsapp: seks apps sammenlignet](https://matlyst-app.no/da/bedste-opskriftsapp/): Hvilken opskriftsapp passer til dig? Seks apps sammenlignet på dansk i appen, gratisversion, import fra hjemmesider og sociale medier, madplan og deling. Med kilde og dato.
+- [Gem opskrifter fra DR Mad](https://matlyst-app.no/da/dr-mad/): Sådan gemmer du en opskrift fra DR Mad i Matlyst med kilden bevaret.
+- [Hvad kan man bruge i stedet for? Erstatning for æg, kærnemælk, bagepulver og mere](https://matlyst-app.no/da/erstatning/): Erstatning for æg, kærnemælk, bagepulver, natron, fløde, smør, creme fraiche og sukker i madlavning og bagning. Forhold og råd fra Arla, Madens Verden og Dr. Oetker, med kilde på hvert tal.
+- [Find mine opskrifter](https://matlyst-app.no/da/find-opskrifter/): Søg i din egen opskriftssamling efter navn, ingrediens, kategori eller kilde.
+- [Gem opskrifter fra Instagram og reels](https://matlyst-app.no/da/gem-opskrifter-fra-instagram/): Del et Instagram-opslag eller en reel med Matlyst, så bliver opskriften i billedteksten til ingredienser og trin. Sådan gør du, også hvis teksten er tom.
+- [TikTok-opskrifter: gem dem trin for trin](https://matlyst-app.no/da/gem-opskrifter-fra-tiktok/): Gør en TikTok-opskrift til ingredienser og trin, du kan søge i. Del videoen med Matlyst, tjek udkastet og lav maden. Gratis at komme i gang.
+- [Scan håndskrevne opskrifter og kogebøger](https://matlyst-app.no/da/haandskrevne-opskrifter/): Tag et billede af et håndskrevet opskriftskort, en kogebogsside eller et skærmbillede, og få en overskuelig opskrift, du kan søge i. Fotoimport kræver Pro.
+- [Hvor længe kan mad holde sig i køleskabet? Tider med kilder](https://matlyst-app.no/da/holdbarhed/): Hvor længe kan æg, hakket kød, fisk, ost, mælk, pålæg og grøntsager holde sig i køleskabet? Tider fra Forbrugerrådet Tænk, Arla og Teknologisk Institut, med kilde på hvert tal.
+- [Hvor meget mad pr. person? Omregner og tabel](https://matlyst-app.no/da/hvor-meget-pr-person/): Hvor meget mad pr. person? Omregner for voksne og børn og tabel for 10 retter og råvarer, fra ris og pasta til flæskesteg og kalkun, med kilde på hvert tal.
+- [Importér opskrift fra link, YouTube og hjemmeside](https://matlyst-app.no/da/importer-opskrifter/): Importér opskrifter fra et link, YouTube, Instagram, TikTok, hjemmesider og Paprika. Saml dem ét sted, og find dem igen. Fotoimport kræver Pro.
+- [Fælles indkøbsliste ud fra dine opskrifter](https://matlyst-app.no/da/indkoebsliste-app/): Lav en indkøbsliste ud fra dine opskrifter: ens varer lægges sammen og sorteres efter afdeling. Gratis at starte, fælles liste med husstanden kræver Pro.
+- [Juleaften: tidsplan for and og flæskesteg](https://matlyst-app.no/da/juleaften/): Tidsplan for juleaften fra tre uger før: mængder pr. gæst til and og flæskesteg, stegetid og hvornår stegen skal i ovnen. Alle tal har kilde og dato.
+- [Julefrokost derhjemme: plan, mængder og indkøb](https://matlyst-app.no/da/julefrokost/): Julefrokost derhjemme fra tre uger før: tidslinje, mængder pr. gæst til buffet, indkøbsliste og køling. Alle tal har kilde og dato.
+- [Kan man fryse det? Tid i fryseren for kød, fisk, brød og mere](https://matlyst-app.no/da/kan-man-fryse/): Kan man fryse kød, fisk, brød, ost og grøntsager, og hvor længe holder de? Tider fra Forbrugerrådet Tænk, Madens Verden og Arla, med kilde på hvert tal.
+- [Kernetemperatur: tabel for kød og fjerkræ med kilder](https://matlyst-app.no/da/kernetemperatur/): Kernetemperatur for kylling, kalkun, svin, okse, lam, kalv og hakket kød. Tal fra Fødevarestyrelsen, Madens Verden og Landbrug & Fødevarer, med kilde på hvert tal.
+- [Gem opskrifter fra Köket.se](https://matlyst-app.no/da/koket/): Sådan gemmer du en opskrift fra Köket.se i Matlyst med kilden bevaret.
+- [Gem opskrifter fra Landleys Kök](https://matlyst-app.no/da/landleys-kok/): Sådan gemmer du en opskrift fra Landleys Kök i Matlyst med kilden bevaret.
+- [Madplan-app: ugens madplan med dine opskrifter](https://matlyst-app.no/da/madplan-app/): Lav din madplan for ugen med opskrifter, du allerede kan lide. Ingredienserne går til én indkøbsliste sorteret efter afdeling. Gratis.
+- [Madplaner: syv aftensmåltider med indkøbsliste](https://matlyst-app.no/da/madplaner/): Færdige madplaner med syv aftensmåltider, rester lagt ind i ugen og én indkøbsliste efter hylde: til børnefamilien, billig, vegetarisk, til én og klassiske retter.
+- [Gem opskrifter fra Matprat](https://matlyst-app.no/da/matprat/): Sådan gemmer du en opskrift fra Matprat i Matlyst med kilden bevaret.
+- [Mealime-alternativ: sådan tager du opskrifterne med](https://matlyst-app.no/da/mealime-alternativ/): Mealimes udgivne opskrifter kan stadig hentes ind i Matlyst med et link, én ad gangen (testet 20. november 2026). Find opskriften, indsæt linket og tjek udkastet.
+- [Aftensmad ideer: 22 forslag til hverdagen](https://matlyst-app.no/da/middagsforslag/): Idéer til aftensmad, når du er gået i stå: hurtige retter, fisk, vegetar og familiefavoritter. Og en nem måde at slippe for spørgsmålet hver dag.
+- [Nem mad: 14 hurtige retter på under 30 minutter](https://matlyst-app.no/da/nem-mad/): Nem og hurtig aftensmad til travle hverdage: 14 retter på under 30 minutter og tips, der gør aftenen lettere.
+- [Om Matlyst: hvem der laver appen](https://matlyst-app.no/da/om/): Matlyst er lavet af Patrick Kabia, køletekniker af profession. Se, hvem der står bag, hvordan tallene på siderne får kilde og dato, og hvordan du kontakter os.
+- [Hvad kan jeg lave med det, jeg har?](https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/): Vælg varen, du har til overs, fra hakket oksekød og kylling til kartofler, ris og rugbrød, og se, hvilke typer retter der passer, og hvordan resten opbevares.
+- [Digital kogebog og opskriftsapp](https://matlyst-app.no/da/opskrifts-app/): Digital kogebog, der samler opskrifter fra hjemmesider, Instagram, TikTok og billeder. Søg, skalér portioner og planlæg ugen. Gratis at komme i gang.
+- [Matlyst for opskriftsskabere](https://matlyst-app.no/da/opskriftsskabere/): Sådan viser Matlyst kilden, håndterer import og modtager henvendelser fra rettighedshavere.
+- [Flyt opskrifter fra Paprika til Matlyst](https://matlyst-app.no/da/skift-fra-paprika/): Flyt opskrifterne fra Paprika til Matlyst: eksportér filen fra Paprika, importér den i Matlyst, vælg opskrifterne, og tjek resultatet.
+- [Spisekammer-app: se, hvad du har, og lav mad af det](https://matlyst-app.no/da/spisekammer-app/): En spisekammer-app, der viser, hvad du har, hvor mange dage der er tilbage, og hvilke gemte opskrifter der bruger det. Tilføj varer hurtigt og spild mindre mad.
+- [Hvor længe skal maden have i ovnen? Stegetider med kilder](https://matlyst-app.no/da/stegetid/): Stegetid og kogetid for flæskesteg, and, kalkun, kylling, roastbeef, lammekølle, laks, bagekartofler og æg. Tal fra Madens Verden, Landbrug & Fødevarer, Danish Crown og Arla, med kilde på hvert tal.
+- [Tøm køleskabet med opskrifter](https://matlyst-app.no/da/toem-koeleskabet/): Brug det, du har, ved at matche Spisekammeret med din egen opskriftssamling.
+
+## Dansk: Blog
+
+- [Køkkentips fra Matlyst](https://matlyst-app.no/da/blog/): Køkkentips fra Matlyst: kernetemperatur, rester, fryseren, airfryer og ægtest, med tabeller, du kan slå op i.
+- [Er ægget friskt? Sådan tester du med et glas vand](https://matlyst-app.no/da/blog/er-aegget-friskt/): Læg ægget i et glas vand. Synker det, er det friskt. Flyder det, er det gammelt. Her er testen, og hvordan æg holder sig bedst.
+- [Erstat æg i bagning: det her kan du bruge i stedet](https://matlyst-app.no/da/blog/erstat-aeg/): Løbet tør for æg midt i bagningen? Banan, æblemos, hørfrø eller kikærtevand kan tage over, men ikke i alt.
+- [Fordoble en opskrift: det her skal du passe på](https://matlyst-app.no/da/blog/fordoble-opskrift/): Skal du lave dobbelt portion? Mel og smør ganger du med to, men salt, krydderier og tid gør du ikke. Her kan du se, hvad du skal passe på.
+- [Kernetemperatur for lam, oksekød, svin og kylling](https://matlyst-app.no/da/blog/kernetemperatur/): Lam er medium ved 60 til 65 grader og gennemstegt ved 75, siger MatPrat. Her er kernetemperaturerne for lam, oksekød, svin, kylling og fisk.
+- [Kan man fryse mad? Så længe holder det i fryseren](https://matlyst-app.no/da/blog/mad-i-fryseren/): Kan man fryse mad? Det meste går fint. Hakket kød holder fire måneder i fryseren, oksekød 10 til 12. Tider for kød, fisk, bagværk og rester.
+- [Ovnopskrift i airfryer: sådan omregner du tid og temperatur](https://matlyst-app.no/da/blog/ovnopskrift-i-airfryer/): Fra 175 °C og 20 minutter i varmluftsovn bliver det 165 °C og 16 minutter i airfryeren, ifølge Arla (2026). Her er reglen og et par eksempler.
+- [Hvor længe holder rester i køleskabet?](https://matlyst-app.no/da/blog/rester-i-koeleskabet/): Ifølge den norske fødevaremyndighed Mattilsynet (2026) holder madrester to til fire dage i køleskabet.
+- [Sådan vælger du en opskriftsapp](https://matlyst-app.no/da/blog/vaelg-opskriftsapp/): Ti ting at kigge efter i en opskriftsapp, en test på ti minutter, du kan køre på enhver app, og de fejl, folk begår, når de vælger. Fra dem bag Matlyst.
+
+## Dansk: Værktøjer
+
+- [Dl til gram: omregner og tabel for 28 ingredienser](https://matlyst-app.no/da/vaerktoejer/dl-til-gram/): Hvad vejer 1 dl? Regn dl, spsk, tsk og gram om for 28 ingredienser, fra mel og sukker til smør og mælk, med kilde på hvert tal.
+- [Enhedsomregner til køkkenet: dl, ml, cup, g, °F](https://matlyst-app.no/da/vaerktoejer/enhedsomregner/): Gratis enhedsomregner til køkkenet: ml til dl, cup til ml, ounces til gram, pund til kilo og °F til °C. Med tabeller og tips til opskrifter.
+
+## Dansk: Privatliv og vilkår
+
+- [Privatlivspolitik](https://matlyst-app.no/da/privatliv/): Patrick Omassa Kabia er dataansvarlig for Matlyst og driver appen som privatperson i Norge. Kontakt: Vollebekkveien 2J, 0598 Oslo, Norge, hei@matlyst-app.no.
+- [Slet konto](https://matlyst-app.no/da/slet-konto/): Du kan slette Matlyst-kontoen og indholdet permanent. Et abonnement skal opsiges særskilt i App Store eller Google Play.
+- [Brugervilkår](https://matlyst-app.no/da/vilkaar/): Vilkårene gælder, når du bruger Matlyst. Matlyst udbydes af Patrick Omassa Kabia, Vollebekkveien 2J, 0598 Oslo, Norge. Skriv til hei@matlyst-app.no, hvis noget er uklart.
 
 ## Svenska
 
 Matlyst hämtar receptet från länken, videon eller bilden du delar, översätter det till svenska och använder metriska mått. I appen planerar du veckan i Veckomeny, skickar ingredienserna till Inköpslistan och håller koll på varorna i Skafferiet. Fråga Matlyst kan byta ingredienser och anpassa portioner, och svaren kommer på svenska.
 
-- [Startsida](https://matlyst-app.no/sv/): Matlyst på svenska
-- [Importera recept](https://matlyst-app.no/sv/importera-recept/): länk, video och foto
-- [Veckomeny](https://matlyst-app.no/sv/veckomeny-app/): planera veckans middagar
-- [Inköpslista](https://matlyst-app.no/sv/inkopslista/): ingredienser från recepten
-- [Middagsförslag och Fråga Matlyst](https://matlyst-app.no/sv/vad-ska-jag-laga/): förslag från egna recept
-- [Skafferi](https://matlyst-app.no/sv/skafferi-app/): överblick över varorna hemma
-- [Integritetspolicy](https://matlyst-app.no/sv/integritet/): integritet och samtycke
+- [Receptapp för vardagen | Matlyst Sverige](https://matlyst-app.no/sv/): Receptappen som översätter och anpassar dina recept. Importera från webben, Instagram, TikTok eller ett foto, planera veckans middagar och gör en inköpslista.
+- [Airfryer: tid och temperatur för kyckling, potatis, lax och mer](https://matlyst-app.no/sv/airfryer/): Hur länge ska kycklingfilé vara i airfryer? 16 sidor med tid och temperatur från Arla, Findus och OBH Nordica, med omvandling från ugn och källa på varje siffra.
+- [Spara recept från Alletiders Kogebog](https://matlyst-app.no/sv/alletiders-kogebog/): Så sparar du ett recept från Alletiders Kogebog i Matlyst, med källan kvar.
+- [Bästa appen för inköpslistor: sex appar jämförda](https://matlyst-app.no/sv/basta-inkopslista-app/): Vilken app för inköpslistan passar ditt hushåll? Sex appar jämförda på delning, gratisversion, sortering efter avdelning och listor från recept. Med källa och datum.
+- [Bästa receptapp: sju appar jämförda](https://matlyst-app.no/sv/basta-receptapp/): Vilken receptapp passar dig? Sju appar jämförda på svenska i appen, gratisversion, import från webbsidor och sociala medier, veckomeny och delning. Med källa och datum.
+- [Bästa app för veckomeny: sju matplanerare jämförda](https://matlyst-app.no/sv/basta-veckomeny-app/): Vilken matplanerare passar din vecka? Sju appar för veckomeny jämförda på gratisversion, inköpslista från planen, delning och om appen planerar åt dig.
+- [Flytta recept från Paprika till Matlyst](https://matlyst-app.no/sv/byt-fran-paprika/): Flytta recepten från Paprika till Matlyst: exportera filen från Paprika, importera den i Matlyst, välj recepten och kontrollera resultatet.
+- [Spara recept från DR Mad](https://matlyst-app.no/sv/dr-mad/): Så sparar du ett recept från DR Mad i Matlyst, med källan kvar.
+- [Enkel middag: 14 snabba rätter på under 30 minuter](https://matlyst-app.no/sv/enkel-middag/): Enkel och snabb middag för stressiga vardagar: 14 rätter på under 30 minuter och tips som gör kvällen lättare.
+- [Ersätta ingredienser: vad kan man använda i stället?](https://matlyst-app.no/sv/ersatta/): Vad kan man använda i stället för jäst, lantvetemjöl, florsocker eller vaniljsocker? 6 sidor med mängder från KronJäst, Kungsörnen och Dansukker, med källa på varje siffra.
+- [Kan man frysa det? Hur länge håller maten i frysen](https://matlyst-app.no/sv/frysa/): Kan man frysa köttfärs, ost, ägg, bröd, matrester och mer? Svar från Livsmedelsverket och Svenskt Kött, med källa på varje siffra. Vi skriver bara det källorna säger.
+- [Hur länge håller maten? Förvaring i kylen, med källor](https://matlyst-app.no/sv/hallbarhet/): Hur länge håller matrester, ägg, kött, ost och bröd? Siffror från Livsmedelsverket och Svenskt Kött, med källa på varje siffra. Vi skriver bara det källorna säger.
+- [Skanna handskrivna recept och kokböcker](https://matlyst-app.no/sv/handskrivna-recept/): Fota ett handskrivet receptkort, en kokbokssida eller en skärmbild och få ett tydligt recept som du kan söka i. Fotoimport kräver Pro.
+- [Hitta mina recept](https://matlyst-app.no/sv/hitta-recept/): Sök i din egen receptsamling efter namn, ingrediens, kategori eller källa.
+- [Hur mycket mat per person? Kalkylator och tabell](https://matlyst-app.no/sv/hur-mycket-per-person/): Hur mycket mat per person? Kalkylator och tabell för 11 varor, från ris och pasta till kött och julskinka, med källa på varje siffra från Arla, Svenskt Kött och Kungsörnen.
+- [Importera recept från länk, YouTube och webbsidor](https://matlyst-app.no/sv/importera-recept/): Importera recept från en länk, YouTube, Instagram, TikTok, webbsidor och Paprika. Samla dem på ett ställe och hitta dem igen. Fotoimport kräver Pro.
+- [Inköpslista från recept: dela med hushållet](https://matlyst-app.no/sv/inkopslista/): Inköpslista som skapas från dina recept: lika varor slås ihop och sorteras efter butikens avdelningar. Gratis att börja, gemensam lista kräver Pro.
+- [Innertemperatur för kött och fågel, med källor](https://matlyst-app.no/sv/innertemperatur/): Innertemperatur för kyckling, kalkon, köttfärs, griskött, nötkött och lamm. Siffror från Svensk Fågel, Svenskt Kött och Livsmedelsverket, med källa på varje siffra.
+- [Julbord hemma: planering, mängder och inköpslista](https://matlyst-app.no/sv/julbord/): Planera julbord hemma med tidslinje från början av december, mängder per gäst för julskinka, lax och Janssons samt inköpslista och kylregler. Siffror med källa.
+- [Spara recept från Köket.se](https://matlyst-app.no/sv/koket/): Så sparar du ett recept från Köket.se i Matlyst, med källan kvar.
+- [Spara recept från Landleys Kök](https://matlyst-app.no/sv/landleys-kok/): Så sparar du ett recept från Landleys Kök i Matlyst, med källan kvar.
+- [Spara recept från Matprat](https://matlyst-app.no/sv/matprat/): Så sparar du ett recept från Matprat i Matlyst, med källan kvar.
+- [Mealime-alternativ: så tar du med dig recepten](https://matlyst-app.no/sv/mealime-alternativ/): Mealimes publicerade recept går fortfarande att hämta in i Matlyst med länk, ett i taget (testat 20 november 2026). Hitta receptet, klistra in länken och kontrollera utkastet.
+- [Nyårsmiddag: planering, tider och mängder](https://matlyst-app.no/sv/nyarsmiddag/): Planera nyårsmiddagen hemma: tidslinje, kalkon med steketid och innertemperatur, mängder per gäst och inköpslista. Siffror med källa och datum.
+- [Om Matlyst: vem som gör appen](https://matlyst-app.no/sv/om/): Matlyst är gjort av Patrick Kabia, kylmontör till yrket. Se vem som ligger bakom, hur siffrorna på sidorna får källa och datum, och hur du tar kontakt.
+- [Vad kan jag laga med det jag har?](https://matlyst-app.no/sv/recept-pa-ingredienser/): Välj varan du har över, från köttfärs och kyckling till potatis, ris och bröd, och se vilka typer av rätter som passar och hur resten förvaras.
+- [Digital receptbok och receptapp](https://matlyst-app.no/sv/receptbok-app/): Digital receptbok som samlar recept från webbsidor, Instagram, TikTok och foton. Sök, räkna om portioner och planera veckan. Gratis att börja.
+- [Matlyst för receptskapare](https://matlyst-app.no/sv/receptskapare/): Så visar Matlyst källan, hanterar import och tar emot begäranden från rättighetshavare.
+- [Skafferi-app: ha koll på vad du har och laga det](https://matlyst-app.no/sv/skafferi-app/): En skafferi-app som visar vad du har, hur många dagar som är kvar och vilka sparade recept som använder det. Lägg in varor snabbt och släng mindre mat.
+- [Spara recept från Instagram och reels](https://matlyst-app.no/sv/spara-recept-fran-instagram/): Dela ett Instagram-inlägg eller en reel med Matlyst så blir receptet i bildtexten ingredienser och steg. Så gör du, och vad du gör när receptet saknas.
+- [TikTok-recept: så sparar du dem steg för steg](https://matlyst-app.no/sv/spara-recept-fran-tiktok/): Gör ett TikTok-recept till ingredienser och steg. Dela videon med Matlyst, kontrollera utkastet och laga efter det, sök och räkna om. Gratis att börja.
+- [Tillagningstider: hur länge ska maten vara i ugnen?](https://matlyst-app.no/sv/tillagningstid/): Hur länge ska kalkonen vara i ugnen, hur länge ska ägget koka? 11 sidor med tider och temperaturer från Svensk Fågel, Svenskt Kött, Svenska Ägg, Kronfågel, Findus och Arla, med källa på varje siffra.
+- [Töm kylskåpet med recept](https://matlyst-app.no/sv/tom-kylskapet/): Använd det du redan har genom att matcha Skafferi mot din egen receptsamling.
+- [Middagstips: 22 middagsförslag till vardagen](https://matlyst-app.no/sv/vad-ska-jag-laga/): Middagsförslag när du har kört fast: snabba rätter, fisk, vegetariskt och familjefavoriter. Och ett enkelt sätt att slippa frågan varje dag.
+- [Veckomeny-app: planera veckans middagar](https://matlyst-app.no/sv/veckomeny-app/): Planera veckans middagar med recept du redan gillar. Ingredienserna går till en inköpslista sorterad efter avdelning. Gratis för iPhone och Android.
+- [Veckomenyer: sju middagar med inköpslista](https://matlyst-app.no/sv/veckomenyer/): Färdiga veckomenyer med sju middagar, rester inplanerade och en inköpslista efter hylla: för barnfamiljen, billig, vegetarisk, för en och husmanskost.
+
+## Svenska: Blogg
+
+- [Kökstips från Matlyst](https://matlyst-app.no/sv/blogg/): Kökstips från Matlyst: innertemperatur, rester, frysen, airfryer och äggtest, med tabeller att slå upp i.
+- [Är ägget färskt? Så testar du med ett glas vatten](https://matlyst-app.no/sv/blogg/ar-agget-farskt/): Lägg ägget i ett glas vatten. Sjunker det är det färskt. Flyter det är det gammalt. Här är testet, och hur ägg håller sig bäst.
+- [Dubbla ett recept: det här ska du se upp med](https://matlyst-app.no/sv/blogg/dubbla-recept/): Ska du laga dubbel sats? Mjöl och smör tar du gånger två, men salt, kryddor och tid gör du inte. Här ser du vad du ska se upp med.
+- [Ersätta ägg i bakning: det här kan du använda i stället](https://matlyst-app.no/sv/blogg/ersatta-agg/): Slut på ägg mitt i bakningen? Banan, äppelmos, linfrön eller kikärtsspad kan ta över, men inte i allt.
+- [Innertemperatur för kött, kyckling och fisk](https://matlyst-app.no/sv/blogg/innertemperatur/): Kyckling är klar vid 75 grader, enligt Mattilsynet (2023). Lamm är medium vid 60 till 65 grader, enligt MatPrat (2020), och fisk i ugn är klar vid ca 60 (2026).
+- [Hur länge håller nötkött och annan mat i frysen?](https://matlyst-app.no/sv/blogg/mat-i-frysen/): Kan man frysa mat? Det mesta går bra. Köttfärs håller fyra månader i frysen, nötkött 10 till 12. Tider för kött, fisk, bakverk och rester.
+- [Hur länge håller rester i kylen?](https://matlyst-app.no/sv/blogg/rester-i-kylen/): Enligt den norska livsmedelsmyndigheten Mattilsynet (2026) håller matrester två till fyra dagar i kylen.
+- [Ugnsrecept i airfryer: så räknar du om tid och temperatur](https://matlyst-app.no/sv/blogg/ugnsrecept-i-airfryer/): Från 175 °C och 20 minuter i varmluftsugn blir det 165 °C och 16 minuter i airfryern, enligt Arla (2026). Här är regeln och några exempel.
+- [Så väljer du receptapp: tio saker att kolla](https://matlyst-app.no/sv/blogg/valj-receptapp/): Tio saker att titta efter i en receptapp, ett test på tio minuter som du kan köra på vilken app som helst, och de vanligaste misstagen när man väljer.
+
+## Svenska: Verktyg
+
+- [Dl till gram: tabell för 28 ingredienser](https://matlyst-app.no/sv/verktyg/dl-till-gram/): Vad väger 1 dl? Räkna om dl, msk, tsk och gram för 28 ingredienser, från mjöl och socker till smör och mjölk, med källa på varje tal.
+- [Enhetsomvandlare för matlagning: dl, ml, cup, °F](https://matlyst-app.no/sv/verktyg/enhetsomvandlare/): Gratis enhetsomvandlare för matlagning med alla kombinationer: ml till dl, cup till ml, uns till g, pund till kg, °F till °C. Med tabeller och köksråd.
+
+## Svenska: Integritet och villkor
+
+- [Integritetspolicy](https://matlyst-app.no/sv/integritet/): Patrick Omassa Kabia är personuppgiftsansvarig för Matlyst och driver appen som privatperson i Norge. Kontakt: Vollebekkveien 2J, 0598 Oslo, Norge, hei@matlyst-app.no.
+- [Radera konto](https://matlyst-app.no/sv/radera-konto/): Du kan radera Matlyst-kontot och innehållet permanent. Ett abonnemang måste sägas upp separat i App Store eller Google Play.
+- [Användarvillkor](https://matlyst-app.no/sv/villkor/): Villkoren gäller när du använder Matlyst. Matlyst tillhandahålls av Patrick Omassa Kabia, Vollebekkveien 2J, 0598 Oslo, Norge. Kontakta oss på hei@matlyst-app.no om något är oklart.
 
 ## English
 
 Matlyst imports a recipe from a shared link, video or photo, translates it into the language chosen in the app (Norwegian Bokmål, Danish or Swedish) and uses metric units by default. Users plan the week, send ingredients to a shopping list and keep track of a pantry. "Spør Matlyst" (Ask Matlyst) can swap, remove or add ingredients and change servings; answers come in the user's language. Questions about a recipe are free; creating or changing recipes requires Matlyst Pro. The app has no ads and no ad networks.
 
+- [The recipe app for everyday cooking](https://matlyst-app.no/en/): Save recipes from websites, Instagram, TikTok or a photo. Matlyst gives you the ingredients and method in English, helps you plan the week and builds your shopping list.
+- [About Matlyst: who makes the app](https://matlyst-app.no/en/about/): Matlyst is made by Patrick Kabia, a refrigeration technician by trade. See who is behind it, how every number on our pages gets a source and a date, and how to reach us.
+- [Air fryer cooking times and oven to air fryer converter](https://matlyst-app.no/en/air-fryer/): Air fryer times and temperatures for chicken, salmon, fries, bacon, and more, with the source and year. A converter from oven recipes, and the safe temperatures.
+- [Save recipes from Alletiders Kogebog](https://matlyst-app.no/en/alletiders-cookbook/): How to save a recipe from Alletiders Kogebog in Matlyst while keeping the source.
+- [Best grocery list apps: 6 shared lists compared](https://matlyst-app.no/en/best-grocery-list-app/): Which grocery list app fits your household? Six apps compared on sharing, free plans, sorting by aisle, and lists made from recipes. With sources and dates.
+- [Best meal planning apps: 7 meal planners compared](https://matlyst-app.no/en/best-meal-planning-app/): Which meal planner app fits your week? Seven apps compared on free plans, grocery lists from the plan, sharing, and whether the app plans for you.
+- [Best recipe apps, free and paid: 8 compared](https://matlyst-app.no/en/best-recipe-app/): Which recipe organizer app fits you? Eight recipe keeper apps compared on free plans, imports from websites and social media, US units, and sharing.
+- [Can you freeze it? Freezer times for every food, with sources](https://matlyst-app.no/en/can-you-freeze/): Can you freeze chicken, rice, ground beef, eggs, leftovers, and more? Freezer times from FoodSafety.gov and USDA, and the foods the chart says do not freeze.
+- [How long to cook it: times for turkey, ham, chicken, and more](https://matlyst-app.no/en/cooking-times/): How long to cook a turkey, ham, roast beef, pork roast, chicken, lamb, and hard-boiled eggs. Times from USDA FSIS and Oregon State Extension, with the source on every number. Thanksgiving calculators included.
+- [Dinner ideas: 22 easy weeknight dinners](https://matlyst-app.no/en/dinner-ideas/): Dinner ideas for when you're stuck: quick meals, fish, vegetarian, and family favorites. Plus a simple way to stop asking every night.
+- [Save recipes from DR Mad](https://matlyst-app.no/en/dr-food/): How to save a recipe from DR Mad in Matlyst while keeping the source.
+- [Easy dinner ideas: 14 quick meals in under 30 minutes](https://matlyst-app.no/en/easy-dinner/): Easy, quick dinner ideas for busy weeknights: 14 meals in under 30 minutes, plus habits that make dinner easier.
+- [Use up food with recipes you saved](https://matlyst-app.no/en/empty-the-fridge/): Match your Pantry with your own recipe collection to use more of what you already have.
+- [Find recipes in your collection](https://matlyst-app.no/en/find-recipes/): Search your own recipe collection by title, ingredient, folder or source.
+- [Holiday cooking planner: timelines and quantities](https://matlyst-app.no/en/holidays/): Plan Thanksgiving, Hanukkah, Christmas, New Year’s Eve and more with timelines, quantities, grocery lists, and food safety numbers from FoodSafety.gov.
+- [Christmas Dinner Planner: Menu, Timeline, Leftovers](https://matlyst-app.no/en/holidays/christmas-dinner/): Plan Christmas dinner from four weeks out: menu, two grocery rounds, make-ahead dishes, safe roast temperatures, a timeline for the day, and leftovers.
+- [Friendsgiving: Plan a Potluck That Works](https://matlyst-app.no/en/holidays/friendsgiving/): Plan Friendsgiving without the chaos: split the menu, ask about allergies, scale recipes for 12, keep food at safe temperatures, and handle leftovers.
+- [Hanukkah Cooking Plan: Eight Nights, Latkes, Shopping](https://matlyst-app.no/en/holidays/hanukkah/): Plan eight nights of Hanukkah cooking: latkes and sufganiyot, make-ahead dishes, safe frying habits, one grocery list for the whole week, and leftovers.
+- [New Year’s Eve Food: Plan the Party and the Day After](https://matlyst-app.no/en/holidays/new-years-eve/): Plan New Year’s Eve food: finger food timeline, make-ahead dishes, buffet or seated dinner, dinner for two, New Year’s Day meals, and a January fridge reset.
+- [Thanksgiving Leftovers: Safe Storage and a Week of Meals](https://matlyst-app.no/en/holidays/thanksgiving-leftovers/): Store Thanksgiving leftovers safely: refrigerate within 2 hours, keep 3 to 4 days, freeze the rest, reheat to 165 °F, and plan a week of leftover meals.
+- [Thanksgiving Plan: Timeline, Portions & Oven Schedule](https://matlyst-app.no/en/holidays/thanksgiving/): A Thanksgiving plan for November 26, 2026: a T-minus timeline, portions for 4 to 16 guests, a one-oven schedule, make-ahead dishes, and food safety rules.
+- [How long does food last in the fridge? Chart with sources](https://matlyst-app.no/en/how-long-does-it-last/): How long do chicken, rice, ground beef, eggs, leftovers, and more last in the fridge? Times from FoodSafety.gov, USDA, and FDA, with the source on every number.
+- [How much food per person? Calculator and chart](https://matlyst-app.no/en/how-much-per-person/): How much food per person? A calculator for adults and kids and a table for 15 foods and dishes, from turkey and ham to rice and pasta, with a source for every number.
+- [Save Instagram recipes from posts and reels](https://matlyst-app.no/en/import-recipes-from-instagram/): Save a recipe from an Instagram post or reel by sharing it to Matlyst. Steps for iPhone and Android, and what to do when the recipe is not in the caption.
+- [Export recipes from Paprika, import into Matlyst](https://matlyst-app.no/en/import-recipes-from-paprika/): Export your recipes from Paprika and import the file into Matlyst. Choose what to bring over and keep ingredients, instructions, images, and folders.
+- [Scan recipes from photos and cookbooks](https://matlyst-app.no/en/import-recipes-from-photos/): Scan a cookbook page, handwritten recipe card or screenshot and turn it into an editable recipe with ingredients and steps. Photo import is a Pro feature.
+- [TikTok recipe app: save recipes step by step](https://matlyst-app.no/en/import-recipes-from-tiktok/): Turn a TikTok recipe into ingredients and steps. Share the video to Matlyst, check the draft, and cook from it. Free to start, on iPhone and Android.
+- [Recipe extractor: import from a link or website](https://matlyst-app.no/en/import-recipes/): A recipe extractor for links, posts, photos, and text. Import from Instagram, TikTok, YouTube, recipe websites, Pinterest links, or a Paprika file.
+- [Safe internal temperatures for meat, poultry, and fish](https://matlyst-app.no/en/internal-temperature/): What internal temperature is chicken, turkey, steak, pork, ham, lamb, fish, and leftovers done? The federal minimums from FoodSafety.gov and USDA FSIS, with the source on every number.
+- [Save recipes from Köket.se](https://matlyst-app.no/en/koket/): How to save a recipe from Köket.se in Matlyst while keeping the source.
+- [Save recipes from Landleys Kök](https://matlyst-app.no/en/landleys-kok/): How to save a recipe from Landleys Kök in Matlyst while keeping the source.
+- [Save recipes from Matprat](https://matlyst-app.no/en/matprat/): How to save a recipe from Matprat in Matlyst while keeping the source.
+- [Meal planner app: weekly plan and shopping list](https://matlyst-app.no/en/meal-plan-app/): Plan your weekly meals with recipes you already like, then send the ingredients to one shopping list sorted by aisle. Free on iPhone and Android.
+- [Mealime Alternative: Moving Your Recipes](https://matlyst-app.no/en/mealime-alternative/): Mealime’s published recipes still import into Matlyst by link, one at a time (tested November 20, 2026). Find a recipe, paste the link, check the draft.
+- [Pantry app: know what you have and cook it](https://matlyst-app.no/en/pantry-app/): A pantry app that shows what you have, how many days are left, and which of your saved recipes use it. Add items fast and waste less food.
+- [Cookbook app: save and organize every recipe](https://matlyst-app.no/en/recipe-book-app/): A recipe organizer and cookbook app for recipes from websites, Instagram, TikTok, and photos. Search, scale servings, plan the week. Free to start.
+- [Matlyst for recipe creators](https://matlyst-app.no/en/recipe-creators/): How Matlyst shows sources, handles imports and receives requests from rights holders.
+- [What can I make with what I have?](https://matlyst-app.no/en/recipes-by-ingredients/): Pick what you have left, from ground beef and chicken to potatoes, rice, and leftover turkey, and see which kinds of dishes fit and how long the rest keeps.
+- [Shopping list app: a grocery list from recipes](https://matlyst-app.no/en/shopping-list/): A shopping list app that builds the list from your recipes. Matching items combine by store section. Free to start; sharing with your household takes Pro.
+- [Ingredient substitutes: what can I use instead?](https://matlyst-app.no/en/substitutes/): Out of buttermilk, eggs, baking powder, or brown sugar? Each page gives the swap and the ratio from a university extension service or King Arthur Baking, and what changes.
+- [Weekly meal plans: seven dinners with a grocery list](https://matlyst-app.no/en/weekly-meal-plans/): Ready-made weekly meal plans with seven dinners, leftovers planned in, and one grocery list by aisle: family, budget, vegetarian, for one, and comfort food.
+
+## English: Blog
+
+- [Kitchen tips from Matlyst](https://matlyst-app.no/en/blog/): Kitchen tips from Matlyst: boiling times, safe internal temperatures, leftovers, freezer times, air fryer conversions, and the egg float test.
+- [How long to boil eggs, potatoes, and vegetables](https://matlyst-app.no/en/blog/boiling-times/): Large eggs need 12 minutes in the hot water after you turn off the heat. Whole medium potatoes take 30 to 40 minutes. Times for eggs and vegetables.
+- [How to choose a recipe organizer app](https://matlyst-app.no/en/blog/choose-recipe-organizer-app/): Ten things to look for in a recipe organizer app, a ten minute test you can run on any app, and the mistakes people make when they choose.
+- [How to double or halve a recipe](https://matlyst-app.no/en/blog/double-a-recipe/): Doubling a recipe? Salt, spices, oil for the pan, and cooking time don't just double.
+- [How to tell if eggs are fresh: the float test](https://matlyst-app.no/en/blog/egg-float-test/): Not sure how old those eggs are? Put one in a bowl of water. If it sinks and lies flat, it's fresh. If it stands on end, it's getting old.
+- [How long can you freeze meat, fish, and leftovers?](https://matlyst-app.no/en/blog/freezer-storage-times/): For best quality, use frozen ground beef within 3 to 4 months and a whole chicken within a year. After that, it's still safe at 0°F.
+- [How long do leftovers last in the fridge?](https://matlyst-app.no/en/blog/leftovers-in-the-fridge/): Most leftovers last 3 to 4 days in the fridge. Here's how long the usual ones last, plus how to store and reheat them safely, based on USDA guidelines.
+- [How to convert an oven recipe to an air fryer](https://matlyst-app.no/en/blog/oven-to-air-fryer/): Air frying a recipe written for the oven? Turn the heat down 25 to 30°F and cut the time by 20%, then shake or flip halfway through.
+- [Safe internal temperatures for meat, chicken, and fish](https://matlyst-app.no/en/blog/safe-internal-temperatures/): Cook chicken and turkey to 165°F, ground beef to 160°F, and fish to 145°F. Steaks, roasts, and pork chops need 145°F plus a 3-minute rest.
+
+## English: Tools
+
+- [Cups to grams: chart for 42 ingredients](https://matlyst-app.no/en/tools/cups-to-grams/): How much does a cup weigh? Convert cups, tablespoons, and teaspoons to grams and ounces for 42 ingredients, with USDA numbers.
+- [Cooking unit converter: cups, ml, oz, grams, °F](https://matlyst-app.no/en/tools/unit-converter/): Free cooking unit converter for every combination: ml to dl, cups to ml, oz to g, lb to kg, °F to °C and more, with charts and kitchen tips.
+
+## English: Privacy and terms
+
+- [Delete your Matlyst account](https://matlyst-app.no/en/delete-account/): Delete your Matlyst account and personal data in the app, or contact us if you no longer have access.
+- [Privacy Policy](https://matlyst-app.no/en/privacy/): Matlyst is a food app for importing, organising and cooking recipes. We collect only the data the app needs to work, and we never sell it. This policy explains what we collect, why, who we share it with and what rights you have. It covers the Matlyst app and the website matlyst-app.no.
+- [Terms of Use](https://matlyst-app.no/en/terms/): By using Matlyst you agree to these terms. Matlyst is provided by Patrick Omassa Kabia, Vollebekkveien 2J, 0598 Oslo, Norway. If anything here is unclear, email hei@matlyst-app.no.
+
 ## Personvern / Privacy
 
 Gratis og Matlyst Pro har samme personvern. Bruksanalyse er av til brukeren sier ja, og Matlyst selger ikke personopplysninger. Free and Pro have the same privacy; analytics is opt-in and user data is never sold.
 
-- [Personvern](https://matlyst-app.no/personvern.html): norsk personvernerklæring
-- [Integritetspolicy](https://matlyst-app.no/sv/integritet/): svensk integritetspolicy
-- [Privatlivspolitik](https://matlyst-app.no/da/privatliv/): dansk privatlivspolitik
-
 ## For matskapere / For food creators
 
 Kilden vises med lenke tilbake på importerte oppskrifter når kilden er kjent, og oppskriftene publiseres ikke. En matskaper kan be om at nettstedet eller kontoen sperres for import ved å skrive til hei@matlyst-app.no.
-
-- [For matskapere](https://matlyst-app.no/skapere/): import, kildevisning og sperring
 
 ## Kontakt / Contact
 

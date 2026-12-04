@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-03",
+  "sprak": "da",
+  "emne_id": "e-fc91a1e579eeef24",
+  "slug": "enkel-fleksibel-madplan",
+  "emne": "En praktisk guide til en enkel og fleksibel madplan.",
+  "vinkel": "Vis, hvordan læseren kan planlægge nogle få middage uden at låse hele ugen.",
+  "appkoblinger": [
+    "ukemeny"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/da.json"
+  }
+}

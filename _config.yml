@@ -1,2 +1,21 @@
+include:
+  - .well-known
+
 exclude:
   - test-results
+  - docs
+  - qa
+  - seo
+  - seo-data
+  - seo-motor
+  - scripts
+  - test
+  - blogg-kilde
+  - PRODUCT.md
+  - LOCALE-READINESS.md
+  - SEO-SEARCH-CONSOLE.md
+  - locale-readiness.json
+  - package.json
+  - package-lock.json
+  - playwright.config.mjs
+  - images/en-guide/bilder.json

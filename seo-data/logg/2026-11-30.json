@@ -1,0 +1,16 @@
+{
+  "dato": "2026-11-30",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 41,
+    "bestillinger": 8
+  },
+  "sprak": "en",
+  "slug": "how-to-store-common-foods",
+  "bestilling_id": "2026-11-30-en-how-to-store-common-foods"
+}

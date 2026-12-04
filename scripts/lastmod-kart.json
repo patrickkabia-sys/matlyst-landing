@@ -1,0 +1,5982 @@
+{
+ "https://matlyst-app.no/": {
+  "hash": "fb1de5151e0769b8",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/airfryer/": {
+  "hash": "de044110a2e6354e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/bacon/": {
+  "hash": "b016c1758294ca9b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/biff/": {
+  "hash": "ff75af3b0e6224c5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/egg/": {
+  "hash": "e95ef16fe7026394",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/fiskepinner/": {
+  "hash": "a89685515fa0c87c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/frossen-mat/": {
+  "hash": "bb158300b4092b53",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/gronnsaker/": {
+  "hash": "411797454b224de4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/hamburger/": {
+  "hash": "aef922f177113976",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/kjottboller/": {
+  "hash": "6b61c6a38d8c5061",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/kyllingfilet/": {
+  "hash": "d292a4371b84f1b9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/kyllinglar/": {
+  "hash": "8cd720ed687a5a77",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/kyllingvinger/": {
+  "hash": "b250fc06c3a347d0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/laks/": {
+  "hash": "b0abb911cf5e2673",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/ovn-til-airfryer/": {
+  "hash": "21a091820f609572",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/polser/": {
+  "hash": "fc713fe173c18142",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/pommes-frites/": {
+  "hash": "57787a7409769d56",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/potetbater/": {
+  "hash": "85401c155fd6f53b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/ribbe/": {
+  "hash": "7ea12f4ef7c5cdc3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/svinekoteletter/": {
+  "hash": "924cc15b5e5a03ae",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/airfryer/torsk/": {
+  "hash": "14a810df20705bf6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/beste-handleliste-app/": {
+  "hash": "d1bb6f9e0832fa03",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/beste-oppskriftsapp/": {
+  "hash": "c8d7c3d5ab2c916c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/beste-ukemeny-app/": {
+  "hash": "9a4a87a4ce4076a9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/blogg/": {
+  "hash": "51dd3c8d2eb841f7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/blogg/doble-oppskrift/": {
+  "hash": "9093f833ee12bbac",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/blogg/er-egget-ferskt/": {
+  "hash": "1b6b15c18b8f427c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/blogg/erstatte-egg/": {
+  "hash": "6eaf56cfac947ca8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/blogg/kjernetemperatur/": {
+  "hash": "e852934556a3d189",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/blogg/koketider/": {
+  "hash": "689b3c7b7b4e86cd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/blogg/mat-i-fryseren/": {
+  "hash": "5d4e4107fb217a4e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/blogg/ovnsoppskrift-i-airfryer/": {
+  "hash": "680feb15d520d6b9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/blogg/rester-i-kjoleskapet/": {
+  "hash": "beb4ba3d3e9e6c61",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/blogg/velg-oppskriftsapp/": {
+  "hash": "939d98a4d8469d1c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/bytt-fra-paprika/": {
+  "hash": "62bfdeb07bacdfa7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/": {
+  "hash": "fdb1a24ce1a0a5cf",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/da/airfryer/": {
+  "hash": "1d18d61af6265f4e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/airfryer/aeg/": {
+  "hash": "f678540cae270703",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/airfryer/andebryst/": {
+  "hash": "40c92f7cc02d420f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/airfryer/bacon/": {
+  "hash": "b467d23b2640b06b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/airfryer/flaeskesteg/": {
+  "hash": "70d45815958ff374",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/airfryer/frikadeller/": {
+  "hash": "cad8e9cd67bc1e94",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/airfryer/hel-kylling/": {
+  "hash": "5988ae5ee9b725c1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/airfryer/kyllingebryst/": {
+  "hash": "4ae2181ad8b655ac",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/airfryer/kyllingelaar/": {
+  "hash": "24a25240e58d9be3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/airfryer/laks/": {
+  "hash": "3ee853b00d1b8714",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/airfryer/ovn-til-airfryer/": {
+  "hash": "8d46d08566e7f698",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/airfryer/pommes-frites/": {
+  "hash": "3dd96fa3deb84ab2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/alletiders-kogebog/": {
+  "hash": "9ccec58393ee7fe1",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/da/bedste-indkoebsliste-app/": {
+  "hash": "14e28c40fd97dc8f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/bedste-madplan-app/": {
+  "hash": "1634a807d119990d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/bedste-opskriftsapp/": {
+  "hash": "bbfa27028a439d64",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/blog/": {
+  "hash": "8ab1a716ae4baabb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/blog/er-aegget-friskt/": {
+  "hash": "a3930c123f1fc329",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/blog/erstat-aeg/": {
+  "hash": "5720567b375d5cc3",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/da/blog/fordoble-opskrift/": {
+  "hash": "8dc6024ef3f1854f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/blog/kernetemperatur/": {
+  "hash": "696256378ebaff74",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/blog/mad-i-fryseren/": {
+  "hash": "77f7f86e029fb731",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/blog/ovnopskrift-i-airfryer/": {
+  "hash": "e10680b9e4aeb5ae",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/blog/rester-i-koeleskabet/": {
+  "hash": "a9b7cdb75822da19",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/blog/vaelg-opskriftsapp/": {
+  "hash": "eb899bee216aaf96",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/dr-mad/": {
+  "hash": "3003b0cbb51c1c78",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/da/erstatning/": {
+  "hash": "6334f446256f9a5a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/erstatning/aeg/": {
+  "hash": "8f983a85388d9635",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/erstatning/bagepulver/": {
+  "hash": "5f72535d88f3b9b7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/erstatning/creme-fraiche/": {
+  "hash": "e158c41c258dfc2d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/erstatning/floede/": {
+  "hash": "2e439e3449e2b3de",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/erstatning/kaernemaelk/": {
+  "hash": "0ffe3ca3690353ef",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/erstatning/natron/": {
+  "hash": "59455a71a432ea95",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/erstatning/smoer/": {
+  "hash": "e6c3dbb924d9d04a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/erstatning/sukker/": {
+  "hash": "1a2e0bf156504968",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/find-opskrifter/": {
+  "hash": "d9512a04651c64e8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/gem-opskrifter-fra-instagram/": {
+  "hash": "0bab07d4ac3f9d6c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/gem-opskrifter-fra-tiktok/": {
+  "hash": "04141d5e88faad83",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/da/haandskrevne-opskrifter/": {
+  "hash": "71381503d1aa9a4d",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/da/holdbarhed/": {
+  "hash": "69b419ee30753ce0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/holdbarhed/aeg/": {
+  "hash": "9476b283da77025b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/holdbarhed/baer/": {
+  "hash": "d7fef50b598a3517",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/holdbarhed/fisk/": {
+  "hash": "61dcdfcfb66a237a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/holdbarhed/groentsager/": {
+  "hash": "ed9683c7ce02a8c4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/holdbarhed/hakket-koed/": {
+  "hash": "d784de2210d5a8ce",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/holdbarhed/maelk/": {
+  "hash": "ecd07eca3dcb5c02",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/holdbarhed/ost/": {
+  "hash": "c1ad8eba890a7ce1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/holdbarhed/paalaeg/": {
+  "hash": "a650d6631b285edf",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/holdbarhed/rester/": {
+  "hash": "0da5b0b01befffef",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/holdbarhed/roeget-fisk/": {
+  "hash": "2782bb9e93a15670",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/": {
+  "hash": "5282813e35e888e2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/fisk/": {
+  "hash": "af0ec729ddfa2956",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/flaeskesteg/": {
+  "hash": "f786f4cde7dc3c74",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/gaester/": {
+  "hash": "9976a58bfe9b3a69",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/groentsager/": {
+  "hash": "fc537acbc07c9614",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/hakket-koed/": {
+  "hash": "6d5d5e50dcd4b4ad",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/kalkun/": {
+  "hash": "543c0a3c580f7d6d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/kartofler/": {
+  "hash": "efafdd9cb564d086",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/kylling/": {
+  "hash": "915672693cfdad2c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/pasta/": {
+  "hash": "af688b2fdb2fdf08",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/ris/": {
+  "hash": "cb0522c374c1c87f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/importer-opskrifter/": {
+  "hash": "b6c2c3896281b48a",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/da/indkoebsliste-app/": {
+  "hash": "89c90d21159f9b56",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/juleaften/": {
+  "hash": "cc2b284cc9b45a80",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/julefrokost/": {
+  "hash": "aa21b062ededb0bb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kan-man-fryse/": {
+  "hash": "0458c67d5b1fad6c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kan-man-fryse/broed/": {
+  "hash": "ea7556225e16ac50",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kan-man-fryse/fisk/": {
+  "hash": "433d14dc1de9619b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kan-man-fryse/frugt-og-groentsager/": {
+  "hash": "feb0bd88416e91be",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kan-man-fryse/hakket-koed/": {
+  "hash": "4c70523c645cba2c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kan-man-fryse/koed/": {
+  "hash": "fd50e8b753b51fd5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kan-man-fryse/kylling/": {
+  "hash": "1a0d8de835429e14",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kan-man-fryse/ost-og-smoer/": {
+  "hash": "63ff717845e56501",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kan-man-fryse/rester/": {
+  "hash": "367d7911b744eb0f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/": {
+  "hash": "708631df2db81c63",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/and/": {
+  "hash": "d9b3c6abecb817d2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/boef/": {
+  "hash": "21720bfdb05b6c68",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/flaeskesteg/": {
+  "hash": "d4eb9e34630d4ae6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/hakket-koed/": {
+  "hash": "88c7b8170bbd08c1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/kalkun/": {
+  "hash": "80c720e27993d785",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/kalv/": {
+  "hash": "b3d79326f9083020",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/kylling/": {
+  "hash": "cb2029717dabd6d2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/lammekoelle/": {
+  "hash": "98d4e14189a58c43",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/nakkesteg/": {
+  "hash": "dc4a1d7495359b0c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/oksefilet/": {
+  "hash": "4dbe246f33abcbc1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/roastbeef/": {
+  "hash": "4bc1a81c7b809cb0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/kernetemperatur/svinemoerbrad/": {
+  "hash": "1bf19d48f513f9ee",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/koket/": {
+  "hash": "2667545222cd94b9",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/da/landleys-kok/": {
+  "hash": "9522a5c182074596",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/da/madplan-app/": {
+  "hash": "29b8dcb8af530d11",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/madplaner/": {
+  "hash": "84aef6f522a7c675",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/madplaner/billig/": {
+  "hash": "bd528e1f8e3ff278",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/madplaner/boernefamilie/": {
+  "hash": "18153d9e89b038a1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/madplaner/klassiske-retter/": {
+  "hash": "5a0d4882c38ef13f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/madplaner/til-en/": {
+  "hash": "c05daa00a46d00a1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/madplaner/vegetarisk/": {
+  "hash": "0ea883a004d90c69",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/matprat/": {
+  "hash": "59e711ac18d8d22e",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/da/mealime-alternativ/": {
+  "hash": "9803478fca61f119",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/middagsforslag/": {
+  "hash": "bca1b038601c8915",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/nem-mad/": {
+  "hash": "91093dd492ca2079",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/om/": {
+  "hash": "45117c7785794b35",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/": {
+  "hash": "51ddb460c947fd45",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-aeg/": {
+  "hash": "07e3c9ec2ebeca4f",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-and/": {
+  "hash": "863f4fab80412317",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-bananer/": {
+  "hash": "9de8168a0302d0d5",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-flaeskesteg/": {
+  "hash": "ba8b1712b2a023ca",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-floede/": {
+  "hash": "c1e005cd10c8bb48",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-gulerodder/": {
+  "hash": "c805ee9dc2b8f209",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-hakket-oksekoed/": {
+  "hash": "d34fc7f9ae7afa2f",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-kartofler/": {
+  "hash": "e6072ee1604f1a91",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-kogte-kartofler/": {
+  "hash": "b2e4187b0f0faf90",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-kylling/": {
+  "hash": "3b3be47cd01ae069",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-laks/": {
+  "hash": "793bfd0f96504a7a",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-pasta/": {
+  "hash": "ed72baa894bbd9b5",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-ris/": {
+  "hash": "3ccd44ed203d21fc",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-rugbroed/": {
+  "hash": "f4f31406abaecbb6",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/da/opskrifts-app/": {
+  "hash": "e8eaf013b7dec9b8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/opskriftsskabere/": {
+  "hash": "393a8540714799e3",
+  "dato": "2026-11-19"
+ },
+ "https://matlyst-app.no/da/privatliv/": {
+  "hash": "77bfd3d566085eb8",
+  "dato": "2026-11-16"
+ },
+ "https://matlyst-app.no/da/skift-fra-paprika/": {
+  "hash": "5e0550a283e24a88",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/slet-konto/": {
+  "hash": "d1cf198c74f67cf1",
+  "dato": "2026-10-27"
+ },
+ "https://matlyst-app.no/da/spisekammer-app/": {
+  "hash": "57997b9a1e5de221",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/": {
+  "hash": "c8f0b77c338dcd76",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/aeg/": {
+  "hash": "9692eaef5150f8c5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/and/": {
+  "hash": "a01ca2679ad3c7a8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/bagt-kartoffel/": {
+  "hash": "86dc39bd6b54bd00",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/flaeskesteg/": {
+  "hash": "f7358a8c9daef348",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/hel-kylling/": {
+  "hash": "2211a29da0516a4b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/kalkun/": {
+  "hash": "6ff87c587031bd85",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/kyllingebryst/": {
+  "hash": "12e935b320ebf715",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/laks-i-ovn/": {
+  "hash": "1c045764d05bbc72",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/lammekoelle/": {
+  "hash": "44d5bb42b538afa6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/roastbeef/": {
+  "hash": "b3f998d9890a2294",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/stegetid/svinemoerbrad/": {
+  "hash": "82152660db3c4e76",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/toem-koeleskabet/": {
+  "hash": "d4212209afc4ae7b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/celsius-til-fahrenheit/": {
+  "hash": "ebac6d02835e843f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-dl/": {
+  "hash": "e1aa21991e808d7a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-fl-oz/": {
+  "hash": "4df7ac3c290d45ce",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-gallon/": {
+  "hash": "da892d9c0bede0d8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-kop/": {
+  "hash": "4effbfc533fba931",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-l/": {
+  "hash": "60f0fe8f22a9c334",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-ml/": {
+  "hash": "419d4006f472372f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-pint/": {
+  "hash": "32a6e67cc7a6620d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-quart/": {
+  "hash": "1db036f4caba229c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-spsk/": {
+  "hash": "473a7648e1f2f6da",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-tbsp/": {
+  "hash": "23fba34301ee6d1d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-tsk/": {
+  "hash": "59977f07a38d1f28",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cl-til-tsp/": {
+  "hash": "bebd9e456c9890cf",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cm-til-mm/": {
+  "hash": "c0df5e756edebec9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/cm-til-tommer/": {
+  "hash": "a609560fdb55c497",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-cl/": {
+  "hash": "2af08ed236b33995",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-fl-oz/": {
+  "hash": "b75f3e462c0938b8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gallon/": {
+  "hash": "eb7ae5d8ef5ba908",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/": {
+  "hash": "c327c4aad19aac56",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/brun-farin/": {
+  "hash": "041cf668c68d1678",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/bulgur/": {
+  "hash": "a4241db1368b99d3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/chiafro/": {
+  "hash": "66bb37067da41c26",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/couscous/": {
+  "hash": "0a025f06b4b216da",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/floede/": {
+  "hash": "8c21b02c94e0d969",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/flormelis/": {
+  "hash": "adf3b8492edd6999",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/fuldkornshvedemel/": {
+  "hash": "8536cf4f57d0cdb9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/grodris/": {
+  "hash": "631452d7ce05cd00",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/havregryn/": {
+  "hash": "ef295e29f18c3fa4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/hvedemel/": {
+  "hash": "c126abd48ba3a9fe",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/kakao/": {
+  "hash": "c72f30eed7d66cbe",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/kartoffelmel/": {
+  "hash": "c8c9368d42f2585c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/kokosmel/": {
+  "hash": "105d43e1b198c181",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/maelk/": {
+  "hash": "509bf769eab060f5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/majsstivelse/": {
+  "hash": "0809b134ca9e1374",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/mandelmel/": {
+  "hash": "3fea261c91c3c5e8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/mandler/": {
+  "hash": "8e203e15f1bd8caa",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/margarine/": {
+  "hash": "2b0f7bacc7918d8f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/olie/": {
+  "hash": "a6ca0e61e62204e6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/ris/": {
+  "hash": "f4fe6e22a7aa5ea3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/rode-linser/": {
+  "hash": "b7d98cf154f8b2a6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/rosiner/": {
+  "hash": "2fa5b86defde53b3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/rugmel/": {
+  "hash": "36a59e95032db679",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/salt/": {
+  "hash": "8a666e5888cc1e7c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/sesamfro/": {
+  "hash": "d7b28f8eadd2e2d8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/sirup/": {
+  "hash": "ffbcf5a11f8ba947",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/smor/": {
+  "hash": "c838baa40139852d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-gram/sukker/": {
+  "hash": "4ce23d6e63326735",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-kop/": {
+  "hash": "ac1eea040ad5957d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-l/": {
+  "hash": "157af189551ce89b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-ml/": {
+  "hash": "52ae30eb273cea74",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-pint/": {
+  "hash": "0854f8e478c67810",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-quart/": {
+  "hash": "327ded269a0a2f5a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-spsk/": {
+  "hash": "f8dc26dca818ee49",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-tbsp/": {
+  "hash": "6fb9562b0e1bd428",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-tsk/": {
+  "hash": "dbb485d95af107fb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/dl-til-tsp/": {
+  "hash": "85dc670ed4a113d3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/enhedsomregner/": {
+  "hash": "68e18ee497933084",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fahrenheit-til-celsius/": {
+  "hash": "c438d86dfcbffe0e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-cl/": {
+  "hash": "9a923942d406b058",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-dl/": {
+  "hash": "5dcd2e850e5909c6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-gallon/": {
+  "hash": "95e6a69186d3849f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-kop/": {
+  "hash": "ad765461c1cf8459",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-l/": {
+  "hash": "e24aff86102ed65b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-ml/": {
+  "hash": "66bdec8de4c6784d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-pint/": {
+  "hash": "15f106ec47e2844c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-quart/": {
+  "hash": "6b925c0d65c6688a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-spsk/": {
+  "hash": "9637a744de35b75c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-tbsp/": {
+  "hash": "c500ffe129feeb23",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-tsk/": {
+  "hash": "36fc014c4e13d6c9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/fl-oz-til-tsp/": {
+  "hash": "41bdedcae1528470",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/g-til-kg/": {
+  "hash": "0dab30f12cbaf539",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/g-til-lb/": {
+  "hash": "cc06a98e77eb9000",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/g-til-ounce/": {
+  "hash": "d41f6cff035b22c3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-cl/": {
+  "hash": "3d6697db41effef7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-dl/": {
+  "hash": "8193607c95d815b5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-fl-oz/": {
+  "hash": "5bc4b2fb31c82209",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-kop/": {
+  "hash": "696812ce5347ac73",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-l/": {
+  "hash": "07b835645179e780",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-ml/": {
+  "hash": "7a5b5fc9d5e04d87",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-pint/": {
+  "hash": "6b3fbafa3c3da9e7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-quart/": {
+  "hash": "4bc730b1707b3f02",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-spsk/": {
+  "hash": "26a5a9bee159a83d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-tbsp/": {
+  "hash": "241b759e43e61b58",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-tsk/": {
+  "hash": "8cb6043f3afa6d59",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/gallon-til-tsp/": {
+  "hash": "9320398bc853b566",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kg-til-g/": {
+  "hash": "e42066c5dd8a7aa3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kg-til-lb/": {
+  "hash": "291ef7e2d7b31482",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kg-til-ounce/": {
+  "hash": "3f835cd035340613",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-cl/": {
+  "hash": "7e00a5f964e32f0a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-dl/": {
+  "hash": "a4da8cf7f8983523",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-fl-oz/": {
+  "hash": "be66b5ddbe792823",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-gallon/": {
+  "hash": "5de18ac7207293a1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-l/": {
+  "hash": "bd50e5b22cdf8fe5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-ml/": {
+  "hash": "9e6249ae8a0d652a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-pint/": {
+  "hash": "6973651b2a71b362",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-quart/": {
+  "hash": "a69836b005424346",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-spsk/": {
+  "hash": "29a0e04b8358a2dd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-tbsp/": {
+  "hash": "07f156df071d8e5a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-tsk/": {
+  "hash": "300303d588946d50",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/kop-til-tsp/": {
+  "hash": "157ceefcb436e38e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-cl/": {
+  "hash": "13423f6cd0f756c8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-dl/": {
+  "hash": "f4b7a6f995b0bb13",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-fl-oz/": {
+  "hash": "b5d551f3a75fb4b0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-gallon/": {
+  "hash": "909b49f52b220d33",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-kop/": {
+  "hash": "28c40afec2461cc4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-ml/": {
+  "hash": "6304a01172cf0815",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-pint/": {
+  "hash": "470ea1e869e013ff",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-quart/": {
+  "hash": "b2c61d5abed63f41",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-spsk/": {
+  "hash": "00c025611fec104a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-tbsp/": {
+  "hash": "7176f0dd4adcb495",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-tsk/": {
+  "hash": "d5b98dcbf6aaf756",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/l-til-tsp/": {
+  "hash": "f579642688fc5446",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/lb-til-g/": {
+  "hash": "178ff17204ce8295",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/lb-til-kg/": {
+  "hash": "2490dd6959fefb14",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/lb-til-ounce/": {
+  "hash": "1f93695f65c9b5ef",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-cl/": {
+  "hash": "e6800c8f84c33238",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-dl/": {
+  "hash": "a09cc3dd19c3cae0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-fl-oz/": {
+  "hash": "3c553a332743225c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-gallon/": {
+  "hash": "987d25772585c61b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-kop/": {
+  "hash": "e1cb9af7f1acd7fc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-l/": {
+  "hash": "502af02b30ad1c78",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-pint/": {
+  "hash": "c36136243fb48dcf",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-quart/": {
+  "hash": "19bf6a2f0aebc7cb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-spsk/": {
+  "hash": "5453fd574bea6cd8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-tbsp/": {
+  "hash": "70ef0866eede1242",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-tsk/": {
+  "hash": "2bd5b2172878e2b9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ml-til-tsp/": {
+  "hash": "8112780317b80a77",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/mm-til-cm/": {
+  "hash": "134a4e527acd5b32",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/mm-til-tommer/": {
+  "hash": "f63171a8cd6ec565",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ounce-til-g/": {
+  "hash": "c818fc96992dc301",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ounce-til-kg/": {
+  "hash": "8e7874f779937b29",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/ounce-til-lb/": {
+  "hash": "81bfa266c9febdba",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-cl/": {
+  "hash": "7291b0fa88a2104a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-dl/": {
+  "hash": "ed13fccfe71f7baa",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-fl-oz/": {
+  "hash": "7cdb0eb71b4500a2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-gallon/": {
+  "hash": "77b7b923c47ec782",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-kop/": {
+  "hash": "1eb360cbc4a2812d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-l/": {
+  "hash": "6264529a55736ff7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-ml/": {
+  "hash": "3a5b646659cadd53",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-quart/": {
+  "hash": "816ab78161884a02",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-spsk/": {
+  "hash": "909b9adf2bb4d0a8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-tbsp/": {
+  "hash": "3ef546080a069b59",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-tsk/": {
+  "hash": "07dca7b1ef6b6b97",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/pint-til-tsp/": {
+  "hash": "5433bbe943bddf2a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-cl/": {
+  "hash": "72f2f9013c839c35",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-dl/": {
+  "hash": "a4c5eb76d8607c7c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-fl-oz/": {
+  "hash": "26518c2f6ad4b159",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-gallon/": {
+  "hash": "6bd725cfc67523ac",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-kop/": {
+  "hash": "39ba85a498c70045",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-l/": {
+  "hash": "1e43824e467ccb19",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-ml/": {
+  "hash": "0fb13bb33c375b52",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-pint/": {
+  "hash": "d6305fadd33f647c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-spsk/": {
+  "hash": "1e03644aea1deaa2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-tbsp/": {
+  "hash": "1bb11b19c0b512dc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-tsk/": {
+  "hash": "b59dafca73a700d8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/quart-til-tsp/": {
+  "hash": "5e0d5b1ae13013fc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-cl/": {
+  "hash": "cd6d92fd46a0c713",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-dl/": {
+  "hash": "836f6ec38a088161",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-fl-oz/": {
+  "hash": "5295afeb410828c0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-gallon/": {
+  "hash": "6458464795f142b1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-kop/": {
+  "hash": "3f9fe88353a8dac2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-l/": {
+  "hash": "d02ba06307c43eea",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-ml/": {
+  "hash": "a123eb8a8ecd0888",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-pint/": {
+  "hash": "cc7fbe549619f24b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-quart/": {
+  "hash": "ba8d3265d88f855e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-tbsp/": {
+  "hash": "e9a9fa32d19026f6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-tsk/": {
+  "hash": "f11f0ae340ff85d7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/spsk-til-tsp/": {
+  "hash": "1b6a34895296a4de",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-cl/": {
+  "hash": "f4c1684f42630491",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-dl/": {
+  "hash": "9f44fc93bc8ee035",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-fl-oz/": {
+  "hash": "6a41dce945c4d181",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-gallon/": {
+  "hash": "b6d24d60d409d77c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-kop/": {
+  "hash": "8667997022795987",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-l/": {
+  "hash": "e9ccb80e47fb4065",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-ml/": {
+  "hash": "3d12ce749c9b16d2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-pint/": {
+  "hash": "35574dd48507b011",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-quart/": {
+  "hash": "20ec7e11e60136d8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-spsk/": {
+  "hash": "6a311745b3db7a16",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-tsk/": {
+  "hash": "b826e342217f99ea",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tbsp-til-tsp/": {
+  "hash": "2beedea1a1ee52d1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tommer-til-cm/": {
+  "hash": "5ffc8cadc58328a7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tommer-til-mm/": {
+  "hash": "bef48f6480fc44ac",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-cl/": {
+  "hash": "5292bd26f3793fe2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-dl/": {
+  "hash": "f94fc493a9d783ad",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-fl-oz/": {
+  "hash": "7fb05f902de55ef9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-gallon/": {
+  "hash": "5c7bf9d07e035b01",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-kop/": {
+  "hash": "2046be5457d93fc8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-l/": {
+  "hash": "187edb5edaef5d06",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-ml/": {
+  "hash": "da7f3e8e764326a4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-pint/": {
+  "hash": "0b2cb2201d678f98",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-quart/": {
+  "hash": "bbc00d0fab825809",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-spsk/": {
+  "hash": "4b48d0a6ebd42f45",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-tbsp/": {
+  "hash": "882acb6285fe25d1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsk-til-tsp/": {
+  "hash": "da3f0b39b7f0dccf",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-cl/": {
+  "hash": "f40a305214223f6c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-dl/": {
+  "hash": "92bdbdcafc04daab",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-fl-oz/": {
+  "hash": "7b2040a26fa94671",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-gallon/": {
+  "hash": "701ea90e21d05752",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-kop/": {
+  "hash": "54209afd1cef30e7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-l/": {
+  "hash": "a330c8af42f97e59",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-ml/": {
+  "hash": "d7a317f735bd5e44",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-pint/": {
+  "hash": "5b6592d9a5bb2515",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-quart/": {
+  "hash": "c0c6c3274a1ac992",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-spsk/": {
+  "hash": "0e93c0811a5ae421",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-tbsp/": {
+  "hash": "82d610cb3257bba2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vaerktoejer/tsp-til-tsk/": {
+  "hash": "1e5e3cf27ce1e350",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/vilkaar/": {
+  "hash": "8ef2c0252b2bca62",
+  "dato": "2026-10-22"
+ },
+ "https://matlyst-app.no/en/": {
+  "hash": "1a3d0e5646ed7215",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/about/": {
+  "hash": "ac67b3ae4562af4f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/": {
+  "hash": "ab5d8d8bd2d476a5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/bacon/": {
+  "hash": "13855fb71b84838e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/baked-potato/": {
+  "hash": "28459496f6975892",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/burgers/": {
+  "hash": "546cb5b57f0db6b8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/chicken-breast/": {
+  "hash": "fc03521d931b61e5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/chicken-thighs/": {
+  "hash": "e7b3f7f16fc53088",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/chicken-wings/": {
+  "hash": "b0de5af5518b123e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/french-fries/": {
+  "hash": "7a1c89cf3c33148d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/frozen-foods/": {
+  "hash": "d1ac00df298ed0db",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/hard-boiled-eggs/": {
+  "hash": "9103dae6039382f5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/hot-dogs/": {
+  "hash": "26742f8d6a7357ca",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/oven-to-air-fryer/": {
+  "hash": "ec05abc6f96b0de1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/pork-chops/": {
+  "hash": "0447a54e1f53909c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/reheat-pizza-leftovers/": {
+  "hash": "3c32caffa9059a83",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/salmon/": {
+  "hash": "761f15c1547f3f1d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/shrimp/": {
+  "hash": "c6ef25e24e40e5e5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/steak/": {
+  "hash": "ddb692293aa50737",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/air-fryer/vegetables/": {
+  "hash": "504ed133dfeb6a98",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/alletiders-cookbook/": {
+  "hash": "c23b0ec4c170e3c0",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/best-grocery-list-app/": {
+  "hash": "df45a043ef4e1d44",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/best-meal-planning-app/": {
+  "hash": "cc8539c991da0efe",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/best-recipe-app/": {
+  "hash": "5a76d83b8ecc5d1d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/blog/": {
+  "hash": "e8814ee38868a68f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/blog/boiling-times/": {
+  "hash": "ca2f4e67e54921bb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/blog/choose-recipe-organizer-app/": {
+  "hash": "c45967e6848ad770",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/blog/double-a-recipe/": {
+  "hash": "1b1a5fdbc713d48e",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/blog/egg-float-test/": {
+  "hash": "f60b5846cb786a00",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/blog/freezer-storage-times/": {
+  "hash": "e238c37c704a4d19",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/blog/leftovers-in-the-fridge/": {
+  "hash": "919f7cfb0f19df3b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/blog/oven-to-air-fryer/": {
+  "hash": "735e5f0f3a35864a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/blog/safe-internal-temperatures/": {
+  "hash": "6dc6451b3b423d55",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/": {
+  "hash": "1c03116d83e5ce61",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/bacon/": {
+  "hash": "03e85f9d09bf211b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/casseroles/": {
+  "hash": "e8b871bde27ffeff",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/cooked-chicken/": {
+  "hash": "be669ef27717c012",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/cooked-pasta/": {
+  "hash": "78d4f9e379bad45a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/cooked-rice/": {
+  "hash": "2a8f0e741ca72450",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/deli-meat/": {
+  "hash": "697c4e7d441b2bb4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/egg-salad/": {
+  "hash": "7853c3cd4a8545e9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/eggs/": {
+  "hash": "bf9f10b7485fb3e7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/ground-beef/": {
+  "hash": "6c8e963fef51c43b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/ham/": {
+  "hash": "92fdf463f81a13c9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/hard-boiled-eggs/": {
+  "hash": "83edc96ba5b3444a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/hot-dogs/": {
+  "hash": "49068720daeab907",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/leftovers/": {
+  "hash": "ad01e35ea2396627",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/pizza/": {
+  "hash": "8e8e352368ffbb70",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/pumpkin-pie/": {
+  "hash": "f840e2506275e5f1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/raw-chicken/": {
+  "hash": "90d81da40c528edf",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/salmon/": {
+  "hash": "f9c4f8a788f86747",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/shrimp/": {
+  "hash": "6f52b7b4ab9c2171",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/soup/": {
+  "hash": "b52d0dda75cdf196",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/steak/": {
+  "hash": "7902902ac599e654",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/can-you-freeze/turkey-leftovers/": {
+  "hash": "dcaac222319fe2cc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/": {
+  "hash": "cb1e9c7ea6a40761",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/brisket-and-pot-roast/": {
+  "hash": "38f68451c52f3360",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/chicken-breast/": {
+  "hash": "d360c38f67108b0b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/chicken-thighs-and-wings/": {
+  "hash": "39c52e91edf69d39",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/corned-beef/": {
+  "hash": "3cbe92a6553a5ded",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/fried-smoked-grilled-turkey/": {
+  "hash": "e56dfb29209e5d95",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/ham/": {
+  "hash": "d9e3f51449e51080",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/hard-boiled-eggs/": {
+  "hash": "9a8f67c04a6d51e5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/leg-of-lamb/": {
+  "hash": "acc055f22c54dda6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/pork-roast/": {
+  "hash": "ad84c4b0d52a52de",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/roast-beef/": {
+  "hash": "8daf222091a087fa",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/thaw-turkey/": {
+  "hash": "ba5886d38230672c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/turkey-breast/": {
+  "hash": "b95cefa212396752",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/turkey-legs-and-wings/": {
+  "hash": "f695f0060076cbab",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/turkey/": {
+  "hash": "28ccf2f1c70b2137",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/cooking-times/whole-chicken/": {
+  "hash": "49e54f0487861ef6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/delete-account/": {
+  "hash": "dd063193e2f65650",
+  "dato": "2026-10-27"
+ },
+ "https://matlyst-app.no/en/dinner-ideas/": {
+  "hash": "35018bda2a0961f9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/dr-food/": {
+  "hash": "aba0c3e85a66ba81",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/easy-dinner/": {
+  "hash": "a04dcb3ee2be40ed",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/empty-the-fridge/": {
+  "hash": "627002db27504944",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/find-recipes/": {
+  "hash": "92daed6ff2d88559",
+  "dato": "2026-11-19"
+ },
+ "https://matlyst-app.no/en/holidays/": {
+  "hash": "3648b9644ede6286",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/holidays/christmas-dinner/": {
+  "hash": "ffbc51450338fe02",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/holidays/friendsgiving/": {
+  "hash": "a6d3479fca83f4d8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/holidays/hanukkah/": {
+  "hash": "6ea669c297db50ef",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/holidays/new-years-eve/": {
+  "hash": "f6e3d2dc11f04b49",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/holidays/thanksgiving-leftovers/": {
+  "hash": "feb20d42148d56c6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/holidays/thanksgiving/": {
+  "hash": "a6c1118d78352ffc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/": {
+  "hash": "3e065c7324666918",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/bacon/": {
+  "hash": "8913a91728345dfa",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/casseroles/": {
+  "hash": "f95777277e9b4c6a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/cooked-chicken/": {
+  "hash": "5b04891bc7407d6b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/cooked-pasta/": {
+  "hash": "7f72f7c4c6754046",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/cooked-rice/": {
+  "hash": "a954902066f13991",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/deli-meat/": {
+  "hash": "f15427471dd7fba0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/egg-salad/": {
+  "hash": "5215de0bce10e1df",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/eggs/": {
+  "hash": "12856ddeeb5142cb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/ground-beef/": {
+  "hash": "8da096d2e9864bc1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/ham/": {
+  "hash": "32a749c9624ffee4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/hard-boiled-eggs/": {
+  "hash": "5cb2bef9133c8597",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/hot-dogs/": {
+  "hash": "94831be3c8cc9fbf",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/leftovers/": {
+  "hash": "88a74b560afbfb4a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/pizza/": {
+  "hash": "3640c96871b42421",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/pumpkin-pie/": {
+  "hash": "e094e35dce211bfa",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/raw-chicken/": {
+  "hash": "bce98bbf612a5050",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/salmon/": {
+  "hash": "8abccafde82d1b8f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/shrimp/": {
+  "hash": "1f6946273bc3aea5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/soup/": {
+  "hash": "4cebe3fa303fc870",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/steak/": {
+  "hash": "592dbd0865c25d72",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-long-does-it-last/turkey-leftovers/": {
+  "hash": "088bf00a4f22dd4b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/": {
+  "hash": "092056ce349ac882",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/burgers/": {
+  "hash": "b7bf769206012272",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/chicken/": {
+  "hash": "61bffd87ebe4f57f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/ham/": {
+  "hash": "7df7f53d8d569b16",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/mashed-potatoes/": {
+  "hash": "34b51a2a1946a931",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/meat-for-a-party/": {
+  "hash": "404ac9d5d6103214",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/pasta/": {
+  "hash": "65cee176f69ef9d8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/potato-salad/": {
+  "hash": "4e008b991e70fb99",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/prime-rib/": {
+  "hash": "1f738b82bfcc146f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/rice/": {
+  "hash": "e5c70bfaac440016",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/salad/": {
+  "hash": "1d80dfcadef53159",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/stuffing/": {
+  "hash": "2c69d22795b36ade",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/tacos/": {
+  "hash": "7eed854e5948a232",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/thanksgiving-dinner/": {
+  "hash": "1f9656ab040e962a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/turkey/": {
+  "hash": "8e28fc3a014e8842",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/how-much-per-person/vegetables/": {
+  "hash": "399941cd72412f1d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/import-recipes-from-instagram/": {
+  "hash": "615ec1b8afbc9fdd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/import-recipes-from-paprika/": {
+  "hash": "af7787b3f92417ed",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/import-recipes-from-photos/": {
+  "hash": "fcd9fff77f08f820",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/import-recipes-from-tiktok/": {
+  "hash": "77c32c5d989fa63f",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/import-recipes/": {
+  "hash": "937716776349a1d9",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/internal-temperature/": {
+  "hash": "942f1e136d8df6d4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/chicken/": {
+  "hash": "79be2cb0bc9abd67",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/eggs/": {
+  "hash": "df4d1a85d91fb179",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/ground-beef/": {
+  "hash": "baf0b47ae7110213",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/ground-turkey/": {
+  "hash": "e08dbc80e1409f89",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/ham/": {
+  "hash": "be881787c764363c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/lamb/": {
+  "hash": "b9d5357c887928ef",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/leftovers/": {
+  "hash": "254fcab7ef4e087d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/meatloaf/": {
+  "hash": "7ab24363a697d825",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/pork/": {
+  "hash": "817041f7735cf57c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/roast-beef/": {
+  "hash": "da05d3415f051792",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/salmon/": {
+  "hash": "3c8426d6367d5533",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/sausage/": {
+  "hash": "94dda7b8427387ec",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/steak/": {
+  "hash": "d1b30975c7274ff9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/thermometer/": {
+  "hash": "0751e3f331be1e89",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/internal-temperature/turkey/": {
+  "hash": "da48acc6de7d953e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/koket/": {
+  "hash": "2e21e57692a28094",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/landleys-kok/": {
+  "hash": "5b0a888b2ff2964d",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/matprat/": {
+  "hash": "54238023cbd27dcc",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/meal-plan-app/": {
+  "hash": "e99aa2377e998387",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/mealime-alternative/": {
+  "hash": "65fa2629af944754",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/pantry-app/": {
+  "hash": "a61c37dd62c05fc4",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/privacy/": {
+  "hash": "ba83a2f114f5a6e1",
+  "dato": "2026-11-16"
+ },
+ "https://matlyst-app.no/en/recipe-book-app/": {
+  "hash": "fc4657439cb486c8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/recipe-creators/": {
+  "hash": "03c6c4d9b4d3e4ce",
+  "dato": "2026-11-19"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/": {
+  "hash": "da179906a1d90d35",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-carrots/": {
+  "hash": "9dafa5141ef8f02e",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-chicken/": {
+  "hash": "cdda58e8ece37846",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-eggs/": {
+  "hash": "47bf47e8fd73a18e",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-ground-beef/": {
+  "hash": "b0857dc4802bb1f0",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-heavy-cream/": {
+  "hash": "4cad08cd88aa791f",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-leftover-ham/": {
+  "hash": "6fcf754da3c47e9e",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-leftover-pasta/": {
+  "hash": "50ddfd3727208f08",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-leftover-potatoes/": {
+  "hash": "18abf844a0974d8c",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-leftover-rice/": {
+  "hash": "2909428534cbb906",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-leftover-turkey/": {
+  "hash": "7d3fc8e574ac9e2d",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-rotisserie-chicken/": {
+  "hash": "c93dd4a3c9487663",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/recipes-by-ingredients/with-salmon/": {
+  "hash": "279de67b1de8cb57",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/shopping-list/": {
+  "hash": "7eed98383e00513e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/": {
+  "hash": "2675c18af76bf33b",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/en/substitutes/baking-powder/": {
+  "hash": "ee5da888707d245d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/broth/": {
+  "hash": "c4feccd9f6f23dea",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/brown-sugar/": {
+  "hash": "d5db0412efca194a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/butter/": {
+  "hash": "c5ca2ca9ef9b1584",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/buttermilk/": {
+  "hash": "27b9a32a3bf9c126",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/cake-flour/": {
+  "hash": "9cfa733c6a0a71df",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/cornstarch/": {
+  "hash": "fdb8caba9817420d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/eggs/": {
+  "hash": "14580fb6ee89d9bb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/fresh-vs-dried-herbs/": {
+  "hash": "5a3cde5cbb3101f6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/garlic/": {
+  "hash": "9963ac68f011d642",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/half-and-half/": {
+  "hash": "3ba0fb261ebd53df",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/heavy-cream/": {
+  "hash": "1502b19668704894",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/honey/": {
+  "hash": "31e258d2c6395550",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/lemon-juice/": {
+  "hash": "759823c3634acd29",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/milk/": {
+  "hash": "47e09ac216af5a05",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/powdered-sugar/": {
+  "hash": "10a535705ab18d61",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/red-wine/": {
+  "hash": "9467f861020409b5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/self-rising-flour/": {
+  "hash": "2b65f9f013b25512",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/sour-cream/": {
+  "hash": "6057b826d0544f08",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/vanilla-extract/": {
+  "hash": "b6c1bcaf56d35d58",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/white-wine/": {
+  "hash": "f04cd862ef4d58ff",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/substitutes/yeast/": {
+  "hash": "716d4fa9369b9814",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/terms/": {
+  "hash": "98c63f4dc59209d3",
+  "dato": "2026-10-22"
+ },
+ "https://matlyst-app.no/en/tools/c-to-f/": {
+  "hash": "195fa253ba55aba8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cl-to-cups/": {
+  "hash": "2a9040912d051481",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cl-to-dl/": {
+  "hash": "f4ef8bfe7b8a80ab",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cl-to-gallons/": {
+  "hash": "8db104909bde4634",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cl-to-l/": {
+  "hash": "5da440eefc018fbd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cl-to-ml/": {
+  "hash": "ef4f3dca526580ce",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cl-to-oz/": {
+  "hash": "f6498af67e5ff8a7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cl-to-pints/": {
+  "hash": "d11af4d986a31930",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cl-to-quarts/": {
+  "hash": "9660936e61b3b6c9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cl-to-tbsp/": {
+  "hash": "e57e48382abd3ba0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cl-to-tsp/": {
+  "hash": "43f2f5ce22d1aa0a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cm-to-inches/": {
+  "hash": "915d5db93ac38018",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cm-to-mm/": {
+  "hash": "94240be7ed250b23",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-cl/": {
+  "hash": "a885bac26e721bff",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-dl/": {
+  "hash": "900a91c7baefc7e8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-gallons/": {
+  "hash": "7c5c1e1da1ece833",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/": {
+  "hash": "c9e9c161a60f4ada",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/active-dry-yeast/": {
+  "hash": "702cd5eeecd3cbc4",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/almonds/": {
+  "hash": "0cd2be3ada2edf6e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/baking-powder-and-baking-soda/": {
+  "hash": "eb11b79cd314c8df",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/baking-powder/": {
+  "hash": "67509897a544c898",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/baking-soda/": {
+  "hash": "1a1a536ee6a69979",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/black-beans/": {
+  "hash": "e556e411e7f0c174",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/blueberries/": {
+  "hash": "fdb99380bab7e5c9",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/bread-flour/": {
+  "hash": "5cabc096c4bda123",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/breadcrumbs/": {
+  "hash": "1f29b2bfcedf2bdb",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/brown-rice/": {
+  "hash": "fce86db38f50c803",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/brown-sugar/": {
+  "hash": "36e8247aa8ea6a9d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/butter/": {
+  "hash": "b43b3aa6ff9491a9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/chocolate-chips/": {
+  "hash": "7c518042080e2152",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/cocoa-powder/": {
+  "hash": "9ad318e36586b12e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/cornmeal/": {
+  "hash": "c4c6c98b487644c6",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/cornstarch/": {
+  "hash": "1923f3546613613c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/cottage-cheese/": {
+  "hash": "e17d5a0638807389",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/cream-cheese/": {
+  "hash": "575bc3394d2380b3",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/flour/": {
+  "hash": "27da63994fd997f1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/grated-parmesan/": {
+  "hash": "fba0ce25a393d354",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/heavy-cream/": {
+  "hash": "98f0da2e12c9e30f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/honey/": {
+  "hash": "f713e25c170226d6",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/lentils/": {
+  "hash": "64d2059ff1a1e323",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/maple-syrup/": {
+  "hash": "56b7ddbf3d2098ea",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/mashed-banana/": {
+  "hash": "3d9bc244fdb2305d",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/milk/": {
+  "hash": "2c2695aa270e6b9d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/molasses/": {
+  "hash": "b7ff63599129a1e0",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/olive-oil/": {
+  "hash": "3c05a0ad938cfcd1",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/peanut-butter/": {
+  "hash": "b5730b54da71fcbe",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/powdered-sugar/": {
+  "hash": "5d2ea0f17cefa270",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/quinoa/": {
+  "hash": "e6f2eadd9d60c5f4",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/raisins/": {
+  "hash": "eb7d766571f7b289",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/rice/": {
+  "hash": "9b674042248efcca",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/rolled-oats/": {
+  "hash": "1c034a3c6e67e821",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/salt/": {
+  "hash": "c96969dc0b972319",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/shortening/": {
+  "hash": "87e94dc10ecf03db",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/shredded-cheddar/": {
+  "hash": "417a64d330ff0030",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/shredded-coconut/": {
+  "hash": "e1a878bc49e1b326",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/sour-cream/": {
+  "hash": "9c17c3101052a1c7",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/sugar/": {
+  "hash": "22526817f0529038",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/vegetable-oil/": {
+  "hash": "75db8fa7019ef3e6",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/walnuts/": {
+  "hash": "028f80e08718750a",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/water/": {
+  "hash": "46efb834dd7f58c4",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/white-rice/": {
+  "hash": "24ec316a6d6fce01",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/whole-wheat-flour/": {
+  "hash": "b97793fd24454111",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-grams/yogurt/": {
+  "hash": "4091e0c0b53f28a7",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-l/": {
+  "hash": "0430c75becf82290",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-ml/": {
+  "hash": "21bf2b8cc415ff9d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-oz/": {
+  "hash": "f0b398d333c583ad",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-pints/": {
+  "hash": "dc4d66ee77ffd550",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-quarts/": {
+  "hash": "ffc91bf44f5e9a0e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-tbsp/": {
+  "hash": "42018b06f7ce6114",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/cups-to-tsp/": {
+  "hash": "0be852210c066163",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/dl-to-cl/": {
+  "hash": "e7eb6e01dedeea3b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/dl-to-cups/": {
+  "hash": "f25c15f00627f974",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/dl-to-gallons/": {
+  "hash": "7fcc8c6af839bcd3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/dl-to-l/": {
+  "hash": "73a5929bfe7d1ef3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/dl-to-ml/": {
+  "hash": "ecf8868cb5b47672",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/dl-to-oz/": {
+  "hash": "42b76b6091d57316",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/dl-to-pints/": {
+  "hash": "f5b5d60c14c1c903",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/dl-to-quarts/": {
+  "hash": "338315188f44a2b1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/dl-to-tbsp/": {
+  "hash": "dc391065fec26a63",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/dl-to-tsp/": {
+  "hash": "dd1fb56967090523",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/f-to-c/": {
+  "hash": "06f80769deea4503",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/g-to-kg/": {
+  "hash": "16b9d304f7762d67",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/g-to-lb/": {
+  "hash": "c194de459d0c8b64",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/g-to-oz/": {
+  "hash": "797fd7fe8280c5ab",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/gallons-to-cl/": {
+  "hash": "b18d1f06aa3f9565",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/gallons-to-cups/": {
+  "hash": "909115eb2c08b923",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/gallons-to-dl/": {
+  "hash": "df18669546a2437f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/gallons-to-l/": {
+  "hash": "2fcd449c1096d80b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/gallons-to-ml/": {
+  "hash": "066a5fc0d4d0c8e8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/gallons-to-oz/": {
+  "hash": "dce5507961b6fdb7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/gallons-to-pints/": {
+  "hash": "4316eadc0941d26f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/gallons-to-quarts/": {
+  "hash": "00ef1dfaec00ee0a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/gallons-to-tbsp/": {
+  "hash": "25f914ea85234aee",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/gallons-to-tsp/": {
+  "hash": "03bb3d87bc05c8a0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/inches-to-cm/": {
+  "hash": "48a342308b71165b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/inches-to-mm/": {
+  "hash": "51c8d71d9fdd623f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/kg-to-g/": {
+  "hash": "643f03fc6ff1c8f9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/kg-to-lb/": {
+  "hash": "9185ec45f301aab1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/kg-to-oz/": {
+  "hash": "f8f657c644edf875",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/l-to-cl/": {
+  "hash": "0305f1f56fc31c76",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/l-to-cups/": {
+  "hash": "195ef6795255ae4d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/l-to-dl/": {
+  "hash": "ae62544ed46fd8d8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/l-to-gallons/": {
+  "hash": "aeacfb6d00e49eaf",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/l-to-ml/": {
+  "hash": "57ec1336601acd37",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/l-to-oz/": {
+  "hash": "6ea892555cdc0ad4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/l-to-pints/": {
+  "hash": "54aa13e612916b32",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/l-to-quarts/": {
+  "hash": "3afdc9b3008194af",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/l-to-tbsp/": {
+  "hash": "9f67c26de2bf0d4f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/l-to-tsp/": {
+  "hash": "fe887827238b71e4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/lb-to-g/": {
+  "hash": "6c0dd8bf1e397a83",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/lb-to-kg/": {
+  "hash": "3dca763dcc40e918",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/lb-to-oz/": {
+  "hash": "c3908effca9a5184",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/ml-to-cl/": {
+  "hash": "2c8ad198347818be",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/ml-to-cups/": {
+  "hash": "d2d9f081b2e712fd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/ml-to-dl/": {
+  "hash": "0e2a8fa50ebf5a62",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/ml-to-gallons/": {
+  "hash": "806c5d7a919304f8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/ml-to-l/": {
+  "hash": "fca40d8e152778df",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/ml-to-oz/": {
+  "hash": "5c6cc4d733b65a74",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/ml-to-pints/": {
+  "hash": "7454a888a7f1a933",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/ml-to-quarts/": {
+  "hash": "dcfa694384c5032c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/ml-to-tbsp/": {
+  "hash": "35b7c1d67007c8c0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/ml-to-tsp/": {
+  "hash": "1eff111bcf52e0c4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/mm-to-cm/": {
+  "hash": "1248b6f7463c06a1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/mm-to-inches/": {
+  "hash": "c8ebf9d142dedce5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-cl/": {
+  "hash": "0add6bac17f329fa",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-cups/": {
+  "hash": "9e6e6697e7c61091",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-dl/": {
+  "hash": "90e2a3c13a62d467",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-g/": {
+  "hash": "0f4b7d19e318df85",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-gallons/": {
+  "hash": "3be189625b7314cd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-kg/": {
+  "hash": "72ac0dc88115a993",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-l/": {
+  "hash": "18f630c93908223d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-lb/": {
+  "hash": "4dcca7d27a6e446d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-ml/": {
+  "hash": "27c3932e77c85db4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-pints/": {
+  "hash": "f2d74bb3f1df0137",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-quarts/": {
+  "hash": "7270baab77cd2017",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-tbsp/": {
+  "hash": "2f77acd2d8b34ecb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/oz-to-tsp/": {
+  "hash": "a470f88d26791678",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/pints-to-cl/": {
+  "hash": "db213391176e2b51",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/pints-to-cups/": {
+  "hash": "ea2438dd03128d0b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/pints-to-dl/": {
+  "hash": "76056d4b271a22fb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/pints-to-gallons/": {
+  "hash": "8f19343445c18d2b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/pints-to-l/": {
+  "hash": "60046f8a46900e3a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/pints-to-ml/": {
+  "hash": "245c6f41a986ed13",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/pints-to-oz/": {
+  "hash": "629b35dc92b0abcb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/pints-to-quarts/": {
+  "hash": "a1f1d1cd57f00a33",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/pints-to-tbsp/": {
+  "hash": "d87106e0373ffd75",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/pints-to-tsp/": {
+  "hash": "e89505b7f77381f9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/quarts-to-cl/": {
+  "hash": "846e53624848519c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/quarts-to-cups/": {
+  "hash": "b3aab0cfff3db17b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/quarts-to-dl/": {
+  "hash": "acd018974b9646bb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/quarts-to-gallons/": {
+  "hash": "7ee0fa898993c942",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/quarts-to-l/": {
+  "hash": "0b11f23cc660821f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/quarts-to-ml/": {
+  "hash": "d79a653cad773f9d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/quarts-to-oz/": {
+  "hash": "9a37e783a690733d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/quarts-to-pints/": {
+  "hash": "49435689d9762ba0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/quarts-to-tbsp/": {
+  "hash": "ecf08be76bf20ac9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/quarts-to-tsp/": {
+  "hash": "71f309dde71ad66b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tbsp-to-cl/": {
+  "hash": "45f338420294be1a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tbsp-to-cups/": {
+  "hash": "cb09980c81af45ea",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tbsp-to-dl/": {
+  "hash": "828eced16aa31a6e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tbsp-to-gallons/": {
+  "hash": "e750b20fe543dac9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tbsp-to-l/": {
+  "hash": "55348892f4a7eb41",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tbsp-to-ml/": {
+  "hash": "ffb2869332f03745",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tbsp-to-oz/": {
+  "hash": "3379b4ed7b4f7c24",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tbsp-to-pints/": {
+  "hash": "52f110166662c10e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tbsp-to-quarts/": {
+  "hash": "6388c34ecfbef12d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tbsp-to-tsp/": {
+  "hash": "f0f6c8ed2d8bf21e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tsp-to-cl/": {
+  "hash": "c726dc84af6cb863",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tsp-to-cups/": {
+  "hash": "543425f7d5594c5c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tsp-to-dl/": {
+  "hash": "d67c691069dd1cb7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tsp-to-gallons/": {
+  "hash": "202ac6c696473648",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tsp-to-l/": {
+  "hash": "925b6989d2003b20",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tsp-to-ml/": {
+  "hash": "9c2de74112b2ca85",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tsp-to-oz/": {
+  "hash": "d9ef8ee0027d41d3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tsp-to-pints/": {
+  "hash": "6dc6cfb332d96ff4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tsp-to-quarts/": {
+  "hash": "6d1c2ad131433961",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/tsp-to-tbsp/": {
+  "hash": "0575a7d807f88412",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/tools/unit-converter/": {
+  "hash": "170936d053de9a02",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/weekly-meal-plans/": {
+  "hash": "6a9f0015c813031f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/weekly-meal-plans/budget/": {
+  "hash": "dc57f93a0fe4ecb2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/weekly-meal-plans/comfort-food/": {
+  "hash": "5feb791ff8dd45a0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/weekly-meal-plans/family/": {
+  "hash": "72ed323cb78b1427",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/weekly-meal-plans/for-one/": {
+  "hash": "f67dd0acd4ca3689",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/en/weekly-meal-plans/vegetarian/": {
+  "hash": "d9edd5c928ceb267",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/enkel-middag/": {
+  "hash": "34de3e3d89fa0ed4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/": {
+  "hash": "d3e93c56cfbe82f4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/bakepulver/": {
+  "hash": "e0704ef4e8917129",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/brun-farin/": {
+  "hash": "844f6e8130b9a201",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/creme-fraiche/": {
+  "hash": "5e0a5e1d97ea8306",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/egg/": {
+  "hash": "ac6e613e175288bf",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/floete/": {
+  "hash": "d67adc86db384459",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/friske-og-torkede-urter/": {
+  "hash": "8c0149e8bd667678",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/gjaer/": {
+  "hash": "f105ffe92f8c55df",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/hvetemel/": {
+  "hash": "714b1bb8b229e9ff",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/hvitlok/": {
+  "hash": "6a971f3e4432c2b7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/hvitvin/": {
+  "hash": "4c9087fed0daa105",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/kulturmelk-og-kefir/": {
+  "hash": "af255ece67bc9b18",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/maisenna/": {
+  "hash": "9748c42c45d7e3cb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/melk/": {
+  "hash": "4ef9b0c3365081a9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/natron/": {
+  "hash": "2a30311d5196b551",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/romme/": {
+  "hash": "e061039992ffaaa8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/smor/": {
+  "hash": "19ec7608cac51e9f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/sukker/": {
+  "hash": "a1f276922adb582d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/erstatning/vaniljesukker/": {
+  "hash": "6c3075d8696ed143",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/finn-oppskrifter/": {
+  "hash": "495f4590703930b2",
+  "dato": "2026-11-18"
+ },
+ "https://matlyst-app.no/frysing/": {
+  "hash": "156d5d193fae2659",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/baer/": {
+  "hash": "290c9b796a2700a1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/brod/": {
+  "hash": "7e020b5661cb9289",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/egg/": {
+  "hash": "8d98b5bdf68b1a41",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/fisk/": {
+  "hash": "87005547e3123791",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/frukt-og-gronnsaker/": {
+  "hash": "cf7e8f0135613c15",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/kaker/": {
+  "hash": "dc03b990c10fdf12",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/kjott/": {
+  "hash": "47b700401f0f0fb8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/kjottdeig-og-kylling/": {
+  "hash": "4332e75f6f6fdf1d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/melk/": {
+  "hash": "2eb50efc96622d84",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/middagsrester/": {
+  "hash": "1b8f7bb5eab12248",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/ost/": {
+  "hash": "d8a1cf1268f41197",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/skalldyr/": {
+  "hash": "3ddefeaba242731c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/frysing/smor/": {
+  "hash": "97dab0d498a7a39b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/handleliste/": {
+  "hash": "d451e7d86f8fa495",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/handskrevne-oppskrifter/": {
+  "hash": "fe4bb7864b9cf5ab",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/holdbarhet/": {
+  "hash": "e71d1a04ca071d30",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/holdbarhet/egg/": {
+  "hash": "f0709c01564f5786",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/holdbarhet/kjott/": {
+  "hash": "811acaa06e49c256",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/holdbarhet/kjottdeig-og-kylling/": {
+  "hash": "f625a7d447dab2df",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/holdbarhet/kokt-ris-og-pasta/": {
+  "hash": "4b8235acd91171f6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/holdbarhet/kokte-egg/": {
+  "hash": "46a8bcec87286c0a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/holdbarhet/rester/": {
+  "hash": "9a82cc91c4698923",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/holdbarhet/skalldyr/": {
+  "hash": "ca9578eb13a56efa",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/": {
+  "hash": "f20c9d2ff9622cb6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-bananer/": {
+  "hash": "68a6ca1d01dc674f",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-brod/": {
+  "hash": "7d5bd45316c73e1a",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-egg/": {
+  "hash": "606e5963bc7bc52a",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-epler/": {
+  "hash": "df67fe09254dea09",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-floete/": {
+  "hash": "4ae633ddb22e4507",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-gulrotter/": {
+  "hash": "75d4733c7e99b8ea",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-kjottdeig/": {
+  "hash": "4a6d76b069e5a4bc",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-kokt-skinke/": {
+  "hash": "9b48c8842c5f81ea",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-kokte-poteter/": {
+  "hash": "73c50f6ff3ab3ed8",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-kylling/": {
+  "hash": "82a93c21d940a1ca",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-laks/": {
+  "hash": "fc21d9f4e1ea3fdf",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-pasta/": {
+  "hash": "776accaaa5e291eb",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-poteter/": {
+  "hash": "9020ec1eedb1f8f1",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-ribbe-og-pinnekjott/": {
+  "hash": "2ae86b8600c38908",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/hva-kan-jeg-lage/med-ris/": {
+  "hash": "e6fcec07521f48fe",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/importer-fra-alletiders-kokebok/": {
+  "hash": "a946eb7a1dc47478",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/importer-fra-dr-mat/": {
+  "hash": "743da4fddf64ee80",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/importer-fra-koket/": {
+  "hash": "6b6cb4c7d6529bb9",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/importer-fra-landleys-kok/": {
+  "hash": "cfc9306ea4bf655d",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/importer-fra-matprat/": {
+  "hash": "bc83f320fe3bb6bb",
+  "dato": "2026-10-27"
+ },
+ "https://matlyst-app.no/importer-oppskrifter/": {
+  "hash": "56614b36af30f1b1",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/julebord/": {
+  "hash": "649162c25cd3008d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/julemiddag/": {
+  "hash": "49ed8eb1727715c1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/": {
+  "hash": "7cdf0ba8055ca5af",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/biff/": {
+  "hash": "e3d433c0838c5a81",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/entrecote/": {
+  "hash": "0126cc2e0cd54e8e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/kalkun/": {
+  "hash": "0b0c62b4df8b54c7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/kjottdeig/": {
+  "hash": "b5303cf0e21f33ad",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/kylling/": {
+  "hash": "0a77c8e21b6b145d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/laks/": {
+  "hash": "e8a4ae379dd4ee18",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/lammefilet/": {
+  "hash": "27f7f14afea13b67",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/lammelar/": {
+  "hash": "8480544f22118573",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/oksefilet/": {
+  "hash": "25fc3b375ae592a7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/roastbiff/": {
+  "hash": "a539b6d897a0c8df",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/svinefilet/": {
+  "hash": "ad030eba3b2dbe78",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/svinenakke/": {
+  "hash": "f8584e0c9b9bf0ed",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/svinestek/": {
+  "hash": "ad5ffc6cd3a086ef",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/kjernetemperatur/torsk/": {
+  "hash": "ff80fc04e1ce2729",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/lagre-oppskrifter-fra-instagram/": {
+  "hash": "d8a312d49a258c00",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/lagre-oppskrifter-fra-tiktok/": {
+  "hash": "3675c191a44d14e6",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/mealime-alternativ/": {
+  "hash": "43dc71aa69cf2b56",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/": {
+  "hash": "4d99caa121ce3179",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/biff/": {
+  "hash": "119b8fcd3aa8eda1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/fisk/": {
+  "hash": "d251cbc8f71e7eeb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/grillmat/": {
+  "hash": "72ae026eb1ddd52e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/julemat/": {
+  "hash": "75826368fbdf23ce",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/kalkun/": {
+  "hash": "48847cacfbb251ce",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/kjott/": {
+  "hash": "4fa6f658794680c9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/kjottdeig/": {
+  "hash": "e30fe7628f266922",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/koldtbord/": {
+  "hash": "6f1979e9d56ba16f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/kylling/": {
+  "hash": "0b43ac798d757de3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/laks/": {
+  "hash": "d650891132f35153",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/lam/": {
+  "hash": "fb9fea0f2b370101",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/lutefisk/": {
+  "hash": "04e67b872857e2f0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/mat-til-selskap/": {
+  "hash": "3a2caa49283a03a7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/pasta/": {
+  "hash": "c3567223dc3ff86f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/pinnekjott/": {
+  "hash": "9e44b22de2265d47",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/poteter/": {
+  "hash": "5200932f049a2042",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/reker-og-skalldyr/": {
+  "hash": "80c8f7149b56d226",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/ribbe/": {
+  "hash": "16839a912e7941d2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/ris/": {
+  "hash": "0868b7adce740398",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/salat/": {
+  "hash": "54785bfa0105fddd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/spekemat/": {
+  "hash": "e65adf1446bf70dc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/suppe/": {
+  "hash": "194065e20e074cdb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/mengde-per-person/svin/": {
+  "hash": "3ef3a2d2ec6b9ce6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/middagsforslag/": {
+  "hash": "8d6f3a51ada77e9c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/nyttarsmiddag/": {
+  "hash": "a375a3ceb66e7ef4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/om/": {
+  "hash": "8335bc254a47d334",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/oppskriftsbok-app/": {
+  "hash": "01ffd8a77f3587b8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/personvern.html": {
+  "hash": "11b22339be564a1d",
+  "dato": "2026-11-19"
+ },
+ "https://matlyst-app.no/skapere/": {
+  "hash": "8616697aa3e24857",
+  "dato": "2026-10-27"
+ },
+ "https://matlyst-app.no/slett-konto.html": {
+  "hash": "08e4d13b9cabb205",
+  "dato": "2026-11-19"
+ },
+ "https://matlyst-app.no/spiskammer-app/": {
+  "hash": "a30fd9d1c5ca38fe",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/": {
+  "hash": "c78be7414deac191",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/bakt-potet/": {
+  "hash": "8d645c41a475ad51",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/egg/": {
+  "hash": "24626dd477586591",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/hel-kylling/": {
+  "hash": "8b8cedbe9c89ec20",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/kalkun/": {
+  "hash": "9630b00f97ec85e0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/kyllingfilet/": {
+  "hash": "be78c39654f5773f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/laks-i-ovn/": {
+  "hash": "4134193610ce3601",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/lammelar/": {
+  "hash": "e091e9ff5db870d5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/pinnekjott/": {
+  "hash": "44c9e14016d721b0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/poteter-og-ris/": {
+  "hash": "6dd0102f6e7f9537",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/ribbe/": {
+  "hash": "c01eda809fe76258",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/roastbiff/": {
+  "hash": "3349f8479959b850",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/steketid/svinestek/": {
+  "hash": "ba01efa34559931d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/": {
+  "hash": "c94ab590087d6c1f",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/sv/airfryer/": {
+  "hash": "27952016ca077443",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/bacon/": {
+  "hash": "4f4f906c78050128",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/bakad-potatis/": {
+  "hash": "06f4f26bd0240c36",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/fiskpinnar/": {
+  "hash": "30a2f2f2f2b4351c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/flaskfile/": {
+  "hash": "a15908c3dacbe53e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/gronsaker/": {
+  "hash": "82a545c2ea50cbae",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/hamburgare/": {
+  "hash": "5b7d2f6c9fbd28c3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/hel-kyckling/": {
+  "hash": "f01569b9db54603d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/klyftpotatis/": {
+  "hash": "f7a749065c63748f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/koka-agg/": {
+  "hash": "10b7456f6929dafb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/kottbullar/": {
+  "hash": "fdde40d6d8298272",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/kycklingben/": {
+  "hash": "ddbf57b010cd1449",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/kycklingfile/": {
+  "hash": "84bb966ce9212066",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/kycklingvingar/": {
+  "hash": "d6801eceda2fde91",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/lax/": {
+  "hash": "b4b162aed9fc32b3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/pommes-frites/": {
+  "hash": "a8b676886cd8cf2a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/airfryer/ugn-till-airfryer/": {
+  "hash": "d600bce46e57e263",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/alletiders-kogebog/": {
+  "hash": "9292064c9585602e",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/sv/basta-inkopslista-app/": {
+  "hash": "211cffc33cbb4abd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/basta-receptapp/": {
+  "hash": "b8c08a1369c10f38",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/basta-veckomeny-app/": {
+  "hash": "9b19dc46a90a9b84",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/blogg/": {
+  "hash": "8559e9a5d40979f3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/blogg/ar-agget-farskt/": {
+  "hash": "3028e7de3de1ad1b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/blogg/dubbla-recept/": {
+  "hash": "3c14240a8338cc71",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/sv/blogg/ersatta-agg/": {
+  "hash": "42ad830752873ba3",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/sv/blogg/innertemperatur/": {
+  "hash": "ffb9393828c2b229",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/blogg/mat-i-frysen/": {
+  "hash": "b4639202894beda2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/blogg/rester-i-kylen/": {
+  "hash": "35048a24dde8ab72",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/blogg/ugnsrecept-i-airfryer/": {
+  "hash": "6221c46499619105",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/blogg/valj-receptapp/": {
+  "hash": "930117a7bbdc4645",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/byt-fran-paprika/": {
+  "hash": "71770ae8bd988cd2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/dr-mad/": {
+  "hash": "daccb389b35845cf",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/sv/enkel-middag/": {
+  "hash": "e6e08a6afed9a37a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/ersatta/": {
+  "hash": "a0ce7bc46f8f417a",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/ersatta/brun-farin/": {
+  "hash": "5617fdc759b99314",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/ersatta/florsocker/": {
+  "hash": "50cc01dc269126e4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/ersatta/jast/": {
+  "hash": "b94756d3ae0d57a9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/ersatta/lantvetemjol/": {
+  "hash": "8b1d083e3b1150ca",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/ersatta/syltsocker/": {
+  "hash": "9457316706b31032",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/ersatta/vaniljsocker/": {
+  "hash": "b5561ee20df767f4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/": {
+  "hash": "c6081fc693895d8e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/agg/": {
+  "hash": "04b925206153fd7d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/brod/": {
+  "hash": "fee012e36f7418ba",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/fisk/": {
+  "hash": "564df5cd4c502a80",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/frukt-och-gront/": {
+  "hash": "a8186f11eed9938f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/frysa-om/": {
+  "hash": "b4a3fc4aa631c994",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/gurka-och-sallad/": {
+  "hash": "ad647973cf5aeb0d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/kott/": {
+  "hash": "9bfc3d314d0230fd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/kottfars/": {
+  "hash": "a14dc60ae92a9418",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/matrester/": {
+  "hash": "bff28d7811957a5d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/mjolk-och-fil/": {
+  "hash": "4a2117db2bac6206",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/frysa/ost/": {
+  "hash": "75b343cb6bda4c86",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hallbarhet/": {
+  "hash": "3941063bf1166657",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hallbarhet/agg/": {
+  "hash": "04aea1e45af96d36",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hallbarhet/brod/": {
+  "hash": "c924b9affb9f633d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hallbarhet/elavbrott/": {
+  "hash": "4c0ae98a42bcc814",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hallbarhet/framme/": {
+  "hash": "d424c6c09d8d04e1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hallbarhet/frukt-och-gront/": {
+  "hash": "81085f38c145e79c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hallbarhet/hardost/": {
+  "hash": "b79ba277bce4ad9f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hallbarhet/kokt-ris-och-pasta/": {
+  "hash": "3db4831d586aa34a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hallbarhet/kott/": {
+  "hash": "52cfb845674ede3c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hallbarhet/kylskapstemperatur/": {
+  "hash": "3b245aa593de29df",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hallbarhet/matrester/": {
+  "hash": "9ec54f3a6d0ea843",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/handskrivna-recept/": {
+  "hash": "34db44124bfe3a00",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/sv/hitta-recept/": {
+  "hash": "129d1f84b6228600",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/": {
+  "hash": "e2cdc869ac4872d4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/biff/": {
+  "hash": "503cfa140ad6fa3e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/julskinka/": {
+  "hash": "ef58b416f843229e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/korv/": {
+  "hash": "72ed7aa0c14716ea",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/kott/": {
+  "hash": "e9542b638d037f30",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/kottfars/": {
+  "hash": "2743d8faa3cd622d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/lam/": {
+  "hash": "2bf3ea96a5cd0546",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/lax/": {
+  "hash": "c1aeba27a7a1527c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/pasta/": {
+  "hash": "90d80ce021c05eed",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/potatis/": {
+  "hash": "46fe6b7a9298c546",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/ris/": {
+  "hash": "f117e8a24042d2f0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/svin/": {
+  "hash": "4bf5f2a0858431d7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/importera-recept/": {
+  "hash": "ad54be423f31f2eb",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/sv/inkopslista/": {
+  "hash": "c6cb47065012182a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/innertemperatur/": {
+  "hash": "62195b7434050a49",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/innertemperatur/griskott/": {
+  "hash": "d50e5a46c54e1e6a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/innertemperatur/kalkon/": {
+  "hash": "0ae3288707a46ec7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/innertemperatur/kottfars/": {
+  "hash": "4d090adf793f5025",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/innertemperatur/kyckling/": {
+  "hash": "b7dd744f8aa7ac22",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/innertemperatur/notkott-och-lamm/": {
+  "hash": "c78f4213976cdbbc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/innertemperatur/vila/": {
+  "hash": "4032723f17e7c8d3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/integritet/": {
+  "hash": "8b08afd719962210",
+  "dato": "2026-11-16"
+ },
+ "https://matlyst-app.no/sv/julbord/": {
+  "hash": "5fffaba3efeb4f70",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/koket/": {
+  "hash": "65c4a63d8f474f13",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/sv/landleys-kok/": {
+  "hash": "6bceacbdb70876fb",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/sv/matprat/": {
+  "hash": "b81058b02d0b5ed8",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/sv/mealime-alternativ/": {
+  "hash": "dea3e419d0e8d83a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/nyarsmiddag/": {
+  "hash": "61982acdcc9bfa7c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/om/": {
+  "hash": "80a4cb725b0176c4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/radera-konto/": {
+  "hash": "6cf6c8942417f32e",
+  "dato": "2026-10-27"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/": {
+  "hash": "4ace1bc8308e7512",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-agg/": {
+  "hash": "d8cf7bf529ff31cd",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-bananer/": {
+  "hash": "36511e5bae026a24",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-brod/": {
+  "hash": "8fec15e5e14856fe",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-gradde/": {
+  "hash": "fc808c97e3907e93",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-julskinka/": {
+  "hash": "76e80da0adbe08b3",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-kokt-potatis/": {
+  "hash": "36702e08a0780d8c",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-kottfars/": {
+  "hash": "507fbf64405aa476",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-kyckling/": {
+  "hash": "669297b65ba9151b",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-lax/": {
+  "hash": "91665f0eb7f62ae6",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-morotter/": {
+  "hash": "16acd92a1f895d40",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-pasta/": {
+  "hash": "a17ccfee5f784627",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-potatis/": {
+  "hash": "8538e60949b0c8ca",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/recept-pa-ingredienser/med-ris/": {
+  "hash": "b1e9aca4648e062c",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/receptbok-app/": {
+  "hash": "67264eaa541f79ec",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/receptskapare/": {
+  "hash": "3d081e90767138ca",
+  "dato": "2026-11-19"
+ },
+ "https://matlyst-app.no/sv/skafferi-app/": {
+  "hash": "bd651d6378daae95",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/spara-recept-fran-instagram/": {
+  "hash": "13c3c14df0d652d4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/spara-recept-fran-tiktok/": {
+  "hash": "afa7bce940fb525c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/": {
+  "hash": "af9fa6a43cd60e39",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/biff-i-panna/": {
+  "hash": "357378b190462117",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/flaskstek/": {
+  "hash": "702134490bc3afdb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/hel-kyckling/": {
+  "hash": "595aaafe33df514e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/julskinka/": {
+  "hash": "069c1decf6c43179",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/kalkon/": {
+  "hash": "908727270ca27703",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/koka-agg/": {
+  "hash": "b10d6656bfb3ea6d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/koka-potatis/": {
+  "hash": "13939dfd20e1920f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/kycklingfile/": {
+  "hash": "16c10ea7cc5046c0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/lammstek/": {
+  "hash": "5705f46e4769b97f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/lax-i-ugn/": {
+  "hash": "2f31a213a0db7a51",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tillagningstid/rostbiff/": {
+  "hash": "a3556de578a0c1d2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/tom-kylskapet/": {
+  "hash": "70d0e3eda9e480f6",
+  "dato": "2026-11-22"
+ },
+ "https://matlyst-app.no/sv/vad-ska-jag-laga/": {
+  "hash": "2c1e0e7e1c76f3e7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/veckomeny-app/": {
+  "hash": "ac77a2c3852ae62b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/veckomenyer/": {
+  "hash": "e561e4b882180d2e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/veckomenyer/barnfamilj/": {
+  "hash": "cf7b09f379f3b3ec",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/veckomenyer/billig/": {
+  "hash": "89879a30310e601c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/veckomenyer/for-en-person/": {
+  "hash": "705e50231cd3b4e2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/veckomenyer/husmanskost/": {
+  "hash": "bc4b6fe940ad669c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/veckomenyer/vegetarisk/": {
+  "hash": "755d959a1035233e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/celsius-till-fahrenheit/": {
+  "hash": "549508d791f75465",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-dl/": {
+  "hash": "4ff7a91a61fc362a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-fl-oz/": {
+  "hash": "2e87ce7d8763c024",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-gallon/": {
+  "hash": "949a3b35eca31433",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-kopp/": {
+  "hash": "5b8cd50a95ecff58",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-krm/": {
+  "hash": "759686935261bbad",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-l/": {
+  "hash": "4081808a10e5b30a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-ml/": {
+  "hash": "692931354acea220",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-msk/": {
+  "hash": "46f1bf6042805490",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-pint/": {
+  "hash": "e01ae008b2f6404a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-quart/": {
+  "hash": "97718e264c5933df",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-tbsp/": {
+  "hash": "c7a823e1acf82044",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-tsk/": {
+  "hash": "b40a83a968942475",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cl-till-tsp/": {
+  "hash": "76c82a42bfa22bb5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cm-till-mm/": {
+  "hash": "004387c38ee2a840",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/cm-till-tum/": {
+  "hash": "04e0d90729d95889",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-cl/": {
+  "hash": "6e37dfe6eae03bd5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-fl-oz/": {
+  "hash": "2f03e7e17c55ab95",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gallon/": {
+  "hash": "3669ffcd61860970",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/": {
+  "hash": "90830de671811fd2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/bulgur/": {
+  "hash": "d5937b6263f70c82",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/chiafron/": {
+  "hash": "37fd096d0f8f1c6c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/couscous/": {
+  "hash": "231529a27e958ba3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/farinsocker/": {
+  "hash": "75c5e809b4152825",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/florsocker/": {
+  "hash": "63df0d4e9658e7c5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/fullkornsvetemjol/": {
+  "hash": "11302cad68bd44d5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/gradde/": {
+  "hash": "b675c4e055b9fd9a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/grotris/": {
+  "hash": "b5cec881879c741a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/havregryn/": {
+  "hash": "1dd94725ca8a7336",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/kakao/": {
+  "hash": "9b31fe636a949e7e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/majsstarkelse/": {
+  "hash": "c7e64d8ab57617e5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/mandel/": {
+  "hash": "ceb7c87ed58034d9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/mandelmjol/": {
+  "hash": "b87259274b87f9c1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/margarin/": {
+  "hash": "5d121fc8d88db5f3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/mjolk/": {
+  "hash": "ad4712ce2a82734c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/olja/": {
+  "hash": "45f5583e281661f1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/potatismjol/": {
+  "hash": "e8da305f42e8f670",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/ragmjol/": {
+  "hash": "2023b639a92f26da",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/ris/": {
+  "hash": "57f9383421775f75",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/riven-kokos/": {
+  "hash": "bc04515a9c2750de",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/roda-linser/": {
+  "hash": "f70027a4b94e9926",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/russin/": {
+  "hash": "5d82cbbf600b1435",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/salt/": {
+  "hash": "8ce9de85732ce1cb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/sesamfron/": {
+  "hash": "206dda851894c305",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/sirap/": {
+  "hash": "985149fc2cade1e8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/smor/": {
+  "hash": "927457d89810c822",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/socker/": {
+  "hash": "218c7fb4df9f1a6f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-gram/vetemjol/": {
+  "hash": "67d8fa5fdb80d49b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-kopp/": {
+  "hash": "744732b03872c06c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-krm/": {
+  "hash": "3f18f17456a36240",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-l/": {
+  "hash": "93b98e85cb56dd48",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-ml/": {
+  "hash": "60660cfd064fb20a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-msk/": {
+  "hash": "fb5fb196fe6da8d1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-pint/": {
+  "hash": "d2702477a3b152e6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-quart/": {
+  "hash": "61dcd7ff86819ce4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-tbsp/": {
+  "hash": "990d360c47289896",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-tsk/": {
+  "hash": "edbff5ce2d38bc94",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/dl-till-tsp/": {
+  "hash": "12c6c1834ef76deb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/enhetsomvandlare/": {
+  "hash": "57ec26c244e4b71f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fahrenheit-till-celsius/": {
+  "hash": "e6240fef05f18d69",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-cl/": {
+  "hash": "4557f3ae98c05438",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-dl/": {
+  "hash": "9028a52cb4e07509",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-gallon/": {
+  "hash": "59970178f941db81",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-kopp/": {
+  "hash": "d78f83947788cf2d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-krm/": {
+  "hash": "67efc3abcea24efc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-l/": {
+  "hash": "ab68f266c017a797",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-ml/": {
+  "hash": "19565675799ad30c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-msk/": {
+  "hash": "83d528296bd62b3d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-pint/": {
+  "hash": "91cc6aecf6979c2d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-quart/": {
+  "hash": "3fb832609564e4a7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-tbsp/": {
+  "hash": "f35324cb9180f09b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-tsk/": {
+  "hash": "ec5bb3f3934fae7a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/fl-oz-till-tsp/": {
+  "hash": "3039b0e8e3d22c55",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/g-till-kg/": {
+  "hash": "eb9fbb7aa46ad5c8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/g-till-lb/": {
+  "hash": "d252ced9d33b10f4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/g-till-uns/": {
+  "hash": "c9e25ff63e0e1f7e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-cl/": {
+  "hash": "e7285329f702a9c6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-dl/": {
+  "hash": "a66da8aad4c874dc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-fl-oz/": {
+  "hash": "26934786c6bdbc51",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-kopp/": {
+  "hash": "7d5fcf0eae514c32",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-krm/": {
+  "hash": "8a470e4f3b2ba62a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-l/": {
+  "hash": "9eef1a0682ca5fb1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-ml/": {
+  "hash": "8d102c29aab39953",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-msk/": {
+  "hash": "17721338ea4dd532",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-pint/": {
+  "hash": "27e586671cd30821",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-quart/": {
+  "hash": "c09dcd73d6825f38",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-tbsp/": {
+  "hash": "acdb20ccbca3723c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-tsk/": {
+  "hash": "483ad8494e18364e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/gallon-till-tsp/": {
+  "hash": "549aebd1da175522",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kg-till-g/": {
+  "hash": "788d691864720b3c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kg-till-lb/": {
+  "hash": "ed2b663077f64aab",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kg-till-uns/": {
+  "hash": "974e1adecb4d5fb0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-cl/": {
+  "hash": "7d0eb591ce866cf6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-dl/": {
+  "hash": "63c474fe701e0498",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-fl-oz/": {
+  "hash": "22fb5b29adee8c6f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-gallon/": {
+  "hash": "03a82f8bbe48822f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-krm/": {
+  "hash": "9c41dc8c59713fc4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-l/": {
+  "hash": "2fba85672c988191",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-ml/": {
+  "hash": "ba58dde7025127c3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-msk/": {
+  "hash": "7163257287e5a620",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-pint/": {
+  "hash": "27d9f19ec8539ef2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-quart/": {
+  "hash": "af33e350f4a0aeb8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-tbsp/": {
+  "hash": "4645e6a128924cbd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-tsk/": {
+  "hash": "2f31846f4e7d71ad",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/kopp-till-tsp/": {
+  "hash": "1dd7ed8f57e046de",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-cl/": {
+  "hash": "01e597b9023166f0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-dl/": {
+  "hash": "eec5c3c8fe4f8228",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-fl-oz/": {
+  "hash": "bb60e87ff99288b7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-gallon/": {
+  "hash": "d52a17e8892bd286",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-kopp/": {
+  "hash": "8c5108dd893ad404",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-l/": {
+  "hash": "15b4e85dc98f9688",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-ml/": {
+  "hash": "b097e3d6cecdf42e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-msk/": {
+  "hash": "6af783f0a2e532e9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-pint/": {
+  "hash": "84681d2fba42c60b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-quart/": {
+  "hash": "096f841478cb4b8b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-tbsp/": {
+  "hash": "6b074c610b9ffd53",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-tsk/": {
+  "hash": "ae02ff2ebf31a3af",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/krm-till-tsp/": {
+  "hash": "f6fe9ee0faaf75d5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-cl/": {
+  "hash": "d58a1a8e4f11c492",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-dl/": {
+  "hash": "24709e0f343d9173",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-fl-oz/": {
+  "hash": "584df05f4f1b9404",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-gallon/": {
+  "hash": "677ceb57c4be99ec",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-kopp/": {
+  "hash": "19fe710168652bb2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-krm/": {
+  "hash": "68fbe13fa6a25889",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-ml/": {
+  "hash": "2bc79aea722a83fa",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-msk/": {
+  "hash": "b4bb0841fc1369d5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-pint/": {
+  "hash": "a5db60329c9b2f8d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-quart/": {
+  "hash": "cc05242f0675ba57",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-tbsp/": {
+  "hash": "ffc702a6ccead866",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-tsk/": {
+  "hash": "aa42878aa11f5c9e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/l-till-tsp/": {
+  "hash": "0254aa63a433cc40",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/lb-till-g/": {
+  "hash": "ff5e26a3a6c66cb3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/lb-till-kg/": {
+  "hash": "a2f466d72eba3873",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/lb-till-uns/": {
+  "hash": "81637e1cd7da9234",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-cl/": {
+  "hash": "834f4be9ad30d119",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-dl/": {
+  "hash": "bf66f587abf60f32",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-fl-oz/": {
+  "hash": "5e9797eae1ecc06e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-gallon/": {
+  "hash": "13984bdc14d4412e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-kopp/": {
+  "hash": "ced8180fb9e5b6f8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-krm/": {
+  "hash": "792e656e402bf722",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-l/": {
+  "hash": "e3b89cfb8c53b662",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-msk/": {
+  "hash": "017f86245ebc6dbf",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-pint/": {
+  "hash": "1d4217dec095110c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-quart/": {
+  "hash": "84941bd33e00f3ac",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-tbsp/": {
+  "hash": "54603e22dfcd8be3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-tsk/": {
+  "hash": "70a130aa34ba5ed4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/ml-till-tsp/": {
+  "hash": "0feeafdf73eebb54",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/mm-till-cm/": {
+  "hash": "d07959bbb753dbda",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/mm-till-tum/": {
+  "hash": "112f3c61e7e11b60",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-cl/": {
+  "hash": "cfe0f636887dfd2c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-dl/": {
+  "hash": "1cf5a52d15488a54",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-fl-oz/": {
+  "hash": "88c1e4a0b3063c4e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-gallon/": {
+  "hash": "5793c5006140974d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-kopp/": {
+  "hash": "700c48d6d2237df6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-krm/": {
+  "hash": "ffc95af24d9576f7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-l/": {
+  "hash": "3096fd90f45332cc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-ml/": {
+  "hash": "5fe71d6e6f944264",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-pint/": {
+  "hash": "0ecee5c3e689572c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-quart/": {
+  "hash": "5a821c06bbeed198",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-tbsp/": {
+  "hash": "3336d8d895e67cf0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-tsk/": {
+  "hash": "908db690ae2fa460",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/msk-till-tsp/": {
+  "hash": "d281b59f7bec86e0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-cl/": {
+  "hash": "260607f9014cc561",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-dl/": {
+  "hash": "e9ccea944a9ed27c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-fl-oz/": {
+  "hash": "0bbffc45f74b9611",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-gallon/": {
+  "hash": "82ed83d1423f8e70",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-kopp/": {
+  "hash": "7a806bb46858767a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-krm/": {
+  "hash": "5f03f338e520c290",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-l/": {
+  "hash": "30f0e14302997833",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-ml/": {
+  "hash": "dd98a61e1fc74de1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-msk/": {
+  "hash": "f524db3f159b6596",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-quart/": {
+  "hash": "276bccf1a1e341b9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-tbsp/": {
+  "hash": "730e24e6babad9ea",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-tsk/": {
+  "hash": "b3ee8ef0e72ae844",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/pint-till-tsp/": {
+  "hash": "6c1f22adaada24df",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-cl/": {
+  "hash": "5c0295c582ca3a22",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-dl/": {
+  "hash": "3b5d91b4ed8ce133",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-fl-oz/": {
+  "hash": "b57a62daefcbfc33",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-gallon/": {
+  "hash": "d42470dd6e7b96b9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-kopp/": {
+  "hash": "1b45fb3250429f6b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-krm/": {
+  "hash": "e31b6814e417af4b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-l/": {
+  "hash": "86f9a2aa29cae661",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-ml/": {
+  "hash": "392a04d71b380cfb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-msk/": {
+  "hash": "44a5913e533b510b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-pint/": {
+  "hash": "da317850833007be",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-tbsp/": {
+  "hash": "176514b38152a24f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-tsk/": {
+  "hash": "eecd4198a407cca6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/quart-till-tsp/": {
+  "hash": "a5d376cad65406c6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-cl/": {
+  "hash": "703aa0362bd35636",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-dl/": {
+  "hash": "553a9b13de3f147f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-fl-oz/": {
+  "hash": "eba1aa8b69ce8021",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-gallon/": {
+  "hash": "f44f7214934de989",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-kopp/": {
+  "hash": "70995629bf6bb92f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-krm/": {
+  "hash": "fc393403813383ee",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-l/": {
+  "hash": "5dede82585b832a7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-ml/": {
+  "hash": "c6521570669eeedc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-msk/": {
+  "hash": "147cdc0485958e96",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-pint/": {
+  "hash": "4a3f3284d7865a3e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-quart/": {
+  "hash": "7c6bd6ec8b67dcde",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-tsk/": {
+  "hash": "88488f96dda68bec",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tbsp-till-tsp/": {
+  "hash": "60fd41fc32f36f1b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-cl/": {
+  "hash": "9a2793c7770251f9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-dl/": {
+  "hash": "304124aee38acd48",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-fl-oz/": {
+  "hash": "e971c80703fdb201",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-gallon/": {
+  "hash": "60233702a7a9bda7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-kopp/": {
+  "hash": "5f0b35bcf97bcc59",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-krm/": {
+  "hash": "b1280a3db2633373",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-l/": {
+  "hash": "c430ee906d2af61e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-ml/": {
+  "hash": "e9ea9c8264447d53",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-msk/": {
+  "hash": "9f90e1db02b3741c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-pint/": {
+  "hash": "d7d88ac73ff1b233",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-quart/": {
+  "hash": "7cf4246be58a6861",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-tbsp/": {
+  "hash": "7225aeaf9ceec6b7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsk-till-tsp/": {
+  "hash": "de130f267a426fd7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-cl/": {
+  "hash": "b718ce0525da45b3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-dl/": {
+  "hash": "4f6f83a8af9ad6a7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-fl-oz/": {
+  "hash": "dcacd41fd542f4b7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-gallon/": {
+  "hash": "ff0e099a04ef7fbb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-kopp/": {
+  "hash": "357dc09fa5cc882b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-krm/": {
+  "hash": "a45f362eadfefc14",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-l/": {
+  "hash": "fc4efac8af7a9769",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-ml/": {
+  "hash": "c2e3dd2530570382",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-msk/": {
+  "hash": "dc69cff2eb7c9503",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-pint/": {
+  "hash": "4be3bb2deed46529",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-quart/": {
+  "hash": "02fa7258d22e1f7f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-tbsp/": {
+  "hash": "236309eaaa31b3f5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tsp-till-tsk/": {
+  "hash": "63012b314cf2c4da",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tum-till-cm/": {
+  "hash": "32e87e027d31535c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/tum-till-mm/": {
+  "hash": "43f82cf8ff69ff58",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/uns-till-g/": {
+  "hash": "badc3910e670aef5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/uns-till-kg/": {
+  "hash": "1669d8e8185656b6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/verktyg/uns-till-lb/": {
+  "hash": "752bd4075a0a4719",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/sv/villkor/": {
+  "hash": "fb8361fa6d9eb680",
+  "dato": "2026-10-22"
+ },
+ "https://matlyst-app.no/tom-kjoleskapet/": {
+  "hash": "ff0e46abcc85e9e5",
+  "dato": "2026-11-19"
+ },
+ "https://matlyst-app.no/ukemeny/": {
+  "hash": "8fc017aac3da879a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/ukemenyer/": {
+  "hash": "a7df75b1cd972e40",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/ukemenyer/billig/": {
+  "hash": "3cd3b079d0c3a0da",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/ukemenyer/familie/": {
+  "hash": "2577d77d1dcdb83b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/ukemenyer/for-en/": {
+  "hash": "33536b73d29b3e7d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/ukemenyer/husmannskost/": {
+  "hash": "a1efb73d0288f52d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/ukemenyer/vegetar/": {
+  "hash": "4e5316aa1a773405",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/celsius-til-fahrenheit/": {
+  "hash": "93a425186c4a57dd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-dl/": {
+  "hash": "636a34fcb8a6e22e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-fl-oz/": {
+  "hash": "ba600f3033607e4d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-gallon/": {
+  "hash": "17481bd1e782a53f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-kopp/": {
+  "hash": "5e96d260e608bff6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-krm/": {
+  "hash": "b75f31336aa3772e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-l/": {
+  "hash": "865ce9953ed794dc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-ml/": {
+  "hash": "a1a049fbee6f073b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-pint/": {
+  "hash": "24145ebbd2a39531",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-quart/": {
+  "hash": "c5ba14def3e16bce",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-ss/": {
+  "hash": "3a90a11900022553",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-tbsp/": {
+  "hash": "09fe75f81ed4f96e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-ts/": {
+  "hash": "01968590c924268a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cl-til-tsp/": {
+  "hash": "3efdb2146dbf42eb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cm-til-mm/": {
+  "hash": "dff4914fcc08f46a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/cm-til-tommer/": {
+  "hash": "aa3203797e29c70e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-cl/": {
+  "hash": "dbac4865cdad7a4a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-fl-oz/": {
+  "hash": "cc6883e59fc1dde9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gallon/": {
+  "hash": "6325cc94adf47f3f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/": {
+  "hash": "34269dbe5d988479",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/brunt-sukker/": {
+  "hash": "a1527a9d36e63366",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/bulgur/": {
+  "hash": "9db4bc738fa2d91e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/chiafro/": {
+  "hash": "9fff780ee5e3f4b1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/couscous/": {
+  "hash": "ec2313671884b76c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/flote/": {
+  "hash": "f334f31f8adabea0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/grotris/": {
+  "hash": "fa0c28afb490038c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/havregryn/": {
+  "hash": "a7cc92bdb36a943a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/hvetemel/": {
+  "hash": "c004a5fbbb98bebb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/kakao/": {
+  "hash": "bc7256df182bfd9a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/kokosmasse/": {
+  "hash": "2da873b843a1a8c2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/maisstivelse/": {
+  "hash": "ba436dd740dcb512",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/mandelmel/": {
+  "hash": "63515d2265475ada",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/mandler/": {
+  "hash": "eb043b4097b9dce3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/margarin/": {
+  "hash": "42031d78ab29ee05",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/melis/": {
+  "hash": "a7a01da8886dfca3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/melk/": {
+  "hash": "5fddc03e527a3d7e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/olje/": {
+  "hash": "dda52970a83beb30",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/potetmel/": {
+  "hash": "d7281139d6454ae4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/ris/": {
+  "hash": "1e48e599d4b50d7d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/rode-linser/": {
+  "hash": "80f5a07fa3ad7014",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/romme/": {
+  "hash": "78c9343f1c564053",
+  "dato": "2026-11-20"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/rosiner/": {
+  "hash": "4eb1cee504a110d7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/rugmel/": {
+  "hash": "22deab1debc238d2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/salt/": {
+  "hash": "4d7a97ae68dd941a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/sammalt-hvetemel/": {
+  "hash": "4fd764f06822b9f0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/sesamfro/": {
+  "hash": "210a95ffccbc98b0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/sirup/": {
+  "hash": "7a58ebcd382972eb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/smor/": {
+  "hash": "0daf27378f8002c0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-gram/sukker/": {
+  "hash": "6d551528984b3a45",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-kopp/": {
+  "hash": "9aa055acc09719ed",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-krm/": {
+  "hash": "e3cb3480356d7c56",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-l/": {
+  "hash": "f9dd5b4ba29c705b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-ml/": {
+  "hash": "648b5c18a3050076",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-pint/": {
+  "hash": "bcfbcc7cba7355cc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-quart/": {
+  "hash": "f1deda7d4de3cfa5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-ss/": {
+  "hash": "31883b73a9ca378f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-tbsp/": {
+  "hash": "5dab97449b916437",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-ts/": {
+  "hash": "61ea50a1aea63b6e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/dl-til-tsp/": {
+  "hash": "95e92d6a693844bc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/enhetsomregner/": {
+  "hash": "f75572413d27ee45",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fahrenheit-til-celsius/": {
+  "hash": "2a891ef97f0d287a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-cl/": {
+  "hash": "c6537b44a2318540",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-dl/": {
+  "hash": "d46e65e6e8ff4bf2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-gallon/": {
+  "hash": "148bd2c4a6442b17",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-kopp/": {
+  "hash": "b27c6924d85efc48",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-krm/": {
+  "hash": "d30dfcd4362e1892",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-l/": {
+  "hash": "a23941a7f6eb7275",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-ml/": {
+  "hash": "b5a478bdacfacd18",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-pint/": {
+  "hash": "48d192130905e8fa",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-quart/": {
+  "hash": "eb410ccab57bbff6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-ss/": {
+  "hash": "e352f8eff1de4196",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-tbsp/": {
+  "hash": "2a6dd26a196b4d56",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-ts/": {
+  "hash": "814fefa50cc82dac",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/fl-oz-til-tsp/": {
+  "hash": "c1e80dd17c8f45fe",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/g-til-kg/": {
+  "hash": "c688cf17a62a0f31",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/g-til-lb/": {
+  "hash": "bfd431b63a7c42c0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/g-til-unse/": {
+  "hash": "cd0a5608e2bd2ed0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-cl/": {
+  "hash": "5afd33127279b708",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-dl/": {
+  "hash": "73ae291344477062",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-fl-oz/": {
+  "hash": "7160b896885ef9a1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-kopp/": {
+  "hash": "053cca7329adbee7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-krm/": {
+  "hash": "44ec9ce2565c3349",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-l/": {
+  "hash": "b30022c1163b8a57",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-ml/": {
+  "hash": "fe51c18de6b484eb",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-pint/": {
+  "hash": "66710ad4e3fe9018",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-quart/": {
+  "hash": "bc1bcb73faa37f35",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-ss/": {
+  "hash": "b42f6bdff6f8633e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-tbsp/": {
+  "hash": "eee338855da72d04",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-ts/": {
+  "hash": "6b9aa67620658db8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/gallon-til-tsp/": {
+  "hash": "f0045af8e4b4976d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kg-til-g/": {
+  "hash": "cf865c2dd99b4100",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kg-til-lb/": {
+  "hash": "b0d7c979b452637b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kg-til-unse/": {
+  "hash": "5ecd2a06cf0ce458",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-cl/": {
+  "hash": "81db3d1bba7c0787",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-dl/": {
+  "hash": "da7e1b76b8963a5a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-fl-oz/": {
+  "hash": "9ed597dffa6cc0e8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-gallon/": {
+  "hash": "a842e212842b0422",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-krm/": {
+  "hash": "d9dbbe9e5bdce8ae",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-l/": {
+  "hash": "bd5987abe744ff72",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-ml/": {
+  "hash": "e03158e4d6074bda",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-pint/": {
+  "hash": "997b672451ec1062",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-quart/": {
+  "hash": "074d83daeb8ec2d4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-ss/": {
+  "hash": "77ac049a89deb81d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-tbsp/": {
+  "hash": "de57414c345a2a46",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-ts/": {
+  "hash": "0f2d2e62082abcd1",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/kopp-til-tsp/": {
+  "hash": "f5828a3b1ddb2a29",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-cl/": {
+  "hash": "de6729e1d6cb2c95",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-dl/": {
+  "hash": "abb9a246245bee9e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-fl-oz/": {
+  "hash": "6963f76104b246bc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-gallon/": {
+  "hash": "dda28bb73f38bbaf",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-kopp/": {
+  "hash": "c507a16537e54de6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-l/": {
+  "hash": "3b1d4360b6c934ef",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-ml/": {
+  "hash": "e1529b15b1976be8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-pint/": {
+  "hash": "5bef2c0b31c37206",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-quart/": {
+  "hash": "818584205e1f496b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-ss/": {
+  "hash": "0b94c00101a332c5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-tbsp/": {
+  "hash": "97fadb5c2b1cb2e2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-ts/": {
+  "hash": "beaaff7d4f8cc50c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/krm-til-tsp/": {
+  "hash": "d54d8b91d2366364",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-cl/": {
+  "hash": "18b44c07d454c050",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-dl/": {
+  "hash": "f1e06ed0ce1bfd7e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-fl-oz/": {
+  "hash": "279f9d792b1cd0e8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-gallon/": {
+  "hash": "ce7bb99f8d05963e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-kopp/": {
+  "hash": "266f65748f3171ca",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-krm/": {
+  "hash": "f6715cb11f2eb20e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-ml/": {
+  "hash": "70c4bd551c5c73fe",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-pint/": {
+  "hash": "36b4e81eac2cd8e6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-quart/": {
+  "hash": "602ed6676eeabf04",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-ss/": {
+  "hash": "a36eaf599cebe2e5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-tbsp/": {
+  "hash": "5f62a313e38f9b55",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-ts/": {
+  "hash": "11a6b0d2c9cd1fec",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/l-til-tsp/": {
+  "hash": "04a0f0ee92c8ee09",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/lb-til-g/": {
+  "hash": "53018c629512ada0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/lb-til-kg/": {
+  "hash": "8dc9aaa690a40973",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/lb-til-unse/": {
+  "hash": "b4d01a1322db5df9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-cl/": {
+  "hash": "3ec2d962f35af5c8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-dl/": {
+  "hash": "906440569b551b38",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-fl-oz/": {
+  "hash": "7f07062ca47d9456",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-gallon/": {
+  "hash": "640c7c38821304e6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-kopp/": {
+  "hash": "794555c8d799a8c6",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-krm/": {
+  "hash": "a3b3f56201980de7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-l/": {
+  "hash": "c9b4f5ed66cce669",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-pint/": {
+  "hash": "95dabf2a4b152a26",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-quart/": {
+  "hash": "967afd5da147f837",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-ss/": {
+  "hash": "8f5176bce7f67249",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-tbsp/": {
+  "hash": "1c31c24b74b08e4f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-ts/": {
+  "hash": "32c243cf80969e10",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ml-til-tsp/": {
+  "hash": "64304369c96c772c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/mm-til-cm/": {
+  "hash": "6b6d29be004a5750",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/mm-til-tommer/": {
+  "hash": "90e21f66f7464f75",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-cl/": {
+  "hash": "83158ddea7b18b0e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-dl/": {
+  "hash": "cff947afe2adfe28",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-fl-oz/": {
+  "hash": "9817188fc6efd072",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-gallon/": {
+  "hash": "aebe425e9da2c1b3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-kopp/": {
+  "hash": "8ef71f69d67aadb7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-krm/": {
+  "hash": "0d794fa1fb6f56fc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-l/": {
+  "hash": "e3e7144e378019dd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-ml/": {
+  "hash": "62b1f9db4cf8b594",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-quart/": {
+  "hash": "459422ac96044f57",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-ss/": {
+  "hash": "86dd5627b0c386e3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-tbsp/": {
+  "hash": "19a84277acd34836",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-ts/": {
+  "hash": "5b9eb0bfcb6550b8",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/pint-til-tsp/": {
+  "hash": "a70dd2006556e793",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-cl/": {
+  "hash": "95153daa400f10f2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-dl/": {
+  "hash": "2d7eba7c37a60bba",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-fl-oz/": {
+  "hash": "5e256625205e548e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-gallon/": {
+  "hash": "6876a69cfc23ccca",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-kopp/": {
+  "hash": "f430ac977b839311",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-krm/": {
+  "hash": "afbc9235372f181f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-l/": {
+  "hash": "b1eb9a4028f1e682",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-ml/": {
+  "hash": "33a6a1d7b1cfda38",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-pint/": {
+  "hash": "abe46be994a2bd62",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-ss/": {
+  "hash": "97e6919319e7afce",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-tbsp/": {
+  "hash": "e9521d161d050803",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-ts/": {
+  "hash": "223d329cf6ce5a07",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/quart-til-tsp/": {
+  "hash": "1336002f098b2926",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-cl/": {
+  "hash": "9f2be8b855e6eb95",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-dl/": {
+  "hash": "6d80b17e372b2fb0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-fl-oz/": {
+  "hash": "1aa208b68bbda938",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-gallon/": {
+  "hash": "eb4184541416a37e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-kopp/": {
+  "hash": "dc52b3d29ce31c10",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-krm/": {
+  "hash": "3ec4a1cab72199d2",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-l/": {
+  "hash": "a6f09417dc216961",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-ml/": {
+  "hash": "bdeb4bcfa74d4a20",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-pint/": {
+  "hash": "69853882dd90e23d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-quart/": {
+  "hash": "1572cc62f4b5ba3a",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-tbsp/": {
+  "hash": "08d3606e19638300",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-ts/": {
+  "hash": "4265b44132b14645",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ss-til-tsp/": {
+  "hash": "952d61e46fe6b20c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-cl/": {
+  "hash": "fb1bcd2a17c83a68",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-dl/": {
+  "hash": "e899939db2c76161",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-fl-oz/": {
+  "hash": "e8a3336d719c46e3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-gallon/": {
+  "hash": "58c0f9e521b4ba68",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-kopp/": {
+  "hash": "a87b26e087284234",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-krm/": {
+  "hash": "7d6e158f232afe28",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-l/": {
+  "hash": "2bc6b5ad7a21fb7d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-ml/": {
+  "hash": "9bef6b8d467400cc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-pint/": {
+  "hash": "0c84761663fc2a21",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-quart/": {
+  "hash": "7bcb1e2465f95a23",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-ss/": {
+  "hash": "be98be7bbfc45e7d",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-ts/": {
+  "hash": "082a5496043efb99",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tbsp-til-tsp/": {
+  "hash": "ab28299207c2d7fc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tommer-til-cm/": {
+  "hash": "79c4cfe120f24c9b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tommer-til-mm/": {
+  "hash": "43040a8b575db809",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-cl/": {
+  "hash": "2ad1104baa0e82b0",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-dl/": {
+  "hash": "c1b8f63a9703fd20",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-fl-oz/": {
+  "hash": "21b157f15b545d78",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-gallon/": {
+  "hash": "3dbe2e9f5844d838",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-kopp/": {
+  "hash": "6b8bd8e8807d6592",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-krm/": {
+  "hash": "9af0703afc461148",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-l/": {
+  "hash": "e72cb479315d52a9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-ml/": {
+  "hash": "2b1e92ad8eccd68f",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-pint/": {
+  "hash": "ec725c7f9a57931c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-quart/": {
+  "hash": "5b6749502398dadc",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-ss/": {
+  "hash": "86bf03562489daf3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-tbsp/": {
+  "hash": "5e4f1b28abda60c5",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/ts-til-tsp/": {
+  "hash": "a305e904740be1b7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-cl/": {
+  "hash": "5a14b881991a6bef",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-dl/": {
+  "hash": "0033a27a874640b7",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-fl-oz/": {
+  "hash": "0309de3f9cd279f9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-gallon/": {
+  "hash": "dea4315d00550499",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-kopp/": {
+  "hash": "11f56f3fa9d53158",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-krm/": {
+  "hash": "83efdca1a3f580b9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-l/": {
+  "hash": "e8f37c200a46889b",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-ml/": {
+  "hash": "016e1a0641bfdbc3",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-pint/": {
+  "hash": "a6487a9483f96bdd",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-quart/": {
+  "hash": "343c6e36178b5a41",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-ss/": {
+  "hash": "65da4ff6136a734c",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-tbsp/": {
+  "hash": "2c93fef8d91435be",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/tsp-til-ts/": {
+  "hash": "0f68add19cc5e512",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/unse-til-g/": {
+  "hash": "4ae6200da1ec42d9",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/unse-til-kg/": {
+  "hash": "240f02c8c74f733e",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/verktoy/unse-til-lb/": {
+  "hash": "5c04c924330ebab4",
+  "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/vilkar.html": {
+  "hash": "70b09a1e50e617e4",
+  "dato": "2026-11-19"
+ }
+}

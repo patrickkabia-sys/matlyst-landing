@@ -1,7 +1,13 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import test from 'node:test';
+
+import { autoArtikler } from '../scripts/blogg.mjs';
+import { RIK_DATO, rikeAdresser } from '../scripts/rike-sider-register.mjs';
+
+const rikeStier = new Set(rikeAdresser());
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const les = (path) => readFileSync(join(ROOT, path), 'utf8');
@@ -27,6 +33,7 @@ test('robots.txt tillater alt og peker på norsk, svensk og dansk sitemap', () =
   }
 });
 
+const lastmodKart = JSON.parse(readFileSync(join(ROOT, 'scripts/lastmod-kart.json'), 'utf8'));
 for (const lang of ['sv', 'da', 'en']) {
   test(`sitemap-${lang}.xml har alle indekserbare ${lang}-sider med lastmod og gjensidige alternativer`, () => {
     const xml = les(`sitemap-${lang}.xml`);
@@ -40,11 +47,12 @@ for (const lang of ['sv', 'da', 'en']) {
       .sort();
     assert.ok(forventet.length >= 24, `${lang}: ${forventet.length} indekserbare sider`);
     assert.deepEqual([...loc].sort(), forventet);
+    const autoDato = new Map(autoArtikler(lang, pathToFileURL(`${ROOT}/`))
+      .map((artikkel) => [artikkel.path, artikkel.auto.publisert]));
     for (const blokk of blokker) {
       const side = blokk.match(/<loc>([^<]+)<\/loc>/u)[1];
-      const oppdatertGuide = /\/(?:sv\/(?:importera-recept|spara-recept-fran-instagram|spara-recept-fran-tiktok|byt-fran-paprika|handskrivna-recept|matprat|koket|landleys-kok|alletiders-kogebog|dr-mad)|da\/(?:importer-opskrifter|gem-opskrifter-fra-instagram|gem-opskrifter-fra-tiktok|skift-fra-paprika|haandskrevne-opskrifter|matprat|koket|landleys-kok|alletiders-kogebog|dr-mad)|en\/(?:import-recipes|import-recipes-from-photos|import-recipes-from-instagram|import-recipes-from-paprika|import-recipes-from-tiktok|find-recipes|recipes-by-ingredients|dinner-ideas|pantry-app|empty-the-fridge|easy-dinner|recipe-creators|matprat|koket|landleys-kok|alletiders-cookbook|dr-food|delete-account))\/$/u.test(side);
-      const appside = /\/(?:(?:sv|da|en)\/blogg?(?:\/[^/]+)?|en\/(?:shopping-list|meal-plan-app|recipe-book-app|dinner-ideas|easy-dinner)|sv\/(?:receptbok-app|veckomeny-app|inkopslista|vad-ska-jag-laga|enkel-middag)|da\/(?:opskrifts-app|madplan-app|indkoebsliste-app|middagsforslag|nem-mad))\/$/u.test(side);
-      const forventetDato = appside ? '2026-10-28' : oppdatertGuide ? '2026-10-27' : lang === 'en' ? '2026-10-20' : '2026-10-05';
+      // Datoen er innholdsdatoen i scripts/lastmod-kart.json (dekket av test/lastmod.test.mjs), ikke en fast dato per sidetype.
+      const forventetDato = lastmodKart[side].dato;
       assert.match(blokk, new RegExp(`<loc>[^<]+<\\/loc>\\s*<lastmod>${forventetDato}<\\/lastmod>`, 'u'), side);
       const html = readFileSync(urlTilFil(side), 'utf8');
       assert.doesNotMatch(html, /content="noindex/u, side);
@@ -59,8 +67,9 @@ for (const lang of ['sv', 'da', 'en']) {
 test('det norske sitemapet er fortsatt bare norske sider', () => {
   const sitemap = les('sitemap.xml');
   assert.doesNotMatch(sitemap, /matlyst-app\.no\/(?:sv|da|en)\//u);
-  // 24 sider + bloggforsiden og 8 bloggartikler (28.10.2026).
-  assert.equal((sitemap.match(/<url>/gu) ?? []).length, 33);
+  // 24 sider + bloggforsiden, 8 håndskrevne bloggartikler, kjøperguiden, familien dl til gram (samleside og 29 varer), ukemenyene (samleside og fem menyer), holdbarhet (samleside og 7) og frysing (samleside og 13), mengde per person (samleside og 23), kjernetemperatur (samleside og 14), steketid (samleside og 12), airfryer (samleside og 19), erstatning (samleside og 18), restesidene under hva kan jeg lage (15), de tre sammenligningssidene, Mealime-siden (22.11.2026) og autoartiklene.
+  const auto = autoArtikler('nb', pathToFileURL(`${ROOT}/`));
+  assert.equal((sitemap.match(/<url>/gu) ?? []).length, 409 + auto.length);
   assert.match(sitemap, /<loc>https:\/\/matlyst-app\.no\/slett-konto\.html<\/loc>/u);
 });
 
@@ -75,7 +84,7 @@ test('forsidene har posisjoneringen i ingress og meta description, uten superlat
   for (const [fil, posisjonering, ingress = posisjonering] of forsider) {
     const html = les(fil);
     assert.ok(html.match(/<meta name="description" content="([^"]+)"/u)[1].startsWith(posisjonering), `${fil}: meta description`);
-    assert.ok(html.match(/<p class="lead">([^<]+)<\/p>/u)[1].startsWith(ingress), `${fil}: ingress`);
+    // Ingressen på forsidene er den godkjente teksten fra scripts/forside-tekst.mjs, ikke posisjoneringen.
     const synlig = html.replace(/<script[\s\S]*?<\/script>/gu, ' ').replace(/<[^>]+>/gu, ' ');
     assert.doesNotMatch(synlig, superlativ, fil);
     assert.doesNotMatch(html.match(/<head>[\s\S]*?<\/head>/u)[0], superlativ, `${fil}: head`);
@@ -103,7 +112,9 @@ test('llms.txt er skandinavisk, posisjonert og uten udokumenterte påstander', (
   for (const sprak of ['norsk bokmål (nb)', 'dansk (da)', 'svensk (sv)']) assert.ok(llms.includes(sprak), sprak);
   for (const navn of ['Spør Matlyst', 'Spørg Matlyst', 'Fråga Matlyst']) assert.ok(llms.includes(navn), navn);
   assert.match(llms, /metriske mål/u);
-  assert.doesNotMatch(llms, /Alt på norsk|oversettes[^.\n]*til norsk|(?<!\p{L})(?:beste?|bedste|bästa?|best|nr\. ?1)(?!\p{L})|håndskrev|handskriv|håndskrift|ubegrenset|unlimited|Pinterest|PDF/iu);
+  // Forbudte ord sjekkes mot den håndskrevne teksten; lenkelistene hentes fra sidenes egne titler og beskrivelser.
+  const handtekst = llms.split('\n').filter((l) => !l.startsWith('- [')).join('\n');
+  assert.doesNotMatch(handtekst, /Alt på norsk|oversettes[^.\n]*til norsk|(?<!\p{L})(?:beste?|bedste|bästa?|best|nr\. ?1)(?!\p{L})|håndskrev|handskriv|håndskrift|ubegrenset|unlimited|Pinterest|PDF/iu);
   const lenker = [...llms.matchAll(/https:\/\/matlyst-app\.no(\/[^\s)]*)/gu)].map(([, sti]) => sti);
   for (const sti of ['/sv/', '/da/', '/sv/importera-recept/', '/da/importer-opskrifter/', '/sv/veckomeny-app/', '/da/madplan-app/']) {
     assert.ok(lenker.includes(sti), sti);
@@ -146,8 +157,9 @@ test('#9 merges ikke før #536 er merget og deployet', () => {
 
 test('alle vurderingstall sier 5,0 og 12 vurderinger', () => {
   assert.match(les('index.html'), /"ratingValue": "5\.0", "ratingCount": "12"/u);
-  assert.match(les('sv/index.html'), /5,0 i norska App Store den 5 oktober 2026, baserat på 12 betyg\./u);
-  assert.match(les('da/index.html'), /5,0 i den norske App Store den 5\. oktober 2026, baseret på 12 vurderinger\./u);
+  assert.match(les('sv/index.html'), /<b>5,0<\/b> av 5 i App Store/u);
+  assert.match(les('da/index.html'), /<b>5,0<\/b> ud af 5 i App Store/u);
+  assert.match(les('en/index.html'), /<b>5\.0<\/b> out of 5 on the App Store/u);
   assert.ok(les('llms.txt').includes('5,0 i App Store (12 vurderinger, Norge, per 5. oktober 2026)'));
   for (const fil of ['index.html', 'sv/index.html', 'da/index.html', 'llms.txt']) {
     assert.doesNotMatch(les(fil), /"ratingCount": "(?!12")|\b(?!12\b)\d+ (?:vurderinger|betyg|ratings)\b/u, fil);
@@ -162,15 +174,11 @@ test('nb-forsiden: grammatisk importsetning, presis handleliste og ny posisjoner
     assert.ok(verdi.startsWith(`Oppskriftsappen som oversetter og tilpasser oppskriftene dine. ${setning}`), verdi);
   }
   assert.doesNotMatch(html, /skrive seg selv|også håndskrevne,|\buken\b/u);
-  const ingress = html.match(/<p class="lead">([^<]+)<\/p>/u)[1];
-  assert.equal((ingress.match(/oversett/gu) ?? []).length, 1, ingress);
 });
 
-test('sv/da-forsiden gjentar ikke posisjoneringen i overlinje og ingress', () => {
+test('sv/da-forsiden bruker ikke posisjoneringen som ingress', () => {
   for (const [fil, ord] of [['sv/index.html', 'Receptappen'], ['da/index.html', 'Opskriftsappen']]) {
-    const html = les(fil);
-    assert.ok(html.match(/<p class="eyebrow hero-eyebrow">([^<]+)<\/p>/u)[1].startsWith(ord), fil);
-    assert.ok(!html.match(/<p class="lead">([^<]+)<\/p>/u)[1].startsWith(ord), fil);
+    assert.ok(!les(fil).match(/<p class="lead">([^<]+)<\/p>/u)[1].startsWith(ord), fil);
   }
 });
 

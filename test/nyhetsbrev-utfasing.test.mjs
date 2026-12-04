@@ -6,10 +6,11 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
 
 import { lesSide } from './hjelp/side.mjs';
 
-const ROT = new URL('..', import.meta.url).pathname;
+const ROT = fileURLToPath(new URL('..', import.meta.url));
 const les = (sti) => readFileSync(join(ROT, sti), 'utf8');
 const utenKommentarer = (kilde) => kilde.replace(/\/\*[\s\S]*?\*\//gu, '').replace(/(^|[^:])\/\/.*$/gmu, '$1').replace(/<!--[\s\S]*?-->/gu, '');
 
@@ -54,22 +55,28 @@ test('forsida har nedlastingsknapper der skjemaet sto, og ingen e-postfelt', () 
   assert.doesNotMatch(index, /<form\b/u);
   assert.doesNotMatch(index, /type="email"/u);
   assert.doesNotMatch(index, /id="nyhetsbrev/u);
-  const seksjon = index.match(/<section class="last-ned" id="last-ned">[\s\S]*?<\/section>/u)?.[0];
+  const seksjon = index.match(/<section class="bunn" id="last-ned"[\s\S]*?<\/section>/u)?.[0];
   assert.ok(seksjon, 'fant ikke nedlastingsseksjonen');
-  assert.match(seksjon, /href="https:\/\/apps\.apple\.com\/no\/app\/matlyst\/id6762563515"/u);
-  assert.match(seksjon, /href="https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.matlyst"/u);
-  // Seksjonen står mellom husstand og personvern, der skjemaet sto.
-  const pos = (m) => { const i = index.indexOf(m); assert.ok(i > -1, m); return i; };
-  assert.ok(pos('id="husstand"') < pos('id="last-ned"'));
-  assert.ok(pos('id="last-ned"') < pos('<section class="manifesto reveal" id="personvern">'));
+  assert.match(seksjon, /<a class="knapp" href="\/app" data-hent="bunn">/u);
+  // Nedlasting står i hylledelen etter hovedinnholdet, før den mørke bunnen.
+  const hovedslutt = index.indexOf('</main>');
+  const nedlasting = index.indexOf('id="last-ned"');
+  const bunn = index.indexOf('<footer class="under"');
+  assert.ok(hovedslutt > -1, 'mangler </main>');
+  assert.ok(nedlasting > -1, 'mangler nedlastingsmarkøren');
+  assert.ok(bunn > -1, 'mangler den mørke bunnen');
+  assert.ok(hovedslutt < nedlasting);
+  assert.ok(nedlasting < bunn);
+
 });
 
-test('site.js og styles.css har ingen rester av skjemaet', () => {
-  const site = utenKommentarer(les('site.js'));
-  assert.doesNotMatch(site, /lastNyhetsbrev|nyhetsbrev|newsletter/iu);
-  const css = les('styles.css');
-  assert.doesNotMatch(css, /\.newsletter|\.nl-|emailoctopus/iu);
-  assert.match(css, /\.last-ned \.store-badges\{justify-content:center\}/u);
+test('site.js og stilarkene har ingen rester av skjemaet', () => {
+  assert.doesNotMatch(utenKommentarer(les('site.js')), /lastNyhetsbrev|nyhetsbrev|newsletter/iu);
+  for (const fil of ['site.js', 'tokens.css', 'skall.css', 'side.css', 'tjeneste.css']) {
+    const tekst = utenKommentarer(les(fil));
+    assert.ok(tekst.length > 0, `${fil} er tom`);
+    assert.doesNotMatch(tekst, /\.newsletter|\.nl-|emailoctopus/iu, fil);
+  }
 });
 
 test('nyhetsbrevet beskrives som for appbrukere og sendt via Resend, på alle språk', () => {

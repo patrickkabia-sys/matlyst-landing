@@ -1,0 +1,21 @@
+{
+  "dato": "2026-11-29",
+  "sprak": "en",
+  "emne_id": "e-e34e92a360966f2e",
+  "slug": "dinner-with-what-you-have",
+  "emne": "A practical guide to dinners based on ingredients already at home.",
+  "vinkel": "Show the reader how to turn a quick ingredient check into specific dinner options.",
+  "appkoblinger": [
+    "bruk-det-jeg-har"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/en.json"
+  }
+}

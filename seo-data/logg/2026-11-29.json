@@ -1,0 +1,16 @@
+{
+  "dato": "2026-11-29",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 3248,
+    "forslag": 166,
+    "ko": 31,
+    "bestillinger": 7
+  },
+  "sprak": "en",
+  "slug": "dinner-with-what-you-have",
+  "bestilling_id": "2026-11-29-en-dinner-with-what-you-have"
+}

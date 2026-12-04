@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 
 import { SIDEGRUPPER, alternativerFor, filForSti } from '../scripts/locale-sider.mjs';
+import { NORSKE_RESTORD } from './hjelp/restord.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url)) + '/..';
 
@@ -49,7 +50,8 @@ test('alle lokale sider har språk, canonical, hreflang og gyldig strukturert da
     assert.ok(blokker.length > 0, `${rel}: mangler JSON-LD`);
     for (const [, raw] of blokker) assert.doesNotThrow(() => JSON.parse(raw), rel);
     assert.match(html, /<main id="hovedinnhold"/u, rel);
-    assert.doesNotMatch(html, /\sstyle=/u, rel);
+    // Forsiden bygges av scripts/forside.mjs og setter egendefinerte CSS-variabler (--p) på prikkene i handlelista.
+    if (rel !== `${lang}/index.html`) assert.doesNotMatch(html, /\sstyle=/u, rel);
     assert.doesNotMatch(html, /\b(?:NOK|SEK|DKK)\b|\d+\s*(?:kr(?![a-zåäöæø])|kroner\b)/iu, rel);
   }
 });
@@ -69,14 +71,13 @@ test('alle hreflang-mål finnes og peker gjensidig tilbake', () => {
 });
 
 test('synlig lokal tekst inneholder ikke sentrale norske restord', () => {
-  const stop = /\b(?:oppskrift|oppskrifter|handleliste|ukemeny|spiskammer|slett konto|hverdagsmiddag)\b/iu;
   for (const fil of filer) {
     const synlig = les(fil)
       .replace(/<script[\s\S]*?<\/script>/gu, ' ')
       .replace(/<style[\s\S]*?<\/style>/gu, ' ')
       .replace(/<[^>]+>/gu, ' ')
       .replace(/\s+/gu, ' ');
-    assert.doesNotMatch(synlig, stop, relative(root, fil));
+    assert.doesNotMatch(synlig, NORSKE_RESTORD, relative(root, fil));
   }
 });
 
