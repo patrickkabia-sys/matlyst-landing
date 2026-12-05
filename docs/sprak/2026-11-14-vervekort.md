@@ -37,6 +37,14 @@ Meningen er «Matlyst: oppskriftsappen»: kortet sier hva lenka er, ikke at noen
 
 Før: sv «Du är inbjuden till Matlyst», da «Du er inviteret til Matlyst».
 
+## Endring for 1.13.0 (gren feat/vervekort-1-13, ikke merget)
+
+Fra 1.13.0 åpner knappen «Har du en vervekode?» kodefeltet, og koden virker også med Apple og Google. Steg 2 viser derfor til knappen, og e-postkravet er fjernet fra steg 2 og teksten uten kode på alle fire språk. Teksttabellen og lesekontrollen over og under dokumenterer den opprinnelige utgaven fra 14.11.
+
+Kontrollert 04.12.2026 mot `auth.harVervekode` i appens `lib/sprak/{nb,sv,da,en}/tekster.json` på `origin/master` `2e1ac73e9`: nb «Har du en vervekode?», sv «Har du en värvningskod?», da «Har du en henvisningskode?», en «Have a referral code?». Knappene står ordrett i kilden og de fire genererte sidene. Ingen plassholdere står igjen. Ingen ny måltekstsignering utført.
+
+PR-en står fortsatt som utkast. Patrick skal teste lenkeforhåndsvisningen i iMessage og WhatsApp før merge. Oppdatert mot landingens `main` `51f4c381e` og regenerert etter `scripts/kjede.mjs`; de tre kjente avmeldingsunntakene er bevart.
+
 ## Ordvalg som kan diskuteres
 
 | valg | begrunnelse | kilde |
