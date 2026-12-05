@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-05",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 41,
+    "bestillinger": 12
+  },
+  "sprak": "sv",
+  "slug": "tid-och-temperatur-i-airfryer",
+  "bestilling_id": "2026-12-05-sv-tid-och-temperatur-i-airfryer"
+}

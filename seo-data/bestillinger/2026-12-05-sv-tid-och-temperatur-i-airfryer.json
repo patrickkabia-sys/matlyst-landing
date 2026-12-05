@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-05",
+  "sprak": "sv",
+  "emne_id": "e-cd216d06b04cdb92",
+  "slug": "tid-och-temperatur-i-airfryer",
+  "emne": "En praktisk guide om praktisk anpassning av tid och temperatur i airfryer.",
+  "vinkel": "Visa hur läsaren kan anpassa ett recept steg för steg.",
+  "appkoblinger": [
+    "kokemodus"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/sv.json"
+  }
+}
