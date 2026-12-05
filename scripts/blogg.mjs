@@ -28,7 +28,7 @@ export const BLOGGTEMAER = {
     en: ['boiling-times', 'How long to boil eggs, potatoes, and vegetables', 'Large eggs need 12 minutes in the hot water after you turn off the heat. Whole medium potatoes take 30 to 40 minutes. Times for eggs and vegetables.'],
   },
   kjernetemp: {
-    nb: ['kjernetemperatur', 'Kjernetemperatur for lam, storfe, svin og kylling', 'Lam er medium ved 60 til 65 grader og gjennomstekt ved 75, sier MatPrat. Her er kjernetemperaturene for lam, storfe, svin, kylling og fisk.'],
+    nb: ['kjernetemperatur', 'Kjernetemperatur for kylling, svin, storfe og lam', 'Kylling er ferdig på 75 grader, sier Mattilsynet (2023). Her er kjernetemperaturene for kylling, svin, storfe, lam og fisk.'],
     sv: ['innertemperatur', 'Innertemperatur för kött, kyckling och fisk'],
     da: ['kernetemperatur', 'Kernetemperatur for lam, oksekød, svin og kylling', 'Lam er medium ved 60 til 65 grader og gennemstegt ved 75, siger MatPrat. Her er kernetemperaturerne for lam, oksekød, svin, kylling og fisk.'],
     en: ['safe-internal-temperatures', 'Safe internal temperatures for meat, chicken, and fish'],
