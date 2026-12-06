@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-06",
+  "sprak": "nb",
+  "emne_id": "e-0bb41556fe7ed7e1",
+  "slug": "middag-av-det-du-har",
+  "emne": "En praktisk veiledning om middager basert på råvarene som allerede finnes hjemme.",
+  "vinkel": "Vis hvordan leseren kan gå fra en liten råvareoversikt til konkrete middagsvalg.",
+  "appkoblinger": [
+    "bruk-det-jeg-har"
+  ],
+  "kilde_ider": [
+    "matvaretabellen"
+  ],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/nb.json"
+  }
+}

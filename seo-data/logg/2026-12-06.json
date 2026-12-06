@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-06",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 41,
+    "bestillinger": 13
+  },
+  "sprak": "nb",
+  "slug": "middag-av-det-du-har",
+  "bestilling_id": "2026-12-06-nb-middag-av-det-du-har"
+}
