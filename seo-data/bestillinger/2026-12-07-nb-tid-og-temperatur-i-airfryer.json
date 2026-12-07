@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-07",
+  "sprak": "nb",
+  "emne_id": "e-934fb8092337e760",
+  "slug": "tid-og-temperatur-i-airfryer",
+  "emne": "En praktisk veiledning om praktisk tilpasning av tid og temperatur i airfryer.",
+  "vinkel": "Vis hvordan leseren kan hjelpe leseren å tilpasse en oppskrift steg for steg.",
+  "appkoblinger": [
+    "kokemodus"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/nb.json"
+  }
+}
