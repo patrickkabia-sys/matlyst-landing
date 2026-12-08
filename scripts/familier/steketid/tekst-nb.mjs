@@ -65,7 +65,7 @@ export const TEKST = {
 
   kalkun: (h) => ({
     ord: 'kalkun',
-    title: 'Hvor lenge skal kalkunen stekes?',
+    title: 'Steketid for kalkun per kilo, også i stekepose',
     h1: 'Hvor lenge skal kalkunen stekes?',
     description: `MatPrat (2025) anbefaler ${h.t('per-kilo')} steketid ved ${h.t('ovn')}. En kalkun på ${h.t('ex-kg')} trenger ${h.t('ex-t')}. Regn ut tiden for din kalkun, og se hviletid.`,
     lead: `${h.k('mp-hel-kalkun')} anbefaler ${h.t('per-kilo')} steketid ved ${h.t('ovn')}. Det betyr at en kalkun på ${h.t('ex-kg')} trenger ${h.t('ex-t')} i ovnen. Skriv inn vekten under for å regne ut tiden.`,
@@ -131,7 +131,7 @@ export const TEKST = {
 
   svinestek: (h) => ({
     ord: 'svinestek',
-    title: 'Hvor lenge skal svinesteken stekes?',
+    title: 'Steketid for surret svinestek og skinkestek',
     h1: 'Hvor lenge skal svinesteken stekes?',
     description: `Surret svinestek på ${h.t('kg')} stekes i ca. ${h.t('surret-t')} ved ${h.t('surret-ovn')}, ifølge ${h.k('mp-svin')}. Med tider for skinkestek, svinekam og røkt svinekam.`,
     lead: `${h.k('mp-svin')} oppgir at en surret svinestek uten svor på ${h.t('kg')} stekes i ca. ${h.t('surret-t')} ved ${h.t('surret-ovn')}. Stek med svor dampes først. Tidene for hvert stykke står under.`,

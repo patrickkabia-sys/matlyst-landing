@@ -107,7 +107,7 @@ export const TEKST = {
 
   svinestek: (h) => ({
     ord: 'svinestek',
-    title: 'Kjernetemperatur svinestek',
+    title: `Kjernetemperatur svinestek: ${h.t('surret-gj')} er gjennomstekt`,
     h1: 'Kjernetemperatur svinestek, skinkestek og svinekam',
     description: `Gjennomstekt svinestek er ${h.t('surret-gj')} ifølge ${h.k('mp-svin')}. Medium pluss er ${h.t('kam-pluss')} til ${h.t('surret-pluss')}, avhengig av stykket. Mattilsynet: gjennomstekt er minst ${h.t('mt-gjennom')}.`,
     lead: `Mattilsynet (2023) skriver at «gjennomstekt» betyr minimum ${h.t('mt-gjennom')}. ${h.k('mp-svin')} oppgir ${h.t('surret-gj')} for gjennomstekt svinestek, skinkestek og svinekam. For medium pluss varierer tallet med stykket.`,
