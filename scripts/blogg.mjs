@@ -46,7 +46,7 @@ export const BLOGGTEMAER = {
   },
   fryser: {
     nb: ['mat-i-fryseren', 'Hvor lenge kan mat ligge i fryseren?'],
-    sv: ['mat-i-frysen', 'Hur länge håller nötkött och annan mat i frysen?', 'Kan man frysa mat? Det mesta går bra. Köttfärs håller fyra månader i frysen, nötkött 10 till 12. Tider för kött, fisk, bakverk och rester.'],
+    sv: ['mat-i-frysen', 'Hur länge håller köttfärs och nötkött i frysen?', 'Kan man frysa mat? Det mesta går bra. Köttfärs håller fyra månader i frysen, nötkött 10 till 12. Tider för kött, fisk, bakverk och rester.'],
     da: ['mad-i-fryseren', 'Kan man fryse mad? Så længe holder det i fryseren', 'Kan man fryse mad? Det meste går fint. Hakket kød holder fire måneder i fryseren, oksekød 10 til 12. Tider for kød, fisk, bagværk og rester.'],
     en: ['freezer-storage-times', 'How long can you freeze meat, fish, and leftovers?'],
   },
