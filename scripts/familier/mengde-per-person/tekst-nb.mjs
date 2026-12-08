@@ -415,9 +415,9 @@ export const TEKST = {
   kalkun: {
     varianter: [V('Hel kalkun', 'hel'), V('Kalkunfilet eller kalkunbryst', 'filet'), V('Skinkestek, reinsdyrstek og andre steker', 'stek')],
     tekst: (h) => ({
-      title: 'Hvor mye kalkun per person? Hel kalkun og filet',
+      title: 'Hvor stor kalkun til 8, 10 og 12 personer?',
       h1: 'Hvor mye kalkun per person?',
-      description: `MatPrat regner ${h.t('hel')} hel kalkun per person og ${h.t('filet')} kalkunfilet. En kalkun på ${h.t('kilo-stor')} holder til ${h.t('personer-stor')}. Kalkulator og tabell.`,
+      description: `Regn ${h.t('hel')} hel kalkun eller ${h.t('filet')} kalkunfilet per person, sier MatPrat. En kalkun på ${h.t('kilo-stor')} holder til ${h.t('personer-stor')}. Kalkulator og tabell.`,
       lead: `Regn ${h.t('hel')} hel kalkun per person, eller ${h.t('filet')} hvis du steker kalkunfilet eller kalkunbryst.`,
       svar: `<b>Hel kalkun: ${h.t('hel')} per person.</b> Kalkunfilet: ${h.t('filet')}. En kalkun på ${h.t('kilo-stor')} holder til ${h.t('personer-stor')}.`,
       avsnitt: [

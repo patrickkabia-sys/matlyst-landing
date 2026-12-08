@@ -70,9 +70,9 @@ export const TEKST = {
 
   brod: (h) => ({
     ord: 'frysing av brød',
-    title: 'Kan man fryse brød, og hvor lenge holder det seg?',
+    title: 'Hvor lenge kan brød ligge i fryseren?',
     h1: 'Kan man fryse brød?',
-    description: `Ja, brød og rundstykker holder seg ${h.t('brod')} i fryseren, ifølge ${h.k('mp-fryser')}. Med Mattilsynets råd om fryseren og om mugg på brød.`,
+    description: `Brød og rundstykker holder seg ${h.t('brod')} i fryseren, ifølge ${h.k('mp-fryser')}. Med Mattilsynets råd om fryseren og om mugg på brød.`,
     lead: `Ja. ${START(h)} Brød og rundstykker holder seg ${h.t('brod')} i fryseren, ifølge ${h.k('mp-fryser')}.`,
     mattilsynet: [
       MT(h),

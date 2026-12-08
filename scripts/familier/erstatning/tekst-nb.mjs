@@ -64,9 +64,9 @@ export const TEKST = {
 
   bakepulver: (T) => ({
     gruppe: 'Baking', kort: 'Natron kan ta over, men bare når oppskriften har en syre.',
-    tittel: 'Natron i stedet for bakepulver: forhold og regel',
+    tittel: 'Natron i stedet for bakepulver? Ja, med en syre',
     h1: 'Hva kan jeg bruke i stedet for bakepulver?',
-    beskrivelse: 'Idun oppgir at en teskje bakepulver kan erstattes med en fjerdedels teskje natron, men bare hvis oppskriften har en syre. Se forholdet og vekten.',
+    beskrivelse: 'En teskje bakepulver kan byttes med en fjerdedels teskje natron, men bare når oppskriften har en syre, oppgir Idun. Se forholdet og vekten.',
     ingress: 'Har du natron, men ikke bakepulver? Da kan du ofte klare deg. Det avhenger av om oppskriften har noe surt i seg.',
     svar: 'Idun oppgir at når oppskriften har en syre, for eksempel surmelk, kan ' + T('bp-ts') + ' ts bakepulver erstattes med ' + T('natron-ts') + ' ts natron. Har oppskriften ingen syre, kan natron ikke erstatte bakepulver.',
     steg: [['Se etter syre', 'Surmelk eller noe tilsvarende i ingredienslista?'], ['Regn om', T('bp-ts') + ' ts bakepulver blir ' + T('natron-ts') + ' ts natron.'], ['Ingen syre?', 'Da virker ikke natron alene.']],
@@ -114,9 +114,9 @@ export const TEKST = {
 
   gjaer: (T) => ({
     gruppe: 'Baking', kort: 'Fersk mot tørr gjær: en pakke mot en pose, og lenger heving.',
-    tittel: 'Fersk gjær mot tørrgjær: slik bytter du',
+    tittel: 'Fersk gjær til tørrgjær: 1 pakke tilsvarer 1 pose',
     h1: 'Hva kan jeg bruke i stedet for fersk gjær eller tørrgjær?',
-    beskrivelse: 'Idun oppgir at en pakke fersk gjær tilsvarer en pose tørrgjær. Se omregningen, hevetiden og hvor varm væsken kan være for hver type.',
+    beskrivelse: 'En pakke fersk gjær tilsvarer en pose tørrgjær, oppgir Idun. Se omregningen begge veier, hevetiden og hvor varm væsken kan være.',
     ingress: 'Fersk gjær og tørrgjær kan bytte plass. Omregningen er enkel, men heving og væsketemperatur er ulik.',
     svar: 'Idun oppgir at ' + T('pakke') + ' pakke fersk gjær tilsvarer ' + T('pose') + ' pose tørrgjær, og at en halv pakke fersk gjær tilsvarer ca. ' + T('halv-ts') + ' ts tørrgjær. Med tørrgjær må du regne med litt lenger hevetid.',
     steg: [['Regn om', T('pakke') + ' pakke fersk gjær er ' + T('pose') + ' pose tørrgjær.'], ['Regn lenger tid', 'Tørrgjær trenger litt lenger hevetid.'], ['Sjekk væsken', 'Under ' + T('vaeske-fersk') + ' grader for fersk, opptil ' + T('vaeske-torr') + ' grader for tørr.']],
@@ -163,9 +163,9 @@ export const TEKST = {
 
   floete: (T) => ({
     gruppe: 'Meieri', kort: 'Matfløte, kaffefløte og kremfløte: hva som tåler koking og hva som kan piskes.',
-    tittel: 'Hva kan jeg bruke i stedet for fløte?',
+    tittel: 'Matfløte vs kremfløte: hva er forskjellen?',
     h1: 'Hva kan jeg bruke i stedet for fløte?',
-    beskrivelse: 'Kremfløte, matfløte og kaffefløte er ulike. Se fettprosentene fra melk.no, hva som tåler koking, og hvorfor bare kremfløte kan piskes.',
+    beskrivelse: 'Bare kremfløte kan piskes til krem. Se fettprosentene i kremfløte, matfløte og kaffefløte fra melk.no, og hva som tåler koking.',
     ingress: 'Fløte er ikke én vare. Hva du kan bytte til, avhenger av om du koker eller pisker.',
     svar: 'Melk.no oppgir at kremfløte har ' + T('krem-min') + ' til ' + T('krem-maks') + ' prosent fett, matfløte ' + T('mat-lett') + ' eller ' + T('mat-fyldig') + ' prosent, og kaffefløte ' + T('kaffe') + ' prosent. Bare kremfløte kan piskes. I mat kan matfløte ta over, og den med ' + T('mat-fyldig') + ' prosent tåler småkoking.',
     steg: [['Pisker du?', 'Da må det være kremfløte.'], ['Koker du?', 'Matfløte med ' + T('mat-fyldig') + ' prosent tåler småkoking.'], ['Bruker du kaffefløte?', 'Den tåler bare et raskt oppkok.']],

@@ -28,7 +28,7 @@ export const BLOGGTEMAER = {
     en: ['boiling-times', 'How long to boil eggs, potatoes, and vegetables', 'Large eggs need 12 minutes in the hot water after you turn off the heat. Whole medium potatoes take 30 to 40 minutes. Times for eggs and vegetables.'],
   },
   kjernetemp: {
-    nb: ['kjernetemperatur', 'Kjernetemperatur for lam, storfe, svin og kylling', 'Lam er medium ved 60 til 65 grader og gjennomstekt ved 75, sier MatPrat. Her er kjernetemperaturene for lam, storfe, svin, kylling og fisk.'],
+    nb: ['kjernetemperatur', 'Kjernetemperatur for kylling, svin, lam og storfe', 'Kylling er ferdig på 75 grader, sier Mattilsynet. Se tabellen for svin, lam, storfe og fisk, fra rødt til gjennomstekt, og hvor mye kjøttet stiger i hvile.'],
     sv: ['innertemperatur', 'Innertemperatur för kött, kyckling och fisk'],
     da: ['kernetemperatur', 'Kernetemperatur for lam, oksekød, svin og kylling', 'Lam er medium ved 60 til 65 grader og gennemstegt ved 75, siger MatPrat. Her er kernetemperaturerne for lam, oksekød, svin, kylling og fisk.'],
     en: ['safe-internal-temperatures', 'Safe internal temperatures for meat, chicken, and fish'],
@@ -39,7 +39,7 @@ export const BLOGGTEMAER = {
     da: ['erstat-aeg', 'Erstat æg i bagning: det her kan du bruge i stedet'],
   },
   rester: {
-    nb: ['rester-i-kjoleskapet', 'Hvor lenge holder rester i kjøleskapet?'],
+    nb: ['rester-i-kjoleskapet', 'Hvor lenge holder kokt ris og rester i kjøleskap?', 'Kokt ris og pasta holder seg 2 til 3 dager, annen restemat 2 til 4, ifølge MatPrat og Mattilsynet. Slik kjøler du ned restene raskt nok.'],
     sv: ['rester-i-kylen', 'Hur länge håller rester i kylen?'],
     da: ['rester-i-koeleskabet', 'Hvor længe holder rester i køleskabet?'],
     en: ['leftovers-in-the-fridge', 'How long do leftovers last in the fridge?'],
