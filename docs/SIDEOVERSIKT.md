@@ -388,7 +388,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **sv** (1)
 
-- https://matlyst-app.no/sv/hitta-recept/ (2026-11-20)
+- https://matlyst-app.no/sv/hitta-recept/ (2026-12-08)
 
 **da** (1)
 
@@ -622,7 +622,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **sv** (1)
 
-- https://matlyst-app.no/sv/skafferi-app/ (2026-11-22)
+- https://matlyst-app.no/sv/skafferi-app/ (2026-12-08)
 
 **da** (1)
 
@@ -937,7 +937,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/erstatning/ (2026-11-21)
 - https://matlyst-app.no/erstatning/bakepulver/ (2026-12-08)
 - https://matlyst-app.no/erstatning/brun-farin/ (2026-11-21)
-- https://matlyst-app.no/erstatning/creme-fraiche/ (2026-11-21)
+- https://matlyst-app.no/erstatning/creme-fraiche/ (2026-12-08)
 - https://matlyst-app.no/erstatning/egg/ (2026-11-21)
 - https://matlyst-app.no/erstatning/floete/ (2026-12-08)
 - https://matlyst-app.no/erstatning/friske-og-torkede-urter/ (2026-11-21)
@@ -945,7 +945,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/erstatning/hvetemel/ (2026-11-21)
 - https://matlyst-app.no/erstatning/hvitlok/ (2026-11-21)
 - https://matlyst-app.no/erstatning/hvitvin/ (2026-11-21)
-- https://matlyst-app.no/erstatning/kulturmelk-og-kefir/ (2026-11-21)
+- https://matlyst-app.no/erstatning/kulturmelk-og-kefir/ (2026-12-08)
 - https://matlyst-app.no/erstatning/maisenna/ (2026-11-21)
 - https://matlyst-app.no/erstatning/melk/ (2026-11-21)
 - https://matlyst-app.no/erstatning/natron/ (2026-11-21)
@@ -1018,7 +1018,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/frysing/melk/ (2026-11-21)
 - https://matlyst-app.no/frysing/middagsrester/ (2026-11-21)
 - https://matlyst-app.no/frysing/ost/ (2026-11-21)
-- https://matlyst-app.no/frysing/skalldyr/ (2026-11-21)
+- https://matlyst-app.no/frysing/skalldyr/ (2026-12-08)
 - https://matlyst-app.no/frysing/smor/ (2026-11-21)
 
 **sv** (12)
@@ -2259,14 +2259,14 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **sv** (9)
 
-- https://matlyst-app.no/sv/blogg/ (2026-11-21)
-- https://matlyst-app.no/sv/blogg/ar-agget-farskt/ (2026-11-21)
-- https://matlyst-app.no/sv/blogg/dubbla-recept/ (2026-11-20)
-- https://matlyst-app.no/sv/blogg/ersatta-agg/ (2026-11-20)
-- https://matlyst-app.no/sv/blogg/innertemperatur/ (2026-11-21)
-- https://matlyst-app.no/sv/blogg/mat-i-frysen/ (2026-11-21)
-- https://matlyst-app.no/sv/blogg/rester-i-kylen/ (2026-11-21)
-- https://matlyst-app.no/sv/blogg/ugnsrecept-i-airfryer/ (2026-11-21)
+- https://matlyst-app.no/sv/blogg/ (2026-12-08)
+- https://matlyst-app.no/sv/blogg/ar-agget-farskt/ (2026-12-08)
+- https://matlyst-app.no/sv/blogg/dubbla-recept/ (2026-12-08)
+- https://matlyst-app.no/sv/blogg/ersatta-agg/ (2026-12-08)
+- https://matlyst-app.no/sv/blogg/innertemperatur/ (2026-12-08)
+- https://matlyst-app.no/sv/blogg/mat-i-frysen/ (2026-12-08)
+- https://matlyst-app.no/sv/blogg/rester-i-kylen/ (2026-12-08)
+- https://matlyst-app.no/sv/blogg/ugnsrecept-i-airfryer/ (2026-12-08)
 - https://matlyst-app.no/sv/blogg/valj-receptapp/ (2026-11-21)
 
 **da** (9)

@@ -179,7 +179,7 @@ export const TEKST = {
 
   skalldyr: (h) => ({
     ord: 'reker og skalldyr',
-    title: 'Kan man fryse reker og skalldyr?',
+    title: 'Hvor lenge kan reker ligge i fryseren?',
     h1: 'Kan man fryse reker og skalldyr?',
     description: `Ja, skalldyr holder seg ${h.t('skalldyr')} i fryseren, ifølge ${h.k('mp-fryser')}. Ferske blåskjell bør du derimot ikke fryse, sier Mattilsynet.`,
     lead: `Ja, men ferske blåskjell bør du ikke fryse, sier Mattilsynet. Skalldyr holder seg ${h.t('skalldyr')} i fryseren, ifølge ${h.k('mp-fryser')}.`,

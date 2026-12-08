@@ -39,7 +39,7 @@ export const TEKST = {
 
   'kulturmelk-og-kefir': (T) => ({
     gruppe: 'Meieri', kort: 'Kefir, kulturmelk og yoghurt kan bytte plass, men tykkelsen er ulik.',
-    tittel: 'Kulturmelk i stedet for kefir, og omvendt',
+    tittel: 'Kulturmelk vs kefir: kan du bytte i baking?',
     h1: 'Hva kan jeg bruke i stedet for kefir eller kulturmelk?',
     beskrivelse: 'Kefir og kulturmelk kan erstatte hverandre, og yoghurt går også. Slik justerer du tykkelsen, ifølge MatPrat og TINE, og hva som skjer med natron.',
     ingress: 'Kefir og kulturmelk er så like at du ofte kan bytte. Forskjellen er hvor tykke de er.',
@@ -188,7 +188,7 @@ export const TEKST = {
 
   'creme-fraiche': (T) => ({
     gruppe: 'Meieri', kort: 'Rømme, kvarg og matyoghurt: hva som tåler varme og hva som skiller seg.',
-    tittel: 'Hva kan jeg bruke i stedet for crème fraîche?',
+    tittel: 'Rømme i stedet for crème fraîche? Slik bytter du',
     h1: 'Hva kan jeg bruke i stedet for crème fraîche?',
     beskrivelse: 'Crème fraîche tåler koking. Se hva melk.no sier om rømme, kvarg og matyoghurt i varme retter, og når de må tilsettes først ved servering.',
     ingress: 'Det som gjør crème fraîche spesiell i mat, er at den ikke skiller seg når den koker. Det er også det som avgjør hva du kan bytte til.',
