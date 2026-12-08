@@ -115,7 +115,7 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 // markupen og lenkene uten JavaScript er uendret. Ingen personopplysninger,
 // så det krever ikke samtykke. App Store teller bare ct når pt er satt.
 (function () {
-  var APPLE_PT = '';
+  var APPLE_PT = '2154151';
   function kampanje() {
     var deler = location.pathname.split('/').filter(Boolean);
     var sprak = /^(sv|da|en)$/.test(deler[0] || '') ? deler.shift() : 'nb';
