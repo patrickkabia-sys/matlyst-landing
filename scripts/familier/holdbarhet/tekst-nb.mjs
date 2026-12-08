@@ -85,7 +85,7 @@ export const TEKST = {
       ['Kan jeg varme opp ris som har stått fremme?', 'Mattilsynet skriver at giftstoffene ikke blir uskadelige selv om du koker eller steker risen etterpå.'],
     ],
     soster: ['/frysing/', 'Hvor lenge kan mat ligge i fryseren?'],
-    andre: [['/holdbarhet/rester/', 'Hvor lenge holder rester seg?']],
+    andre: [['/holdbarhet/rester/', 'Hvor lenge holder rester seg?'], ['/blogg/rester-i-kjoleskapet/', 'Hvor lenge holder kokt ris og rester i kjøleskap?']],
   }),
 
   'kjottdeig-og-kylling': (h) => ({
@@ -196,7 +196,7 @@ export const TEKST = {
       ['Kan jeg fryse restene?', 'Ja. Mattilsynet skriver at du bør fryse maten med en gang hvis du ikke skal spise den med det første. Se <a href="/frysing/middagsrester/">frysing av middagsrester</a>.'],
     ],
     soster: ['/frysing/middagsrester/', 'Kan man fryse middagsrester, gryter og suppe?'],
-    andre: [['/holdbarhet/kokt-ris-og-pasta/', 'Hvor lenge holder kokt ris og pasta seg?']],
+    andre: [['/holdbarhet/kokt-ris-og-pasta/', 'Hvor lenge holder kokt ris og pasta seg?'], ['/blogg/rester-i-kjoleskapet/', 'Hvor lenge holder kokt ris og rester i kjøleskap?']],
   }),
 };
 
