@@ -10,7 +10,7 @@ const KILDE = (h, id, navn) => `<small>Kilde: ${h.k(id)}, «${navn}».</small>`;
 export const TEKST = {
   kylling: (h) => ({
     ord: 'kylling',
-    title: 'Kjernetemperatur kylling',
+    title: 'Kjernetemperatur kylling: hel kylling og filet',
     h1: 'Kjernetemperatur kylling',
     description: `Mattilsynet skriver at gjennomstekt betyr minst ${h.t('mt-gjennom')} i kjernen. ${h.k('mp-kylling')} oppgir ${h.t('hel-gj')} for hel kylling, og ${h.k('mp-kyllingfilet')} oppgir ${h.t('art-ferdig')} for kyllingfilet.`,
     lead: `Mattilsynet (2023) skriver at «gjennomstekt» betyr en kjernetemperatur på minimum ${h.t('mt-gjennom')}. ${h.k('mp-kylling')} oppgir ${h.t('hel-gj')} for gjennomstekt kylling, og ${h.k('mp-kyllingfilet')} skriver at kyllingfilet er ferdig stekt på ${h.t('art-ferdig')}. Tallene er ikke like, så her står alle tre med kilde.`,
@@ -46,7 +46,7 @@ export const TEKST = {
 
   kalkun: (h) => ({
     ord: 'kalkun',
-    title: 'Kjernetemperatur kalkun',
+    title: 'Kjernetemperatur kalkun: hel kalkun og filet',
     h1: 'Kjernetemperatur kalkun',
     description: `Hel kalkun er ferdig på ${h.t('hel')} ifølge ${h.k('mp-kalkun')}, og kalkunfilet på ${h.t('filet')}. Mattilsynet skriver at gjennomstekt er minst ${h.t('mt-gjennom')}.`,
     lead: `Mattilsynet (2023) skriver at gjennomstekt betyr en kjernetemperatur på minimum ${h.t('mt-gjennom')}. ${h.k('mp-kalkun')} oppgir ${h.t('hel')} for hel kalkun og ${h.t('filet')} for kalkunfilet. Tallene er ikke like, og her står begge med kilde.`,

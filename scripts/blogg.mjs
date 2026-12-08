@@ -65,7 +65,7 @@ export const BLOGGTEMAER = {
   eggtest: {
     nb: ['er-egget-ferskt', 'Er egget ferskt? Slik tester du med et glass vann'],
     sv: ['ar-agget-farskt', 'Är ägget färskt? Så testar du med ett glas vatten'],
-    da: ['er-aegget-friskt', 'Er ægget friskt? Sådan tester du med et glas vand'],
+    da: ['er-aegget-friskt', 'Æggetest i vand: er ægget friskt?'],
     en: ['egg-float-test', 'How to tell if eggs are fresh: the float test'],
   },
 };
