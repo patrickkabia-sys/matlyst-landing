@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-08",
+  "sprak": "sv",
+  "emne_id": "e-7ed0cf070f152186",
+  "slug": "middag-pa-rester",
+  "emne": "En praktisk guide om rester som blir nya måltider.",
+  "vinkel": "Visa hur läsaren kan använda det som redan finns hemma innan nya varor köps.",
+  "appkoblinger": [
+    "bruk-det-jeg-har"
+  ],
+  "kilde_ider": [
+    "livsmedelsverket"
+  ],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/sv.json"
+  }
+}

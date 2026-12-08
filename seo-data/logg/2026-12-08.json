@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-08",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 34,
+    "bestillinger": 15
+  },
+  "sprak": "sv",
+  "slug": "middag-pa-rester",
+  "bestilling_id": "2026-12-08-sv-middag-pa-rester"
+}
