@@ -219,6 +219,7 @@ const KILDEINTRO = {
 // Lenker til sidefamiliene som har alle tallene (bare norsk, familiene finnes bare på norsk).
 const KILDELENKE = {
   kjernetemp: { nb: ['Alle råvarene med kjernetemperatur og kilder:', '/kjernetemperatur/', 'Kjernetemperatur'] },
+  rester: { nb: ['Holdbarhet for middagsrester, med kilde på hvert tall:', '/holdbarhet/rester/', 'Hvor lenge holder middagsrester i kjøleskapet?'] },
   koketid: { nb: ['Steketider for kjøtt, fisk og poteter i ovnen:', '/steketid/', 'Steketid'] },
   airfryer: { nb: ['Omregner og tabeller for flere retter, med kilder:', '/airfryer/ovn-til-airfryer/', 'Ovn til airfryer'] },
 };

@@ -1081,7 +1081,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/holdbarhet/egg/ (2026-12-08)
 - https://matlyst-app.no/holdbarhet/kjott/ (2026-11-21)
 - https://matlyst-app.no/holdbarhet/kjottdeig-og-kylling/ (2026-11-21)
-- https://matlyst-app.no/holdbarhet/kokt-ris-og-pasta/ (2026-11-21)
+- https://matlyst-app.no/holdbarhet/kokt-ris-og-pasta/ (2026-12-08)
 - https://matlyst-app.no/holdbarhet/kokte-egg/ (2026-12-08)
 - https://matlyst-app.no/holdbarhet/rester/ (2026-12-08)
 - https://matlyst-app.no/holdbarhet/skalldyr/ (2026-11-21)
