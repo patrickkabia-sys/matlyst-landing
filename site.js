@@ -109,6 +109,42 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
   });
 })();
 
+// Kampanjemerking av butikklenkene, så App Store Connect og Play Console viser
+// nedlastinger per sidetype. Kampanjen er språk + første del av stien
+// (f.eks. «nb-holdbarhet», «da-blog», «nb-forside»). Settes ved klikk, så
+// markupen og lenkene uten JavaScript er uendret. Ingen personopplysninger,
+// så det krever ikke samtykke. App Store teller bare ct når pt er satt.
+(function () {
+  var APPLE_PT = '2154151';
+  function kampanje() {
+    var deler = location.pathname.split('/').filter(Boolean);
+    var sprak = /^(sv|da|en)$/.test(deler[0] || '') ? deler.shift() : 'nb';
+    var del = (deler[0] || 'forside').replace(/[^a-z0-9-]/gi, '').slice(0, 30);
+    return sprak + '-' + del;
+  }
+  function merk(a) {
+    if (!a.href || a.dataset.merket) return;
+    var k = kampanje();
+    try {
+      var u = new URL(a.href);
+      if (u.hostname === 'play.google.com' && u.searchParams.get('id') === 'app.matlyst') {
+        u.searchParams.set('referrer', 'utm_source=matlyst-app.no&utm_medium=web&utm_campaign=' + k);
+      } else if (u.hostname === 'apps.apple.com' && u.pathname.indexOf('6762563515') > -1) {
+        u.searchParams.set('ct', k);
+        if (APPLE_PT) { u.searchParams.set('pt', APPLE_PT); u.searchParams.set('mt', '8'); }
+      } else return;
+      a.href = u.toString();
+      a.dataset.merket = '1';
+    } catch (e) {}
+  }
+  ['mousedown', 'touchstart', 'keydown', 'click'].forEach(function (t) {
+    document.addEventListener(t, function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com"]');
+      if (a) merk(a);
+    }, { capture: true, passive: true });
+  });
+})();
+
 // «Last ned» i navigasjonen står som App Store-lenke i markupen. Det er riktig
 // for de fleste, og det gjør at knappen virker uten JavaScript. På Android er
 // den samme lenka en blindvei, så der byttes den til Google Play. Merkene i
