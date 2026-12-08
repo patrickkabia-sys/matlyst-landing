@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { alleSider } from '../scripts/sidetyper.mjs';
-import { BASE, BILDETYPER, BREDDE, FELLES_BILDE, HOYDE, SPRAK, bildeSti, bildeUrl } from '../scripts/delebilde-tekst.mjs';
+import { BASE, BILDETYPER, BREDDE, FELLES_BILDE, FORSIDE_SPRAK, HOYDE, SPRAK, bildeSti, bildeUrl, forsideSti } from '../scripts/delebilde-tekst.mjs';
 import { bildetypeFor, settDelebilde } from '../scripts/delebilde.mjs';
 
 const rot = fileURLToPath(new URL('..', import.meta.url));
@@ -56,8 +56,24 @@ test('hver side av typene verktøy, blogg og guide har bildet for sin type og si
 test('forsider, juss og tjenester får ikke et typebilde', () => {
   for (const s of alleSider(rot)) {
     if (!['forside', 'juss', 'tjeneste'].includes(s.type)) continue;
-    assert.ok(!meta(readFileSync(rot + s.fil, 'utf8'), 'og:image')?.includes('/images/delebilde/'), s.sti);
+    const og = meta(readFileSync(rot + s.fil, 'utf8'), 'og:image') ?? '';
+    assert.ok(!BILDETYPER.some((type) => og.includes(`/images/delebilde/${type}-`)), s.sti);
   }
+});
+
+test('forsidene på sv, da og en har eget delebilde på sitt språk, den norske beholder fotoet', () => {
+  for (const sprak of FORSIDE_SPRAK) {
+    const fil = rot + forsideSti(sprak).slice(1);
+    assert.deepEqual(pngMaal(fil), { b: BREDDE, h: HOYDE }, fil);
+    assert.ok(statSync(fil).size < 200 * 1024, `${fil} er over 200 kB`);
+    const html = readFileSync(`${rot}${sprak}/index.html`, 'utf8');
+    const url = `${BASE}${forsideSti(sprak)}`;
+    assert.equal(meta(html, 'og:image'), url, sprak);
+    assert.equal(meta(html, 'twitter:image', 'name'), url, sprak);
+    assert.equal(meta(html, 'og:image:width'), String(BREDDE), sprak);
+    assert.ok((meta(html, 'og:image:alt') ?? '') !== '', sprak);
+  }
+  assert.equal(meta(readFileSync(`${rot}index.html`, 'utf8'), 'og:image'), `${BASE}${FELLES_BILDE}`);
 });
 
 test('settDelebilde bytter bare det felles bildet og er idempotent', () => {
