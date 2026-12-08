@@ -46,9 +46,9 @@ export const TEKST = {
     ],
     tekst: (h) => ({
       ord: 'pasta',
-      title: 'Hvor meget pasta pr. person? Omregner og tabel',
+      title: 'Hvor meget pasta til 2 personer, og pr. person?',
       h1: 'Hvor meget pasta pr. person?',
-      description: `Madens Verden: ${h.r('hoved-min', 'hoved-maks')} tørret pasta som hovedret og ${h.r('frisk-min', 'frisk-maks')} frisk pasta pr. voksen. Arla skriver ${h.r('arla-toer-min', 'arla-toer-maks')} tørret og ${h.t('arla-frisk')} frisk.`,
+      description: `Regn med ${h.r('hoved-min', 'hoved-maks')} tørret pasta pr. voksen som hovedret og ${h.r('frisk-min', 'frisk-maks')} frisk, siger Madens Verden. Omregner og tabel for 2, 4, 6 og flere.`,
       lead: `${h.k('mv-pasta')} regner med ${h.r('hoved-min', 'hoved-maks')} tørret pasta som hovedret pr. voksen og ${h.r('frisk-min', 'frisk-maks')} frisk. Alle mængder er for ukogt pasta.`,
       svar: `${h.r('hoved-min', 'hoved-maks')} tørret pasta som hovedret pr. voksen (Madens Verden, 2026). Arla skriver ${h.r('arla-toer-min', 'arla-toer-maks')}.`,
       avsnitt: [
@@ -138,9 +138,9 @@ export const TEKST = {
     varianter: [{ navn: 'Hel kalkun med ben og skrog', deler: ['hel'] }],
     tekst: (h) => ({
       ord: 'kalkun',
-      title: 'Hvor meget kalkun pr. person? Omregner og tabel',
+      title: 'Hvor stor kalkun til 6, 8, 10 og 12 personer?',
       h1: 'Hvor meget kalkun pr. person?',
-      description: `Madens Verden regner med cirka ${h.t('hel')} hel kalkun pr. person, inklusive ben og skrog, når der også er kartofler, sovs og grøntsager. Omregner og tabel.`,
+      description: `Regn med cirka ${h.t('hel')} hel kalkun pr. person, siger Madens Verden. Til 12 personer skal kalkunen altså veje cirka ${h.sum('hel', 12)}. Omregner og tabel.`,
       lead: `${h.k('mv-kalkun')} regner med cirka ${h.t('hel')} hel kalkun pr. person, når der også serveres kartofler, sovs og grøntsager.`,
       svar: `Cirka ${h.t('hel')} hel kalkun pr. person, inklusive ben og skrog (Madens Verden, 2024).`,
       avsnitt: [
@@ -150,6 +150,9 @@ export const TEKST = {
       faq: [
         ['Hvor stor skal en kalkun være til otte personer?', `${h.k('mv-kalkun')} skriver: ${h.s('fire', { med: false })}`],
         ['Hvor meget kalkun skal man regne pr. person?', `${h.k('mv-kalkun')} regner med cirka ${h.t('hel')} hel kalkun pr. person.`],
+        ['Hvor stor kalkun til 6 personer?', `Med cirka ${h.t('hel')} pr. person bliver det ${h.sum('hel', 6)} til 6 voksne.`],
+        ['Hvor stor kalkun til 10 personer?', `Med cirka ${h.t('hel')} pr. person bliver det ${h.sum('hel', 10)} til 10 voksne.`],
+        ['Hvor stor kalkun til 12 personer?', `Med cirka ${h.t('hel')} pr. person bliver det ${h.sum('hel', 12)} til 12 voksne.`],
       ],
       soster: [['/da/stegetid/kalkun/', 'Hvor længe skal en kalkun have i ovnen?'], L('flaeskesteg', 'Hvor meget flæskesteg pr. person?')],
     }),

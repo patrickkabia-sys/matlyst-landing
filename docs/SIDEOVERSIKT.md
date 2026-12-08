@@ -1256,10 +1256,10 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/da/hvor-meget-pr-person/gaester/ (2026-11-21)
 - https://matlyst-app.no/da/hvor-meget-pr-person/groentsager/ (2026-11-21)
 - https://matlyst-app.no/da/hvor-meget-pr-person/hakket-koed/ (2026-11-21)
-- https://matlyst-app.no/da/hvor-meget-pr-person/kalkun/ (2026-11-21)
+- https://matlyst-app.no/da/hvor-meget-pr-person/kalkun/ (2026-12-08)
 - https://matlyst-app.no/da/hvor-meget-pr-person/kartofler/ (2026-11-21)
 - https://matlyst-app.no/da/hvor-meget-pr-person/kylling/ (2026-11-21)
-- https://matlyst-app.no/da/hvor-meget-pr-person/pasta/ (2026-11-21)
+- https://matlyst-app.no/da/hvor-meget-pr-person/pasta/ (2026-12-08)
 - https://matlyst-app.no/da/hvor-meget-pr-person/ris/ (2026-11-21)
 
 **en** (16)
