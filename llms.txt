@@ -127,7 +127,7 @@ Matlyst henter opskriften fra det link, den video eller det billede, du deler, o
 ## Dansk: Blog
 
 - [Køkkentips fra Matlyst](https://matlyst-app.no/da/blog/): Køkkentips fra Matlyst: kernetemperatur, rester, fryseren, airfryer og ægtest, med tabeller, du kan slå op i.
-- [Er ægget friskt? Sådan tester du med et glas vand](https://matlyst-app.no/da/blog/er-aegget-friskt/): Læg ægget i et glas vand. Synker det, er det friskt. Flyder det, er det gammelt. Her er testen, og hvordan æg holder sig bedst.
+- [Æggetest i vand: er ægget friskt?](https://matlyst-app.no/da/blog/er-aegget-friskt/): Læg ægget i et glas vand. Synker det, er det friskt. Flyder det, er det gammelt. Her er testen, og hvordan æg holder sig bedst.
 - [Erstat æg i bagning: det her kan du bruge i stedet](https://matlyst-app.no/da/blog/erstat-aeg/): Løbet tør for æg midt i bagningen? Banan, æblemos, hørfrø eller kikærtevand kan tage over, men ikke i alt.
 - [Fordoble en opskrift: det her skal du passe på](https://matlyst-app.no/da/blog/fordoble-opskrift/): Skal du lave dobbelt portion? Mel og smør ganger du med to, men salt, krydderier og tid gør du ikke. Her kan du se, hvad du skal passe på.
 - [Kernetemperatur for lam, oksekød, svin og kylling](https://matlyst-app.no/da/blog/kernetemperatur/): Lam er medium ved 60 til 65 grader og gennemstegt ved 75, siger MatPrat. Her er kernetemperaturerne for lam, oksekød, svin, kylling og fisk.

@@ -134,7 +134,7 @@ export const TEKST = {
 
   floete: (h) => ({
     ord: 'fløde',
-    title: 'Erstatning for fløde i madlavning: mælk, creme fraiche og mere',
+    title: 'Kan man bruge mælk i stedet for fløde?',
     h1: 'Hvad kan man bruge i stedet for fløde?',
     description: `Arla: mælk eller sødmælk kan bruges i mange retter, men resultatet bliver lettere. Madens Verden: creme fraiche ${h.t('cf')} er det sikreste valg til varme retter. Se hvad kilderne skriver.`,
     lead: `${h.k('arla-erst')} skriver: ${h.s('maelk', { med: false })}`,
