@@ -88,8 +88,10 @@ ${FELLES_HODE}` },
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:title" content="Receptapp för vardagen | Matlyst Sverige">
 <meta property="og:description" content="Receptappen som översätter och anpassar dina recept. Importera från webben, Instagram, TikTok eller ett foto, planera veckans middagar och gör en inköpslista.">
-<meta property="og:image" content="https://matlyst-app.no/images/og.jpg">
-<meta property="og:image:alt" content="Receptappen som översätter och anpassar dina recept. Importera från webben, Instagram, TikTok eller ett foto, planera veckans middagar och gör en inköpslista.">
+<meta property="og:image" content="https://matlyst-app.no/images/delebilde/forside-sv.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matlyst: Recepten du faktiskt lagar.">
 <meta property="og:url" content="https://matlyst-app.no/sv/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matlyst">
@@ -97,8 +99,8 @@ ${FELLES_HODE}` },
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Receptapp för vardagen | Matlyst Sverige">
 <meta name="twitter:description" content="Receptappen som översätter och anpassar dina recept. Importera från webben, Instagram, TikTok eller ett foto, planera veckans middagar och gör en inköpslista.">
-<meta name="twitter:image" content="https://matlyst-app.no/images/og.jpg">
-<meta name="twitter:image:alt" content="Receptappen som översätter och anpassar dina recept. Importera från webben, Instagram, TikTok eller ett foto, planera veckans middagar och gör en inköpslista.">
+<meta name="twitter:image" content="https://matlyst-app.no/images/delebilde/forside-sv.png">
+<meta name="twitter:image:alt" content="Matlyst: Recepten du faktiskt lagar.">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Matlyst","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, Android","description":"Receptappen som översätter och anpassar dina recept. Importera från webben, Instagram, TikTok eller ett foto, planera veckans middagar och gör en inköpslista.","url":"https://matlyst-app.no/sv/"}</script>
@@ -120,8 +122,10 @@ ${FELLES_HODE}` },
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:title" content="Opskriftsapp til hverdagen | Matlyst Danmark">
 <meta property="og:description" content="Opskriftsappen, der oversætter og tilpasser dine opskrifter. Importér fra nettet, Instagram, TikTok eller et foto, planlæg ugens aftensmad, og lav en indkøbsliste.">
-<meta property="og:image" content="https://matlyst-app.no/images/og.jpg">
-<meta property="og:image:alt" content="Opskriftsappen, der oversætter og tilpasser dine opskrifter. Importér fra nettet, Instagram, TikTok eller et foto, planlæg ugens aftensmad, og lav en indkøbsliste.">
+<meta property="og:image" content="https://matlyst-app.no/images/delebilde/forside-da.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matlyst: Opskrifter, der ender på bordet.">
 <meta property="og:url" content="https://matlyst-app.no/da/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matlyst">
@@ -129,8 +133,8 @@ ${FELLES_HODE}` },
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Opskriftsapp til hverdagen | Matlyst Danmark">
 <meta name="twitter:description" content="Opskriftsappen, der oversætter og tilpasser dine opskrifter. Importér fra nettet, Instagram, TikTok eller et foto, planlæg ugens aftensmad, og lav en indkøbsliste.">
-<meta name="twitter:image" content="https://matlyst-app.no/images/og.jpg">
-<meta name="twitter:image:alt" content="Opskriftsappen, der oversætter og tilpasser dine opskrifter. Importér fra nettet, Instagram, TikTok eller et foto, planlæg ugens aftensmad, og lav en indkøbsliste.">
+<meta name="twitter:image" content="https://matlyst-app.no/images/delebilde/forside-da.png">
+<meta name="twitter:image:alt" content="Matlyst: Opskrifter, der ender på bordet.">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Matlyst","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, Android","description":"Opskriftsappen, der oversætter og tilpasser dine opskrifter. Importér fra nettet, Instagram, TikTok eller et foto, planlæg ugens aftensmad, og lav en indkøbsliste.","url":"https://matlyst-app.no/da/"}</script>
@@ -152,8 +156,10 @@ ${FELLES_HODE}` },
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:title" content="The recipe app for everyday cooking | Matlyst">
 <meta property="og:description" content="Save recipes from websites, Instagram, TikTok or a photo. Matlyst gives you the ingredients and method in English, helps you plan the week and builds your shopping list.">
-<meta property="og:image" content="https://matlyst-app.no/images/og.jpg">
-<meta property="og:image:alt" content="Save recipes from websites, Instagram, TikTok or a photo. Matlyst gives you the ingredients and method in English, helps you plan the week and builds your shopping list.">
+<meta property="og:image" content="https://matlyst-app.no/images/delebilde/forside-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matlyst: Recipes you’ll actually make.">
 <meta property="og:url" content="https://matlyst-app.no/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matlyst">
@@ -161,8 +167,8 @@ ${FELLES_HODE}` },
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The recipe app for everyday cooking | Matlyst">
 <meta name="twitter:description" content="Save recipes from websites, Instagram, TikTok or a photo. Matlyst gives you the ingredients and method in English, helps you plan the week and builds your shopping list.">
-<meta name="twitter:image" content="https://matlyst-app.no/images/og.jpg">
-<meta name="twitter:image:alt" content="Save recipes from websites, Instagram, TikTok or a photo. Matlyst gives you the ingredients and method in English, helps you plan the week and builds your shopping list.">
+<meta name="twitter:image" content="https://matlyst-app.no/images/delebilde/forside-en.png">
+<meta name="twitter:image:alt" content="Matlyst: Recipes you’ll actually make.">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Matlyst","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, Android","description":"Save recipes from websites, Instagram, TikTok or a photo. Matlyst gives you the ingredients and method in English, helps you plan the week and builds your shopping list.","url":"https://matlyst-app.no/en/"}</script>

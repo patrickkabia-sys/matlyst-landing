@@ -32,6 +32,11 @@ export const TEKST = Object.freeze({
   },
 });
 
+// Forsidene på sv, da og en får eget bilde: forsidens overskrift (h1 i forside-tekst.mjs) og et bilde fra forsidefilmen
+// på samme språk. Den norske forsiden beholder fotoet i FELLES_BILDE.
+export const FORSIDE_SPRAK = Object.freeze(['sv', 'da', 'en']);
+export const forsideSti = (sprak) => `/images/delebilde/forside-${sprak}.png`;
+
 export const bildeSti = (type, sprak) => `/images/delebilde/${type}-${sprak}.png`;
 export const bildeUrl = (type, sprak) => `${BASE}${bildeSti(type, sprak)}`;
 // Alt-teksten beskriver bildet: logoen og linjen som står på det.
