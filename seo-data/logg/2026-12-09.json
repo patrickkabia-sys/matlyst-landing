@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-09",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 34,
+    "bestillinger": 16
+  },
+  "sprak": "da",
+  "slug": "aftensmad-med-rester",
+  "bestilling_id": "2026-12-09-da-aftensmad-med-rester"
+}

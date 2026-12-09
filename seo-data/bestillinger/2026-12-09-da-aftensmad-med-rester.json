@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-09",
+  "sprak": "da",
+  "emne_id": "e-2bd569b9dd29f152",
+  "slug": "aftensmad-med-rester",
+  "emne": "En praktisk guide til rester, der bliver til nye måltider.",
+  "vinkel": "Vis, hvordan læseren kan bruge det, der allerede er hjemme, før der købes nye varer.",
+  "appkoblinger": [
+    "bruk-det-jeg-har"
+  ],
+  "kilde_ider": [
+    "foedevarestyrelsen"
+  ],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/da.json"
+  }
+}
