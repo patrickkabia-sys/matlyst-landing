@@ -209,7 +209,8 @@
     teller appen tre ting i oppstarten: hvor mange som når hvert steg, hvor de hørte om Matlyst og hva de
     svarer om varsler (og om telefonen er en iPhone eller Android). Hvert steg sendes én gang per
     installasjon, uten ID, uten innlogging og uten tidspunkt. Serveren legger bare til én i antallet for
-    steget den dagen, så tallene kan ikke knyttes til en person eller en telefon. For at samme telefon ikke
+    steget den dagen, så Matlyst kan ikke knytte tallene til en person eller en telefon. Supabase registrerer
+    likevel disse kallene i driftsloggene som er beskrevet under. For at samme telefon ikke
     skal telles to ganger, lagrer appen to små flagg på telefonen, uten ID, som bare viser at tellingen er sendt.
   </p>
   <p>
@@ -274,7 +275,7 @@
     <li><strong>Berettiget interesse (art. 6 f).</strong> Feil- og krasjrapportering og sjekk av driftsstatus for å holde appen stabil og sikker. Du kan protestere, se «Dine rettigheter».</li>
     <li><strong>Berettiget interesse (art. 6 f).</strong> Behandle tilbakemeldinger du selv sender, vise godkjente innspill anonymt og gi deg status på saken, slik at vi kan forbedre og drifte Matlyst.</li>
     <li><strong>Berettiget interesse (art. 6 f).</strong> Passordsjekken mot kjente datalekkasjer, for å beskytte kontoen din, velkomst-e-posten og én påminnelse på e-post etter registreringen.</li>
-    <li><strong>Samtykke etter ePrivacy-direktivet artikkel 5 nr. 3 og ekomloven § 3-15.</strong> Bruksstatistikk i appen. Den samles bare inn når du har sagt ja, og du kan trekke samtykket tilbake når som helst under Innstillinger. Selve statistikken er anonym etter GDPR fortale 26 og er derfor ikke personopplysninger.</li>
+    <li><strong>Samtykke etter ePrivacy-direktivet artikkel 5 nr. 3 og ekomloven § 3-15.</strong> Bruksstatistikk i appen. Den samles bare inn når du har sagt ja, og du kan trekke samtykket tilbake når som helst under Innstillinger. Den anonyme tellingen i oppstarten, beskrevet over, sendes uten dette samtykket. Selve statistikken er anonym etter GDPR fortale 26 og er derfor ikke personopplysninger.</li>
     <li><strong>Samtykke (art. 6 nr. 1 bokstav a).</strong> Pseudonym bruksstatistikk fra eldre appversjoner fram til appen er oppdatert, og analyse på nettstedet. Begge flytene er separate fra den anonyme bruksstatistikken i oppdaterte appversjoner.</li>
     <li><strong>Uttrykkelig samtykke (art. 6 nr. 1 bokstav a og art. 9 nr. 2 bokstav a).</strong> Behandling av helseopplysninger i matlogg og kalorimål. Dette samtykket er separat fra analyse og KI og kan trekkes tilbake i appens innstillinger.</li>
     <li><strong>Samtykke (art. 6 a).</strong> «Spør Matlyst», personaliserte daglige middagsforslag generert av KI, og push-varsler. Alle kan trekkes tilbake når som helst.</li>
