@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-10",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 34,
+    "bestillinger": 17
+  },
+  "sprak": "en",
+  "slug": "dinner-with-leftovers",
+  "bestilling_id": "2026-12-10-en-dinner-with-leftovers"
+}

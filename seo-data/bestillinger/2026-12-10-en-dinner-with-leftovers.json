@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-10",
+  "sprak": "en",
+  "emne_id": "e-6b39b26d75ee1948",
+  "slug": "dinner-with-leftovers",
+  "emne": "A practical guide to turning leftovers into new meals.",
+  "vinkel": "Show the reader how to use what is already at home before buying more groceries.",
+  "appkoblinger": [
+    "bruk-det-jeg-har"
+  ],
+  "kilde_ider": [
+    "usda-fsis"
+  ],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/en.json"
+  }
+}
