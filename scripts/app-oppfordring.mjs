@@ -18,7 +18,7 @@ export const TEKST = {
   omregner: {
     nb: { tittel: 'Slipp å regne om oppskriftene selv', tekst: 'Når du importerer en oppskrift i Matlyst, gjør appen cups, unser og pund om til dl og gram. Det velger du under Enheter i innstillingene.' },
     sv: { tittel: 'Slipp räkna om recepten själv', tekst: 'När du importerar ett recept i Matlyst räknar appen om cups, uns och pund till dl och gram. Det väljer du under Enheter i inställningarna.' },
-    da: { tittel: 'Slip for at regne opskrifterne om selv', tekst: 'Når du importerer en opskrift i Matlyst, bliver cups, ounces og pund til dl og gram. Det vælger du under Enheder i indstillingerne.' },
+    da: { tittel: 'Slip for at regne opskrifterne om selv', tekst: 'Når du importerer en opskrift i Matlyst, regner appen cups, ounces og pund om til dl og gram. Det vælger du under Enheder i indstillingerne.' },
     en: { tittel: 'Skip the conversion math', tekst: 'When you import a recipe into Matlyst, it can convert cups, ounces, and pounds to milliliters and grams. Pick Metric or US under Units in Settings.' },
   },
   // Temperatur og lengde: teksten om cups, unser og pund passer ikke, så de får en generell formulering.
@@ -30,7 +30,7 @@ export const TEKST = {
   },
   guide: {
     nb: { tittel: 'Samle oppskriftene dine i Matlyst', tekst: 'I Matlyst lagrer du oppskrifter fra nettsider, Instagram og TikTok, planlegger uka og får handlelista laget fra oppskriftene dine.' },
-    sv: { tittel: 'Samla dina recept i Matlyst', tekst: 'I Matlyst sparar du recept från webbplatser, Instagram och TikTok, planerar veckan och får inköpslistan gjord av dina recept.' },
+    sv: { tittel: 'Samla dina recept i Matlyst', tekst: 'I Matlyst sparar du recept från webbplatser, Instagram och TikTok, planerar veckan och får en inköpslista utifrån dina recept.' },
     da: { tittel: 'Saml dine opskrifter i Matlyst', tekst: 'I Matlyst gemmer du opskrifter fra hjemmesider, Instagram og TikTok, planlægger ugen og får indkøbslisten lavet ud fra dine opskrifter.' },
     en: { tittel: 'Keep your recipes in Matlyst', tekst: 'Matlyst saves recipes from websites, Instagram, and TikTok, helps you plan the week, and builds your grocery list from your recipes.' },
   },
