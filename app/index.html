@@ -23,7 +23,8 @@
   brukerens eget land: samme lenke virker på norsk, engelsk og alle andre språk.
 
   Kilde: legg på ?k=<kilde>, f.eks. /app?k=ig-en. Den går til Apple som ct= og
-  til Play som utm_source i install-referreren.
+  til Play som utm_source i install-referreren. Knappene på nettsiden bruker ?s=<språk>-<sidetype>-<plassering>
+  (Play: utm_source=nettside, utm_content=<s>). Apple får pt, ct og mt (pt trengs for at ct telles).
 
   Med vilje UTEN locale.js (den videresender etter språk og ville stoppet
   hoppet), uten site.js og uten sporing: siden skal være borte før noe rekker å
@@ -36,11 +37,17 @@
 
   // Kun trygge tegn fra adresselinja, så ingen kan bygge en lenke som
   // smugler noe inn i butikk-URL-en.
+  var APPLE_PT = '2154151';
+  // ?s= kommer fra knappene på nettsiden selv (<språk>-<sidetype>-<plassering>, f.eks. nb-erstatning-blokk).
+  // ?k= er reklamelenkene (f.eks. ig-en) og virker som før.
+  var sm = /[?&]s=([a-z0-9_-]{1,40})(?:&|$)/i.exec(location.search);
   var m = /[?&]k=([a-z0-9_-]{1,40})(?:&|$)/i.exec(location.search);
-  var kilde = m ? m[1].toLowerCase() : 'app-lenke';
+  var kilde = sm ? sm[1].toLowerCase() : m ? m[1].toLowerCase() : 'app-lenke';
 
-  var ios = APP_STORE + '?ct=' + kilde;
-  var android = PLAY + '&referrer=' + encodeURIComponent('utm_source=' + kilde + '&utm_medium=app-lenke');
+  var ios = APP_STORE + '?pt=' + APPLE_PT + '&ct=' + kilde + '&mt=8';
+  var android = PLAY + '&referrer=' + encodeURIComponent(sm
+    ? 'utm_source=nettside&utm_content=' + kilde
+    : 'utm_source=' + kilde + '&utm_medium=app-lenke');
 
   var ua = navigator.userAgent || '';
   // iPad med iPadOS 13+ later som den er en Mac; berøring avslører den.
@@ -66,13 +73,13 @@
   a.store{display:flex;align-items:center;justify-content:center;min-height:54px;text-decoration:none;background:var(--blekk);color:var(--flate);border-radius:999px;padding:0 24px;font-size:1.0625rem;font-weight:700;transition:background-color .2s}
   a.store:hover{background:var(--blekk-lys)}
 </style>
-<!-- skall:stil --><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/tjeneste.css"><link rel="apple-touch-icon" href="/images/apple-touch-icon.png"><!-- /skall:stil --></head>
+<!-- skall:stil --><link rel="stylesheet" href="/tokens.css"><link rel="stylesheet" href="/tjeneste.css"><link rel="apple-touch-icon" href="/images/apple-touch-icon.png"><meta name="apple-itunes-app" content="app-id=6762563515"><!-- /skall:stil --></head>
 <body data-sidetype="tjeneste" data-tjeneste="app">
   <img src="/images/icon.png" width="62" height="62" alt="">
   <h1>Matlyst</h1>
   <p>Last ned appen · Get the app</p>
   <div class="stores">
-    <a class="store" id="btn-ios" href="https://apps.apple.com/app/matlyst/id6762563515?ct=app-lenke">App Store (iPhone, iPad)</a>
+    <a class="store" id="btn-ios" href="https://apps.apple.com/app/matlyst/id6762563515?pt=2154151&amp;ct=app-lenke&amp;mt=8">App Store (iPhone, iPad)</a>
     <a class="store" id="btn-android" href="https://play.google.com/store/apps/details?id=app.matlyst&amp;referrer=utm_source%3Dapp-lenke%26utm_medium%3Dapp-lenke">Google Play (Android)</a>
   </div>
 </body>

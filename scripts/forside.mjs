@@ -86,6 +86,7 @@ ${FELLES_HODE}` },
 <link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/">
 <link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/">
 <meta name="theme-color" content="#FFFFFF">
+<meta name="apple-itunes-app" content="app-id=6762563515">
 <meta property="og:title" content="Receptapp för vardagen | Matlyst Sverige">
 <meta property="og:description" content="Receptappen som översätter och anpassar dina recept. Importera från webben, Instagram, TikTok eller ett foto, planera veckans middagar och gör en inköpslista.">
 <meta property="og:image" content="https://matlyst-app.no/images/delebilde/forside-sv.png">
@@ -120,6 +121,7 @@ ${FELLES_HODE}` },
 <link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/">
 <link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/">
 <meta name="theme-color" content="#FFFFFF">
+<meta name="apple-itunes-app" content="app-id=6762563515">
 <meta property="og:title" content="Opskriftsapp til hverdagen | Matlyst Danmark">
 <meta property="og:description" content="Opskriftsappen, der oversætter og tilpasser dine opskrifter. Importér fra nettet, Instagram, TikTok eller et foto, planlæg ugens aftensmad, og lav en indkøbsliste.">
 <meta property="og:image" content="https://matlyst-app.no/images/delebilde/forside-da.png">
@@ -154,6 +156,7 @@ ${FELLES_HODE}` },
 <link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/">
 <link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/">
 <meta name="theme-color" content="#FFFFFF">
+<meta name="apple-itunes-app" content="app-id=6762563515">
 <meta property="og:title" content="The recipe app for everyday cooking | Matlyst">
 <meta property="og:description" content="Save recipes from websites, Instagram, TikTok or a photo. Matlyst gives you the ingredients and method in English, helps you plan the week and builds your shopping list.">
 <meta property="og:image" content="https://matlyst-app.no/images/delebilde/forside-en.png">

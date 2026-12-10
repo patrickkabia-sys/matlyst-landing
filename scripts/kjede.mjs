@@ -9,7 +9,7 @@ export const GENERATORER = ['generer-norske-importguider', 'generer-lokalsider']
 // lastmod.mjs setter ekte lastmod i sidekartene fra de ferdige sidene (se scripts/lastmod.mjs).
 // llms.mjs skriver llms.txt fra de ferdige sidene og må derfor stå etter alle trinn som endrer tittel eller beskrivelse.
 // sideoversikt.mjs skriver docs/SIDEOVERSIKT.md fra sitemapene og de ferdige sidene, og står derfor aller sist.
-export const ETTERBEHANDLING = ['guidelenker', 'lenker-sett', 'skall-paa', 'app-bevis', 'bilde-attributter', 'sprak-signaler', 'delebilde', 'hanna-innhold', 'forside', 'lastmod', 'llms', 'sideoversikt'];
+export const ETTERBEHANDLING = ['guidelenker', 'lenker-sett', 'skall-paa', 'app-bevis', 'app-oppfordring', 'bilde-attributter', 'sprak-signaler', 'delebilde', 'hanna-innhold', 'forside', 'lastmod', 'llms', 'sideoversikt'];
 export const KJEDE = [...GENERATORER, ...ETTERBEHANDLING];
 // Filer utenfor sidene som generatorene også skriver, og som sammenlignes.
 export const EKSTRA_FILER = ['llms.txt', 'sitemap.xml', 'sitemap-sv.xml', 'sitemap-da.xml', 'sitemap-en.xml', 'sitemap-index.xml', 'docs/SIDEOVERSIKT.md'];

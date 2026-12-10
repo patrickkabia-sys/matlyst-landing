@@ -17,7 +17,9 @@ export function avtrykk(html) {
   const alle = (re) => (html.match(re) ?? []).join('\n');
   const start = html.search(/<main\b/u);
   const slutt = html.lastIndexOf('</main>');
-  const main = start >= 0 && slutt > start ? html.slice(start, slutt + 7) : html.slice(Math.max(0, html.search(/<body\b/u)));
+  const rå = start >= 0 && slutt > start ? html.slice(start, slutt + 7) : html.slice(Math.max(0, html.search(/<body\b/u)));
+  // App-oppfordringen er reklame for appen, ikke sidens innhold (scripts/app-oppfordring.mjs).
+  const main = rå.replace(/<!-- app-oppfordring:start -->[\s\S]*?<!-- app-oppfordring:slutt -->/gu, '');
   const tekst = [
     del(/<title>[^<]*<\/title>/u),
     del(/<meta name="description"[^>]*>/u),

@@ -69,13 +69,18 @@ h2[id],h3[id]{scroll-margin-top:16px}
 .locale-prose table.stabell caption{text-align:left;padding-bottom:10px;color:var(--dempet);font-size:.875rem}
 
 /* Appkortet: svak toning i hjørnene, bildet til høyre på PC og under på mobil */
-.i-appen,.app-cta,.page-cta{border-radius:40px;background:radial-gradient(90% 80% at 0% 0%,color-mix(in srgb,var(--kule1) 30%,transparent),transparent 62%),radial-gradient(90% 80% at 100% 100%,color-mix(in srgb,var(--kule3) 32%,transparent),transparent 62%),var(--hylle)}
+.i-appen,.app-cta,.page-cta,.app-oppfordring{border-radius:40px;background:radial-gradient(90% 80% at 0% 0%,color-mix(in srgb,var(--kule1) 30%,transparent),transparent 62%),radial-gradient(90% 80% at 100% 100%,color-mix(in srgb,var(--kule3) 32%,transparent),transparent 62%),var(--hylle)}
 .i-appen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,200px);align-items:center;gap:28px 40px;margin:40px 0 0;padding:36px 40px}
 .i-appen-tekst p{margin:12px 0 0;max-width:40ch;font-size:1.0625rem;color:var(--dempet)}
 .i-appen-tekst p.i-appen-tittel{display:flex;align-items:center;gap:10px;margin:0;font-size:1.25rem;font-weight:700;letter-spacing:-.015em;line-height:1.25;color:var(--blekk)}
 .i-appen-tittel img{flex:none;border-radius:6px}
 .i-appen .more{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
 .i-appen-media{min-width:0}
+.app-oppfordring{display:flex;align-items:center;justify-content:space-between;gap:20px 32px;margin:40px 0 0;padding:28px 36px}
+.app-oppfordring-tekst p{margin:8px 0 0;max-width:46ch;font-size:1.0625rem;color:var(--dempet)}
+.app-oppfordring-tekst p.app-oppfordring-tittel{display:flex;align-items:center;gap:10px;margin:0;font-size:1.25rem;font-weight:700;letter-spacing:-.015em;line-height:1.25;color:var(--blekk)}
+.app-oppfordring-tittel img{flex:none;border-radius:6px}
+.app-oppfordring-knapp{flex:none}
 .i-appen-media img{display:block;width:100%;max-width:200px;height:auto;margin-inline:auto;border-radius:24px;box-shadow:0 0 0 1px var(--a-kant)}
 .app-cta,.page-cta{margin:112px auto 0}
 .app-cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);align-items:center;gap:40px 72px;padding:56px}
@@ -130,6 +135,9 @@ h2[id],h3[id]{scroll-margin-top:16px}
   /* Teksten til venstre, telefonen til høyre: kortet skal få plass på en mobilskjerm. Telefonen krymper før teksten gjør det. */
   .i-appen{grid-template-columns:var(--kort-kolonner);gap:16px;padding:24px 20px;border-radius:32px}
   .app-cta{grid-template-columns:var(--kort-kolonner);gap:0 16px;padding:24px 20px;border-radius:32px}
+  .app-oppfordring{flex-direction:column;align-items:stretch;gap:16px;padding:22px 20px;border-radius:32px}
+  .app-oppfordring-tekst p{font-size:1rem;line-height:1.45}
+  .app-oppfordring-knapp{display:flex}
   .i-appen-media img{max-width:124px}
   .app-cta-tekst{display:contents}
   .app-cta-tekst p{font-size:1rem;line-height:1.45}

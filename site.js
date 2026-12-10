@@ -49,7 +49,9 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
       page_title: document.title,
       cta_location: ctaLocation(a),
       link_text: tekst.replace(/\s+/g, ' ').trim().slice(0, 80) || null,
-      destination_store: destination || null
+      destination_store: destination || null,
+      placement: window.matlystKampanje ? window.matlystKampanje(a).split('-').pop() : null,
+      campaign: window.matlystKampanje ? window.matlystKampanje(a) : null
     };
   }
 
@@ -96,6 +98,7 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
       capture('download_click', {
         page_path: location.pathname,
         cta_location: hent.dataset.hent,
+        placement: window.matlystKampanje ? window.matlystKampanje(hent).split('-').pop() : null,
         visning: d && d.open ? 'qr' : 'lenke'
       });
     }
@@ -110,36 +113,64 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 })();
 
 // Kampanjemerking av butikklenkene, så App Store Connect og Play Console viser
-// nedlastinger per sidetype. Kampanjen er språk + første del av stien
-// (f.eks. «nb-holdbarhet», «da-blog», «nb-forside»). Settes ved klikk, så
-// markupen og lenkene uten JavaScript er uendret. Ingen personopplysninger,
+// nedlastinger per sidetype og plassering. Kampanjen er <språk>-<sidetype>-<plassering>
+// (f.eks. «nb-erstatning-blokk», «da-blog-dialog», «en-forside-qr»), maks 40 tegn, bare a-z, 0-9 og bindestrek.
+// Sidetypen er første del av stien. Plassering: nav, hero, blokk, bunn, fast, dialog (butikklenkene i QR-dialogen på PC), annet.
+// Settes ved klikk, så markupen og lenkene uten JavaScript er uendret. Ingen personopplysninger,
 // så det krever ikke samtykke. App Store teller bare ct når pt er satt.
+// Eksisterende parametre beholdes (set() overskriver bare ct, pt, mt og referrer).
+// Lenker som alt har en ct (f.eks. /hanna/) eller en Play-referrer slik siden selv har satt, røres ikke.
 (function () {
   var APPLE_PT = '2154151';
-  function kampanje() {
+  function sidetype() {
     var deler = location.pathname.split('/').filter(Boolean);
     var sprak = /^(sv|da|en)$/.test(deler[0] || '') ? deler.shift() : 'nb';
-    var del = (deler[0] || 'forside').replace(/[^a-z0-9-]/gi, '').slice(0, 30);
-    return sprak + '-' + del;
+    var del = (deler[0] || 'forside').replace(/\.html$/, '').replace(/[^a-z0-9-]/gi, '').toLowerCase().slice(0, 20);
+    return { sprak: sprak, del: del };
+  }
+  function plassering(a) {
+    var h = a.dataset && a.dataset.hent;
+    if (h === 'topp') return 'nav';
+    if (h === 'bunn' || h === 'fast' || h === 'blokk') return h;
+    if (h === 'side-cta' || h === 'app-cta' || h === 'helt') return 'side';
+    if (a.closest && a.closest('dialog.hent')) return 'dialog';
+    if (a.classList && a.classList.contains('store')) return 'hero';
+    if (a.classList && a.classList.contains('nav-cta')) return 'nav';
+    if (a.closest && a.closest('.hero')) return 'hero';
+    if (a.closest && a.closest('footer, .bunn')) return 'bunn';
+    return 'annet';
+  }
+  function kampanje(a) {
+    var s = sidetype();
+    var slutt = '-' + plassering(a);
+    var start = s.sprak + '-';
+    return (start + s.del).slice(0, 40 - slutt.length) + slutt;
   }
   function merk(a) {
     if (!a.href || a.dataset.merket) return;
-    var k = kampanje();
     try {
-      var u = new URL(a.href);
+      var u = new URL(a.href, location.href);
+      var k = kampanje(a);
       if (u.hostname === 'play.google.com' && u.searchParams.get('id') === 'app.matlyst') {
-        u.searchParams.set('referrer', 'utm_source=matlyst-app.no&utm_medium=web&utm_campaign=' + k);
+        if (u.searchParams.get('referrer')) return;
+        u.searchParams.set('referrer', 'utm_source=nettside&utm_content=' + k);
       } else if (u.hostname === 'apps.apple.com' && u.pathname.indexOf('6762563515') > -1) {
+        if (u.searchParams.get('ct')) return;
+        u.searchParams.set('pt', APPLE_PT);
         u.searchParams.set('ct', k);
-        if (APPLE_PT) { u.searchParams.set('pt', APPLE_PT); u.searchParams.set('mt', '8'); }
+        u.searchParams.set('mt', '8');
+      } else if (u.origin === location.origin && /^\/app\/?$/.test(u.pathname) && !u.searchParams.get('s') && !u.searchParams.get('k')) {
+        // «Last ned»-knappene går via /app, som velger butikk og setter kampanjen videre.
+        u.searchParams.set('s', k);
       } else return;
       a.href = u.toString();
       a.dataset.merket = '1';
     } catch (e) {}
   }
+  window.matlystKampanje = kampanje;
   ['mousedown', 'touchstart', 'keydown', 'click'].forEach(function (t) {
     document.addEventListener(t, function (e) {
-      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com"]');
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com"], a[href="/app"], a[href="/app/"]');
       if (a) merk(a);
     }, { capture: true, passive: true });
   });
