@@ -53,14 +53,21 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
     };
   }
 
-  function capture(name, properties) {
+  // Plassering og kampanje (som i butikklenkene) sendes bare til PostHog; GA-hendelsene er uendret.
+  function posthogExtra(a) {
+    var k = window.matlystKampanje ? window.matlystKampanje(a) : null;
+    return k ? { placement: k.split('-').pop(), campaign: k } : {};
+  }
+
+  function capture(name, properties, extra) {
     if (get() !== 'granted') return;
+    var ph = Object.assign({}, properties, extra || {});
     if (name === 'download_click') {
-      if (window.posthog) window.posthog.capture(name, properties, { transport: 'sendBeacon' });
+      if (window.posthog) window.posthog.capture(name, ph, { transport: 'sendBeacon' });
       if (window.gtag) window.gtag('event', name, Object.assign({}, properties, { transport_type: 'beacon' }));
       return;
     }
-    if (window.posthog) window.posthog.capture(name, properties);
+    if (window.posthog) window.posthog.capture(name, ph);
     if (window.gtag) window.gtag('event', name, properties);
   }
 
@@ -97,49 +104,81 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
         page_path: location.pathname,
         cta_location: hent.dataset.hent,
         visning: d && d.open ? 'qr' : 'lenke'
-      });
+      }, posthogExtra(hent));
     }
     var a = e.target.closest('a');
     if (!a) return;
     if (a.href && a.href.indexOf('apps.apple.com') > -1) {
-      capture('appstore_click', eventProperties(a, 'app_store'));
+      capture('appstore_click', eventProperties(a, 'app_store'), posthogExtra(a));
     } else if (a.href && a.href.indexOf('play.google.com') > -1) {
-      capture('play_click', eventProperties(a, 'google_play'));
+      capture('play_click', eventProperties(a, 'google_play'), posthogExtra(a));
     }
   });
 })();
 
 // Kampanjemerking av butikklenkene, så App Store Connect og Play Console viser
-// nedlastinger per sidetype. Kampanjen er språk + første del av stien
-// (f.eks. «nb-holdbarhet», «da-blog», «nb-forside»). Settes ved klikk, så
-// markupen og lenkene uten JavaScript er uendret. Ingen personopplysninger,
+// nedlastinger per sidetype og plassering. Kampanjen er <språk>-<sidetype>-<plassering>
+// (f.eks. «nb-erstatning-cta», «da-blogg-dialog», «en-forside-qr»), maks 40 tegn, bare a-z, 0-9 og bindestrek.
+// Sidetypen er første del av stien. Plassering: nav (Last ned i toppen), fast (fast knapp på mobil), bunn (knappen i bunnen), cta (page-cta, kortet nederst i innholdet),
+// appcta (app-cta med skjermbilde), helt (hero på eldre guider), hero, dialog (butikklenkene i QR-dialogen på PC), annet.
+// .i-appen-kortene har ingen nedlastingslenke (bare «Les mer» til produktsiden), så de får ingen ct.
+// Settes ved klikk, så markupen og lenkene uten JavaScript er uendret. Ingen personopplysninger,
 // så det krever ikke samtykke. App Store teller bare ct når pt er satt.
+// Eksisterende parametre beholdes (set() overskriver bare ct, pt, mt og referrer).
+// Lenker som alt har en ct (f.eks. /hanna/) eller en Play-referrer slik siden selv har satt, røres ikke.
 (function () {
   var APPLE_PT = '2154151';
-  function kampanje() {
+  function sidetype() {
     var deler = location.pathname.split('/').filter(Boolean);
     var sprak = /^(sv|da|en)$/.test(deler[0] || '') ? deler.shift() : 'nb';
-    var del = (deler[0] || 'forside').replace(/[^a-z0-9-]/gi, '').slice(0, 30);
-    return sprak + '-' + del;
+    var del = (deler[0] || 'forside').replace(/\.html$/, '').replace(/[^a-z0-9-]/gi, '').toLowerCase().slice(0, 20);
+    return { sprak: sprak, del: del };
+  }
+  function plassering(a) {
+    var h = a.dataset && a.dataset.hent;
+    if (h === 'topp') return 'nav';
+    if (h === 'bunn' || h === 'fast' || h === 'blokk') return h;
+    if (h === 'side-cta') return 'cta';
+    if (h === 'app-cta') return 'appcta';
+    if (h === 'helt') return 'helt';
+    if (a.closest && a.closest('dialog.hent')) return 'dialog';
+    if (a.classList && a.classList.contains('store')) return 'hero';
+    if (a.classList && a.classList.contains('nav-cta')) return 'nav';
+    if (a.closest && a.closest('.hero')) return 'hero';
+    if (a.closest && a.closest('footer, .bunn')) return 'bunn';
+    return 'annet';
+  }
+  function kampanje(a) {
+    var s = sidetype();
+    var slutt = '-' + plassering(a);
+    var start = s.sprak + '-';
+    return (start + s.del).slice(0, 40 - slutt.length) + slutt;
   }
   function merk(a) {
     if (!a.href || a.dataset.merket) return;
-    var k = kampanje();
     try {
-      var u = new URL(a.href);
+      var u = new URL(a.href, location.href);
+      var k = kampanje(a);
       if (u.hostname === 'play.google.com' && u.searchParams.get('id') === 'app.matlyst') {
-        u.searchParams.set('referrer', 'utm_source=matlyst-app.no&utm_medium=web&utm_campaign=' + k);
+        if (u.searchParams.get('referrer')) return;
+        u.searchParams.set('referrer', 'utm_source=nettside&utm_content=' + k);
       } else if (u.hostname === 'apps.apple.com' && u.pathname.indexOf('6762563515') > -1) {
+        if (u.searchParams.get('ct')) return;
+        u.searchParams.set('pt', APPLE_PT);
         u.searchParams.set('ct', k);
-        if (APPLE_PT) { u.searchParams.set('pt', APPLE_PT); u.searchParams.set('mt', '8'); }
+        u.searchParams.set('mt', '8');
+      } else if (u.origin === location.origin && /^\/app\/?$/.test(u.pathname) && !u.searchParams.get('s') && !u.searchParams.get('k')) {
+        // «Last ned»-knappene går via /app, som velger butikk og setter kampanjen videre.
+        u.searchParams.set('s', k);
       } else return;
       a.href = u.toString();
       a.dataset.merket = '1';
     } catch (e) {}
   }
+  window.matlystKampanje = kampanje;
   ['mousedown', 'touchstart', 'keydown', 'click'].forEach(function (t) {
     document.addEventListener(t, function (e) {
-      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com"]');
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com"], a[href="/app"], a[href="/app/"]');
       if (a) merk(a);
     }, { capture: true, passive: true });
   });

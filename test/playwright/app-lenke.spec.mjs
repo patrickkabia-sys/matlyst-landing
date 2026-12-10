@@ -22,7 +22,7 @@ async function målForUa(browser, ua, sti) {
 
 test('iPhone går rett til App Store uten landkode, med kilde', async ({ browser }) => {
   const mål = await målForUa(browser, IPHONE, '/app/?k=ig-en')
-  expect(mål).toBe('https://apps.apple.com/app/matlyst/id6762563515?ct=ig-en')
+  expect(mål).toBe('https://apps.apple.com/app/matlyst/id6762563515?pt=2154151&ct=ig-en&mt=8')
 })
 
 test('Android går rett til Play med kilden i install-referreren', async ({ browser }) => {
@@ -33,12 +33,24 @@ test('Android går rett til Play med kilden i install-referreren', async ({ brow
 
 test('ugyldig kilde faller tilbake til app-lenke', async ({ browser }) => {
   const mål = await målForUa(browser, IPHONE, '/app/?k=%22%3E%3Cscript%3E')
-  expect(mål).toBe('https://apps.apple.com/app/matlyst/id6762563515?ct=app-lenke')
+  expect(mål).toBe('https://apps.apple.com/app/matlyst/id6762563515?pt=2154151&ct=app-lenke&mt=8')
 })
 
 test('PC blir stående og viser begge butikkene', async ({ page }) => {
   await page.goto('/app/?k=ig-en')
-  await expect(page.locator('#btn-ios')).toHaveAttribute('href', 'https://apps.apple.com/app/matlyst/id6762563515?ct=ig-en')
+  await expect(page.locator('#btn-ios')).toHaveAttribute('href', 'https://apps.apple.com/app/matlyst/id6762563515?pt=2154151&ct=ig-en&mt=8')
   await expect(page.locator('#btn-android')).toHaveAttribute('href', /^https:\/\/play\.google\.com\/store\/apps\/details\?id=app\.matlyst&referrer=utm_source%3Dig-en/)
   expect(new URL(page.url()).pathname).toBe('/app/')
+})
+
+test('?s= fra knappene på nettsiden: Apple får pt, ct og mt, Play får utm_source=nettside og utm_content', async ({ browser }) => {
+  const ios = await målForUa(browser, IPHONE, '/app/?s=nb-erstatning-blokk')
+  expect(ios).toBe('https://apps.apple.com/app/matlyst/id6762563515?pt=2154151&ct=nb-erstatning-blokk&mt=8')
+  const android = await målForUa(browser, ANDROID, '/app/?s=nb-erstatning-blokk')
+  expect(decodeURIComponent(new URL(android).searchParams.get('referrer'))).toBe('utm_source=nettside&utm_content=nb-erstatning-blokk')
+})
+
+test('QR-koden går til /app?s=qr', async ({ page }) => {
+  await page.goto('/app/?s=qr')
+  await expect(page.locator('#btn-ios')).toHaveAttribute('href', 'https://apps.apple.com/app/matlyst/id6762563515?pt=2154151&ct=qr&mt=8')
 })

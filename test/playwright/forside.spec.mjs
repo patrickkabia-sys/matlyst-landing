@@ -56,9 +56,9 @@ test('mobil: vanlig app-lenke og fast knapp som kommer og går', async ({ browse
   await rullTil(page, '.kilder');
   await expect(page.locator('#fast')).toHaveClass(/vis/);
   await expect(page.locator('#fast')).not.toHaveAttribute('inert');
-  await page.route('**/app', (r) => r.fulfill({ contentType: 'text/html', body: 'Appmålet' }));
+  await page.route(/\/app\/?(\?.*)?$/, (r) => r.fulfill({ contentType: 'text/html', body: 'Appmålet' }));
   await page.locator('[data-hent="fast"]').click();
-  await expect(page).toHaveURL(/\/app$/);
+  await expect(page).toHaveURL(/\/app\/?\?s=nb-forside-fast$/);
   await page.goto(STI);
   await rullTil(page, '.bunnrad');
   await expect(page.locator('#fast')).not.toHaveClass(/vis/);
@@ -102,7 +102,7 @@ test('redusert bevegelse holder film og bånd stille og overskriften ferdig', as
 test('uten JavaScript virker bunnvelger, åpne hyller og alle nedlastingslenker', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 844 } });
   const page = await context.newPage();
-  await page.route('**/app', (r) => r.fulfill({ contentType: 'text/html', body: 'Appmålet' }));
+  await page.route(/\/app\/?(\?.*)?$/, (r) => r.fulfill({ contentType: 'text/html', body: 'Appmålet' }));
   await page.goto(STI);
   await expect(page.locator('.hero h1')).toBeVisible();
   await expect(page.locator('#panel')).not.toBeVisible();
@@ -224,6 +224,8 @@ test('filmen holder plassen når videofilen ikke kan lastes', async ({ page }) =
   expect(etter.height).toBeCloseTo(foer.height, 1); expect(etter.height).toBeGreaterThan(500);
 });
 
+// PostHog får i tillegg plassering og kampanje (GA-hendelsen er uendret).
+const PLASSERING = { topp: 'nav', helt: 'helt', bunn: 'bunn', fast: 'fast' };
 for (const [navn, valg, plasser, visning] of [
   ['PC', { width: 1280, height: 800 }, ['topp', 'helt', 'bunn'], 'qr'],
   ['mobil', { width: 390, height: 844 }, ['topp', 'helt', 'bunn', 'fast'], 'lenke'],
@@ -259,7 +261,7 @@ for (const [navn, valg, plasser, visning] of [
   await page.locator('#ck-accept').click();
   await page.waitForFunction(() => window.posthog?.capture.toString().includes('t9-stubb'));
   for (const plass of plasser) await klikk(plass);
-  await expect.poll(() => sendt).toEqual(plasser.map((plass) => ({ navn: 'download_click', egenskaper: { page_path: STI, cta_location: plass, visning }, valg: { transport: 'sendBeacon' } })));
+  await expect.poll(() => sendt).toEqual(plasser.map((plass) => ({ navn: 'download_click', egenskaper: { page_path: STI, cta_location: plass, visning, placement: PLASSERING[plass], campaign: `nb-forside-${PLASSERING[plass]}` }, valg: { transport: 'sendBeacon' } })));
   expect(await page.evaluate(() => window.dataLayer.filter((rad) => rad[0] === 'event').map((rad) => [rad[1], rad[2]]))).toEqual(plasser.map((plass) => ['download_click', { page_path: STI, cta_location: plass, visning, transport_type: 'beacon' }]));
   await context.close();
 });

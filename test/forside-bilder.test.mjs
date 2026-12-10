@@ -46,10 +46,10 @@ test('QR-koden er en SVG med 25 ruter i hver retning', () => {
   assert.match(readFileSync(bilde('qr-app.svg'), 'utf8'), /<svg\b[^>]*\bviewBox="0 0 25 25"/u);
 });
 
-test('QR-koden er identisk med den dekodede koden til https://matlyst-app.no/app', () => {
+test('QR-koden er identisk med den dekodede koden til https://matlyst-app.no/app?s=qr (egen kilde for QR-skanninger)', () => {
   // Endres QR-koden, skal den dekodes og SHA-256-verdien oppdateres.
   const sum = createHash('sha256').update(readFileSync(bilde('qr-app.svg'))).digest('hex');
-  assert.equal(sum, '6cc25d005e0ff6d4d72ba928c420229133f2482c1362836666d4ae87ea12b131');
+  assert.equal(sum, '9f6f02b2f741180574c061f447bf93981ca82cf3d7dec7ea6494b5b8da9bb8cb');
 });
 
 test('QR-koden har SVG-navnerom og fast farge når den lastes som bilde', () => {

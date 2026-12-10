@@ -95,13 +95,15 @@ test('én stilblokk og ett ikon, også ved gjentatt kjøring og fra alle inngang
   }
 });
 
+const BANNER = '<meta name="apple-itunes-app" content="app-id=6762563515">';
+
 test('stilblokken bruker avtalt plass og rydder alle gamle ikoner og stiler', () => {
   const grunn = fiks('uten-guider');
   for (const [hode, forventet] of [
-    ['A<!-- skall:stil -->gammelt<!-- /skall:stil -->B<link rel="stylesheet" href="/styles.css">C', `A${STIL}BC`],
-    ['A<link rel="stylesheet" href="/styles.css">B<style>@font-face{}</style>C', `A${STIL}BC`],
-    ['A<style>@font-face{}</style>B', `A${STIL}B`],
-    ['A<style>.behold{color:red}</style>B', `A<style>.behold{color:red}</style>B${STIL}`],
+    ['A<!-- skall:stil -->gammelt<!-- /skall:stil -->B<link rel="stylesheet" href="/styles.css">C', `A${STIL}${BANNER}BC`],
+    ['A<link rel="stylesheet" href="/styles.css">B<style>@font-face{}</style>C', `A${STIL}${BANNER}BC`],
+    ['A<style>@font-face{}</style>B', `A${STIL}${BANNER}B`],
+    ['A<style>.behold{color:red}</style>B', `A<style>.behold{color:red}</style>B${STIL}${BANNER}`],
   ]) {
     const html = grunn.replace(/<head>[^]*?<\/head>/u, `<head><link href="/gammelt.png" rel='apple-touch-icon'>${hode}<link rel="apple-touch-icon" href="/annet.png"></head>`);
     const en = rendre(html, STI['uten-guider'], ALLE);
@@ -161,7 +163,7 @@ test('tjenester får bare tjenestestil, familie og nye språkvelgere', () => {
   for (const hode of ['A<link rel="stylesheet" href="/styles.css">B<link rel="stylesheet" href="/egen.css">', 'A<link rel="stylesheet" href="/egen.css">', 'A']) {
     const html = `<!doctype html><html><head>${hode}</head><body class="egen"><h1>Behold</h1><script>egen()</script></body></html>`;
     const ut = rendre(html, '/404.html', ALLE);
-    const forventet = hode.includes('/styles.css') ? hode.replace('<link rel="stylesheet" href="/styles.css">', TJENESTESTIL) : hode.includes('/egen.css') ? hode.replace('<link', `${TJENESTESTIL}<link`) : hode + TJENESTESTIL;
+    const forventet = hode.includes('/styles.css') ? hode.replace('<link rel="stylesheet" href="/styles.css">', (TJENESTESTIL + BANNER)) : hode.includes('/egen.css') ? hode.replace('<link', `${(TJENESTESTIL + BANNER)}<link`) : hode + (TJENESTESTIL + BANNER);
     assert.equal(ut, html.replace(hode, forventet).replace('<body class="egen">', '<body class="egen" data-sidetype="tjeneste" data-tjeneste="feil">'));
     assert.equal(rendre(ut, '/404.html', ALLE), ut);
   }

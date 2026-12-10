@@ -328,6 +328,8 @@ test('fast knapp: en underside uten helt bruker header.topp som start, ikke 600 
   await expect(page.locator('#fast')).toHaveClass(/\bvis\b/);
 });
 
+// PostHog får i tillegg plassering og kampanje (GA-hendelsen er uendret).
+const PLASSERING = { 'side-cta': 'cta', topp: 'nav' };
 // Måling på en utrullet verktøyside: samme beacon-kontrakt som forsiden. Analyse stubbes ved nettverksgrensen.
 for (const [navn, valg, plass, visning] of [
   ['side-cta', { width: 390, height: 844 }, 'side-cta', 'lenke'],
@@ -362,7 +364,7 @@ for (const [navn, valg, plass, visning] of [
   await page.locator('#ck-accept').click();
   await page.waitForFunction(() => window.posthog?.capture.toString().includes('t9-stubb'));
   await klikk();
-  await expect.poll(() => sendt).toEqual([{ navn: 'download_click', egenskaper: { page_path: sti, cta_location: plass, visning }, valg: { transport: 'sendBeacon' } }]);
+  await expect.poll(() => sendt).toEqual([{ navn: 'download_click', egenskaper: { page_path: sti, cta_location: plass, visning, placement: PLASSERING[plass], campaign: `nb-verktoy-${PLASSERING[plass]}` }, valg: { transport: 'sendBeacon' } }]);
   await context.close();
 });
 

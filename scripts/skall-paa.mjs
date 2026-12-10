@@ -149,6 +149,21 @@ function stilHode(html, tjeneste) {
   });
 }
 
+// Smart App Banner (ikke del av skall:stil, så den kan utelates per side). Den står rett etter stilblokken.
+// Ikke på sider der banneret går forbi det siden skal gjøre: kampanjesider (Hanna m.fl., koden), avmelding,
+// slett konto, bekreftelse, TikTok-innlogging og /app (som selv sender til butikken).
+const BANNER = '<meta name="apple-itunes-app" content="app-id=6762563515">';
+const UTEN_BANNER_FAMILIER = new Set(['kampanje', 'avmeld', 'auth', 'bekreft', 'app']);
+export function harBanner(sti) {
+  if (UTEN_BANNER_FAMILIER.has(tjenestefamilie(sti))) return false;
+  return gruppeForSti(normaliserSti(sti))?.id !== 'slett-konto';
+}
+function medBanner(html, sti) {
+  const ren = html.replace(/<meta name="apple-itunes-app"[^>]*>/gu, '');
+  if (!harBanner(sti)) return ren;
+  return ren.replace('<!-- /skall:stil -->', `<!-- /skall:stil -->${BANNER}`);
+}
+
 function bodyAttributter(html, type, familie) {
   return html.replace(/<body\b[^>]*>/u, (body) => {
     const ren = body.replace(/\sdata-(?:sidetype|app-uttrykk|tjeneste)\s*=\s*(["'])[^]*?\1/gu, '');
@@ -178,7 +193,7 @@ export function rendre(html, sti, utrullet = UTRULLET) {
   const gruppe = gruppeForSti(normaliserSti(sti));
   if (n.startsWith('tjeneste:')) {
     const sprak = /^\/(sv|da|en)\//u.exec(normaliserSti(sti))?.[1] ?? Object.entries(gruppe?.sider ?? {}).find(([, href]) => normaliserSti(href) === normaliserSti(sti))?.[0] ?? 'nb';
-    let ut = bodyAttributter(stilHode(html, true), 'tjeneste', tjenestefamilie(sti));
+    let ut = medBanner(bodyAttributter(stilHode(html, true), 'tjeneste', tjenestefamilie(sti)), sti);
     if (gruppe) for (const plass of ['topp', 'bunn']) {
       ut = ut.replace(new RegExp(`<!-- språkvelger:${plass} -->[\\s\\S]*?<!-- /språkvelger:${plass} -->`, 'gu'), () => sprakvelger(sprak, plass, gruppe.sider));
     }
@@ -186,7 +201,7 @@ export function rendre(html, sti, utrullet = UTRULLET) {
   }
   const d = trekkUt(html, sti);
   const velgere = gruppe ? Object.fromEntries(['topp', 'bunn'].map((plass) => [plass, sprakvelger(d.sprak, plass, gruppe.sider)])) : d.sprakvelgere;
-  const kropp = bodyAttributter(stilHode(d.kropp, false), d.type);
+  const kropp = medBanner(bodyAttributter(stilHode(d.kropp, false), d.type), sti);
   const innhold = innholdsramme(byttButikkmerker(d.innhold, d.sprak, d.type), d.type);
   return kropp + '<!-- skall:topp --><div class="side"><div class="kort"><div class="blad">'
     + topp(d.sprak, { sprakvelger: velgere.topp }) + '<!-- /skall:topp -->' + innhold
