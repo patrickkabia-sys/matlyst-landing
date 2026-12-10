@@ -49,20 +49,25 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
       page_title: document.title,
       cta_location: ctaLocation(a),
       link_text: tekst.replace(/\s+/g, ' ').trim().slice(0, 80) || null,
-      destination_store: destination || null,
-      placement: window.matlystKampanje ? window.matlystKampanje(a).split('-').pop() : null,
-      campaign: window.matlystKampanje ? window.matlystKampanje(a) : null
+      destination_store: destination || null
     };
   }
 
-  function capture(name, properties) {
+  // Plassering og kampanje (som i butikklenkene) sendes bare til PostHog; GA-hendelsene er uendret.
+  function posthogExtra(a) {
+    var k = window.matlystKampanje ? window.matlystKampanje(a) : null;
+    return k ? { placement: k.split('-').pop(), campaign: k } : {};
+  }
+
+  function capture(name, properties, extra) {
     if (get() !== 'granted') return;
+    var ph = Object.assign({}, properties, extra || {});
     if (name === 'download_click') {
-      if (window.posthog) window.posthog.capture(name, properties, { transport: 'sendBeacon' });
+      if (window.posthog) window.posthog.capture(name, ph, { transport: 'sendBeacon' });
       if (window.gtag) window.gtag('event', name, Object.assign({}, properties, { transport_type: 'beacon' }));
       return;
     }
-    if (window.posthog) window.posthog.capture(name, properties);
+    if (window.posthog) window.posthog.capture(name, ph);
     if (window.gtag) window.gtag('event', name, properties);
   }
 
@@ -98,16 +103,15 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
       capture('download_click', {
         page_path: location.pathname,
         cta_location: hent.dataset.hent,
-        placement: window.matlystKampanje ? window.matlystKampanje(hent).split('-').pop() : null,
         visning: d && d.open ? 'qr' : 'lenke'
-      });
+      }, posthogExtra(hent));
     }
     var a = e.target.closest('a');
     if (!a) return;
     if (a.href && a.href.indexOf('apps.apple.com') > -1) {
-      capture('appstore_click', eventProperties(a, 'app_store'));
+      capture('appstore_click', eventProperties(a, 'app_store'), posthogExtra(a));
     } else if (a.href && a.href.indexOf('play.google.com') > -1) {
-      capture('play_click', eventProperties(a, 'google_play'));
+      capture('play_click', eventProperties(a, 'google_play'), posthogExtra(a));
     }
   });
 })();

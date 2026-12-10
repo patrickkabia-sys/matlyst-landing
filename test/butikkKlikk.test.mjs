@@ -19,8 +19,10 @@ function funksjonskropp(navn) {
 test('samme målehendelse sendes til PostHog og GA4', () => {
   const kropp = funksjonskropp('capture');
   assert.match(kropp, /if \(get\(\) !== 'granted'\) return;/u);
-  assert.match(kropp, /window\.posthog\.capture\(name, properties\)/u);
+  assert.match(kropp, /window\.posthog\.capture\(name, ph\)/u);
   assert.match(kropp, /window\.gtag\('event', name, properties\)/u);
+  // Plassering og kampanje er bare for PostHog: GA får egenskapene uendret.
+  assert.doesNotMatch(kropp, /gtag\([^)]*\bph\b/u);
 });
 
 test('butikk-klikk får beslutningsnyttig kontekst uten full utgående URL', () => {
@@ -32,8 +34,8 @@ test('butikk-klikk får beslutningsnyttig kontekst uten full utgående URL', () 
 });
 
 test('eksisterende hendelsesnavn beholdes for historisk sammenligning', () => {
-  assert.match(siteJs, /capture\('appstore_click', eventProperties\(a, 'app_store'\)\)/u);
-  assert.match(siteJs, /capture\('play_click', eventProperties\(a, 'google_play'\)\)/u);
+  assert.match(siteJs, /capture\('appstore_click', eventProperties\(a, 'app_store'\), posthogExtra\(a\)\)/u);
+  assert.match(siteJs, /capture\('play_click', eventProperties\(a, 'google_play'\), posthogExtra\(a\)\)/u);
 });
 
 test('analyseverktøyene lastes fortsatt bare etter samtykke', () => {
