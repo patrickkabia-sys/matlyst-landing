@@ -114,8 +114,10 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
 // Kampanjemerking av butikklenkene, så App Store Connect og Play Console viser
 // nedlastinger per sidetype og plassering. Kampanjen er <språk>-<sidetype>-<plassering>
-// (f.eks. «nb-erstatning-blokk», «da-blog-dialog», «en-forside-qr»), maks 40 tegn, bare a-z, 0-9 og bindestrek.
-// Sidetypen er første del av stien. Plassering: nav, hero, blokk, bunn, fast, dialog (butikklenkene i QR-dialogen på PC), annet.
+// (f.eks. «nb-erstatning-cta», «da-blogg-dialog», «en-forside-qr»), maks 40 tegn, bare a-z, 0-9 og bindestrek.
+// Sidetypen er første del av stien. Plassering: nav (Last ned i toppen), fast (fast knapp på mobil), bunn (knappen i bunnen), cta (page-cta, kortet nederst i innholdet),
+// appcta (app-cta med skjermbilde), helt (hero på eldre guider), hero, dialog (butikklenkene i QR-dialogen på PC), annet.
+// .i-appen-kortene har ingen nedlastingslenke (bare «Les mer» til produktsiden), så de får ingen ct.
 // Settes ved klikk, så markupen og lenkene uten JavaScript er uendret. Ingen personopplysninger,
 // så det krever ikke samtykke. App Store teller bare ct når pt er satt.
 // Eksisterende parametre beholdes (set() overskriver bare ct, pt, mt og referrer).
@@ -132,7 +134,9 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
     var h = a.dataset && a.dataset.hent;
     if (h === 'topp') return 'nav';
     if (h === 'bunn' || h === 'fast' || h === 'blokk') return h;
-    if (h === 'side-cta' || h === 'app-cta' || h === 'helt') return 'side';
+    if (h === 'side-cta') return 'cta';
+    if (h === 'app-cta') return 'appcta';
+    if (h === 'helt') return 'helt';
     if (a.closest && a.closest('dialog.hent')) return 'dialog';
     if (a.classList && a.classList.contains('store')) return 'hero';
     if (a.classList && a.classList.contains('nav-cta')) return 'nav';
