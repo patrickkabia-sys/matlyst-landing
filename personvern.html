@@ -191,7 +191,7 @@
   <p>
     Bruksstatistikken er anonym i betydningen i GDPR fortale 26. Hver hendelse sendes alene til
     Matlysts egen server hos Supabase i EU, uten ID og uten innlogging. Tidspunktet rundes ned til
-    hele timen, og bare kjente hendelsesnavn og forhåndsbestemte egenskaper godtas.
+    hele timen, og bare kjente hendelsesnavn og forhåndsbestemte egenskaper godtas. Statistikk om Oda telles annerledes, som ukesummer uten time, og sendes ikke til PostHog. Se «Oda».
   </p>
   <p>
     På serveren lagres hendelsen midlertidig uten bruker-, konto-, enhets- eller IP-felt. Raden slettes
@@ -277,6 +277,7 @@
     <li><strong>Samtykke etter ePrivacy-direktivet artikkel 5 nr. 3 og ekomloven § 3-15.</strong> Bruksstatistikk i appen. Den samles bare inn når du har sagt ja, og du kan trekke samtykket tilbake når som helst under Innstillinger. Fra versjon 2.0 gjelder samtykket også den anonyme tellingen i oppstarten, beskrevet over. Appversjoner som ikke er oppdatert, sender den uten dette samtykket. Selve statistikken er anonym etter GDPR fortale 26 og er derfor ikke personopplysninger.</li>
     <li><strong>Samtykke (art. 6 nr. 1 bokstav a).</strong> Pseudonym bruksstatistikk fra eldre appversjoner fram til appen er oppdatert, og analyse på nettstedet. Begge flytene er separate fra den anonyme bruksstatistikken i oppdaterte appversjoner.</li>
     <li><strong>Uttrykkelig samtykke (art. 6 nr. 1 bokstav a og art. 9 nr. 2 bokstav a).</strong> Behandling av helseopplysninger i matlogg og kalorimål. Dette samtykket er separat fra analyse og KI og kan trekkes tilbake i appens innstillinger.</li>
+    <li><strong>Uttrykkelig samtykke (art. 6 nr. 1 bokstav a og art. 9 nr. 2 bokstav a).</strong> «Husk varevalg» for Oda, fordi valgene kan si noe om kosthold og helse. Samtykket kan trekkes tilbake i Innstillinger, og da slettes valgene.</li>
     <li><strong>Samtykke (art. 6 a).</strong> «Spør Matlyst», personaliserte daglige middagsforslag generert av KI, og push-varsler. Alle kan trekkes tilbake når som helst.</li>
     <li><strong>Samtykke (art. 6 a).</strong> Nyhetsbrev på e-post. Nyhetsbrevet er for brukere av appen, og du melder deg på i appen: du sier ja ved å krysse av når du registrerer deg, eller ved å svare «Ja takk» når appen spør. Vi lagrer svaret og tidspunktet. Nyhetsbrevet sendes via Resend til e-postadressen på kontoen din, på språket du bruker i appen. Du trekker samtykket tilbake med avmeldingslenken i hvert nyhetsbrev eller ved å skrive til <a href="mailto:hei@matlyst-app.no">hei@matlyst-app.no</a>.</li>
   </ul>
@@ -357,39 +358,39 @@
     ordrenummer og vare-ID, så samme ordre ikke hentes inn to ganger.
   </p>
   <p>
-    <strong>Frakobling og sletting.</strong> Du kobler fra under Innstillinger. Da sletter vi tilgangsnøklene og
-    overføringsloggen og ber Oda trekke tilbake tilgangen. Varer du har hentet inn i spiskammeret, blir liggende til
+    <strong>Frakobling og sletting.</strong> Du kobler fra under Innstillinger. Da sletter vi tilgangsnøklene, overføringsloggen og varevalgene du har bedt oss huske, og ber Oda trekke tilbake tilgangen. Varer du har hentet inn i spiskammeret, blir liggende til
     du sletter dem selv. Slutter tilkoblingen å virke og du ikke kobler til igjen innen sju dager, sletter vi
     tilgangsnøklene, overføringsloggen, kvitteringene og varene som er hentet inn fra Oda. Sletter du kontoen,
     slettes alt dette.
   </p>
-  <p><strong>Husk varevalg (bare hvis du sier ja).</strong> Matlyst kan huske hvilken Oda-vare du valgte for en ingrediens, slik at samme vare er valgt på forhånd neste gang. Det skjer bare hvis du uttrykkelig har sagt ja. Du blir spurt første gang du åpner Oda-arket, der du overfører handlelisten til Oda. Sier du nei, eller svarer du ikke, huskes ingenting, og Oda-koblingen virker som før.</p>
-  <p><strong>Hvorfor vi spør.</strong> Varevalgene dine kan si noe om kostholdet ditt, for eksempel om du velger laktosefritt eller glutenfritt, og dermed noe om helsen din. De kan også antyde livssynet ditt. Slike opplysninger har et ekstra sterkt vern. Grunnlaget er det uttrykkelige samtykket ditt (art. 9 nr. 2 bokstav a og art. 6 nr. 1 bokstav a).</p>
+  <p><strong>Husk varevalg (bare hvis du sier ja).</strong> Matlyst kan huske hvilken Oda-vare du valgte for en ingrediens, slik at samme vare er valgt på forhånd neste gang. Det skjer bare hvis du uttrykkelig har sagt ja. Du blir spurt når du åpner «Overfør handleliste til Oda», helt til du har svart. Sier du nei, eller lukker du uten å svare, huskes ingenting, og Oda-koblingen virker som før.</p>
+  <p><strong>Hvorfor vi spør.</strong> Varevalgene dine kan si noe om kostholdet ditt, for eksempel at du kjøper laktosefritt eller glutenfritt, og dermed noe om helsen din. De kan også antyde livssynet ditt. Slike opplysninger har et særlig sterkt vern i personvernreglene. Grunnlaget er derfor det uttrykkelige samtykket ditt (art. 6 nr. 1 bokstav a og art. 9 nr. 2 bokstav a).</p>
   <p><strong>Dette lagrer vi for hvert valg:</strong></p>
   <ul>
-    <li>en nøkkel som er laget av ingrediensnavnet på handlelisten (navnet er altså med, i forenklet form)</li>
-    <li>ingrediensnavnene slik de står i oppskriftene dine (inntil 20)</li>
+    <li>ingrediensnavnet i forenklet form, som vi bruker til å finne valget igjen</li>
+    <li>navnene på linjene i handlelisten som valget gjaldt, slik de sto der (høyst 20)</li>
     <li>Odas vare-ID</li>
-    <li>en kontrollkode som regnes ut fra varens navn og merke, slik at vi merker om Oda har byttet varen. Navn, merke, pris og pakning lagres ikke. Koden er ikke anonym: vare-ID-en peker uansett på varen, og koden kan sammenlignes med Odas varekatalog</li>
-    <li>søkeordet som fant varen, og sidetallet i Odas søkeresultat der varen sto</li>
-    <li>tidspunktet da valget sist ble lagret</li>
+    <li>en kode som regnes ut fra varens navn, merke og beskrivelse hos Oda, slik at vi merker om Oda har byttet ut varen. Selve navnet, merket og beskrivelsen lagres ikke. Koden er ikke anonym: vare-ID-en viser uansett hvilken vare det er, og koden kan sammenlignes med Odas varekatalog</li>
+    <li>søkeordet som fant varen (ingrediensnavnet eller det du selv skrev i søkefeltet), og hvilken side i Odas søkeresultat varen sto på</li>
+    <li>når valget sist ble brukt i en sending til Oda</li>
   </ul>
-  <p>Valgene inneholder ingen priser og ingen mengder. Vi lagrer høyst 500 valg per konto; de eldste går først.</p>
-  <p><strong>Slik sier du ja og trekker det tilbake.</strong> Du blir spurt første gang du åpner Oda-arket. Du kan når som helst slå av «Husk varevalg» i Innstillinger, og da slettes valgene med en gang. Å trekke samtykket påvirker ikke det som allerede er gjort. Svaret ditt (ja eller nei, tidspunktet og hvilken tekst du svarte på) lagres på profilen din, slik at vi kan vise at vi har samtykket.</p>
+  <p>Valgene inneholder ingen priser og ingen mengder. Vi lagrer høyst 500 valg per konto. Blir det flere, slettes de som har stått lengst ubrukt.</p>
+  <p><strong>Slik trekker du samtykket.</strong> Du kan når som helst slå av «Husk varevalg» i Innstillinger. Da slettes valgene med en gang, og du velger varene selv som før. Du kan slå det på igjen samme sted. Det vi gjorde før du trakk samtykket, var likevel lovlig. Svaret ditt (ja eller nei, tidspunktet og hvilken versjon av teksten du svarte på) lagres på profilen din, slik at vi kan dokumentere samtykket ditt.</p>
   <p><strong>Hvor lenge vi beholder valgene:</strong></p>
   <ul>
-    <li>sier du nei eller trekker samtykket tilbake: slettes straks</li>
-    <li>kobler du fra Oda: slettes med en gang, og du blir spurt på nytt hvis du kobler til igjen</li>
-    <li>har Oda-tilkoblingen vært utløpt i 7 dager uten at du har fornyet den: slettes, og du blir spurt på nytt</li>
+    <li>sier du nei eller slår av «Husk varevalg»: slettes med en gang</li>
+    <li>kobler du fra Oda: valgene og svaret ditt slettes med en gang, og du blir spurt på nytt hvis du kobler til igjen</li>
+    <li>slutter tilkoblingen å virke og du ikke kobler til igjen innen sju dager: valgene og svaret ditt slettes, og du blir spurt på nytt. Kobler du til igjen innen sju dager, beholdes valgene</li>
     <li>et valg som ikke er brukt i en sending på 12 måneder: slettes</li>
-    <li>sletter du kontoen: slettes alt</li>
+    <li>sletter du kontoen: alt slettes</li>
   </ul>
-  <p>Valgene er med når du laster ned personopplysningene dine i appen.</p>
-  <p><strong>Hvem som får hva.</strong> Valgene ligger hos Matlyst, i databasen vår hos Supabase i EU (databehandleren vår, se «Hvem vi deler med»). Oda får ikke selve minnet. Men når du bruker koblingen, får Oda som før søkene serveren gjør (ingrediensnavn som søkeord) og varene i kurven du sender (vare-ID og antall).</p>
-  <p><strong>Statistikk om Oda-bruken.</strong> Har du sagt ja til statistikk i appen, teller vi grovt hva som skjer når du sender handlelisten til Oda-kurven: hvor mange sendinger, omtrent hvor mange varer, hvor mange som var forhåndsvalgt, valgt for hånd, hoppet over eller ikke funnet igjen, om minnet var av, tomt eller i bruk, om sendingen gikk gjennom, og hvilke Oda-knapper som trykkes. Dette telles som ukesummer på Matlysts egen server, uten tidspunkt og uten kobling til konto eller enhet. Det sendes ikke til analyseverktøyet PostHog. Varenavn, søkeord og vare-ID-er er ikke med. Selve kallet havner i Supabases driftslogger, slik det er beskrevet under «Anonym bruksstatistikk i appen». Hva dette ikke er: summene teller sendinger, ikke personer. I en uke med svært få Oda-brukere kan flere av tellingene komme fra samme person. Derfor viser vi ikke tall for grupper under fem, og vi deler ikke tallene utenfor Matlyst på detaljnivå.</p>
+  <p>Valgene og svaret ditt er med når du laster ned personopplysningene dine i appen.</p>
+  <p><strong>Hvem som får hva.</strong> Valgene lagres i databasen vår hos Supabase i EU, som er databehandleren vår (se «Hvem vi deler med»). Oda får ikke valgene dine. Når du bruker koblingen, får Oda det samme som før: søkene serveren gjør for deg, og varene du legger i kurven (vare-ID og antall).</p>
+  <p><strong>Statistikk om Oda.</strong> Har du sagt ja til bruksstatistikk i appen, teller vi grovt hvordan Oda brukes i Matlyst: hvor mange sendinger til Oda-kurven, omtrent hvor mange varer i hver, hvor mange som var valgt på forhånd, valgt for hånd, hoppet over eller ikke funnet igjen, om «Husk varevalg» var av, eller på med eller uten lagrede valg, om sendingen gikk gjennom, og hvilke Oda-knapper som trykkes, også ja- og nei-knappene i spørsmålet om å huske varevalg. Tallene legges til ukesummer på serveren vår hos Supabase. Bare uka lagres, ikke dag eller klokkeslett, og ingenting som peker på konto, telefon eller IP-adresse. Varenavn, søkeord og vare-ID-er er ikke med. Oda-tallene sendes ikke til PostHog, og skjermvisninger i Oda-delen av appen telles ikke. Selve kallet registreres i Supabases driftslogger med IP-adresse og nøyaktig tid, slik det står under «Anonym bruksstatistikk i appen». Loggene slettes etter sju dager, og Matlyst leser dem ikke.</p>
+  <p><strong>Hva tallene ikke sier.</strong> Summene teller sendinger, ikke personer. I en uke med få Oda-brukere kan mange av sendingene komme fra samme person. Rapporten vår viser derfor bare uker som er over, og ingen tall for en gruppe med færre enn fem sendinger; de legges til uka etter. Mens en uke pågår, øker tallene for hver sending, så den som leser databasen ofte, kan se enkeltsendinger. Ukesummene kobles aldri med Oda-opplysningene som hører til kontoen din, og vi deler dem ikke utenfor Matlyst på detaljnivå.</p>
   <p><strong>Dine rettigheter.</strong> Innsyn, retting, sletting og klage til tilsynet er beskrevet under «Dine rettigheter».</p>
   <p>
-    <strong>Grunnlag og ansvar.</strong> Vi behandler dette for å levere funksjonen du ber om (avtale, art. 6 nr. 1 bokstav b). Husket varevalg er unntaket: det bygger på samtykket ditt, se over. Oda er ikke databehandler for Matlyst. Det Oda gjør med søk, handlekurv og ordrer, følger Odas egen personvernerklæring. Feil fra Oda-tilkoblingen logges uten innholdet i søk eller ordrer.
+    <strong>Grunnlag og ansvar.</strong> Vi behandler dette for å levere funksjonen du ber om (avtale, art. 6 nr. 1 bokstav b). «Husk varevalg» er unntaket: det bygger på samtykket ditt, se over. Oda er ikke databehandler for Matlyst. Det Oda gjør med søk, handlekurv og ordrer, følger Odas egen personvernerklæring. Feil fra Oda-tilkoblingen logges uten innholdet i søk eller ordrer.
   </p>
 
   <h2>Utklippstavle</h2>
@@ -460,7 +461,7 @@
   <h2>Hvem vi deler med (databehandlere)</h2>
   <p>Vi selger aldri dataene dine. Vi bruker betrodde leverandører for å drifte tjenesten:</p>
   <ul>
-    <li><strong>Supabase</strong> — database, innlogging, fillagring og midlertidig mottak av anonym bruksstatistikk (EU/EØS).</li>
+    <li><strong>Supabase:</strong> database, innlogging, fillagring og midlertidig mottak av anonym bruksstatistikk og anonyme ukesummer om Oda-bruken (EU/EØS).</li>
     <li><strong>Apple</strong> — «Logg inn med Apple», App Store, kjøp og push-varsler (iOS).</li>
     <li><strong>Google</strong> — «Logg inn med Google», Google Play, kjøp og push-varsler via Firebase Cloud Messaging (Android).</li>
     <li><strong>Expo</strong> — levering av push-varsler og appoppdateringer (USA).</li>
@@ -502,6 +503,7 @@
     <li><strong>Rapporter om KI-innhold:</strong> slettes etter 12 måneder, og når du sletter kontoen.</li>
     <li><strong>Push-token</strong> — slettes når du logger ut, eller når du sletter kontoen.</li>
     <li><strong>Anonym bruksstatistikk</strong> — samles bare mens samtykket ditt står. Sier du nei, stopper innsamlingen og køen på telefonen tømmes. Serverraden slettes etter videresending og senest etter sju dager. Videresendte hendelser kan ikke slås opp per person.</li>
+    <li><strong>Huskede varevalg hos Oda:</strong> slettes når du slår av «Husk varevalg», når du kobler fra Oda, sju dager etter at tilkoblingen sluttet å virke, etter 12 måneder uten bruk og når du sletter kontoen. Se «Oda».</li>
     <li><strong>Samtykket til nyhetsbrevet:</strong> lagres til du melder deg av eller sletter kontoen.</li>
     <li><strong>Feil- og krasjrapporter hos Sentry</strong> — slettes automatisk etter 30 dager. Rapportene er ikke knyttet til kontoen din: vi sender aldri navn, e-post eller bruker-ID med dem, så de kan ikke spores tilbake til deg.</li>
     <li><strong>Restopplysninger under sletting</strong> — går slettingen hos en av leverandørene våre ikke gjennom med én gang, beholder vi konto-ID-en din, og e-postadressen hvis den trengs, til slettingen er fullført. Ikke noe annet, og ikke lenger enn det tar. Grunnlaget er rettslig forpliktelse (art. 6 nr. 1 bokstav c), fordi vi må fullføre slettingen hos leverandørene etter GDPR art. 17 og 19.</li>
