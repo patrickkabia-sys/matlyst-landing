@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-11",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 34,
+    "bestillinger": 18
+  },
+  "sprak": "en",
+  "slug": "simple-flexible-meal-plan",
+  "bestilling_id": "2026-12-11-en-simple-flexible-meal-plan"
+}
