@@ -26,6 +26,7 @@ const TEMAER = {
   svarfrist: { nb: /innen 30 dager/u, sv: /inom 30 dagar/u, da: /inden 30 dage/u, en: /within 30 days/u },
   kiFeil: { nb: /KI-svar kan være feil/u, sv: /AI-svar kan vara fel/u, da: /AI-svar kan være forkerte/u, en: /AI answers can be wrong/u },
   fodselsar: { nb: /fødselsdato eller fødselsår/u, sv: /födelsedatum eller födelseår/u, da: /fødselsdato eller dit fødselsår/u, en: /date of birth or year of birth/u },
+  oda: { nb: /Oda \(bare i Norge\)[\s\S]*uten varenavn[\s\S]*innen sju dager/u, sv: /Oda \(bara i Norge\)[\s\S]*utan varunamn[\s\S]*inom sju dagar/u, da: /Oda \(kun i Norge\)[\s\S]*uden varenavne[\s\S]*inden for syv dage/u, en: /Oda \(Norway only\)[\s\S]*no product names[\s\S]*within seven days/u },
   endringer: { nb: /Vi kan oppdatere denne erklæringen/u, sv: /Vi kan uppdatera den här policyn/u, da: /Vi kan opdatere denne politik/u, en: /We may update this policy/u },
 };
 
