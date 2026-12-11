@@ -25,7 +25,7 @@
   "name": "Personvernerklæring for Matlyst",
   "url": "https://matlyst-app.no/personvern.html",
   "inLanguage": "nb-NO",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-11",
   "author": { "@type": "Person", "name": "Patrick Kabia" },
   "publisher": { "@type": "Organization", "name": "Matlyst", "url": "https://matlyst-app.no/" },
   "description": "Hva Matlyst samler, hvorfor, hvem som behandler det, og tre løfter som gjelder alle brukere: bruksanalyse bare når du har sagt ja, ingen betaling for personvern, ingen annonser og ingen salg av data."
@@ -39,7 +39,7 @@
     {
       "@type": "Question",
       "name": "Sporer Matlyst hva jeg gjør i appen?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Ikke før du selv sier ja. Bruksanalyse er skrudd av som standard og slås bare på hvis du svarer ja i appen. Du kan trekke svaret når som helst. Uansett svar telles bare anonyme dagstall fra oppstarten: hvor mange som når hvert steg, hvor de hørte om Matlyst og hva de svarer om varsler. De kan ikke knyttes til deg. Feilrapporter sendes for å holde appen stabil, uten navn, e-post eller oppskrifter." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Ikke før du selv sier ja. Bruksanalyse er skrudd av som standard og slås bare på hvis du svarer ja i appen. Du kan trekke svaret når som helst. Det gjelder også de anonyme dagstallene fra oppstarten: hvor mange som når hvert steg, hvor de hørte om Matlyst og hva de svarer om varsler. Appversjoner som ikke er oppdatert, sender dagstallene uansett svar. De kan ikke knyttes til deg. Feilrapporter sendes for å holde appen stabil, uten navn, e-post eller oppskrifter." }
     },
     {
       "@type": "Question",
@@ -77,7 +77,7 @@
 <main class="doc" id="hovedinnhold">
   <p class="doc-kicker">Personvern</p>
   <h1 class="doc-title">Personvern­erklæring</h1>
-  <p class="doc-updated">Sist oppdatert 9. desember 2026</p>
+  <p class="doc-updated">Sist oppdatert 11. desember 2026</p>
 
   <p class="doc-intro">
     Matlyst er en matapp som lar deg importere, organisere og lage oppskrifter. Vi samler kun dataene
@@ -90,7 +90,7 @@
   <div class="callout" id="kort-fortalt">
     <h2 style="margin-top:0">Kort fortalt: tre løfter</h2>
     <ul>
-      <li><strong>Bruksanalyse er av til du selv sier ja.</strong> Hvilke knapper, skjermer og funksjoner du bruker, telles først når du har svart ja i appen, og du kan trekke svaret når som helst. Uansett svar telles bare anonyme dagstall fra oppstarten, og de kan ikke knyttes til deg. Feilrapporter sendes for å holde appen stabil, uten navn, e-post eller oppskrifter.</li>
+      <li><strong>Bruksanalyse er av til du selv sier ja.</strong> Hvilke knapper, skjermer og funksjoner du bruker, telles først når du har svart ja i appen, og du kan trekke svaret når som helst. Det gjelder også de anonyme dagstallene fra oppstarten, som ikke kan knyttes til deg. Appversjoner som ikke er oppdatert, sender dem uansett svar. Feilrapporter sendes for å holde appen stabil, uten navn, e-post eller oppskrifter.</li>
       <li><strong>Du betaler aldri for personvern.</strong> Gratis og Matlyst Pro har nøyaktig samme personvern. Pro gir deg funksjoner, ikke privatliv.</li>
       <li><strong>Ingen annonser, ingen salg av data.</strong> Matlyst viser ingen reklame, har ingen annonsenettverk i appen og selger aldri opplysningene dine.</li>
     </ul>
@@ -205,13 +205,12 @@
     og tilgang på telefonen er samtykke etter ePrivacy-direktivet artikkel 5 nr. 3 og ekomloven § 3-15.
   </p>
   <p>
-    <strong>Anonym telling i oppstarten.</strong> Uansett hva du svarer på spørsmålet om statistikk,
-    teller appen tre ting i oppstarten: hvor mange som når hvert steg, hvor de hørte om Matlyst og hva de
+    <strong>Anonym telling i oppstarten.</strong> Når du har sagt ja til statistikk, teller appen også tre ting i oppstarten: hvor mange som når hvert steg, hvor de hørte om Matlyst og hva de
     svarer om varsler (og om telefonen er en iPhone eller Android). Hvert steg sendes én gang per
     installasjon, uten ID, uten innlogging og uten tidspunkt. Serveren legger bare til én i antallet for
     steget den dagen, så Matlyst kan ikke knytte tallene til en person eller en telefon. Supabase registrerer
     likevel disse kallene i driftsloggene som er beskrevet under. For at samme telefon ikke
-    skal telles to ganger, lagrer appen to små flagg på telefonen, uten ID, som bare viser at tellingen er sendt.
+    skal telles to ganger, lagrer appen to små flagg på telefonen, uten ID, som bare viser at tellingen er sendt. Har du ikke svart ennå, holdes tallene bare i minnet mens appen er åpen. Sier du nei, forkastes de, og ingenting sendes eller lagres. Dette gjelder fra versjon 2.0 med siste oppdatering. Eldre versjoner, og 2.0 før oppdateringen er hentet, sender tellingen og lagrer flaggene uansett svar.
   </p>
   <p>
     Når appen sender en hendelse, registrerer Supabase IP-adresse, land, user agent og nøyaktig
@@ -275,7 +274,7 @@
     <li><strong>Berettiget interesse (art. 6 f).</strong> Feil- og krasjrapportering og sjekk av driftsstatus for å holde appen stabil og sikker. Du kan protestere, se «Dine rettigheter».</li>
     <li><strong>Berettiget interesse (art. 6 f).</strong> Behandle tilbakemeldinger du selv sender, vise godkjente innspill anonymt og gi deg status på saken, slik at vi kan forbedre og drifte Matlyst.</li>
     <li><strong>Berettiget interesse (art. 6 f).</strong> Passordsjekken mot kjente datalekkasjer, for å beskytte kontoen din, velkomst-e-posten og én påminnelse på e-post etter registreringen.</li>
-    <li><strong>Samtykke etter ePrivacy-direktivet artikkel 5 nr. 3 og ekomloven § 3-15.</strong> Bruksstatistikk i appen. Den samles bare inn når du har sagt ja, og du kan trekke samtykket tilbake når som helst under Innstillinger. Den anonyme tellingen i oppstarten, beskrevet over, sendes uten dette samtykket. Selve statistikken er anonym etter GDPR fortale 26 og er derfor ikke personopplysninger.</li>
+    <li><strong>Samtykke etter ePrivacy-direktivet artikkel 5 nr. 3 og ekomloven § 3-15.</strong> Bruksstatistikk i appen. Den samles bare inn når du har sagt ja, og du kan trekke samtykket tilbake når som helst under Innstillinger. Fra versjon 2.0 gjelder samtykket også den anonyme tellingen i oppstarten, beskrevet over. Appversjoner som ikke er oppdatert, sender den uten dette samtykket. Selve statistikken er anonym etter GDPR fortale 26 og er derfor ikke personopplysninger.</li>
     <li><strong>Samtykke (art. 6 nr. 1 bokstav a).</strong> Pseudonym bruksstatistikk fra eldre appversjoner fram til appen er oppdatert, og analyse på nettstedet. Begge flytene er separate fra den anonyme bruksstatistikken i oppdaterte appversjoner.</li>
     <li><strong>Uttrykkelig samtykke (art. 6 nr. 1 bokstav a og art. 9 nr. 2 bokstav a).</strong> Behandling av helseopplysninger i matlogg og kalorimål. Dette samtykket er separat fra analyse og KI og kan trekkes tilbake i appens innstillinger.</li>
     <li><strong>Samtykke (art. 6 a).</strong> «Spør Matlyst», personaliserte daglige middagsforslag generert av KI, og push-varsler. Alle kan trekkes tilbake når som helst.</li>
@@ -434,8 +433,7 @@
     For at oppskriftene dine skal være tilgjengelige uten nett, lagrer appen en lokal kopi av oppskriftene,
     ingrediensene og oppskriftsbildene dine på enheten, sammen med innloggingsøkt og appinnstillinger. Disse
     ligger kun i appens beskyttede lagringsområde, deles ikke videre, og slettes når du logger ut. Etter
-    analysesamtykke kan telefonen i tillegg ha den ID-frie statistikkøen som er beskrevet ovenfor. Uansett
-    svar ligger det også to små flagg på telefonen som bare viser at den anonyme tellingen i oppstarten er sendt.
+    analysesamtykke kan telefonen i tillegg ha den ID-frie statistikkøen som er beskrevet ovenfor. Etter samme samtykke ligger det også to små flagg på telefonen som bare viser at den anonyme tellingen i oppstarten er sendt. Appversjoner som ikke er oppdatert, lagrer flaggene uansett svar.
   </p>
 
   <h2>Lagring og sletting</h2>
