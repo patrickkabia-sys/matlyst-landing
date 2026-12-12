@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-11",
+  "sprak": "en",
+  "emne_id": "e-c1efcda4caebff89",
+  "slug": "simple-flexible-meal-plan",
+  "emne": "A practical guide to a simple and flexible meal plan.",
+  "vinkel": "Show the reader how to plan a few dinners without locking in the entire week.",
+  "appkoblinger": [
+    "ukemeny"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/en.json"
+  }
+}
