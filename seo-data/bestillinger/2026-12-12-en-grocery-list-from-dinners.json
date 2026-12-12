@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-12",
+  "sprak": "en",
+  "emne_id": "e-0c3d473a8f9c41ea",
+  "slug": "grocery-list-from-dinners",
+  "emne": "A practical guide to grocery lists built from planned dinners.",
+  "vinkel": "Show the reader how to collect what is needed without buying items already at home.",
+  "appkoblinger": [
+    "handleliste"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/en.json"
+  }
+}

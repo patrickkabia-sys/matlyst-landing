@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-12",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 34,
+    "bestillinger": 19
+  },
+  "sprak": "en",
+  "slug": "grocery-list-from-dinners",
+  "bestilling_id": "2026-12-12-en-grocery-list-from-dinners"
+}
