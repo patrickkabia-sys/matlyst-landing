@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-13",
+  "sprak": "en",
+  "emne_id": "e-8feb2856f5fb98f1",
+  "slug": "collect-and-organize-recipes",
+  "emne": "A practical guide to collecting and organizing recipes from different places.",
+  "vinkel": "Show the reader how to build a system that makes useful recipes easy to find again.",
+  "appkoblinger": [
+    "import"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/en.json"
+  }
+}

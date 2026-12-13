@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-13",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 34,
+    "bestillinger": 20
+  },
+  "sprak": "en",
+  "slug": "collect-and-organize-recipes",
+  "bestilling_id": "2026-12-13-en-collect-and-organize-recipes"
+}
