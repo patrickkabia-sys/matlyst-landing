@@ -6,19 +6,19 @@ Dokumentet ligger i `docs/`, som ikke publiseres (se `exclude` i `_config.yml`),
 
 ## Totaler
 
-Sider i sitemap: **1491**. Sider utenfor sitemap (noindex og tjenestesider): 26.
+Sider i sitemap: **1492**. Sider utenfor sitemap (noindex og tjenestesider): 26.
 
 | Språk | Sider |
 |---|---:|
-| nb | 409 |
+| nb | 410 |
 | sv | 369 |
 | da | 343 |
 | en | 370 |
-| Sum | 1491 |
+| Sum | 1492 |
 
 | Sidetype | nb | sv | da | en | Sum |
 |---|---:|---:|---:|---:|---:|
-| blogg | 9 | 8 | 8 | 8 | 33 |
+| blogg | 10 | 8 | 8 | 8 | 34 |
 | forside | 1 | 1 | 1 | 1 | 4 |
 | guide-gammel | 3 |  |  |  | 3 |
 | guide-kort | 11 | 14 | 14 | 14 | 53 |
@@ -80,7 +80,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | omregner:temperatur | Enhetsomregnere for temperatur | omregner | `/verktoy/` (2) | `/sv/verktyg/` (2) | `/da/vaerktoejer/` (2) | `/en/tools/` (2) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
 | omregner:vekt | Enhetsomregnere for vekt | omregner | `/verktoy/` (12) | `/sv/verktyg/` (12) | `/da/vaerktoejer/` (12) | `/en/tools/` (12) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
 | omregner:volum | Enhetsomregnere for volum | omregner | `/verktoy/` (182) | `/sv/verktyg/` (182) | `/da/vaerktoejer/` (156) | `/en/tools/` (110) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
-| blogg | Bloggen (indeks og artikler) | blogg, guide-lang | `/blogg/` (10) | `/sv/blogg/` (9) | `/da/blog/` (9) | `/en/blog/` (9) | blogg.mjs, blogg-kilde/ (artikler) | blogg-kilde/, scripts/blogg.mjs | 2026-12-08 |
+| blogg | Bloggen (indeks og artikler) | blogg, guide-lang | `/blogg/` (11) | `/sv/blogg/` (9) | `/da/blog/` (9) | `/en/blog/` (9) | blogg.mjs, blogg-kilde/ (artikler) | blogg-kilde/, scripts/blogg.mjs | 2026-12-13 |
 | hoytider | Høytidssider (USA) | guide-lang |  |  |  | `/en/holidays/` (7) | en-hoytider/ |  | 2026-11-21 |
 
 ## Hull
@@ -103,7 +103,7 @@ Ingen.
 | familie:rester | 10 | nb: 4 (and, flaeskesteg, rotisserie-chicken, turkey-leftovers); sv: 6 (and, epler, flaeskesteg, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); da: 5 (epler, kokt-skinke, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); en: 7 (and, bananer, brod, epler, flaeskesteg, poteter, ...) |
 | familie:steketid | 19 | nb: 13 (and, biff-i-panna, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); sv: 14 (and, bakt-potet, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); da: 14 (biff-i-panna, brisket, corned-beef, kalkunbryst, kalkunlar, kalkunmetoder, ...); en: 8 (and, bakt-potet, biff-i-panna, laks-i-ovn, potatis, poteter-og-ris, ...) |
 | omregner:volum | 146 | nb: 74 (enhet-cl-msk, enhet-cl-spsk, enhet-cl-tsk, enhet-cups-msk, enhet-cups-spsk, enhet-cups-tsk, ...); sv: 74 (enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cups-spsk, enhet-cups-ss, enhet-cups-ts, ...); da: 100 (enhet-cl-krm, enhet-cl-msk, enhet-cl-ss, enhet-cl-ts, enhet-cups-krm, enhet-cups-msk, ...); en: 146 (enhet-cl-krm, enhet-cl-msk, enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cl-tsk, ...) |
-| blogg | 2 | sv: 1 (blogg-koketid); da: 1 (blogg-koketid); en: 1 (blogg-egg) |
+| blogg | 3 | sv: 1 (blogg-koketid); da: 1 (blogg-koketid); en: 1 (blogg-egg) |
 
 ### Sider uten hreflang-makker der gruppa har språket
 
@@ -128,6 +128,7 @@ Språk en gruppe med vilje ikke har (`VILLEDE_HULL` i `scripts/sideoversikt.mjs`
 | familie:airfryer | en | enkeltvarer: flaeskesteg | Dansk tradisjonsrett, ikke en amerikansk rett. |
 | familie:mengde-per-person | en | enkeltvarer: flaeskesteg | Dansk tradisjonsrett, ikke en amerikansk rett. |
 | familie:steketid | en | enkeltvarer: flaeskesteg, pinnekjott | Norsk og dansk tradisjonsrett, ikke amerikanske retter. |
+| blogg | sv, da, en | enkeltvarer: /blogg/handleliste-til-oda/ | Oda finnes bare i Norge. |
 
 ## Utenfor sitemap
 
@@ -162,7 +163,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 ## Alle adresser
 
-1491 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
+1492 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
 
 ### forside
 
@@ -2244,12 +2245,13 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 ### blogg
 
-**nb** (10)
+**nb** (11)
 
-- https://matlyst-app.no/blogg/ (2026-12-08)
+- https://matlyst-app.no/blogg/ (2026-12-13)
 - https://matlyst-app.no/blogg/doble-oppskrift/ (2026-12-08)
 - https://matlyst-app.no/blogg/er-egget-ferskt/ (2026-12-08)
 - https://matlyst-app.no/blogg/erstatte-egg/ (2026-12-08)
+- https://matlyst-app.no/blogg/handleliste-til-oda/ (2026-12-13)
 - https://matlyst-app.no/blogg/kjernetemperatur/ (2026-12-08)
 - https://matlyst-app.no/blogg/koketider/ (2026-12-08)
 - https://matlyst-app.no/blogg/mat-i-fryseren/ (2026-12-08)

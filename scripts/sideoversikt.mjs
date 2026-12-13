@@ -33,6 +33,7 @@ const ETIKETT = {
 // `gruppe` er radnavnet i tabellen over (for eksempel «julemiddag» eller «familie:airfryer»). Uten `varer` gjelder det hele gruppa på språket;
 // med `varer` (id-ene fra «Enkeltgrupper ...») gjelder det bare de enkeltvarene i familien. `grunn` er kort og skal kunne etterprøves.
 export const VILLEDE_HULL = [
+  { gruppe: 'blogg', sprak: ['sv', 'da', 'en'], varer: ['/blogg/handleliste-til-oda/'], grunn: 'Oda finnes bare i Norge.' },
   { gruppe: 'hoytider', sprak: ['nb', 'sv', 'da'], grunn: 'Amerikanske høytider (Thanksgiving, Hanukkah, Friendsgiving, USA-nyttår): sidene er skrevet for USA og følger amerikanske kilder.' },
   { gruppe: 'julebord', sprak: ['en'], grunn: 'Julebord (firmajulebord og julebuffet) er en nordisk tradisjon. Dekkes av /en/holidays/christmas-dinner/, en amerikansk side med amerikanske kilder og ikke samme side.' },
   { gruppe: 'juleaften', sprak: ['nb', 'sv', 'en'], grunn: 'Dansk tradisjon (and og flæskesteg på juleaften) med danske kilder.' },
