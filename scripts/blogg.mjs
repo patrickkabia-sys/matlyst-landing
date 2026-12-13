@@ -21,6 +21,18 @@ const AUTO_CTA_BILDE = {
   kokemodus: '05-kokemodus',
 };
 
+// Håndskrevne innlegg som ikke kommer fra karusell- eller autoartikkeldata.
+// Oda-innlegget er bare norsk og skal derfor ikke inn i hreflang-gruppene.
+export const MANUELLE_BLOGGKORT = {
+  nb: [{
+    path: '/blogg/handleliste-til-oda/',
+    title: 'Slik sender du handlelisten fra Matlyst til Oda',
+    image: '/images/app/nb/03-handleliste-400.webp',
+    width: 400,
+    height: 869,
+  }],
+};
+
 // tema → språk → [slug, sidetittel]. Sidetittelen er skrevet for søket, ikke for karusellen.
 export const BLOGGTEMAER = {
   koketid: {
@@ -440,7 +452,8 @@ ${relaterte ? `<div class="blogg-flere" role="navigation" aria-label="${esc(auto
 
 export function indeksMain(lang, rot = REPO_ROT) {
   const t = TEKST[lang];
-  const kort = bloggArtikler(lang).map((a) => `<li><a href="${a.path}"><img src="${bilde(lang, a.tema, a.karusell.bilder[0])}" width="800" height="1000" loading="lazy" decoding="async" alt=""><span>${a.title}</span></a></li>`).join('');
+  const manuelleKort = (MANUELLE_BLOGGKORT[lang] ?? []).map((a) => `<li><a href="${a.path}"><img src="${a.image}" width="${a.width}" height="${a.height}" loading="lazy" decoding="async" alt=""><span>${a.title}</span></a></li>`).join('');
+  const kort = manuelleKort + bloggArtikler(lang).map((a) => `<li><a href="${a.path}"><img src="${bilde(lang, a.tema, a.karusell.bilder[0])}" width="800" height="1000" loading="lazy" decoding="async" alt=""><span>${a.title}</span></a></li>`).join('');
   const autoTekst = autoSprakfil(lang).autoBlogg;
   const autoKort = autoArtikler(lang, rot)
     .map((a) => `<li><a href="${a.path}"><span>${esc(a.title)}</span></a></li>`).join('');

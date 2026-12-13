@@ -96,8 +96,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/blogg/": {
-  "hash": "a548b9bf62bde9a5",
-  "dato": "2026-12-08"
+  "hash": "dd517dcc0df075c6",
+  "dato": "2026-12-13"
  },
  "https://matlyst-app.no/blogg/doble-oppskrift/": {
   "hash": "1274d8dbd5c5e61e",
@@ -110,6 +110,10 @@
  "https://matlyst-app.no/blogg/erstatte-egg/": {
   "hash": "9e78ccf10fa9d57f",
   "dato": "2026-12-08"
+ },
+ "https://matlyst-app.no/blogg/handleliste-til-oda/": {
+  "hash": "5b2d6dd16a0108a7",
+  "dato": "2026-12-13"
  },
  "https://matlyst-app.no/blogg/kjernetemperatur/": {
   "hash": "c72c708c41de0a27",
