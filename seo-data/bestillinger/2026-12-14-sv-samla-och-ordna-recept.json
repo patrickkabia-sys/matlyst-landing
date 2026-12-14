@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-14",
+  "sprak": "sv",
+  "emne_id": "e-1e7ba8452ca99ab2",
+  "slug": "samla-och-ordna-recept",
+  "emne": "En praktisk guide om att samla och ordna recept från olika ställen.",
+  "vinkel": "Visa hur läsaren kan skapa ett system som gör recepten lätta att hitta igen.",
+  "appkoblinger": [
+    "import"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/sv.json"
+  }
+}
