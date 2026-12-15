@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import test from 'node:test';
 
-import { SIDEGRUPPER, SPRAKKODER, alternativerFor, filForSti } from '../scripts/locale-sider.mjs';
+import { SIDEGRUPPER, SPRAKKODER, alternativerFor, filForSti, kanoniskMaal } from '../scripts/locale-sider.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const BASE = 'https://matlyst-app.no';
@@ -42,6 +42,11 @@ test('alle tabellførte sider har eksisterende, gjensidig hreflang fra samme tab
     for (const [sprak, sti] of Object.entries(gruppe.sider)) {
       const fil = join(ROOT, filForSti(sti));
       assert.equal(existsSync(fil), true, `${gruppe.id}: ${sti}`);
+      // Innlegg med canonical til en temaside har ingen hreflang og er ikke mål for andres (test/blogg-canonical.test.mjs).
+      if (kanoniskMaal(sti)) {
+        assert.deepEqual(hreflang(readFileSync(fil, 'utf8')), {}, `${gruppe.id}: ${sti}`);
+        continue;
+      }
       const faktisk = hreflang(readFileSync(fil, 'utf8'));
       gruppensFaktiskeSett ??= faktisk;
       assert.deepEqual(faktisk, gruppensFaktiskeSett, `${gruppe.id}: ulikt faktisk hreflang-sett for ${sprak}`);
@@ -92,8 +97,11 @@ test('kildeguidene har fire ekte språkversjoner', () => {
 
 test('x-default peker på engelsk når gruppen har det, ellers på bokmål (12.10, bekreftet 19.10)', () => {
   for (const gruppe of SIDEGRUPPER.filter(({ sider }) => sider.nb)) {
-    const maal = gruppe.sider.en ?? gruppe.sider.nb;
-    for (const sti of Object.values(gruppe.sider)) {
+    // Innlegg med canonical til en temaside står utenfor (se hreflangSider i blogg.mjs og test/blogg-canonical.test.mjs).
+    const sider = gruppe.hreflangSider ?? gruppe.sider;
+    if (!Object.keys(sider).length) continue;
+    const maal = sider.en ?? sider.nb ?? Object.values(sider)[0];
+    for (const sti of Object.values(sider)) {
       const html = les(sti);
       assert.match(html, new RegExp(`<link rel="alternate" hreflang="x-default" href="https://matlyst-app\\.no${maal}">`, 'u'), sti);
     }

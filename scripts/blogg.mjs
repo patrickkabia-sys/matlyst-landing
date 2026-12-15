@@ -82,6 +82,66 @@ export const BLOGGTEMAER = {
   },
 };
 
+// Blogginnlegg som samler signalene på en temaside: innlegget får canonical til temasiden i samme språk,
+// står ikke i sidekart eller llms.txt, og har verken hreflang ut eller inn (Google krever hreflang mellom
+// kanoniske sider). Innlegget er fortsatt åpent, lenket fra bloggindeksene og fra karusellene.
+// tema → språk → temasidens sti. Temaer og språk som ikke står her er uendret (koketid, doble, eggtest, sv egg).
+// Målt i Search Console (28 dager): /blogg/kjernetemperatur/ fikk 2476 visninger på «kjernetemperatur kylling»
+// (plass 7, 0 klikk) mens temasidene delte resten.
+export const BLOGG_KANONISK = {
+  kjernetemp: { nb: '/kjernetemperatur/', sv: '/sv/innertemperatur/', da: '/da/kernetemperatur/', en: '/en/internal-temperature/' },
+  rester: { nb: '/holdbarhet/', sv: '/sv/hallbarhet/', da: '/da/holdbarhed/', en: '/en/how-long-does-it-last/' },
+  fryser: { nb: '/frysing/', sv: '/sv/frysa/', da: '/da/kan-man-fryse/', en: '/en/can-you-freeze/' },
+  airfryer: { nb: '/airfryer/ovn-til-airfryer/', sv: '/sv/airfryer/ugn-till-airfryer/', da: '/da/airfryer/ovn-til-airfryer/', en: '/en/air-fryer/oven-to-air-fryer/' },
+  // Svensk egg mangler: det finnes ingen /sv/ersatta/agg/ (bare sockerersättningene), så det svenske innlegget er uendret.
+  egg: { nb: '/erstatning/egg/', da: '/da/erstatning/aeg/' },
+};
+
+// Lenketeksten i boksen rett etter ingressen: [innledning, lenketekst]. Ingen tankestrek.
+const BLOGG_KANONISK_TEKST = {
+  kjernetemp: {
+    nb: ['Hele tabellen med alle råvarene:', 'Kjernetemperatur for kjøtt og fisk'],
+    sv: ['Hela tabellen med alla råvaror:', 'Innertemperatur för kött och fågel'],
+    da: ['Hele tabellen med alle råvarer:', 'Kernetemperatur for kød og fjerkræ'],
+    en: ['The full table with every ingredient:', 'Safe internal temperatures for meat, poultry, and fish'],
+  },
+  rester: {
+    nb: ['Alle rettene med holdbarhet og kilder:', 'Hvor lenge holder maten seg i kjøleskapet?'],
+    sv: ['Alla rätter med hållbarhet och källor:', 'Hur länge håller maten?'],
+    da: ['Alle retter med holdbarhed og kilder:', 'Hvor længe kan mad holde sig i køleskabet?'],
+    en: ['Every dish with fridge times and sources:', 'How long does food last in the fridge?'],
+  },
+  fryser: {
+    nb: ['Alle matvarene med tid i fryseren og kilder:', 'Hvor lenge kan mat ligge i fryseren?'],
+    sv: ['Alla matvaror med tid i frysen och källor:', 'Kan man frysa det?'],
+    da: ['Alle fødevarerne med tid i fryseren og kilder:', 'Kan man fryse det?'],
+    en: ['Every food with freezer times and sources:', 'Can you freeze it?'],
+  },
+  airfryer: {
+    nb: ['Omregneren og tabellene for alle rettene:', 'Ovn til airfryer'],
+    sv: ['Omräknaren och tabellerna för alla rätter:', 'Ugn till airfryer'],
+    da: ['Omregneren og tabellerne for alle retter:', 'Ovn til airfryer'],
+    en: ['The converter and tables for every dish:', 'Oven to air fryer conversion'],
+  },
+  egg: {
+    nb: ['Alle erstatningene samlet:', 'Erstatte egg i baking'],
+    da: ['Alle erstatningerne samlet:', 'Erstatning for æg i bagning'],
+  },
+};
+
+// Artikkelsti → temasidens sti, for innlegg med canonical til en annen side.
+export const bloggKanoniskeSider = () => new Map(Object.entries(BLOGG_KANONISK).flatMap(([tema, per]) => Object.entries(per)
+  .filter(([lang]) => BLOGGTEMAER[tema]?.[lang])
+  .map(([lang, maal]) => [`${BLOGGROT[lang]}${BLOGGTEMAER[tema][lang][0]}/`, maal])));
+export const bloggKanonisk = (sti) => bloggKanoniskeSider().get(sti) ?? null;
+
+function kanoniskBoks(a) {
+  const t = BLOGG_KANONISK_TEKST[a.tema]?.[a.lang];
+  const maal = BLOGG_KANONISK[a.tema]?.[a.lang];
+  if (!t || !maal) return '';
+  return `<section class="prose locale-prose"><div class="scenario" data-kanonisk-lenke><p>${t[0]} <a href="${maal}">${t[1]}</a></p></div></section>\n`;
+}
+
 // Kildene til tallene i karusellartiklene om mattrygghet, i samme form som /julemiddag/: adresse, dato på kilden,
 // hentedato og hvert tall vi bruker. Mattilsynet først, MatPrat etter med årstall. Tall uten kilde står ikke i artikkelen.
 // Ligger her og ikke i karuseller.json, fordi eksporter-karuseller.mjs skriver den fila på nytt fra marketing-mappa.
@@ -330,7 +390,13 @@ export function autoArtikler(lang, rot = REPO_ROT) {
 export function bloggGrupper(rot = REPO_ROT) {
   const grupper = [{ id: 'blogg', sider: { ...BLOGGROT } }];
   for (const [tema, sprak] of Object.entries(BLOGGTEMAER)) {
-    grupper.push({ id: `blogg-${tema}`, sider: Object.fromEntries(Object.entries(sprak).map(([lang, [slug]]) => [lang, `${BLOGGROT[lang]}${slug}/`])) });
+    const sider = Object.fromEntries(Object.entries(sprak).map(([lang, [slug]]) => [lang, `${BLOGGROT[lang]}${slug}/`]));
+    // Innlegg med canonical til en annen side har ikke hreflang og er ikke mål for andres hreflang.
+    // Språkvelgeren bruker fortsatt `sider`; hreflang bruker `hreflangSider`.
+    const kanonisk = BLOGG_KANONISK[tema];
+    if (!kanonisk) { grupper.push({ id: `blogg-${tema}`, sider }); continue; }
+    const hreflangSider = Object.fromEntries(Object.entries(sider).filter(([lang]) => !kanonisk[lang]));
+    grupper.push({ id: `blogg-${tema}`, sider, hreflangSider, kanonisk: Object.fromEntries(Object.entries(kanonisk).filter(([lang]) => sider[lang]).map(([lang, maal]) => [sider[lang], maal])) });
   }
   const autoGrupper = new Map();
   for (const lang of Object.keys(BLOGGROT)) {
@@ -383,7 +449,7 @@ export function artikkelMain(a, knapper) {
   const flere = bloggArtikler(a.lang).filter((b) => b.tema !== a.tema)
     .map((b) => `<li><a href="${b.path}">${b.title}</a></li>`).join('');
   return `<main id="hovedinnhold"><article class="blogg-artikkel"><header class="locale-page-hero"><p class="eyebrow"><a href="${BLOGGROT[a.lang]}">${t.blogg}</a> · ${etikett}</p><h1 class="disp">${a.title}</h1><p class="lead">${ingress}</p>${medForfatter(a) ? FORFATTERLINJE : ''}</header>
-<figure class="blogg-forside"><img src="${bilde(a.lang, a.tema, bilder[0])}" width="800" height="1000" decoding="async" alt="${ren(forside.tittel)} ${ren(forside.under)}"></figure>
+${kanoniskBoks(a)}<figure class="blogg-forside"><img src="${bilde(a.lang, a.tema, bilder[0])}" width="800" height="1000" decoding="async" alt="${ren(forside.tittel)} ${ren(forside.under)}"></figure>
 <section class="prose locale-prose">${tabeller}</section>
 ${kilderSeksjon(a.lang, a.tema)}<section class="blogg-galleri" aria-label="${t.galleri}"><h2>${t.galleri}</h2><div class="blogg-galleri-rad" tabindex="0">${galleri}</div></section>
 ${cta}
