@@ -84,6 +84,7 @@ function appAvsnitt(meny) {
 <li><strong>Legg dem på dagene.</strong> Åpne <a href="/ukemeny/">Ukemeny</a> og legg hver oppskrift på dagen den står på her.</li>
 <li><strong>Juster porsjonene.</strong> Der uka sier «lag mer», øker du antall porsjoner på den oppskriften før du handler.</li>
 <li><strong>Legg uka på handlelista.</strong> Matlyst samler like varer på én linje og sorterer lista etter hylle. Før varene legges inn, ser du lista og kan fjerne haken ved det du får fra restene, for eksempel kjøttsausen i en rett som bruker sausen fra en tidligere dag.</li>
+<li><strong>Send lista til Oda.</strong> Er du i Norge, kan du sende handlelista til handlekurven din hos Oda fra appen. Se <a href="/oda/">Matlyst og Oda</a>.</li>
 </ol>`
     + p(`<strong>Gratis eller Pro:</strong> Ukemenyen og handlelista er gratis. Import fra lenker er gratis for ${GRATIS_IMPORTER} oppskrifter i måneden, og denne uka har ${ORD[lenker]} lenker${lenker > GRATIS_IMPORTER ? '. Med gratisversjonen kan du lagre resten måneden etter, eller skrive dem inn selv' : ''}. Med Matlyst Pro er det ingen slik grense, og husstanden kan dele ukemenyen og handlelista.`);
 }

@@ -25,6 +25,8 @@ const VIA_HUB = {
   '/nyttarsmiddag/': '/ukemeny/',
   // Mealime-siden nås gjennom Paprika-siden (lenkekartet, nb-gruppen flytting).
   '/mealime-alternativ/': '/bytt-fra-paprika/',
+  // Oda-siden står i «Alle guider» i bunnen og nås gjennom avsnittet om Oda på handlelista.
+  '/oda/': '/handleliste/',
 };
 
 // Forsidene på sv, da og en når kildeguidene gjennom importhubben på sitt språk, som på norsk.
