@@ -556,7 +556,7 @@ export const rikeSider = {
       ['Hva skjer med varene på handlelista etterpå?', 'Varene som er sendt, fjernes fra handlelista i Matlyst. Trykker du Angre, kommer de tilbake på lista.'],
       ['Husker Matlyst hvilke Oda-varer jeg valgte?', 'Bare hvis du sier ja. Da er de samme varene valgt på forhånd neste gang. Du kan slå det av i Innstillinger, og da slettes valgene med en gang.'],
       ['Må jeg logge inn hos Oda?', 'Ja, første gang. Du logger inn hos Oda, ikke hos Matlyst.'],
-      ['Hva får Oda vite om meg?', 'Oda får søkene og varene du legger i kurven, men ikke navnet ditt, e-postadressen din eller Matlyst-kontoen din. Mer står i personvernerklæringen.'],
+      ['Hva sender Matlyst til Oda?', 'Navnene på varene i handlelista, som søk, og varene du velger til kurven. Matlyst sender ikke navnet ditt, e-postadressen din eller Matlyst-ID-en din til Oda. Mer står i personvernerklæringen.'],
       ['Kan jeg bruke funksjonen sammen med ukemenyen?', 'Ja. Legg oppskriftene på dagene i ukemenyen, legg uka på handlelista og send lista til Oda.'],
     ],
   },
