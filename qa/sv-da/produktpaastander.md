@@ -47,7 +47,9 @@ Kontrollert mot appens `origin/master` `2613d17d3173676a0eb6229a16b3e534a670a946
 
 ## llms.txt og forsidene
 
-Kontrollert mot appens `origin/master` `1692bc59`, lest 2026-10-05 (bare lesing). Rader merket «forutsetter #536» er kontrollert mot PR-grenen `origin/feat/f2-spor-matlyst-da-sv` (`b051ac02`, lest 2026-10-05, bare lesing) og stemmer først når #536 er merget og edge-funksjonen er deployet. Ikke tatt med i llms.txt fordi belegg mangler: Pinterest, PDF- og tekstfiler.
+Kontrollert mot appens `origin/master` `1692bc59`, lest 2026-10-05 (bare lesing). Rader merket «forutsetter #536» er kontrollert mot PR-grenen `origin/feat/f2-spor-matlyst-da-sv` (`b051ac02`, lest 2026-10-05, bare lesing) og stemmer først når #536 er merget og edge-funksjonen er deployet. Ikke tatt med i llms.txt fordi belegg mangler: PDF- og tekstfiler.
+
+**Oppdatert 2026-12-16** mot appens `origin/master` `fdcc26086` (2.0.1, bare lesing): radene under «Desember 2026» erstatter de eldre radene der de sier noe annet. Vurderingen er bekreftet med iTunes-oppslag (country=no: snitt 5, 15 vurderinger) 2026-12-16.
 
 | Påstand | Kodebevis |
 |---|---|
@@ -71,3 +73,14 @@ Kontrollert mot appens `origin/master` `1692bc59`, lest 2026-10-05 (bare lesing)
 | Bildeimport krever Pro | `app/(tabs)/legg-til.tsx:879` (`kilde === 'bilde' && fotoGate === 'låst'`) |
 | Ingen reklame, ingen annonsenettverk | `package.json` har ingen annonse-SDK (bare RevenueCat, PostHog, Sentry og Expo) |
 | 5,0 i App Store (12 vurderinger, Norge, per 5. oktober 2026) | Ikke i koden: tallet er oppgitt av Patrick 2026-10-05 og bekreftet med iTunes-oppslag (id 6762563515, country=no: snitt 5, 12 vurderinger) 2026-10-05. Står på `sv/index.html`, `da/index.html` og i JSON-LD på `index.html` (`ratingCount` 12) |
+| Desember 2026: engelsk (amerikansk) er fjerde appspråk og målspråk for importen | `lib/sprak/koder.ts` (`SPRAK = ['nb','da','sv','en']`); `lib/sprak/locale.ts:27` (`en: 'en-US'`); `supabase/functions/import-recipe/importSprak.ts`; `lib/sprak/en/import.ts:13-23` («TARGET LANGUAGE: English … Use American English») |
+| Desember 2026: metrisk standard på alle språk, amerikanske mål (cups, °F) kan beholdes | `supabase/migrations/20260419000000_unit_system_and_delete_account.sql:3`; `hooks/useProfile.ts:124,457`; `app/innstillinger.tsx:674-680`; `lib/sprak/en/import.ts:69-79` |
+| Desember 2026: Ask Matlyst (en); spørsmål i en oppskrift gratis, resten Pro | `lib/sprak/en/tekster.json:711`; `supabase/functions/_shared/sporMatlyst/skjema.ts:393-394`; `lib/sporMatlystInngang.ts:21`; `supabase/functions/spor-matlyst/index.ts:101,181` |
+| Desember 2026: Pinterest-import (oppskriften pinen lenker til) | `supabase/functions/import-recipe/index.ts:1309-1322`; `supabase/functions/_shared/pinterest.ts` |
+| Desember 2026: YouTube-spillelister og bilder delt fra galleriet | `supabase/functions/youtube-playlist`; #1033 (bildedeling) |
+| Desember 2026: oppskrifter bak betalingsmur hos kilden importeres ikke | `supabase/functions/import-recipe/betalingsmur.ts` |
+| Desember 2026: Oda, bare Norge | `supabase/functions/_shared/oda/market.ts`, `lib/odaTilgang.ts` (`profiles.country === 'NO'`); `app/(tabs)/grocery.tsx:894` |
+| Desember 2026: næringsinnhold og kalorier krever Pro | `lib/sprak/en/tekster.json:2500` («Nutrition is a Pro feature»); `app/recipe/[id].tsx:445,919-929`; `supabase/functions/estimate-nutrition` |
+| Desember 2026: fem gratis importer per kalendermåned, bildeimport Pro | `constants/limits.ts:1-5`; `supabase/functions/import-recipe/index.ts:803,816`; `app/(tabs)/legg-til.tsx:1105-1110` |
+| Desember 2026: ingen reklame og ingen annonsenettverk (TikTok-måling av i 2.0.1) | `lib/tiktokAppEvents.ts:108` (`TIKTOK_AKTIV = false`); ingen annonse-SDK i `package.json` |
+| Desember 2026: 5,0 i App Store (15 vurderinger, Norge, per 16. desember 2026) | iTunes-oppslag (bundleId app.matlyst, country=no: snitt 5, 15 vurderinger) 2026-12-16; `ratingCount` 15 i JSON-LD på `index.html` (scripts/forside.mjs) |
