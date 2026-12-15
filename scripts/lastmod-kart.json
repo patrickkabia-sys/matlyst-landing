@@ -5024,28 +5024,48 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/ukemenyer/": {
-  "hash": "a7df75b1cd972e40",
-  "dato": "2026-11-21"
+  "hash": "9e45cc553f467aa9",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/ukemenyer/billig/": {
-  "hash": "3cd3b079d0c3a0da",
-  "dato": "2026-11-21"
+  "hash": "2c6d26580b8c5937",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/ukemenyer/familie/": {
-  "hash": "2577d77d1dcdb83b",
-  "dato": "2026-11-21"
+  "hash": "f47513592c002588",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/ukemenyer/fisk/": {
+  "hash": "ad1c8ac7bb916b3e",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/ukemenyer/for-en/": {
-  "hash": "33536b73d29b3e7d",
-  "dato": "2026-11-21"
+  "hash": "73bd8b805d6c5179",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/ukemenyer/husmannskost/": {
-  "hash": "a1efb73d0288f52d",
-  "dato": "2026-11-21"
+  "hash": "ff369fb3654a6fd1",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/ukemenyer/kjottdeig/": {
+  "hash": "7276f7c3ac1a54df",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/ukemenyer/kylling/": {
+  "hash": "03284a0e55dbfb74",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/ukemenyer/middag-for-to/": {
+  "hash": "27a5b32159cc890e",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/ukemenyer/raske-middager/": {
+  "hash": "cede67623bcf4010",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/ukemenyer/vegetar/": {
-  "hash": "4e5316aa1a773405",
-  "dato": "2026-11-21"
+  "hash": "09761c3597520395",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/verktoy/celsius-til-fahrenheit/": {
   "hash": "93a425186c4a57dd",
