@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-15",
+  "sprak": "sv",
+  "emne_id": "e-52198a32e0bdbbc0",
+  "slug": "koktider-for-vanliga-ravaror",
+  "emne": "En praktisk guide om koktider för vanliga råvaror.",
+  "vinkel": "Visa hur läsaren kan förklara vad som påverkar tiden och hur resultatet kontrolleras.",
+  "appkoblinger": [
+    "kokemodus"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/sv.json"
+  }
+}
