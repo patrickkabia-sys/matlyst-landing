@@ -44,7 +44,10 @@
   var m = /[?&]k=([a-z0-9_-]{1,40})(?:&|$)/i.exec(location.search);
   var kilde = sm ? sm[1].toLowerCase() : m ? m[1].toLowerCase() : 'app-lenke';
 
-  var ios = APP_STORE + '?pt=' + APPLE_PT + '&ct=' + kilde + '&mt=8';
+  // Eckers-plakatene (eckers-<kafé>-<plakat>) går til Eckers-siden i App Store (egen produktside, ppid). Lenken
+  // i den siden åpner appen med koden, som låser opp tilbudet. Android får koden i install-referreren.
+  var ECKERS_SIDE = 'b74e642e-e5d7-419e-a835-efa803b46fb1';
+  var ios = APP_STORE + '?pt=' + APPLE_PT + '&ct=' + kilde + '&mt=8' + (/^eckers-/.test(kilde) ? '&ppid=' + ECKERS_SIDE : '');
   var android = PLAY + '&referrer=' + encodeURIComponent(sm
     ? 'utm_source=nettside&utm_content=' + kilde
     : 'utm_source=' + kilde + '&utm_medium=app-lenke');
