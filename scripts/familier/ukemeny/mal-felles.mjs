@@ -22,7 +22,7 @@ const TALL_TEKST = /\d+(?:[.,]\d+)?/gu;
 const tallIQ = (tekst) => String(tekst ?? '').match(TALL_TEKST) ?? [];
 
 /** FAQPage med svaret som ren tekst: synlig FAQ (uten tagger) skal være lik JSON-LD. */
-const faqSkjema = (faq) => ({
+export const faqSkjema = (faq) => ({
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/gu, '').trim() } })),

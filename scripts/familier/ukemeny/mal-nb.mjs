@@ -8,6 +8,7 @@ import { artikkel, brodsmuler, elementliste } from '../skjema.mjs';
 import { byggRik } from '../../rik-sider.mjs';
 import { esc, tallI } from '../../kalk-kort.mjs';
 import { handleliste, kilderIMenyer, lesMenyer, resteKjeder, vertFor } from './meny.mjs';
+import { faqSkjema } from './mal-felles.mjs';
 
 const ROT = '/ukemenyer/';
 const MENYER = lesMenyer();
@@ -166,6 +167,7 @@ export function sideForRad(rad, data) {
       brodsmuler([{ navn: 'Forside', adresse: '/' }, { navn: 'Ukemenyer', adresse: ROT }, { navn: meny.h1, adresse }]),
       artikkel({ tittel: meny.h1, beskrivelse: meny.beskrivelse, adresse, sprak: 'nb', publisert: rad.oppdatert, kilder: kilderFor(data, [rad]) }),
       elementliste({ navn: `${meny.h1}: sju middager`, adresse, elementer: meny.dager.map((x) => ({ navn: `${stor(x.dag)}: ${x.rett}`, adresse: x.oppskrift ?? `${adresse}#dag-${x.dag.replace('ø', 'o')}` })) }),
+      faqSkjema(faq),
     ],
   };
 }
@@ -193,6 +195,12 @@ export function navSide(data, rader) {
       ['Kilder', kildeAvsnitt(data, rader, null)],
     ],
   }).html;
+  const navFaq = [
+    ['Er ukemenyene gratis?', 'Ja. Sidene er gratis å bruke, og du trenger ikke appen for å følge dem. Ukemenyen og handlelista i Matlyst er også gratis.'],
+    ['Kommer det en ny ukemeny hver uke?', 'Nei. Dette er faste ukemenyer du kan bruke når du vil. Bytt gjerne ut en rett, men hold avstanden mellom en rett og restene den lager.'],
+    ['Hvorfor står det ingen priser eller kalorier?', 'Vi skriver bare tall vi har en åpen kilde for. Priser endrer seg fra butikk til butikk og uke til uke, og vi har ingen kilde for næringsinnholdet i hver rett.'],
+    ['Hvor lenge holder restene seg?', `Mattilsynet sier at restemat holder seg ${restDager(rad0)} i kjøleskap. Restene i ukemenyene våre brukes senest to dager etter.`],
+  ];
   const publisert = rader.map((r) => r.oppdatert).sort().at(-1);
   const description = 'Ferdige ukemenyer med sju middager, rester planlagt inn i uka og én handleliste etter hylle: for familien, billig, vegetar, for én og husmannskost.';
   return {
@@ -205,18 +213,14 @@ export function navSide(data, rader) {
     stegTittel: 'Slik bruker du ukemenyene', forst: '', alternativ: '', grense: '', seksjoner: [],
     rik,
     faqTittel: 'Spørsmål om ukemenyene',
-    faq: [
-      ['Er ukemenyene gratis?', 'Ja. Sidene er gratis å bruke, og du trenger ikke appen for å følge dem. Ukemenyen og handlelista i Matlyst er også gratis.'],
-      ['Kommer det en ny ukemeny hver uke?', 'Nei. Dette er faste ukemenyer du kan bruke når du vil. Bytt gjerne ut en rett, men hold avstanden mellom en rett og restene den lager.'],
-      ['Hvorfor står det ingen priser eller kalorier?', 'Vi skriver bare tall vi har en åpen kilde for. Priser endrer seg fra butikk til butikk og uke til uke, og vi har ingen kilde for næringsinnholdet i hver rett.'],
-      ['Hvor lenge holder restene seg?', `Mattilsynet sier at restemat holder seg ${restDager(rad0)} i kjøleskap. Restene i ukemenyene våre brukes senest to dager etter.`],
-    ],
+    faq: navFaq,
     cta: 'Planlegg uka i Matlyst',
     publisert,
     schemas: [
       brodsmuler([{ navn: 'Forside', adresse: '/' }, { navn: 'Ukemenyer', adresse: ROT }]),
       artikkel({ tittel: 'Ukemenyer med handleliste', beskrivelse: description, adresse: ROT, sprak: 'nb', publisert, kilder: kilderFor(data, rader) }),
       elementliste({ navn: 'Ukemenyer', adresse: ROT, elementer: rader.map((r) => ({ navn: menyFor(r).h1, adresse: sti(r) })) }),
+      faqSkjema(navFaq),
     ],
   };
 }

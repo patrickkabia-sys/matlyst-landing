@@ -497,6 +497,8 @@ const avmeldTekst = {
     utenJs: 'Din webbläsare kör inte JavaScript. Knappen nedan gör samma sak, men tar dig till en enklare bekräftelsesida.',
     feil: 'Det gick inte just nu. Försök igen eller skriv till',
     emne: 'Avregistrera%20mig%20från%20nyhetsbrevet',
+    // Tipsene for å komme i gang (aktiveringssekvensen, t=hjelp).
+    hjelp: { kicker: 'Tips för att komma igång', intro: 'Då slutar vi skicka e-post med tips om hur du sparar dina första recept. Nyhetsbrevet och ditt konto påverkas inte.', ferdig: 'Du får inga fler tips om hur du kommer igång.', emne: 'Avregistrera%20mig%20fr%C3%A5n%20tipsen' },
   },
   da: {
     kicker: 'Nyhedsbrev',
@@ -512,6 +514,8 @@ const avmeldTekst = {
     utenJs: 'Din browser kører ikke JavaScript. Knappen nedenfor gør det samme, men fører dig til en enklere bekræftelsesside.',
     feil: 'Det lykkedes ikke lige nu. Prøv igen, eller skriv til',
     emne: 'Afmeld%20mig%20nyhedsbrevet',
+    // Tipsene for å komme i gang (aktiveringssekvensen, t=hjelp).
+    hjelp: { kicker: 'Tips til at komme i gang', intro: 'Så stopper vi med at sende dig e-mails med tips om, hvordan du gemmer dine første opskrifter. Nyhedsbrevet og din konto ændres ikke.', ferdig: 'Du får ikke flere tips til at komme i gang.', emne: 'Afmeld%20mig%20tipsene' },
   },
 };
 
@@ -520,6 +524,8 @@ function avmeldPage(lang, row) {
   const tekst = avmeldTekst[lang];
   const schema = {'@context':'https://schema.org','@type':'WebPage',name:title,url:`${base}/${lang}/${path}`};
   const kontakt = `<a href="mailto:hei@matlyst-app.no?subject=${tekst.emne}">hei@matlyst-app.no</a>`;
+  const h = tekst.hjelp;
+  const hjelpKontakt = `<a href="mailto:hei@matlyst-app.no?subject=${h.emne}">hei@matlyst-app.no</a>`;
   const sideHode = head({lang,path,title:`${title} | Matlyst`,description,noindex:true,schema})
     // Avmeldingstokenet (u/s) står i URL-en: ingen analyse, ingen samtykkebanner,
     // ingen referrer og ingen indeksering eller lenkefølging (som nb /avmeld/).
@@ -529,8 +535,16 @@ function avmeldPage(lang, row) {
 <section id="bekreft" hidden><p class="avmeld-kicker">${tekst.kicker}</p><h1 class="avmeld-title">${tekst.tittel}</h1><p class="avmeld-intro">${tekst.intro}</p><div class="avmeld-kort"><button class="avmeld-knapp" id="meldAv" type="button">${tekst.knapp}</button><p class="avmeld-status" id="status" data-venter="${tekst.venter}" role="status" aria-live="polite"></p></div></section>
 <section id="ferdig" hidden><p class="avmeld-kicker">${tekst.kicker}</p><h1 class="avmeld-title">${tekst.ferdigTittel}</h1><p class="avmeld-intro">${tekst.ferdig}</p><p class="avmeld-intro">${tekst.angre}</p></section>
 <section id="mangler" hidden><p class="avmeld-kicker">${tekst.kicker}</p><h1 class="avmeld-title">${tekst.manglerTittel}</h1><p class="avmeld-intro">${tekst.mangler} ${kontakt}.</p></section>
+    <!-- Hjelpemailen (aktiveringssekvensen): lenka har t=hjelp. Teksten står her og byttes
+         bare synlig av avmeld.js; den bygges aldri fra adressen. Hvilken liste som meldes av,
+         avgjør serveren av signaturen, ikke av t. -->
+    <section id="bekreft-hjelp" hidden><p class="avmeld-kicker">${h.kicker}</p><h1 class="avmeld-title">${tekst.tittel}</h1><p class="avmeld-intro">${h.intro}</p><div class="avmeld-kort"><button class="avmeld-knapp" id="meldAv-hjelp" type="button">${tekst.knapp}</button><p class="avmeld-status" id="status-hjelp" data-venter="${tekst.venter}" role="status" aria-live="polite"></p></div></section>
+    <section id="ferdig-hjelp" hidden><p class="avmeld-kicker">${h.kicker}</p><h1 class="avmeld-title">${tekst.ferdigTittel}</h1><p class="avmeld-intro">${h.ferdig}</p></section>
+    <section id="mangler-hjelp" hidden><p class="avmeld-kicker">${h.kicker}</p><h1 class="avmeld-title">${tekst.manglerTittel}</h1><p class="avmeld-intro">${tekst.mangler} ${hjelpKontakt}.</p></section>
+
 <noscript><p class="avmeld-kicker">${tekst.kicker}</p><h1 class="avmeld-title">${tekst.tittel}</h1><p class="avmeld-intro">${tekst.utenJs}</p><form class="avmeld-kort" method="POST" id="reserve" action="https://uaryzmqvoqljjwqvgzoi.supabase.co/functions/v1/avmeld"><input type="hidden" name="List-Unsubscribe" value="One-Click"><button class="avmeld-knapp" type="submit">${tekst.knapp}</button></form></noscript>
 <template id="feilmelding">${tekst.feil} ${kontakt}.</template>
+  <template id="feilmelding-hjelp">${tekst.feil} ${hjelpKontakt}.</template>
 </main><script src="/avmeld.js" defer></script></body></html>`;
 }
 
@@ -766,6 +780,8 @@ avmeldTekst.en = {
   utenJs: 'Your browser isn’t running JavaScript. The button below does the same thing, but takes you to a simpler confirmation page.',
   feil: 'That didn’t work just now. Try again, or write to',
   emne: 'Unsubscribe%20me%20from%20the%20newsletter',
+  // Tipsene for å komme i gang (aktiveringssekvensen, t=hjelp).
+  hjelp: { kicker: 'Getting-started tips', intro: 'We’ll stop emailing you tips on saving your first recipes. Your newsletter and your account stay as they are.', ferdig: 'We won’t send you any more getting-started tips.', emne: 'Unsubscribe%20me%20from%20the%20tips' },
 };
 
 const lokaleSider = [];
