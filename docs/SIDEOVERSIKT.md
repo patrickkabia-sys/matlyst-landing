@@ -34,10 +34,10 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | Gruppe | Hva | Type | Rot nb | Rot sv | Rot da | Rot en | Generator / innholdskilde | Datafil | Siste endring |
 |---|---|---|---|---|---|---|---|---|---|
 | forside | Matlyst: oppskriftsappen for iPhone og Android | forside | `/` (1) | `/sv/` (1) | `/da/` (1) | `/en/` (1) | forside.mjs |  | 2026-12-15 |
-| alletiders-kogebog | Lagre oppskrifter fra Alletiders Kogebog | guide-kort | `/importer-fra-alletiders-kokebok/` (1) | `/sv/alletiders-kogebog/` (1) | `/da/alletiders-kogebog/` (1) | `/en/alletiders-cookbook/` (1) | undersider-alle-sprak.mjs |  | 2026-11-20 |
-| beste-handleliste-app | Beste handleliste-app: sju apper sammenlignet | guide-lang | `/beste-handleliste-app/` (1) | `/sv/basta-inkopslista-app/` (1) | `/da/bedste-indkoebsliste-app/` (1) | `/en/best-grocery-list-app/` (1) | sammenligning/da.mjs, sammenligning/en.mjs, sammenligning/nb.mjs, sammenligning/sv.mjs |  | 2026-11-21 |
-| beste-oppskriftsapp | Beste oppskriftsapp: sju apper sammenlignet | guide-lang | `/beste-oppskriftsapp/` (1) | `/sv/basta-receptapp/` (1) | `/da/bedste-opskriftsapp/` (1) | `/en/best-recipe-app/` (1) | sammenligning/da.mjs, sammenligning/en.mjs, sammenligning/nb.mjs, sammenligning/sv.mjs |  | 2026-11-21 |
-| beste-ukemeny-app | Beste ukemeny-app og middagsplanlegger | guide-lang | `/beste-ukemeny-app/` (1) | `/sv/basta-veckomeny-app/` (1) | `/da/bedste-madplan-app/` (1) | `/en/best-meal-planning-app/` (1) | sammenligning/da.mjs, sammenligning/en.mjs, sammenligning/nb.mjs, sammenligning/sv.mjs |  | 2026-11-21 |
+| alletiders-kogebog | Lagre oppskrifter fra Alletiders Kogebog | guide-kort | `/importer-fra-alletiders-kokebok/` (1) | `/sv/alletiders-kogebog/` (1) | `/da/alletiders-kogebog/` (1) | `/en/alletiders-cookbook/` (1) | undersider-alle-sprak.mjs |  | 2026-12-16 |
+| beste-handleliste-app | Beste handleliste-app: sju apper sammenlignet | guide-lang | `/beste-handleliste-app/` (1) | `/sv/basta-inkopslista-app/` (1) | `/da/bedste-indkoebsliste-app/` (1) | `/en/best-grocery-list-app/` (1) | sammenligning/da.mjs, sammenligning/en.mjs, sammenligning/nb.mjs, sammenligning/sv.mjs |  | 2026-12-16 |
+| beste-oppskriftsapp | Beste oppskriftsapp: sju apper sammenlignet | guide-lang | `/beste-oppskriftsapp/` (1) | `/sv/basta-receptapp/` (1) | `/da/bedste-opskriftsapp/` (1) | `/en/best-recipe-app/` (1) | sammenligning/da.mjs, sammenligning/en.mjs, sammenligning/nb.mjs, sammenligning/sv.mjs |  | 2026-12-16 |
+| beste-ukemeny-app | Beste ukemeny-app og middagsplanlegger | guide-lang | `/beste-ukemeny-app/` (1) | `/sv/basta-veckomeny-app/` (1) | `/da/bedste-madplan-app/` (1) | `/en/best-meal-planning-app/` (1) | sammenligning/da.mjs, sammenligning/en.mjs, sammenligning/nb.mjs, sammenligning/sv.mjs |  | 2026-12-16 |
 | juleaften | Juleaften: tidsplan for and og flæskesteg | guide-lang |  |  | `/da/juleaften/` (1) |  | da-rike-sider.mjs |  | 2026-11-21 |
 | julebord | Julebord hjemme: plan, mengder og handleliste | guide-lang | `/julebord/` (1) | `/sv/julbord/` (1) | `/da/julefrokost/` (1) |  | da-rike-sider.mjs, forfatter.mjs, nb-jul/julebord.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
 | julemiddag | Julemiddag: plan, mengder og handleliste | guide-lang | `/julemiddag/` (1) |  |  |  | forfatter.mjs, nb-jul/julemiddag.mjs, nb-rike-sider.mjs |  | 2026-11-21 |
@@ -51,18 +51,18 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | finn-oppskrifter | Finn oppskriftene dine: søk og filtrer | guide-gammel, guide-kort | `/finn-oppskrifter/` (1) | `/sv/hitta-recept/` (1) | `/da/find-opskrifter/` (1) | `/en/find-recipes/` (1) | undersider-alle-sprak.mjs |  | 2026-12-08 |
 | handleliste | Handleliste-app: lages fra oppskriftene dine | guide-lang | `/handleliste/` (1) | `/sv/inkopslista/` (1) | `/da/indkoebsliste-app/` (1) | `/en/shopping-list/` (1) | da-rike-sider.mjs, en-appsider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, nordiske-appsider.mjs, sv-rike-sider.mjs, undersider-alle-sprak.mjs |  | 2026-12-16 |
 | handskrevne-oppskrifter | Skann håndskrevne oppskrifter og kokebøker | guide-kort | `/handskrevne-oppskrifter/` (1) | `/sv/handskrivna-recept/` (1) | `/da/haandskrevne-opskrifter/` (1) | `/en/import-recipes-from-photos/` (1) | import-guider-lokale.mjs |  | 2026-11-20 |
-| importer-oppskrifter | Importer oppskrift fra lenke, YouTube og nettsider | guide-kort | `/importer-oppskrifter/` (1) | `/sv/importera-recept/` (1) | `/da/importer-opskrifter/` (1) | `/en/import-recipes/` (1) | import-guider-lokale.mjs |  | 2026-11-20 |
-| instagram-oppskrifter | Lagre oppskrifter fra Instagram og reels | guide-lang | `/lagre-oppskrifter-fra-instagram/` (1) | `/sv/spara-recept-fran-instagram/` (1) | `/da/gem-opskrifter-fra-instagram/` (1) | `/en/import-recipes-from-instagram/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, import-guider-lokale.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
+| importer-oppskrifter | Importer oppskrift fra lenke, YouTube og nettsider | guide-kort | `/importer-oppskrifter/` (1) | `/sv/importera-recept/` (1) | `/da/importer-opskrifter/` (1) | `/en/import-recipes/` (1) | import-guider-lokale.mjs |  | 2026-12-16 |
+| instagram-oppskrifter | Lagre oppskrifter fra Instagram og reels | guide-lang | `/lagre-oppskrifter-fra-instagram/` (1) | `/sv/spara-recept-fran-instagram/` (1) | `/da/gem-opskrifter-fra-instagram/` (1) | `/en/import-recipes-from-instagram/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, import-guider-lokale.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-12-16 |
 | koket | Lagre oppskrifter fra Köket.se | guide-kort | `/importer-fra-koket/` (1) | `/sv/koket/` (1) | `/da/koket/` (1) | `/en/koket/` (1) | undersider-alle-sprak.mjs |  | 2026-11-20 |
 | landleys-kok | Lagre oppskrifter fra Landleys Kök | guide-kort | `/importer-fra-landleys-kok/` (1) | `/sv/landleys-kok/` (1) | `/da/landleys-kok/` (1) | `/en/landleys-kok/` (1) | undersider-alle-sprak.mjs |  | 2026-11-20 |
 | matprat | Lagre Matprat-oppskrifter i Matlyst | guide-gammel, guide-kort | `/importer-fra-matprat/` (1) | `/sv/matprat/` (1) | `/da/matprat/` (1) | `/en/matprat/` (1) | undersider-alle-sprak.mjs |  | 2026-11-20 |
 | middagsforslag | Middagstips: 22 middagsforslag til hverdagen | guide-kort | `/middagsforslag/` (1) | `/sv/vad-ska-jag-laga/` (1) | `/da/middagsforslag/` (1) | `/en/dinner-ideas/` (1) | middagssider.mjs, undersider-alle-sprak.mjs |  | 2026-12-16 |
-| oppskrifts-app | Digital oppskriftsbok og oppskriftsapp | guide-lang | `/oppskriftsbok-app/` (1) | `/sv/receptbok-app/` (1) | `/da/opskrifts-app/` (1) | `/en/recipe-book-app/` (1) | da-rike-sider.mjs, en-appsider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, nordiske-appsider.mjs, sv-rike-sider.mjs, undersider-alle-sprak.mjs |  | 2026-11-21 |
+| oppskrifts-app | Digital oppskriftsbok og oppskriftsapp | guide-lang | `/oppskriftsbok-app/` (1) | `/sv/receptbok-app/` (1) | `/da/opskrifts-app/` (1) | `/en/recipe-book-app/` (1) | da-rike-sider.mjs, en-appsider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, nordiske-appsider.mjs, sv-rike-sider.mjs, undersider-alle-sprak.mjs |  | 2026-12-16 |
 | personvern | Personvern: Matlyst | juss | `/personvern.html` (1) | `/sv/integritet/` (1) | `/da/privatliv/` (1) | `/en/privacy/` (1) | juridisk-tekster.mjs |  | 2026-12-14 |
 | skapere | For matskapere og bloggere | guide-gammel, guide-kort | `/skapere/` (1) | `/sv/receptskapare/` (1) | `/da/opskriftsskabere/` (1) | `/en/recipe-creators/` (1) | undersider-alle-sprak.mjs |  | 2026-11-19 |
 | slett-konto | Slett konto: Matlyst | juss | `/slett-konto.html` (1) | `/sv/radera-konto/` (1) | `/da/slet-konto/` (1) | `/en/delete-account/` (1) | juridisk-tekster.mjs |  | 2026-11-19 |
 | spiskammer | Spiskammer-app: se hva du har og lag mat av det | guide-lang | `/spiskammer-app/` (1) | `/sv/skafferi-app/` (1) | `/da/spisekammer-app/` (1) | `/en/pantry-app/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs, undersider-alle-sprak.mjs |  | 2026-12-16 |
-| tiktok-oppskrifter | Slik lagrer du oppskrifter fra TikTok | guide-lang | `/lagre-oppskrifter-fra-tiktok/` (1) | `/sv/spara-recept-fran-tiktok/` (1) | `/da/gem-opskrifter-fra-tiktok/` (1) | `/en/import-recipes-from-tiktok/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, import-guider-lokale.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
+| tiktok-oppskrifter | Slik lagrer du oppskrifter fra TikTok | guide-lang | `/lagre-oppskrifter-fra-tiktok/` (1) | `/sv/spara-recept-fran-tiktok/` (1) | `/da/gem-opskrifter-fra-tiktok/` (1) | `/en/import-recipes-from-tiktok/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, import-guider-lokale.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-12-16 |
 | tom-kjoleskapet | Tøm kjøleskapet med lagrede oppskrifter | guide-kort | `/tom-kjoleskapet/` (1) | `/sv/tom-kylskapet/` (1) | `/da/toem-koeleskabet/` (1) | `/en/empty-the-fridge/` (1) | undersider-alle-sprak.mjs |  | 2026-11-22 |
 | ukemeny | Ukemeny-app: planlegg middagene for uka | guide-kort | `/ukemeny/` (1) | `/sv/veckomeny-app/` (1) | `/da/madplan-app/` (1) | `/en/meal-plan-app/` (1) | en-appsider.mjs, nordiske-appsider.mjs, undersider-alle-sprak.mjs |  | 2026-12-16 |
 | vilkar | Brukervilkår: Matlyst | juss | `/vilkar.html` (1) | `/sv/villkor/` (1) | `/da/vilkaar/` (1) | `/en/terms/` (1) | juridisk-tekster.mjs |  | 2026-11-19 |
@@ -81,7 +81,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | omregner:temperatur | Enhetsomregnere for temperatur | omregner | `/verktoy/` (2) | `/sv/verktyg/` (2) | `/da/vaerktoejer/` (2) | `/en/tools/` (2) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-16 |
 | omregner:vekt | Enhetsomregnere for vekt | omregner | `/verktoy/` (12) | `/sv/verktyg/` (12) | `/da/vaerktoejer/` (12) | `/en/tools/` (12) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-16 |
 | omregner:volum | Enhetsomregnere for volum | omregner | `/verktoy/` (182) | `/sv/verktyg/` (182) | `/da/vaerktoejer/` (156) | `/en/tools/` (110) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-16 |
-| blogg | Bloggen (indeks og artikler) | blogg, guide-lang | `/blogg/` (6) | `/sv/blogg/` (4) | `/da/blog/` (4) | `/en/blog/` (5) | blogg.mjs, blogg-kilde/ (artikler) | blogg-kilde/, scripts/blogg.mjs | 2026-12-15 |
+| blogg | Bloggen (indeks og artikler) | blogg, guide-lang | `/blogg/` (6) | `/sv/blogg/` (4) | `/da/blog/` (4) | `/en/blog/` (5) | blogg.mjs, blogg-kilde/ (artikler) | blogg-kilde/, scripts/blogg.mjs | 2026-12-16 |
 | hoytider | Høytidssider (USA) | guide-lang |  |  |  | `/en/holidays/` (7) | en-hoytider/ |  | 2026-11-21 |
 
 ## Hull
@@ -220,7 +220,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **en** (1)
 
-- https://matlyst-app.no/en/alletiders-cookbook/ (2026-11-20)
+- https://matlyst-app.no/en/alletiders-cookbook/ (2026-12-16)
 
 ### beste-handleliste-app
 
@@ -238,7 +238,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **en** (1)
 
-- https://matlyst-app.no/en/best-grocery-list-app/ (2026-11-21)
+- https://matlyst-app.no/en/best-grocery-list-app/ (2026-12-16)
 
 ### beste-oppskriftsapp
 
@@ -256,7 +256,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **en** (1)
 
-- https://matlyst-app.no/en/best-recipe-app/ (2026-11-21)
+- https://matlyst-app.no/en/best-recipe-app/ (2026-12-16)
 
 ### beste-ukemeny-app
 
@@ -274,7 +274,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **en** (1)
 
-- https://matlyst-app.no/en/best-meal-planning-app/ (2026-11-21)
+- https://matlyst-app.no/en/best-meal-planning-app/ (2026-12-16)
 
 ### juleaften
 
@@ -478,7 +478,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **en** (1)
 
-- https://matlyst-app.no/en/import-recipes/ (2026-11-20)
+- https://matlyst-app.no/en/import-recipes/ (2026-12-16)
 
 ### instagram-oppskrifter
 
@@ -496,7 +496,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **en** (1)
 
-- https://matlyst-app.no/en/import-recipes-from-instagram/ (2026-11-21)
+- https://matlyst-app.no/en/import-recipes-from-instagram/ (2026-12-16)
 
 ### koket
 
@@ -586,7 +586,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **en** (1)
 
-- https://matlyst-app.no/en/recipe-book-app/ (2026-11-21)
+- https://matlyst-app.no/en/recipe-book-app/ (2026-12-16)
 
 ### personvern
 
@@ -676,7 +676,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **en** (1)
 
-- https://matlyst-app.no/en/import-recipes-from-tiktok/ (2026-11-20)
+- https://matlyst-app.no/en/import-recipes-from-tiktok/ (2026-12-16)
 
 ### tom-kjoleskapet
 
@@ -2337,7 +2337,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 - https://matlyst-app.no/en/blog/ (2026-11-21)
 - https://matlyst-app.no/en/blog/boiling-times/ (2026-11-21)
-- https://matlyst-app.no/en/blog/choose-recipe-organizer-app/ (2026-11-21)
+- https://matlyst-app.no/en/blog/choose-recipe-organizer-app/ (2026-12-16)
 - https://matlyst-app.no/en/blog/double-a-recipe/ (2026-11-20)
 - https://matlyst-app.no/en/blog/egg-float-test/ (2026-11-20)
 

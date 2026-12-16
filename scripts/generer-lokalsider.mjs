@@ -638,11 +638,8 @@ const veiledninger = {
       ['How do I import recipes from Instagram?', 'Open a public Instagram post or reel, tap Share, choose Share to and select Matlyst. Review the imported ingredients and instructions before saving.'],
       ['Is there a free app to import recipes from Instagram?', 'Matlyst includes a limited number of free link imports each month. Current limits, Pro features and prices are shown in the app before you buy.'],
       ['How do I extract a recipe from an Instagram reel?', 'Share the public reel with Matlyst. If the recipe is available in its caption, Matlyst can organise it into ingredients and instructions. It does not transcribe speech or text shown only inside the reel.'],
-      ['How can I convert an Instagram reel to a recipe?', 'Share the reel or paste its link in Matlyst. The app turns accessible recipe text into an editable recipe you can organise, plan and shop from.'],
       ['Where are imported Instagram recipes saved?', 'They are saved in your Matlyst recipe collection, not in Instagram. You can find them with search, organise them in folders and keep the original source link when it is available.'],
-      ['Can I copy a recipe from an Instagram caption on iPhone?', 'Yes. You can share the post directly to Matlyst, or copy accessible recipe text and paste it under Type it in.'],
       ['Can Matlyst import recipes from private Instagram accounts?', 'Not reliably. Matlyst needs access to the recipe information in a public post. Private, deleted, restricted or unavailable posts may not be readable.'],
-      ['Does Matlyst download the Instagram video?', 'No. Matlyst saves the structured recipe information and keeps the source link when available. It does not download the reel as a video file.'],
     ],
     cta: 'Save your next Instagram recipe',
   }, {
@@ -673,12 +670,9 @@ const veiledninger = {
     faq: [
       ['How can I extract a recipe from a TikTok video?', 'Share a public TikTok with Matlyst. If recipe information is available in the caption, Matlyst can organise it into ingredients and steps. It does not transcribe speech or text shown only inside the video.'],
       ['How do I save a TikTok recipe?', 'Open the TikTok, tap Share and choose Matlyst. Check the imported ingredients and method, then save the recipe to your collection. You can also paste the TikTok link into Matlyst.'],
-      ['How can I convert a TikTok recipe to text?', 'Share or paste the public TikTok link in Matlyst. The app turns the available recipe text into a structured recipe with separate ingredients and instructions.'],
       ['Can I copy a recipe from a TikTok caption?', 'Yes. You can share the TikTok directly with Matlyst, or copy accessible recipe text from the caption and paste it under Type it in.'],
       ['Is there an app for saving recipes from TikTok?', 'Matlyst lets you save recipe information from public TikToks, organise the recipes in folders and use them in your meal plan and shopping list.'],
-      ['Is there a free app that imports recipes?', 'Matlyst includes a limited number of free link imports each month. Current limits, Pro features and prices are shown in the app before you buy.'],
       ['What is the best way to save recipes from social media?', 'Save the recipe as structured ingredients and instructions, keep the source link and organise it somewhere searchable. Matlyst does this for supported public posts and links from TikTok, Instagram, YouTube and the web.'],
-      ['Can Matlyst import TikTok recipes in another language?', 'Yes. Matlyst can translate the ingredients and method into your selected app language. Review the imported recipe before cooking, especially quantities and translated ingredient names.'],
     ],
     cta: 'Save your next TikTok recipe',
   }, {

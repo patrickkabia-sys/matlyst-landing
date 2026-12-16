@@ -115,12 +115,12 @@ export const MARKED = {
       cta: 'Try Matlyst with your own recipes',
     },
     handleliste: {
-      title: 'Best grocery list apps: 6 shared lists compared',
-      description: 'Which grocery list app fits your household? Six apps compared on sharing, free plans, sorting by aisle, and lists made from recipes. With sources and dates.',
+      title: 'Grocery list app: 6 shared lists compared',
+      description: 'Which grocery list app should a family use? Six apps compared on free sharing, aisle sorting and lists built from recipes, with sources and dates.',
       h1: 'Best grocery list apps: six apps compared',
       lead: 'Here are six grocery list apps you can get in the US, compared on what the apps say about themselves.',
       kategori: 'a grocery list',
-      svar: 'If you just want a shared list for free, Bring! and AnyList say making and sharing lists is free, and Listonic and OurGroceries are free list apps built for sharing. If you want deals from nearby stores on the list, Bring! shows them. If you want to order online, AnyList works with Walmart, Instacart, Kroger, and more. If you want the list made from your recipes and meal plan, look at Matlyst or AnyList.',
+      svar: 'A good grocery list app lets the whole household share one list, sorts items by store aisle, and can build the list from your recipes. Bring!, Listonic, and OurGroceries are free to share, AnyList also builds lists from recipes, and Matlyst builds one from your recipes and meal plan, with household sharing in Pro.',
       valg: ul([
         '<strong>You want one shared list, for free:</strong> Bring! and AnyList say making and sharing lists is free. Listonic and OurGroceries are free to use, and both share lists across the household.',
         '<strong>You want the list made from recipes:</strong> Matlyst builds it from your saved recipes and meal plan. AnyList does too, and its meal plan takes AnyList Complete. OurGroceries adds a recipe’s ingredients in one tap.',
