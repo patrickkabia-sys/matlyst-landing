@@ -348,8 +348,12 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/": {
-  "hash": "5282813e35e888e2",
-  "dato": "2026-11-21"
+  "hash": "237d962e0f0fe910",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/and/": {
+  "hash": "08bf42c3fdb04a99",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/fisk/": {
   "hash": "af0ec729ddfa2956",
@@ -371,6 +375,14 @@
   "hash": "6d5d5e50dcd4b4ad",
   "dato": "2026-11-21"
  },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/julefrokost/": {
+  "hash": "704e43095a85d3bb",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/julemad/": {
+  "hash": "338fc22d81c91811",
+  "dato": "2026-12-16"
+ },
  "https://matlyst-app.no/da/hvor-meget-pr-person/kalkun/": {
   "hash": "ac7524feab72b9ea",
   "dato": "2026-12-08"
@@ -380,16 +392,32 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/kylling/": {
-  "hash": "915672693cfdad2c",
-  "dato": "2026-11-21"
+  "hash": "2ea3df25b6880ace",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/laks/": {
+  "hash": "5f815c1e2915f68b",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/lam/": {
+  "hash": "14da39192c58b9b5",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/pasta/": {
   "hash": "2779b65594a2e1e5",
   "dato": "2026-12-08"
  },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/rejer/": {
+  "hash": "156c722b49124437",
+  "dato": "2026-12-15"
+ },
  "https://matlyst-app.no/da/hvor-meget-pr-person/ris/": {
   "hash": "cb0522c374c1c87f",
   "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/hvor-meget-pr-person/risalamande/": {
+  "hash": "bfffc38873806ac3",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/importer-opskrifter/": {
   "hash": "b6c2c3896281b48a",
@@ -1948,8 +1976,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/en/how-much-per-person/chicken/": {
-  "hash": "61bffd87ebe4f57f",
-  "dato": "2026-11-21"
+  "hash": "26b88438eb5f527a",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/en/how-much-per-person/ham/": {
   "hash": "7df7f53d8d569b16",
@@ -1980,8 +2008,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/en/how-much-per-person/salad/": {
-  "hash": "1d80dfcadef53159",
-  "dato": "2026-11-21"
+  "hash": "8c0ea858616109c6",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/en/how-much-per-person/stuffing/": {
   "hash": "2c69d22795b36ade",
@@ -3376,8 +3404,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/mengde-per-person/julemat/": {
-  "hash": "75826368fbdf23ce",
-  "dato": "2026-11-21"
+  "hash": "7c9acb365641701a",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/mengde-per-person/kalkun/": {
   "hash": "5fc188c840a01948",
@@ -3396,16 +3424,16 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/mengde-per-person/kylling/": {
-  "hash": "0b43ac798d757de3",
-  "dato": "2026-11-21"
+  "hash": "b3bfe6f5969de372",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/mengde-per-person/laks/": {
-  "hash": "d650891132f35153",
-  "dato": "2026-11-21"
+  "hash": "ff3aeebefd09df89",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/mengde-per-person/lam/": {
-  "hash": "fb9fea0f2b370101",
-  "dato": "2026-11-21"
+  "hash": "29cfbe83fe4c2858",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/mengde-per-person/lutefisk/": {
   "hash": "04e67b872857e2f0",
@@ -3428,8 +3456,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/mengde-per-person/reker-og-skalldyr/": {
-  "hash": "80c8f7149b56d226",
-  "dato": "2026-11-21"
+  "hash": "a3c3905da7ce96dd",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/mengde-per-person/ribbe/": {
   "hash": "16839a912e7941d2",
@@ -3440,8 +3468,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/mengde-per-person/salat/": {
-  "hash": "54785bfa0105fddd",
-  "dato": "2026-11-21"
+  "hash": "e5a496d233ec3d80",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/mengde-per-person/spekemat/": {
   "hash": "e65adf1446bf70dc",
@@ -3808,52 +3836,80 @@
   "dato": "2026-12-08"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/": {
-  "hash": "e2cdc869ac4872d4",
-  "dato": "2026-11-21"
+  "hash": "108b3853b56126d9",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/biff/": {
-  "hash": "503cfa140ad6fa3e",
-  "dato": "2026-11-21"
+  "hash": "378a3891e4cd400e",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/buffe/": {
+  "hash": "fb446a6b8b5810aa",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/julbord/": {
+  "hash": "f7b68e526e25dfbf",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/julskinka/": {
-  "hash": "ef58b416f843229e",
-  "dato": "2026-11-21"
+  "hash": "5963837efd678c27",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/kalv/": {
+  "hash": "5856ec4397080871",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/korv/": {
-  "hash": "72ed7aa0c14716ea",
-  "dato": "2026-11-21"
+  "hash": "c04f55143322fd4b",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/kott/": {
-  "hash": "e9542b638d037f30",
-  "dato": "2026-11-21"
+  "hash": "389005fd88d182e8",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/kottfars/": {
-  "hash": "2743d8faa3cd622d",
-  "dato": "2026-11-21"
+  "hash": "f8eb59e24438f4f1",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/kyckling/": {
+  "hash": "4d79a6b836787af0",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/lam/": {
-  "hash": "2bf3ea96a5cd0546",
-  "dato": "2026-11-21"
+  "hash": "925da43d2431daa0",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/lax/": {
-  "hash": "c1aeba27a7a1527c",
-  "dato": "2026-11-21"
+  "hash": "c730feb3839d818f",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/midsommar/": {
+  "hash": "e39b9963401fdf34",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/pasta/": {
-  "hash": "90d80ce021c05eed",
-  "dato": "2026-11-21"
+  "hash": "7e9628654e63469a",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/potatis/": {
-  "hash": "46fe6b7a9298c546",
-  "dato": "2026-11-21"
+  "hash": "fb0a1f03b2a751a0",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/rakor/": {
+  "hash": "d502fa156493d6c6",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/ris/": {
-  "hash": "f117e8a24042d2f0",
-  "dato": "2026-11-21"
+  "hash": "9fa04e91b24f727a",
+  "dato": "2026-12-15"
+ },
+ "https://matlyst-app.no/sv/hur-mycket-per-person/sallad/": {
+  "hash": "57cfe6c996b1d716",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/svin/": {
-  "hash": "4bf5f2a0858431d7",
-  "dato": "2026-11-21"
+  "hash": "a94b7e455a3f1bc6",
+  "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/importera-recept/": {
   "hash": "ad54be423f31f2eb",

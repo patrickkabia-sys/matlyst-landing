@@ -13,7 +13,7 @@ import { synligTekst, tallUtenforData } from './hjelp/familievakt.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const ROT = { steketid: 'tillagningstid/', airfryer: 'airfryer/', erstatning: 'ersatta/', 'mengde-per-person': 'hur-mycket-per-person/' };
-const ANTALL = { steketid: 11, airfryer: 16, erstatning: 6, 'mengde-per-person': 11 };
+const ANTALL = { steketid: 11, airfryer: 16, erstatning: 6, 'mengde-per-person': 17 };
 const FAM = Object.keys(ROT);
 const familie = (id) => FAMILIER.find((f) => f.id === id);
 const data = (id) => lesData(fileURLToPath(familie(id).mappe), 'sv');

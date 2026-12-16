@@ -305,6 +305,199 @@ export const TEKST = {
       soster: [L('flaeskesteg', 'Hvor meget flæskesteg pr. person?'), L('kartofler', 'Hvor mange kartofler pr. person?'), ['/da/julefrokost/', 'Julefrokost derhjemme: plan, mængder og indkøbsliste']],
     }),
   },
+
+  and: {
+    varianter: [
+      { navn: 'Hel and, Madens Verdens mål', deler: [['mv-min', 'mv-maks']] },
+      { navn: 'Hel and, Danish Crowns mål', deler: [['dc-min', 'dc-maks']] },
+      { navn: 'Hel and som eneste kød', deler: ['dc-alene'] },
+      { navn: 'Hel and, når der også er flæskesteg', deler: ['dc-flaesk'] },
+      { navn: 'Andebryst som eneste kød', deler: ['dc-bryst'] },
+    ],
+    tekst: (h) => ({
+      ord: 'and',
+      title: 'Hvor stor skal en and være? Omregner og tabel',
+      h1: 'Hvor meget and pr. person?',
+      description: `Madens Verden regner ${h.r('mv-min', 'mv-maks')} rå and pr. voksen, Danish Crown ${h.r('dc-min', 'dc-maks')}. Til 4 personer passer en and på ${h.r('mv-4-min', 'mv-4-maks')}. Omregner og tabel.`,
+      lead: `De to kilder er ikke helt enige: ${h.k('mv-and')} regner ${h.r('mv-min', 'mv-maks')} rå and pr. voksen, og ${h.k('dc-julemad')} regner ${h.r('dc-min', 'dc-maks')}. Skriv hvor mange I er, så får du hele mængden.`,
+      svar: `${h.r('mv-min', 'mv-maks')} rå and pr. voksen (Madens Verden, 2025) eller ${h.r('dc-min', 'dc-maks')} (Danish Crown, 2026). Til 4 voksne passer en and på ${h.r('mv-4-min', 'mv-4-maks')}.`,
+      avsnitt: [
+        ['Det siger kilderne', p(`${h.k('mv-and')} skriver, at du som udgangspunkt kan regne med ${h.r('mv-min', 'mv-maks')} rå and pr. voksen. ${h.k('dc-julemad')} har en tommelfingerregel på ${h.r('dc-min', 'dc-maks')} rå vægt pr. person, og i en tabel ${h.t('dc-alene')} pr. voksen, når anden er det eneste kød.`, 'Omregneren starter med Madens Verdens tal. Vælg Danish Crowns mål i listen, hvis du vil sammenligne.')],
+        ['Hvor stor skal anden være', p(`Madens Verden giver en størrelse efter antal gæster: til 4 personer ${h.r('mv-4-min', 'mv-4-maks')} og til 5-6 personer ${h.r('mv-6-min', 'mv-6-maks')}.`)],
+        ['Når der også er anden mad', p(`${h.s('mindre')} Danish Crown regner ${h.t('dc-flaesk')} rå and pr. voksen, når der også er flæskesteg, og ${h.t('dc-bryst')} andebryst, når det er det eneste kød.`, `${h.s('rester')}`, 'Børn tæller som en halv voksen i omregneren, sådan som Madens Verden skriver.')],
+      ],
+      faq: [
+        ['Hvor meget and pr. person?', `${h.k('mv-and')} regner ${h.r('mv-min', 'mv-maks')} rå and pr. voksen. ${h.k('dc-julemad')} regner ${h.r('dc-min', 'dc-maks')}.`],
+        ['Hvor stor skal anden være til 4 personer?', `${h.k('mv-and')} anbefaler en and på ${h.r('mv-4-min', 'mv-4-maks')} til 4 personer.`],
+        ['Hvor stor skal anden være til 6 personer?', `${h.k('mv-and')} anbefaler en and på ${h.r('mv-6-min', 'mv-6-maks')} til 5-6 personer.`],
+        ['Hvor meget andebryst pr. person?', `${h.k('dc-julemad')} regner ${h.t('dc-bryst')} andebryst pr. voksen, når det er det eneste kød.`],
+      ],
+      soster: [['/da/stegetid/and/', 'Hvor længe skal anden have i ovnen?'], L('flaeskesteg', 'Hvor meget flæskesteg pr. person?'), L('risalamande', 'Hvor meget risalamande pr. person?'), L('julemat', 'Hvor meget julemad pr. person?')],
+    }),
+  },
+
+  risalamande: {
+    varianter: [{ navn: 'Færdig risalamande uden sauce', deler: ['pp'] }],
+    tekst: (h) => ({
+      ord: 'risalamande',
+      title: 'Hvor meget risalamande pr. person? Omregner',
+      h1: 'Hvor meget risalamande pr. person?',
+      description: `Danish Crown (2026): ${h.t('pp')} færdig risalamande pr. person, også til børn. Til 8 personer er det ${h.sum('pp', 8)}. Omregner og tabel for to til tolv.`,
+      lead: `${h.k('dc-julemad')} regner ${h.t('pp')} færdig risalamande pr. person, også til børn. Skriv hvor mange I er, så får du hele mængden.`,
+      svar: `${h.t('pp')} færdig risalamande pr. person, uden sauce (Danish Crown, 2026). Til 4 personer er det ${h.sum('pp', 4)}.`,
+      avsnitt: [
+        ['Børn og risalamande', p(`${h.s('barnhel', { med: false })} Skriv derfor børnene ind som voksne i omregneren, når det gælder risalamande. Ellers regner omregneren hvert barn som en halv voksen, sådan som Madens Verden skriver for almindelig middagsmad.`)],
+        ['Lidt ekstra', p(`${h.s('ekstra')}`, `Med ${h.t('pp')} pr. person bliver det ${h.sum('pp', 10)} risalamande til 10 personer.`)],
+      ],
+      faq: [
+        ['Hvor meget risalamande pr. person?', `${h.k('dc-julemad')} regner ${h.t('pp')} færdig risalamande pr. person, også til børn.`],
+        ['Hvor meget risalamande til 10 personer?', `Med ${h.t('pp')} pr. person bliver det ${h.sum('pp', 10)} færdig risalamande til 10 personer.`],
+        ['Skal børn have en hel portion risalamande?', `${h.s('barnhel')}`],
+      ],
+      soster: [L('julemat', 'Hvor meget julemad pr. person?'), L('and', 'Hvor meget and pr. person?'), L('flaeskesteg', 'Hvor meget flæskesteg pr. person?')],
+    }),
+  },
+
+  julefrokost: {
+    varianter: [
+      { navn: 'Sild', deler: [['sild-min', 'sild-maks']] },
+      { navn: 'Rejer', deler: [['rejer-min', 'rejer-maks']] },
+      { navn: 'Pålæg', deler: [['paalaeg-min', 'paalaeg-maks']] },
+      { navn: 'Kød pr. ret, når der er mange retter', deler: [['koed-flere-min', 'koed-flere-maks']] },
+      { navn: 'Hovedret med én slags kød', deler: ['koed-en'] },
+      { navn: 'Kød med ben, rå vægt', deler: ['koed-ben'] },
+      { navn: 'Kogte kartofler', deler: [['kartofler-min', 'kartofler-maks']] },
+      { navn: 'Sovs til de varme retter', deler: ['sovs'] },
+      { navn: 'Rødkål', deler: [['roedkaal-min', 'roedkaal-maks']] },
+      { navn: 'Remoulade', deler: [['remoulade-min', 'remoulade-maks']] },
+    ],
+    tekst: (h) => ({
+      ord: 'julefrokost',
+      title: 'Hvor meget mad pr. person til julefrokost? Omregner',
+      h1: 'Hvor meget mad pr. person til julefrokost?',
+      description: `Danish Crown (2026): ${h.r('sild-min', 'sild-maks')} sild, ${h.r('rejer-min', 'rejer-maks')} rejer og ${h.r('koed-flere-min', 'koed-flere-maks')} kød pr. ret pr. person. Omregner og tabel for to til tolv.`,
+      lead: `Til et koldt bord med mange retter regner Danish Crown med ${h.r('sild-min', 'sild-maks')} sild og ${h.r('rejer-min', 'rejer-maks')} rejer pr. person, og ${h.r('koed-flere-min', 'koed-flere-maks')} kød pr. ret. Vælg i omregneren, og skriv hvor mange I er.`,
+      svar: `${h.r('sild-min', 'sild-maks')} sild, ${h.r('rejer-min', 'rejer-maks')} rejer og ${h.r('paalaeg-min', 'paalaeg-maks')} pålæg pr. person (Danish Crown, 2026). Kød er ${h.r('koed-flere-min', 'koed-flere-maks')} pr. person pr. ret.`,
+      avsnitt: [
+        ['Det kolde bord', p(`${h.k('dc-julefrokost')} har disse mål pr. person: sild ${h.r('sild-min', 'sild-maks')}, rejer ${h.r('rejer-min', 'rejer-maks')} og pålæg ${h.r('paalaeg-min', 'paalaeg-maks')}. Fiskefilet er 1-2 mindre fileter pr. person, og æg er et halvt til et helt pr. person, alt efter hvor mange andre retter der serveres.`, `${h.s('mange')}`)],
+        ['De varme retter og tilbehør', p(`Kød er ${h.r('koed-flere-min', 'koed-flere-maks')} pr. person pr. ret, når der er mange retter. Med kun én slags kød regner Danish Crown ${h.t('koed-en')} rå vægt pr. voksen, og ${h.t('koed-ben')} rå vægt, når kødet har ben.`, `Kogte kartofler er ${h.r('kartofler-min', 'kartofler-maks')}, sovs ${h.t('sovs')} og rødkål ${h.r('roedkaal-min', 'roedkaal-maks')}. Remoulade er ${h.r('remoulade-min', 'remoulade-maks')}. Rugbrød er 2-3 skiver pr. person.`, 'Børn tæller som en halv voksen i omregneren.')],
+      ],
+      faq: [
+        ['Hvor meget sild pr. person til julefrokost?', `${h.k('dc-julefrokost')} regner ${h.r('sild-min', 'sild-maks')} sild pr. person.`],
+        ['Hvor mange rejer pr. person til julefrokost?', `${h.k('dc-julefrokost')} regner ${h.r('rejer-min', 'rejer-maks')} rejer pr. person, når de er en del af det kolde bord.`],
+        ['Hvor meget kød pr. person til julefrokost?', `Når der er mange retter, regner ${h.k('dc-julefrokost')} ${h.r('koed-flere-min', 'koed-flere-maks')} kød pr. person pr. ret.`],
+        ['Hvor meget sild til 10 personer?', `Med ${h.r('sild-min', 'sild-maks')} pr. person bliver det ${h.sumR('sild-min', 'sild-maks', 10)} sild til 10 personer.`],
+      ],
+      soster: [['/da/julefrokost/', 'Julefrokost derhjemme: plan, mængder og indkøbsliste'], L('rejer', 'Hvor mange rejer pr. person?'), L('julemat', 'Hvor meget julemad pr. person?'), L('flaeskesteg', 'Hvor meget flæskesteg pr. person?')],
+    }),
+  },
+
+  'reker-og-skalldyr': {
+    varianter: [
+      { navn: 'Rejer med skal som hovedret', deler: ['hoved'] },
+      { navn: 'Rejer med skal på buffet', deler: ['buffet'] },
+      { navn: 'Rejer på julefrokostbordet', deler: [['jul-min', 'jul-maks']] },
+    ],
+    tekst: (h) => ({
+      ord: 'rejer',
+      title: 'Hvor mange rejer pr. person? Omregner og tabel',
+      h1: 'Hvor mange rejer pr. person?',
+      description: `Arla (2026): ca. ${h.t('hoved')} rejer med skal pr. person som hovedret og ${h.t('buffet')} på buffet. Omregner og tabel for to til tolv voksne.`,
+      lead: `Er rejerne hovedretten, regner Arla med ca. ${h.t('hoved')} rejer med skal pr. person. På en buffet er det ca. ${h.t('buffet')}. Skriv hvor mange I er, så får du hele mængden.`,
+      svar: `Ca. ${h.t('hoved')} rejer med skal pr. person som hovedret, og ca. ${h.t('buffet')} på buffet (Arla, 2026). Til 4 voksne er det ${h.sum('hoved', 4)} med skal.`,
+      avsnitt: [
+        ['Med skal', p(`${h.k('arla-rejer')} skriver ca. ${h.t('hoved')} rejer pr. person med skal, hvis rejer er hoveddelen af måltidet, og ca. ${h.t('buffet')} med skal til buffet eller som en mindre del af måltidet. Tallene gælder vægten med skal.`, `${h.s('skaldyr')}`)],
+        ['Rejer på julefrokostbordet', p(`Danish Crown regner ${h.r('jul-min', 'jul-maks')} rejer pr. person, hvis de serveres som en del af det kolde bord (${h.kp('dc-julefrokost')}).`, 'Børn tæller som en halv voksen i omregneren.')],
+      ],
+      faq: [
+        ['Hvor mange rejer pr. person?', `${h.k('arla-rejer')} regner ca. ${h.t('hoved')} rejer med skal pr. person som hovedret, og ca. ${h.t('buffet')} på buffet.`],
+        ['Hvor mange rejer til 8 personer?', `Som hovedret bliver det ${h.sum('hoved', 8)} med skal, og på buffet ${h.sum('buffet', 8)}.`],
+        ['Hvor mange rejer pr. person til julefrokost?', `${h.k('dc-julefrokost')} regner ${h.r('jul-min', 'jul-maks')} rejer pr. person på det kolde bord.`],
+      ],
+      soster: [L('julefrokost', 'Hvor meget mad pr. person til julefrokost?'), L('laks', 'Hvor meget laks pr. person?'), L('fisk', 'Hvor meget fisk pr. person?')],
+    }),
+  },
+
+  laks: {
+    varianter: [
+      { navn: 'Laks som hovedret', deler: [['hoved-min', 'hoved-maks']] },
+      { navn: 'Rå laksefilet uden ben', deler: [['filet-min', 'filet-maks']] },
+      { navn: 'Laks med meget tilbehør', deler: ['tilbehor'] },
+    ],
+    tekst: (h) => ({
+      ord: 'laks',
+      title: 'Hvor meget laks pr. person? Omregner og tabel',
+      h1: 'Hvor meget laks pr. person?',
+      description: `Madens Verden regner ${h.r('hoved-min', 'hoved-maks')} laks pr. voksen som hovedret og ${h.t('tilbehor')}, når der er meget tilbehør. Omregner og tabel for to til tolv.`,
+      lead: `${h.k('mv-laks')} regner normalt ${h.r('hoved-min', 'hoved-maks')} laks pr. voksen som hovedret. Er der meget tilbehør, kan ${h.t('tilbehor')} være tilstrækkeligt. Skriv hvor mange I er, så får du hele mængden.`,
+      svar: `${h.r('hoved-min', 'hoved-maks')} laks pr. voksen som hovedret (Madens Verden, 2026). Til 4 voksne er det ${h.sumR('hoved-min', 'hoved-maks', 4)}.`,
+      avsnitt: [
+        ['Det siger kilderne', p(`${h.k('mv-laks')} skriver ${h.r('hoved-min', 'hoved-maks')} laks pr. voksen som hovedret, og ${h.t('tilbehor')}, når der er meget tilbehør. ${h.k('mv-perperson')} nævner ${h.r('filet-min', 'filet-maks')} rå laksefilet uden ben pr. person til en almindelig hovedret.`, 'Børn tæller som en halv voksen i omregneren, sådan som Madens Verden skriver.')],
+        ['Hel laks og mængder til mange', p('Tallene gælder filet. Kilderne giver ikke en særskilt vægt pr. person for en hel laks.', 'Tider for laks i ovnen står på <a href="/da/stegetid/laks-i-ovn/">hvor længe skal laks have i ovnen</a>.')],
+      ],
+      faq: [
+        ['Hvor meget laks pr. person?', `${h.k('mv-laks')} regner ${h.r('hoved-min', 'hoved-maks')} laks pr. voksen som hovedret.`],
+        ['Hvor meget laks til 6 personer?', `Med ${h.r('hoved-min', 'hoved-maks')} pr. person bliver det ${h.sumR('hoved-min', 'hoved-maks', 6)} laks til 6 voksne.`],
+        ['Hvor meget laks skal børn have?', 'Omregneren regner hvert barn som en halv voksen, sådan som Madens Verden skriver for børn mellem cirka 4 og 10 år.'],
+      ],
+      soster: [['/da/stegetid/laks-i-ovn/', 'Hvor længe skal laks have i ovnen?'], L('fisk', 'Hvor meget fisk pr. person?'), L('rejer', 'Hvor mange rejer pr. person?')],
+    }),
+  },
+
+  lam: {
+    varianter: [
+      { navn: 'Udbenet lammekød', deler: [['uden-min', 'uden-maks']] },
+      { navn: 'Lam med ben', deler: [['ben-min', 'ben-maks']] },
+    ],
+    tekst: (h) => ({
+      ord: 'lam',
+      title: 'Hvor meget lam pr. person? Omregner og tabel',
+      h1: 'Hvor meget lam pr. person?',
+      description: `Madens Verden (2025): ${h.r('uden-min', 'uden-maks')} udbenet lammekød pr. person og ${h.r('ben-min', 'ben-maks')} med ben. Omregner og tabel for to til tolv voksne.`,
+      lead: `${h.k('mv-lam')} regner ${h.r('uden-min', 'uden-maks')} udbenet lammekød pr. person. Har udskæringen ben, er det ${h.r('ben-min', 'ben-maks')}. Skriv hvor mange I er, så får du hele mængden.`,
+      svar: `${h.r('uden-min', 'uden-maks')} udbenet lammekød pr. person, og ${h.r('ben-min', 'ben-maks')} med ben (Madens Verden, 2025). Til 6 voksne er det ${h.sumR('uden-min', 'uden-maks', 6)} udbenet.`,
+      avsnitt: [
+        ['Med eller uden ben', p(`${h.s('uden', { med: false })}`, 'Børn tæller som en halv voksen i omregneren.')],
+      ],
+      faq: [
+        ['Hvor meget lam pr. person?', `${h.k('mv-lam')} regner ${h.r('uden-min', 'uden-maks')} udbenet lammekød pr. person.`],
+        ['Hvor meget lam til 8 personer?', `Udbenet bliver det ${h.sumR('uden-min', 'uden-maks', 8)}, og med ben ${h.sumR('ben-min', 'ben-maks', 8)} til 8 voksne.`],
+      ],
+      soster: [['/da/stegetid/lammekoelle/', 'Hvor længe skal en lammekølle have i ovnen?'], L('flaeskesteg', 'Hvor meget flæskesteg pr. person?'), L('kalkun', 'Hvor meget kalkun pr. person?')],
+    }),
+  },
+
+  julemat: {
+    varianter: [
+      { navn: 'Flæskesteg med ben som eneste kød', deler: ['flaesk-ben'] },
+      { navn: 'Flæskesteg uden ben som eneste kød', deler: ['flaesk-uden'] },
+      { navn: 'Hvide kartofler', deler: ['kartofler'] },
+      { navn: 'Rødkål', deler: ['roedkaal'] },
+      { navn: 'Sovs', deler: ['sovs'] },
+      { navn: 'Risalamande uden sauce', deler: ['risalamande'] },
+      { navn: 'Franske kartofler eller chips', deler: [['chips-min', 'chips-maks']] },
+      { navn: 'Medister', deler: ['medister'] },
+    ],
+    tekst: (h) => ({
+      ord: 'julemad',
+      title: 'Hvor meget julemad pr. person? Omregner og tabel',
+      h1: 'Hvor meget julemad pr. person?',
+      description: `Danish Crown (2026): ${h.t('flaesk-ben')} flæskesteg med ben, ${h.t('kartofler')} kartofler, ${h.t('roedkaal')} rødkål og ${h.t('risalamande')} risalamande pr. voksen. Omregner og tabel.`,
+      lead: `Danish Crown samler målene til julemiddagen: kød, kartofler, rødkål, sovs og risalamande pr. voksen. Vælg i omregneren, og skriv hvor mange I er.`,
+      svar: `${h.t('flaesk-ben')} flæskesteg med ben, ${h.t('kartofler')} kartofler, ${h.t('roedkaal')} rødkål, ${h.t('sovs')} sovs og ${h.t('risalamande')} risalamande pr. voksen (Danish Crown, 2026).`,
+      avsnitt: [
+        ['Kød og tilbehør', p(`${h.k('dc-julemad')} regner rå vægt pr. voksen: flæskesteg med ben ${h.t('flaesk-ben')} og uden ben ${h.t('flaesk-uden')} som eneste kød, og medister ${h.t('medister')}. Kartofler er ${h.t('kartofler')}, rødkål ${h.t('roedkaal')} og sovs ${h.t('sovs')}. ${h.s('smaa', { med: false })}`, `Til franske kartofler eller chips regner Danish Crown ${h.r('chips-min', 'chips-maks')} pr. person.`)],
+        ['Dessert og sovs', p(`Risalamande er ${h.t('risalamande')} uden sauce pr. person. Til 4 personer regner Danish Crown med mindst 8 dl sovs.`, 'Børn tæller som en halv voksen i omregneren. Til risalamande skriver Danish Crown, at børn bør have en hel portion.')],
+        ['Flere sider om julemaden', '<ul><li><a href="/da/hvor-meget-pr-person/flaeskesteg/">Hvor meget flæskesteg pr. person?</a></li><li><a href="/da/hvor-meget-pr-person/and/">Hvor meget and pr. person?</a></li><li><a href="/da/hvor-meget-pr-person/risalamande/">Hvor meget risalamande pr. person?</a></li></ul>'],
+      ],
+      faq: [
+        ['Hvor meget julemad pr. person?', `Danish Crown regner ${h.t('flaesk-ben')} flæskesteg med ben, ${h.t('kartofler')} kartofler, ${h.t('roedkaal')} rødkål og ${h.t('risalamande')} risalamande pr. voksen.`],
+        ['Hvor meget sovs til juleaften?', `${h.k('dc-julemad')} regner ${h.t('sovs')} sovs pr. voksen, og mindst 8 dl, hvis I er 4 personer.`],
+        ['Hvor meget julemad til 8 personer?', `Med flæskesteg med ben bliver det ${h.sum('flaesk-ben', 8)} kød, ${h.sum('kartofler', 8)} kartofler og ${h.sum('roedkaal', 8)} rødkål til 8 voksne.`],
+      ],
+      soster: [L('flaeskesteg', 'Hvor meget flæskesteg pr. person?'), L('and', 'Hvor meget and pr. person?'), L('risalamande', 'Hvor meget risalamande pr. person?'), ['/da/juleaften/', 'Juleaften: tidsplan for and og flæskesteg']],
+    }),
+  },
 };
 
 function p(...xs) { return xs.filter(Boolean).map((x) => `<p>${x}</p>`).join(''); }

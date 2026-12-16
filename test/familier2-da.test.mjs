@@ -13,7 +13,7 @@ import { NORSKE_RESTORD } from './hjelp/restord.mjs';
 import { synligTekst, tallUtenforData } from './hjelp/familievakt.mjs';
 
 const ROT = { steketid: 'stegetid/', airfryer: 'airfryer/', erstatning: 'erstatning/', 'mengde-per-person': 'hvor-meget-pr-person/' };
-const ANTALL = { steketid: 12, airfryer: 12, erstatning: 9, 'mengde-per-person': 11 };
+const ANTALL = { steketid: 12, airfryer: 12, erstatning: 9, 'mengde-per-person': 18 };
 const FAM = Object.keys(ROT);
 const ROTMAPPE = fileURLToPath(new URL('..', import.meta.url));
 const familie = (id) => FAMILIER.find((f) => f.id === id);
@@ -109,7 +109,7 @@ test('samme rad-id på nb, da og en gir hreflang, og en vare uten norsk motstykk
 });
 
 test('varene uten dansk kildetall holdes ute: ingen side om vaniljesukker, gær, ribbensteg, gås eller fiskepinde', () => {
-  for (const [id, slug] of [['erstatning', 'vaniljesukker'], ['erstatning', 'gaer'], ['erstatning', 'hvidvin'], ['steketid', 'ribbensteg'], ['steketid', 'gaas'], ['airfryer', 'fiskepinde'], ['airfryer', 'poelser'], ['mengde-per-person', 'and']]) {
+  for (const [id, slug] of [['erstatning', 'vaniljesukker'], ['erstatning', 'gaer'], ['erstatning', 'hvidvin'], ['steketid', 'ribbensteg'], ['steketid', 'gaas'], ['airfryer', 'fiskepinde'], ['airfryer', 'poelser']]) {
     assert.equal(data(id).rader.some((r) => r.slug === slug), false, `${id}/${slug}`);
   }
 });
