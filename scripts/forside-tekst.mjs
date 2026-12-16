@@ -279,7 +279,7 @@ export const TEKST = {
       // Man holder inne på en rett for å endre porsjonene.
       handle: {
         tittel: 'Handle',
-        tekst: 'Trenger flere retter det samme, står det på én linje. Hold inne på en rett for å endre porsjonene, så følger mengdene med.',
+        tekst: 'Trenger flere retter det samme, står det på én linje. Hold inne på en rett for å endre porsjonene, så følger mengdene med. I Norge kan du sende lista til Oda-kurven.',
         aria: 'Fra appen: handlelista for fire retter. Hvitløk trengs i tre av dem og står på én linje. Det holdes inne på kyllingsuppa, Endre porsjoner velges, porsjonene økes fra 4 til 6, og hvitløk, gulrot og dill øker med.',
         // De fire rettene handlelisten er laget for (merkelapper øverst).
         // EKSEMPEL
