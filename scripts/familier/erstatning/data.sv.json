@@ -7,63 +7,70 @@
       "utgiver": "KronJäst",
       "aar": 2026,
       "adresse": "https://kronjast.se/fragor-och-svar/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "kronlex": {
       "navn": "Baklexikon",
       "utgiver": "KronJäst",
       "aar": 2026,
       "adresse": "https://kronjast.se/baklexikon/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "kungs": {
       "navn": "Vad ska jag använda för att ersätta Kungsörnens Lantvetemjöl? (kundforum)",
       "utgiver": "Kungsörnen",
       "aar": 2026,
       "adresse": "https://forum.kungsornen.se/org/kungsornen/d/lantvetemjol-85fd/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "dfar": {
       "navn": "Farinsocker",
       "utgiver": "Dansukker",
       "aar": 2026,
       "adresse": "https://www.dansukker.se/se/produkter/alla-produkter/farinsocker",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "dstro": {
       "navn": "Strösocker 1 kg",
       "utgiver": "Dansukker",
       "aar": 2026,
       "adresse": "https://www.dansukker.se/se/produkter/alla-produkter/strosocker-1-kg",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "dbfs": {
       "navn": "Brun Farin Strö",
       "utgiver": "Dansukker",
       "aar": 2026,
       "adresse": "https://www.dansukker.se/se/produkter/alla-produkter/brun-farin-stro",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "dflor": {
       "navn": "Florsocker",
       "utgiver": "Dansukker",
       "aar": 2026,
       "adresse": "https://www.dansukker.se/se/produkter/alla-produkter/florsocker",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "dvan": {
       "navn": "Vaniljsocker",
       "utgiver": "Dansukker",
       "aar": 2026,
       "adresse": "https://www.dansukker.se/se/produkter/alla-produkter/vaniljsocker",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "dsylt": {
       "navn": "Syltsocker",
       "utgiver": "Dansukker",
       "aar": 2026,
       "adresse": "https://www.dansukker.se/se/produkter/alla-produkter/syltsocker",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
+    },
+    "allergimat": {
+      "navn": "Alternativ till ägg (guide)",
+      "utgiver": "Allergimat",
+      "aar": 2025,
+      "adresse": "https://allergimat.se/fakta-och-rad/guider-och-tips/76-alternativ-till-agg-sa-ersatter-du-agg-i-matlagning-och-bakning",
+      "hentet": "2026-12-16"
     }
   },
   "rader": [
@@ -72,7 +79,7 @@
       "slug": "jast",
       "navn": "Färsk jäst och torrjäst",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "torr-g": {
@@ -113,11 +120,89 @@
       }
     },
     {
+      "id": "egg",
+      "slug": "agg",
+      "navn": "Ägg",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "chia": {
+          "verdi": 1,
+          "enhet": "msk",
+          "kilde": "allergimat",
+          "merknad": "Blanda 1 msk krossade linfrön eller chiafrön med 3 msk vatten."
+        },
+        "chia-vatten": {
+          "verdi": 3,
+          "enhet": "msk",
+          "kilde": "allergimat",
+          "merknad": "Blanda 1 msk krossade linfrön eller chiafrön med 3 msk vatten."
+        },
+        "chia-tid-min": {
+          "verdi": 5,
+          "enhet": "minuter",
+          "kilde": "allergimat",
+          "merknad": "Låt svälla i 5–10 minuter."
+        },
+        "chia-tid-maks": {
+          "verdi": 10,
+          "enhet": "minuter",
+          "kilde": "allergimat",
+          "merknad": "Låt svälla i 5–10 minuter."
+        },
+        "mos": {
+          "verdi": 0.25,
+          "enhet": "dl",
+          "kilde": "allergimat",
+          "merknad": "Använd ¼ dl osötat äppelmos per ägg."
+        },
+        "tofu": {
+          "verdi": 0.25,
+          "enhet": "dl",
+          "kilde": "allergimat",
+          "merknad": "Använd ca ¼ dl mixad silken tofu per ägg."
+        },
+        "spad": {
+          "verdi": 3,
+          "enhet": "msk",
+          "kilde": "allergimat",
+          "merknad": "3 msk kikärtsspad motsvarar 1 ägg."
+        },
+        "olja": {
+          "verdi": 1,
+          "enhet": "msk",
+          "kilde": "allergimat",
+          "merknad": "Blanda 1 msk vegetabilisk olja + 1 msk vinäger + 1 tsk bakpulver. Ersätter 1 ägg."
+        },
+        "vinager": {
+          "verdi": 1,
+          "enhet": "msk",
+          "kilde": "allergimat",
+          "merknad": "Blanda 1 msk vegetabilisk olja + 1 msk vinäger + 1 tsk bakpulver. Ersätter 1 ägg."
+        },
+        "bakpulver": {
+          "verdi": 1,
+          "enhet": "tsk",
+          "kilde": "allergimat",
+          "merknad": "Blanda 1 msk vegetabilisk olja + 1 msk vinäger + 1 tsk bakpulver. Ersätter 1 ägg."
+        }
+      },
+      "tekst": {
+        "funktion": "allergimat|Vilket äggalternativ du ska använda beror därför på vilken funktion ägget har i receptet.",
+        "banan": "allergimat|Använd ½ mosad banan för att ersätta ett ägg.",
+        "sot": "allergimat|Tillför sötma och fukt, men påverkar smaken.",
+        "prova": "allergimat|Vissa ersättare fungerar bättre i vissa recept än andra.",
+        "pulver": "allergimat|Blandningar som No Egg eller Orgran fungerar ofta till det mesta.",
+        "vispa": "kronlex|Vätskan går att vispa upp på samma sätt som äggvita."
+      }
+    },
+    {
       "id": "hvetemel",
       "slug": "lantvetemjol",
       "navn": "Lantvetemjöl",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "vete": {
@@ -142,7 +227,7 @@
       "slug": "brun-farin",
       "navn": "Strösocker och brun farin",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "far-dl": {
@@ -194,7 +279,7 @@
       "slug": "florsocker",
       "navn": "Florsocker och strösocker",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "hundra": {
@@ -240,7 +325,7 @@
       "slug": "vaniljsocker",
       "navn": "Vaniljsocker",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "van-dl": {
@@ -292,7 +377,7 @@
       "slug": "syltsocker",
       "navn": "Syltsocker",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "dl": {

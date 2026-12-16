@@ -6,7 +6,7 @@ Dokumentet ligger i `docs/`, som ikke publiseres (se `exclude` i `_config.yml`),
 
 ## Totaler
 
-Sider i sitemap: **1493**. Sider utenfor sitemap (noindex og tjenestesider): 44.
+Sider i sitemap: **1493**. Sider utenfor sitemap (noindex og tjenestesider): 45.
 
 | Språk | Sider |
 |---|---:|
@@ -18,11 +18,11 @@ Sider i sitemap: **1493**. Sider utenfor sitemap (noindex og tjenestesider): 44.
 
 | Sidetype | nb | sv | da | en | Sum |
 |---|---:|---:|---:|---:|---:|
-| blogg | 5 | 4 | 3 | 4 | 16 |
+| blogg | 5 | 3 | 3 | 4 | 15 |
 | forside | 1 | 1 | 1 | 1 | 4 |
 | guide-gammel | 3 |  |  |  | 3 |
 | guide-kort | 11 | 14 | 14 | 14 | 53 |
-| guide-lang | 155 | 117 | 118 | 170 | 560 |
+| guide-lang | 155 | 118 | 118 | 170 | 561 |
 | juss | 3 | 3 | 3 | 3 | 12 |
 | omregner | 233 | 232 | 206 | 174 | 845 |
 
@@ -68,7 +68,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | vilkar | Brukervilkår: Matlyst | juss | `/vilkar.html` (1) | `/sv/villkor/` (1) | `/da/vilkaar/` (1) | `/en/terms/` (1) | juridisk-tekster.mjs |  | 2026-11-19 |
 | familie:airfryer | Airfryer: tid og temperatur for vanlig mat | guide-lang | `/airfryer/` (20) | `/sv/airfryer/` (17) | `/da/airfryer/` (12) | `/en/air-fryer/` (18) | scripts/familier/airfryer/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/airfryer/data.da.json, scripts/familier/airfryer/data.en.json, scripts/familier/airfryer/data.nb.json, scripts/familier/airfryer/data.sv.json | 2026-12-08 |
 | familie:dl-til-gram | Dl til gram: kalkulator og tabell for 29 varer | omregner | `/verktoy/dl-til-gram/` (30) | `/sv/verktyg/dl-till-gram/` (29) | `/da/vaerktoejer/dl-til-gram/` (29) | `/en/tools/cups-to-grams/` (43) | scripts/familier/dl-til-gram/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-nordisk.mjs, mal-sv.mjs) | scripts/familier/dl-til-gram/data.da.json, scripts/familier/dl-til-gram/data.en.json, scripts/familier/dl-til-gram/data.nb.json, scripts/familier/dl-til-gram/data.sv.json | 2026-11-21 |
-| familie:erstatning | Erstatning: hva kan jeg bruke i stedet? | guide-lang | `/erstatning/` (19) | `/sv/ersatta/` (7) | `/da/erstatning/` (9) | `/en/substitutes/` (23) | scripts/familier/erstatning/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/erstatning/data.da.json, scripts/familier/erstatning/data.en.json, scripts/familier/erstatning/data.nb.json, scripts/familier/erstatning/data.sv.json | 2026-12-08 |
+| familie:erstatning | Erstatning: hva kan jeg bruke i stedet? | guide-lang | `/erstatning/` (19) | `/sv/ersatta/` (8) | `/da/erstatning/` (9) | `/en/substitutes/` (23) | scripts/familier/erstatning/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/erstatning/data.da.json, scripts/familier/erstatning/data.en.json, scripts/familier/erstatning/data.nb.json, scripts/familier/erstatning/data.sv.json | 2026-12-16 |
 | familie:frysing | Hvor lenge kan mat ligge i fryseren? Tabell med kilder | guide-lang | `/frysing/` (14) | `/sv/frysa/` (12) | `/da/kan-man-fryse/` (9) | `/en/can-you-freeze/` (22) | scripts/familier/frysing/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/frysing/data.da.json, scripts/familier/frysing/data.en.json, scripts/familier/frysing/data.nb.json, scripts/familier/frysing/data.sv.json | 2026-12-08 |
 | familie:holdbarhet | Hvor lenge holder maten seg i kjøleskapet? Tabell med kilder | guide-lang | `/holdbarhet/` (8) | `/sv/hallbarhet/` (11) | `/da/holdbarhed/` (11) | `/en/how-long-does-it-last/` (22) | scripts/familier/holdbarhet/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/holdbarhet/data.da.json, scripts/familier/holdbarhet/data.en.json, scripts/familier/holdbarhet/data.nb.json, scripts/familier/holdbarhet/data.sv.json | 2026-12-08 |
 | familie:kjernetemperatur | Kjernetemperatur: tabell for kjøtt og fisk | guide-lang | `/kjernetemperatur/` (15) | `/sv/innertemperatur/` (7) | `/da/kernetemperatur/` (13) | `/en/internal-temperature/` (16) | scripts/familier/kjernetemperatur/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/kjernetemperatur/data.da.json, scripts/familier/kjernetemperatur/data.en.json, scripts/familier/kjernetemperatur/data.nb.json, scripts/familier/kjernetemperatur/data.sv.json | 2026-12-08 |
@@ -81,7 +81,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | omregner:temperatur | Enhetsomregnere for temperatur | omregner | `/verktoy/` (2) | `/sv/verktyg/` (2) | `/da/vaerktoejer/` (2) | `/en/tools/` (2) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
 | omregner:vekt | Enhetsomregnere for vekt | omregner | `/verktoy/` (12) | `/sv/verktyg/` (12) | `/da/vaerktoejer/` (12) | `/en/tools/` (12) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
 | omregner:volum | Enhetsomregnere for volum | omregner | `/verktoy/` (182) | `/sv/verktyg/` (182) | `/da/vaerktoejer/` (156) | `/en/tools/` (110) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
-| blogg | Bloggen (indeks og artikler) | blogg, guide-lang | `/blogg/` (6) | `/sv/blogg/` (5) | `/da/blog/` (4) | `/en/blog/` (5) | blogg.mjs, blogg-kilde/ (artikler) | blogg-kilde/, scripts/blogg.mjs | 2026-12-15 |
+| blogg | Bloggen (indeks og artikler) | blogg, guide-lang | `/blogg/` (6) | `/sv/blogg/` (4) | `/da/blog/` (4) | `/en/blog/` (5) | blogg.mjs, blogg-kilde/ (artikler) | blogg-kilde/, scripts/blogg.mjs | 2026-12-15 |
 | hoytider | Høytidssider (USA) | guide-lang |  |  |  | `/en/holidays/` (7) | en-hoytider/ |  | 2026-11-21 |
 
 ## Hull
@@ -96,7 +96,7 @@ Ingen.
 |---|---:|---|
 | familie:airfryer | 20 | nb: 8 (andebryst, baked-potato, bakt-potet, flaeskesteg, flaskfile, hel-kylling, ...); sv: 11 (andebryst, baked-potato, biff, flaeskesteg, frossen-mat, polser, ...); da: 16 (baked-potato, bakt-potet, biff, fiskepinner, flaskfile, frossen-mat, ...); en: 9 (andebryst, bakt-potet, fiskepinner, flaskfile, hel-kylling, kjottboller, ...) |
 | familie:dl-til-gram | 40 | nb: 26 (active-dry-yeast, baking-powder, black-beans, blueberries, bread-flour, breadcrumbs, ...); sv: 27 (active-dry-yeast, baking-powder, black-beans, blueberries, bread-flour, breadcrumbs, ...); da: 27 (active-dry-yeast, baking-powder, black-beans, blueberries, bread-flour, breadcrumbs, ...); en: 13 (bulgur, chiafro, couscous, grotris, kokosmasse, mandelmel, ...) |
-| familie:erstatning | 32 | nb: 14 (broth, buttermilk, cake-flour, florsocker, half-and-half, honey, ...); sv: 26 (bakepulver, broth, buttermilk, cake-flour, creme-fraiche, egg, ...); da: 24 (broth, brun-farin, buttermilk, cake-flour, florsocker, friske-og-torkede-urter, ...); en: 10 (creme-fraiche, florsocker, hvetemel, kulturmelk-og-kefir, natron, romme, ...) |
+| familie:erstatning | 31 | nb: 14 (broth, buttermilk, cake-flour, florsocker, half-and-half, honey, ...); sv: 25 (bakepulver, broth, buttermilk, cake-flour, creme-fraiche, floete, ...); da: 24 (broth, brun-farin, buttermilk, cake-flour, florsocker, friske-og-torkede-urter, ...); en: 10 (creme-fraiche, florsocker, hvetemel, kulturmelk-og-kefir, natron, romme, ...) |
 | familie:frysing | 38 | nb: 25 (bacon, casseroles, cooked-chicken, cooked-pasta, cooked-rice, deli-meat, ...); sv: 27 (bacon, baer, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); da: 30 (bacon, baer, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); en: 17 (baer, brod, fisk, frukt-og-gronnsaker, frysa-om, gurka-og-salat, ...) |
 | familie:holdbarhet | 36 | nb: 31 (bacon, baer, brod, casseroles, cooked-chicken, cooked-pasta, ...); sv: 28 (bacon, baer, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); da: 28 (bacon, brod, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); en: 17 (baer, brod, elavbrott, fisk, framme, frukt-og-gronnsaker, ...) |
 | familie:kjernetemperatur | 23 | nb: 12 (and, egg, gris, kalkundeig, kalv, kjottkake, ...); sv: 20 (and, biff, egg, entrecote, kalkundeig, kalv, ...); da: 14 (egg, entrecote, gris, kalkundeig, kjottkake, laks, ...); en: 11 (and, entrecote, gris, kalv, lammefilet, not-og-lamm, ...) |
@@ -105,7 +105,7 @@ Ingen.
 | familie:steketid | 19 | nb: 13 (and, biff-i-panna, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); sv: 14 (and, bakt-potet, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); da: 14 (biff-i-panna, brisket, corned-beef, kalkunbryst, kalkunlar, kalkunmetoder, ...); en: 8 (and, bakt-potet, biff-i-panna, laks-i-ovn, potatis, poteter-og-ris, ...) |
 | familie:ukemeny | 5 | sv: 5 (fisk, kjottdeig, kylling, middag-for-to, raske-middager); da: 5 (fisk, kjottdeig, kylling, middag-for-to, raske-middager); en: 5 (fisk, kjottdeig, kylling, middag-for-to, raske-middager) |
 | omregner:volum | 146 | nb: 74 (enhet-cl-msk, enhet-cl-spsk, enhet-cl-tsk, enhet-cups-msk, enhet-cups-spsk, enhet-cups-tsk, ...); sv: 74 (enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cups-spsk, enhet-cups-ss, enhet-cups-ts, ...); da: 100 (enhet-cl-krm, enhet-cl-msk, enhet-cl-ss, enhet-cl-ts, enhet-cups-krm, enhet-cups-msk, ...); en: 146 (enhet-cl-krm, enhet-cl-msk, enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cl-tsk, ...) |
-| blogg | 3 | nb: 1 (blogg-egg); sv: 1 (blogg-koketid); da: 2 (blogg-egg, blogg-koketid); en: 1 (blogg-egg) |
+| blogg | 2 | sv: 1 (blogg-koketid); da: 1 (blogg-koketid) |
 
 ### Sider uten hreflang-makker der gruppa har språket
 
@@ -170,6 +170,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - /hanna/
 - /pinterest-55ce57abd0b250c89348ecc452354dac.html
 - /sv/avregistrera/
+- /sv/blogg/ersatta-agg/
 - /sv/blogg/innertemperatur/
 - /sv/blogg/mat-i-frysen/
 - /sv/blogg/rester-i-kylen/
@@ -966,7 +967,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/erstatning/bakepulver/ (2026-12-08)
 - https://matlyst-app.no/erstatning/brun-farin/ (2026-11-21)
 - https://matlyst-app.no/erstatning/creme-fraiche/ (2026-12-08)
-- https://matlyst-app.no/erstatning/egg/ (2026-11-21)
+- https://matlyst-app.no/erstatning/egg/ (2026-12-16)
 - https://matlyst-app.no/erstatning/floete/ (2026-12-08)
 - https://matlyst-app.no/erstatning/friske-og-torkede-urter/ (2026-11-21)
 - https://matlyst-app.no/erstatning/gjaer/ (2026-12-08)
@@ -982,20 +983,21 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/erstatning/sukker/ (2026-11-21)
 - https://matlyst-app.no/erstatning/vaniljesukker/ (2026-11-21)
 
-**sv** (7)
+**sv** (8)
 
-- https://matlyst-app.no/sv/ersatta/ (2026-11-22)
-- https://matlyst-app.no/sv/ersatta/brun-farin/ (2026-11-21)
-- https://matlyst-app.no/sv/ersatta/florsocker/ (2026-11-21)
-- https://matlyst-app.no/sv/ersatta/jast/ (2026-11-21)
-- https://matlyst-app.no/sv/ersatta/lantvetemjol/ (2026-11-21)
-- https://matlyst-app.no/sv/ersatta/syltsocker/ (2026-11-21)
-- https://matlyst-app.no/sv/ersatta/vaniljsocker/ (2026-11-21)
+- https://matlyst-app.no/sv/ersatta/ (2026-12-16)
+- https://matlyst-app.no/sv/ersatta/agg/ (2026-12-16)
+- https://matlyst-app.no/sv/ersatta/brun-farin/ (2026-12-16)
+- https://matlyst-app.no/sv/ersatta/florsocker/ (2026-12-16)
+- https://matlyst-app.no/sv/ersatta/jast/ (2026-12-16)
+- https://matlyst-app.no/sv/ersatta/lantvetemjol/ (2026-12-16)
+- https://matlyst-app.no/sv/ersatta/syltsocker/ (2026-12-16)
+- https://matlyst-app.no/sv/ersatta/vaniljsocker/ (2026-12-16)
 
 **da** (9)
 
 - https://matlyst-app.no/da/erstatning/ (2026-11-21)
-- https://matlyst-app.no/da/erstatning/aeg/ (2026-11-21)
+- https://matlyst-app.no/da/erstatning/aeg/ (2026-12-16)
 - https://matlyst-app.no/da/erstatning/bagepulver/ (2026-11-21)
 - https://matlyst-app.no/da/erstatning/creme-fraiche/ (2026-11-21)
 - https://matlyst-app.no/da/erstatning/floede/ (2026-12-08)
@@ -1014,7 +1016,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/en/substitutes/buttermilk/ (2026-11-21)
 - https://matlyst-app.no/en/substitutes/cake-flour/ (2026-11-21)
 - https://matlyst-app.no/en/substitutes/cornstarch/ (2026-11-21)
-- https://matlyst-app.no/en/substitutes/eggs/ (2026-11-21)
+- https://matlyst-app.no/en/substitutes/eggs/ (2026-12-16)
 - https://matlyst-app.no/en/substitutes/fresh-vs-dried-herbs/ (2026-11-21)
 - https://matlyst-app.no/en/substitutes/garlic/ (2026-11-21)
 - https://matlyst-app.no/en/substitutes/half-and-half/ (2026-11-21)
@@ -1284,23 +1286,23 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **da** (18)
 
-- https://matlyst-app.no/da/hvor-meget-pr-person/ (2026-12-15)
+- https://matlyst-app.no/da/hvor-meget-pr-person/ (2026-12-16)
 - https://matlyst-app.no/da/hvor-meget-pr-person/and/ (2026-12-16)
-- https://matlyst-app.no/da/hvor-meget-pr-person/fisk/ (2026-11-21)
-- https://matlyst-app.no/da/hvor-meget-pr-person/flaeskesteg/ (2026-11-21)
-- https://matlyst-app.no/da/hvor-meget-pr-person/gaester/ (2026-11-21)
-- https://matlyst-app.no/da/hvor-meget-pr-person/groentsager/ (2026-11-21)
-- https://matlyst-app.no/da/hvor-meget-pr-person/hakket-koed/ (2026-11-21)
+- https://matlyst-app.no/da/hvor-meget-pr-person/fisk/ (2026-12-16)
+- https://matlyst-app.no/da/hvor-meget-pr-person/flaeskesteg/ (2026-12-16)
+- https://matlyst-app.no/da/hvor-meget-pr-person/gaester/ (2026-12-16)
+- https://matlyst-app.no/da/hvor-meget-pr-person/groentsager/ (2026-12-16)
+- https://matlyst-app.no/da/hvor-meget-pr-person/hakket-koed/ (2026-12-16)
 - https://matlyst-app.no/da/hvor-meget-pr-person/julefrokost/ (2026-12-16)
 - https://matlyst-app.no/da/hvor-meget-pr-person/julemad/ (2026-12-16)
-- https://matlyst-app.no/da/hvor-meget-pr-person/kalkun/ (2026-12-08)
-- https://matlyst-app.no/da/hvor-meget-pr-person/kartofler/ (2026-11-21)
-- https://matlyst-app.no/da/hvor-meget-pr-person/kylling/ (2026-12-15)
+- https://matlyst-app.no/da/hvor-meget-pr-person/kalkun/ (2026-12-16)
+- https://matlyst-app.no/da/hvor-meget-pr-person/kartofler/ (2026-12-16)
+- https://matlyst-app.no/da/hvor-meget-pr-person/kylling/ (2026-12-16)
 - https://matlyst-app.no/da/hvor-meget-pr-person/laks/ (2026-12-16)
 - https://matlyst-app.no/da/hvor-meget-pr-person/lam/ (2026-12-16)
-- https://matlyst-app.no/da/hvor-meget-pr-person/pasta/ (2026-12-08)
-- https://matlyst-app.no/da/hvor-meget-pr-person/rejer/ (2026-12-15)
-- https://matlyst-app.no/da/hvor-meget-pr-person/ris/ (2026-11-21)
+- https://matlyst-app.no/da/hvor-meget-pr-person/pasta/ (2026-12-16)
+- https://matlyst-app.no/da/hvor-meget-pr-person/rejer/ (2026-12-16)
+- https://matlyst-app.no/da/hvor-meget-pr-person/ris/ (2026-12-16)
 - https://matlyst-app.no/da/hvor-meget-pr-person/risalamande/ (2026-12-16)
 
 **en** (16)
@@ -2299,12 +2301,11 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/blogg/koketider/ (2026-12-08)
 - https://matlyst-app.no/blogg/velg-oppskriftsapp/ (2026-11-21)
 
-**sv** (5)
+**sv** (4)
 
 - https://matlyst-app.no/sv/blogg/ (2026-12-08)
 - https://matlyst-app.no/sv/blogg/ar-agget-farskt/ (2026-12-08)
 - https://matlyst-app.no/sv/blogg/dubbla-recept/ (2026-12-08)
-- https://matlyst-app.no/sv/blogg/ersatta-agg/ (2026-12-15)
 - https://matlyst-app.no/sv/blogg/valj-receptapp/ (2026-11-21)
 
 **da** (4)
