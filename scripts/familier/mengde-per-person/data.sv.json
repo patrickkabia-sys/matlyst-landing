@@ -7,70 +7,112 @@
       "utgiver": "Arla",
       "aar": 2026,
       "adresse": "https://www.arla.se/artiklar/hur-mycket-pasta-per-person-och-portion/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "arlaris": {
       "navn": "Koka ris: tips för fluffigare ris",
       "utgiver": "Arla",
       "aar": 2026,
       "adresse": "https://www.arla.se/artiklar/koka-ris-tips/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "arlapotatis": {
       "navn": "Koka potatis",
       "utgiver": "Arla",
       "aar": 2026,
       "adresse": "https://www.arla.se/artiklar/koka-potatis-tider-tips/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "arlalax": {
       "navn": "Gravad lax",
       "utgiver": "Arla",
       "aar": 2026,
       "adresse": "https://www.arla.se/recept/gravad-lax/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "kungstag": {
       "navn": "Tagliatelle",
       "utgiver": "Kungsörnen",
       "aar": 2026,
       "adresse": "https://www.kungsornen.se/produkter/kungsornen-tagliatelle/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "skinkop": {
       "navn": "Inköpsmängd per portion",
       "utgiver": "Svenskt Kött",
       "aar": 2026,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/kopa-kott/inkopsmangd-per-portion/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "sknot": {
       "navn": "Köpa nötkött",
       "utgiver": "Svenskt Kött",
       "aar": 2026,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/kopa-kott/att-kopa-notkott/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "skgris": {
       "navn": "Köpa griskött",
       "utgiver": "Svenskt Kött",
       "aar": 2026,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/kopa-kott/att-kopa-griskott/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "sklamm": {
       "navn": "Köpa lammkött",
       "utgiver": "Svenskt Kött",
       "aar": 2026,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/kopa-kott/kopa-lammkott/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "skjul": {
       "navn": "Allt du vill veta om julskinka",
       "utgiver": "Svenskt Kött",
       "aar": 2026,
       "adresse": "https://svensktkott.se/aktuellt/allt-du-vill-veta-om-julskinka/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
+    },
+    "arlarakor": {
+      "navn": "Räkor",
+      "utgiver": "Arla",
+      "aar": 2026,
+      "adresse": "https://www.arla.se/artiklar/rakor-frossa-i-var-stora-guide-med-tips-och-recept/",
+      "hentet": "2026-12-16"
+    },
+    "arlakyckling": {
+      "navn": "Hel kyckling i ugn",
+      "utgiver": "Arla",
+      "aar": 2026,
+      "adresse": "https://www.arla.se/recept/hel-kyckling-i-ugn/",
+      "hentet": "2026-12-16"
+    },
+    "arlamid": {
+      "navn": "Midsommartips",
+      "utgiver": "Arla",
+      "aar": 2026,
+      "adresse": "https://www.arla.se/recept/inspiration/midsommar/midsommartips/",
+      "hentet": "2026-12-16"
+    },
+    "arlapotsal": {
+      "navn": "Potatissallad",
+      "utgiver": "Arla",
+      "aar": 2026,
+      "adresse": "https://www.arla.se/recept/potatissallad/",
+      "hentet": "2026-12-16"
+    },
+    "skbuffe": {
+      "navn": "Hur mycket kött ska man servera?",
+      "utgiver": "Svenskt Kött",
+      "aar": 2024,
+      "adresse": "https://svensktkott.se/aktuellt/hur-mycket-kott-ska-man-servera/",
+      "hentet": "2026-12-16"
+    },
+    "skkalv": {
+      "navn": "Köpa kalvkött",
+      "utgiver": "Svenskt Kött",
+      "aar": 2026,
+      "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/kopa-kott/att-kopa-kalvkott/",
+      "hentet": "2026-12-16"
     }
   },
   "rader": [
@@ -79,7 +121,7 @@
       "slug": "ris",
       "navn": "Ris",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "pp": {
@@ -123,7 +165,7 @@
       "slug": "pasta",
       "navn": "Pasta",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "arla": {
@@ -198,7 +240,7 @@
       "slug": "potatis",
       "navn": "Potatis",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "pp": {
@@ -217,7 +259,7 @@
       "slug": "kott",
       "navn": "Kött",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "benfritt-min": {
@@ -293,7 +335,7 @@
       "slug": "biff",
       "navn": "Nötkött och biff",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "entre": {
@@ -369,7 +411,7 @@
       "slug": "svin",
       "navn": "Griskött",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "file": {
@@ -443,7 +485,7 @@
       "slug": "lam",
       "navn": "Lammkött",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "kokkott-min": {
@@ -522,7 +564,7 @@
       "slug": "kottfars",
       "navn": "Köttfärs",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "fars-min": {
@@ -574,7 +616,7 @@
       "slug": "julskinka",
       "navn": "Skinka och julskinka",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "jul-min": {
@@ -635,7 +677,7 @@
       "slug": "korv",
       "navn": "Korv och charkuterier",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "korv": {
@@ -693,7 +735,7 @@
       "slug": "lax",
       "navn": "Lax",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "huvud": {
@@ -717,6 +759,270 @@
       },
       "tekst": {
         "beror": "arlalax|Det beror helt på sammanhanget."
+      }
+    },
+    {
+      "id": "reker-og-skalldyr",
+      "slug": "rakor",
+      "navn": "Räkor",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "huvud": {
+          "verdi": 250,
+          "enhet": "g",
+          "kilde": "arlarakor",
+          "merknad": "Som regel kan du tänka cirka 250 g oskalade räkor per person om det är räkor som är huvudrätten."
+        },
+        "buffe": {
+          "verdi": 50,
+          "enhet": "g",
+          "kilde": "arlarakor",
+          "merknad": "Då räcker det med cirka 50 g oskalade räkor per person."
+        }
+      },
+      "tekst": {
+        "storlek": "arlarakor|Storleken är skriven i hur många räkor det är i snitt per kilo.",
+        "vanligast": "arlarakor|Vanligast är 70/90, vill du hellre ha fler men mindre räkor ska du välja 90/120 och är det istället stora räkor du är ute efter ska du välja 50/70 eller 40/60."
+      }
+    },
+    {
+      "id": "kylling",
+      "slug": "kyckling",
+      "navn": "Kyckling",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "varmratt": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "arlamid",
+          "merknad": "Cirka 150 gram kött eller fågel till varmrätt."
+        },
+        "hel-min": {
+          "verdi": 1200,
+          "enhet": "g per 4 personer",
+          "kilde": "arlakyckling",
+          "merknad": "En hel kyckling som väger mellan 1,2–1,5 kg räcker normalt till ca 4 personer."
+        },
+        "hel-maks": {
+          "verdi": 1500,
+          "enhet": "g per 4 personer",
+          "kilde": "arlakyckling",
+          "merknad": "En hel kyckling som väger mellan 1,2–1,5 kg räcker normalt till ca 4 personer."
+        },
+        "kott-min": {
+          "verdi": 600,
+          "enhet": "g kött",
+          "kilde": "arlakyckling",
+          "merknad": "kan du få ut 600–900 g kött"
+        },
+        "kott-maks": {
+          "verdi": 900,
+          "enhet": "g kött",
+          "kilde": "arlakyckling",
+          "merknad": "kan du få ut 600–900 g kött"
+        }
+      }
+    },
+    {
+      "id": "kalv",
+      "slug": "kalv",
+      "navn": "Kalvkött",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "gryt": {
+          "verdi": 100,
+          "enhet": "g",
+          "kilde": "skkalv",
+          "merknad": "Beräkna 1,5 kg kött med ben till 4 personer och 100 g kött per person av grytbitar."
+        },
+        "gryt-ben": {
+          "verdi": 1.5,
+          "enhet": "kg per 4 personer",
+          "kilde": "skkalv",
+          "merknad": "Beräkna 1,5 kg kött med ben till 4 personer och 100 g kött per person av grytbitar."
+        },
+        "bog-utan": {
+          "verdi": 100,
+          "enhet": "g",
+          "kilde": "skkalv",
+          "merknad": "Beräkna 100g per person om du köper kött utan ben och mellan 150 och 200g per person för kött med ben."
+        },
+        "bog-ben-min": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "skkalv",
+          "merknad": "Beräkna 100g per person om du köper kött utan ben och mellan 150 och 200g per person för kött med ben."
+        },
+        "bog-ben-maks": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "skkalv",
+          "merknad": "Beräkna 100g per person om du köper kött utan ben och mellan 150 och 200g per person för kött med ben."
+        },
+        "kotlett-fri": {
+          "verdi": 125,
+          "enhet": "g",
+          "kilde": "skkalv",
+          "merknad": "Beräkna ca 125 g per person av benfri, putsad kotlettrad (ytterfilé)."
+        },
+        "kotlett-ben": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "skkalv",
+          "merknad": "Köper du kotlett eller kotlettrad med ben, beräkna 150 g per person."
+        },
+        "file": {
+          "verdi": 125,
+          "enhet": "g",
+          "kilde": "skkalv",
+          "merknad": "Beräkna ca 125 g kött per person."
+        },
+        "stek": {
+          "verdi": 125,
+          "enhet": "g",
+          "kilde": "skkalv",
+          "merknad": "Beräkna 125 g per person."
+        },
+        "rostbiff": {
+          "verdi": 100,
+          "enhet": "g",
+          "kilde": "skkalv",
+          "merknad": "Beräkna 100 g per person av rostbiff och 100-125 g per person av entrecôten."
+        },
+        "entre-min": {
+          "verdi": 100,
+          "enhet": "g",
+          "kilde": "skkalv",
+          "merknad": "Beräkna 100 g per person av rostbiff och 100-125 g per person av entrecôten."
+        },
+        "entre-maks": {
+          "verdi": 125,
+          "enhet": "g",
+          "kilde": "skkalv",
+          "merknad": "Beräkna 100 g per person av rostbiff och 100-125 g per person av entrecôten."
+        },
+        "sadel": {
+          "verdi": 4,
+          "enhet": "kg per 12 personer",
+          "kilde": "skkalv",
+          "merknad": "En kalvsadel väger ca 4 kg och räcker till 12 personer."
+        }
+      },
+      "tekst": {
+        "sadel": "skkalv|En kalvsadel väger ca 4 kg och räcker till 12 personer."
+      }
+    },
+    {
+      "id": "salat",
+      "slug": "sallad",
+      "navn": "Sallad",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "pot-min": {
+          "verdi": 125,
+          "enhet": "g",
+          "kilde": "arlapotsal",
+          "merknad": "En bra tumregel för potatissallad är 125–200 g per person"
+        },
+        "pot-maks": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "arlapotsal",
+          "merknad": "En bra tumregel för potatissallad är 125–200 g per person"
+        },
+        "tillbehor": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "arlamid",
+          "merknad": "Cirka 200 gram potatis, sallader och andra tillbehör."
+        }
+      },
+      "tekst": {
+        "beror": "arlapotsal|men mängden kan variera beroende på om potatissalladen är ett tillbehör eller står i centrum i rätten."
+      }
+    },
+    {
+      "id": "midsommar",
+      "slug": "midsommar",
+      "navn": "Midsommarmat",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "sill": {
+          "verdi": 100,
+          "enhet": "g",
+          "kilde": "arlamid",
+          "merknad": "Cirka 100 gram sill och annan fisk per person."
+        },
+        "potatis": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "arlamid",
+          "merknad": "Cirka 200 gram potatis, sallader och andra tillbehör."
+        },
+        "kott": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "arlamid",
+          "merknad": "Cirka 150 gram kött eller fågel till varmrätt."
+        }
+      },
+      "tekst": {
+        "exakt": "arlamid|Att veta exakt hur mycket folk äter är inte lätt.",
+        "beror": "arlamid|Det beror också på vad ni ska äta."
+      }
+    },
+    {
+      "id": "buffe",
+      "slug": "buffe",
+      "navn": "Buffé och middagsbjudning",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "rett": {
+          "verdi": 50,
+          "enhet": "g",
+          "kilde": "skbuffe",
+          "merknad": "När det gäller kött och andra proteinalternativ är cirka 50 gram per portion och rätt en bra tumregel när du serverar flera proteinalternativ."
+        },
+        "middag-min": {
+          "verdi": 125,
+          "enhet": "g",
+          "kilde": "skbuffe",
+          "merknad": "När det kommer till köttet kan du beräkna ungefär 125–150 gram benfritt kött per person."
+        },
+        "middag-maks": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "skbuffe",
+          "merknad": "När det kommer till köttet kan du beräkna ungefär 125–150 gram benfritt kött per person."
+        },
+        "ben": {
+          "verdi": 175,
+          "enhet": "g",
+          "kilde": "skbuffe",
+          "merknad": "För kött med ben som exempelvis kotlett eller karré med ben eller lammracks kan du räkna på cirka 175 gram per portion."
+        },
+        "fars": {
+          "verdi": 100,
+          "enhet": "g",
+          "kilde": "skbuffe",
+          "merknad": "För färsrätter går det åt cirka 100 gram färs per portion."
+        }
+      },
+      "tekst": {
+        "fler": "skbuffe|Serverar du fler än tre proteinrätter kan du dra ner på portionsstorlekarna något.",
+        "tranchera": "skbuffe|Istället för att servera exempelvis en kotlett per person så trancherar du köttet i skivor."
       }
     }
   ]

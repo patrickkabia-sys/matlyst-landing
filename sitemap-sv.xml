@@ -525,7 +525,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/hvor-meget-pr-person/"/>
@@ -534,55 +534,84 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/biff/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/biff/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/biff/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/mengde-per-person/biff/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/sv/hur-mycket-per-person/buffe/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/buffe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/sv/hur-mycket-per-person/buffe/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/julskinka/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/julskinka/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/sv/hur-mycket-per-person/julskinka/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/sv/hur-mycket-per-person/kalv/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/kalv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/sv/hur-mycket-per-person/kalv/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/korv/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/korv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/sv/hur-mycket-per-person/korv/"/>
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/kott/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/kjott/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/kott/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/mengde-per-person/kjott/"/>
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/kottfars/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/kjottdeig/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/kottfars/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/hvor-meget-pr-person/hakket-koed/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/mengde-per-person/kjottdeig/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/sv/hur-mycket-per-person/kyckling/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/kylling/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/kyckling/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/hvor-meget-pr-person/kylling/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/how-much-per-person/chicken/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/how-much-per-person/chicken/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/lam/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/lam/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/lam/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/hvor-meget-pr-person/lam/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/mengde-per-person/lam/"/>
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/lax/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/laks/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/lax/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/hvor-meget-pr-person/laks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/mengde-per-person/laks/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/sv/hur-mycket-per-person/midsommar/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/midsommar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/sv/hur-mycket-per-person/midsommar/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/pasta/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/pasta/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/pasta/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/hvor-meget-pr-person/pasta/"/>
@@ -591,15 +620,23 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/potatis/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/poteter/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/potatis/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/hvor-meget-pr-person/kartofler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/mengde-per-person/poteter/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/sv/hur-mycket-per-person/rakor/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/reker-og-skalldyr/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/rakor/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/hvor-meget-pr-person/rejer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/mengde-per-person/reker-og-skalldyr/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/ris/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/ris/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/ris/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/hvor-meget-pr-person/ris/"/>
@@ -607,8 +644,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/how-much-per-person/rice/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/sv/hur-mycket-per-person/sallad/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/salat/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/sallad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/how-much-per-person/salad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/how-much-per-person/salad/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/svin/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/svin/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/svin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/mengde-per-person/svin/"/>

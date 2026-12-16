@@ -57,6 +57,48 @@
       "aar": 2024,
       "adresse": "https://madensverden.dk/stegetid-paa-kalkun-pr-kilo-ovn/",
       "hentet": "2026-11-21"
+    },
+    "dc-julemad": {
+      "navn": "Hvor meget julemad per person?",
+      "utgiver": "Danish Crown",
+      "aar": 2026,
+      "adresse": "https://www.danishcrown.com/da-dk/inspiration/jul/hvor-meget-julemad-pr-person/",
+      "hentet": "2026-12-16"
+    },
+    "dc-julefrokost": {
+      "navn": "Beregn mad til julefrokost: Hvor meget skal du bruge?",
+      "utgiver": "Danish Crown",
+      "aar": 2026,
+      "adresse": "https://www.danishcrown.com/da-dk/inspiration/jul/beregn-mad-til-julefrokost/",
+      "hentet": "2026-12-16"
+    },
+    "mv-and": {
+      "navn": "Hvilken and skal jeg vælge? Guide til juleanden",
+      "utgiver": "Madens Verden",
+      "aar": 2025,
+      "adresse": "https://madensverden.dk/hvilken-and/",
+      "hentet": "2026-12-16"
+    },
+    "arla-rejer": {
+      "navn": "Rejer - arter, sæson og tip til opskrifter",
+      "utgiver": "Arla",
+      "aar": 2026,
+      "adresse": "https://www.arla.dk/opskrifter/leksikon/ravarer/rejer/",
+      "hentet": "2026-12-16"
+    },
+    "mv-laks": {
+      "navn": "Laks - fakta, næringsindhold og gode opskrifter",
+      "utgiver": "Madens Verden",
+      "aar": 2026,
+      "adresse": "https://madensverden.dk/laks",
+      "hentet": "2026-12-16"
+    },
+    "mv-lam": {
+      "navn": "Lam - udskæringer, kernetemperatur og tilberedning",
+      "utgiver": "Madens Verden",
+      "aar": 2025,
+      "adresse": "https://madensverden.dk/lam",
+      "hentet": "2026-12-16"
     }
   },
   "rader": [
@@ -857,6 +899,449 @@
         "buffet": "mv-gaester|Serverer du eksempelvis tre slags kød, kan du tage udgangspunkt i de samme 200 gram kød pr. voksen og fordele mængden mellem retterne.",
         "vejl": "mv-gaester|Mængderne er vejledende og skal tilpasses den menu, du har planlagt.",
         "mindre": "mv-gaester|Store tillæg kan give unødigt madspild."
+      }
+    },
+    {
+      "id": "and",
+      "slug": "and",
+      "navn": "And",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "barn": {
+          "verdi": 0.5,
+          "enhet": "porsjon",
+          "kilde": "mv-gaester",
+          "merknad": "Børn mellem cirka 4 og 10 år regnes som en halv voksenportion."
+        },
+        "mv-min": {
+          "verdi": 700,
+          "enhet": "g",
+          "kilde": "mv-and",
+          "merknad": "Som udgangspunkt kan du beregne omkring 700-800 gram rå and pr. voksen."
+        },
+        "mv-maks": {
+          "verdi": 800,
+          "enhet": "g",
+          "kilde": "mv-and",
+          "merknad": "Som udgangspunkt kan du beregne omkring 700-800 gram rå and pr. voksen."
+        },
+        "dc-min": {
+          "verdi": 600,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Hel and : 600-700 gram rå vægt pr. person"
+        },
+        "dc-maks": {
+          "verdi": 700,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Hel and : 600-700 gram rå vægt pr. person"
+        },
+        "dc-alene": {
+          "verdi": 700,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Hel and, som eneste kød | 700 g"
+        },
+        "dc-flaesk": {
+          "verdi": 400,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Hel and, når der også er flæskesteg | 400 g"
+        },
+        "dc-bryst": {
+          "verdi": 250,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Andebryst, som eneste kød | 250 g"
+        },
+        "mv-4-min": {
+          "verdi": 3,
+          "enhet": "kg",
+          "kilde": "mv-and",
+          "merknad": "4 personer | Cirka 3-3,5 kilo"
+        },
+        "mv-4-maks": {
+          "verdi": 3.5,
+          "enhet": "kg",
+          "kilde": "mv-and",
+          "merknad": "4 personer | Cirka 3-3,5 kilo"
+        },
+        "mv-6-min": {
+          "verdi": 4,
+          "enhet": "kg",
+          "kilde": "mv-and",
+          "merknad": "5-6 personer | Cirka 4-4,5 kilo"
+        },
+        "mv-6-maks": {
+          "verdi": 4.5,
+          "enhet": "kg",
+          "kilde": "mv-and",
+          "merknad": "5-6 personer | Cirka 4-4,5 kilo"
+        }
+      },
+      "tekst": {
+        "rester": "mv-and|Vil du gerne have rester til dagen efter, bør du vælge den øvre del af vægtintervallet.",
+        "mindre": "mv-and|Serverer du også flæskesteg eller en anden hovedret, kan du nøjes med mindre and.",
+        "fire": "mv-and|Vælg en and på cirka 3-3,5 kilo."
+      }
+    },
+    {
+      "id": "risalamande",
+      "slug": "risalamande",
+      "navn": "Risalamande",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "barn": {
+          "verdi": 0.5,
+          "enhet": "porsjon",
+          "kilde": "mv-gaester",
+          "merknad": "Børn mellem cirka 4 og 10 år regnes som en halv voksenportion."
+        },
+        "pp": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Som udgangspunkt bør du beregne 200 gram færdig risalamande pr. person, også til børn."
+        }
+      },
+      "tekst": {
+        "barnhel": "dc-julemad|Når det gælder risalamande, er det dog en god idé at regne med en hel portion pr. barn.",
+        "ekstra": "dc-julemad|Vil du gerne have lidt ekstra til de dessertglade gæster, kan du med fordel lave en smule mere."
+      }
+    },
+    {
+      "id": "julefrokost",
+      "slug": "julefrokost",
+      "navn": "Julefrokost",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "barn": {
+          "verdi": 0.5,
+          "enhet": "porsjon",
+          "kilde": "mv-gaester",
+          "merknad": "Børn mellem cirka 4 og 10 år regnes som en halv voksenportion."
+        },
+        "sild-min": {
+          "verdi": 50,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Beregn ca. 50-75 gram sild pr. person."
+        },
+        "sild-maks": {
+          "verdi": 75,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Beregn ca. 50-75 gram sild pr. person."
+        },
+        "rejer-min": {
+          "verdi": 30,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Beregn ca. 30-50 gram rejer pr. person, hvis de serveres som en del af det kolde bord."
+        },
+        "rejer-maks": {
+          "verdi": 50,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Beregn ca. 30-50 gram rejer pr. person, hvis de serveres som en del af det kolde bord."
+        },
+        "paalaeg-min": {
+          "verdi": 50,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Beregn ca. 50-75 gram pålæg pr. person, hvis du serverer flere slags som fx rullepølse, leverpostej og spegepølse."
+        },
+        "paalaeg-maks": {
+          "verdi": 75,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Beregn ca. 50-75 gram pålæg pr. person, hvis du serverer flere slags som fx rullepølse, leverpostej og spegepølse."
+        },
+        "kartofler-min": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Kogte kartofler : Beregn ca. 200-250 gram pr. person."
+        },
+        "kartofler-maks": {
+          "verdi": 250,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Kogte kartofler : Beregn ca. 200-250 gram pr. person."
+        },
+        "koed-en": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Hovedret med én slags kød : Beregn ca. 200 gram rå vægt pr. voksen."
+        },
+        "koed-flere-min": {
+          "verdi": 100,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Her anbefaler vi at beregne ca. 100-150 gram kød pr. person pr. ret."
+        },
+        "koed-flere-maks": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Her anbefaler vi at beregne ca. 100-150 gram kød pr. person pr. ret."
+        },
+        "koed-ben": {
+          "verdi": 300,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Her bør du beregne ca. 300 gram rå vægt pr. person for at sikre, at der er nok kød."
+        },
+        "sovs": {
+          "verdi": 2,
+          "enhet": "dl",
+          "kilde": "dc-julefrokost",
+          "merknad": "Sovs : ca. 2 deciliter pr. person til de varme retter."
+        },
+        "roedkaal-min": {
+          "verdi": 50,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Rødkål : 50-75 gram pr. person som tilbehør til de varme kødretter."
+        },
+        "roedkaal-maks": {
+          "verdi": 75,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Rødkål : 50-75 gram pr. person som tilbehør til de varme kødretter."
+        },
+        "remoulade-min": {
+          "verdi": 25,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Remoulade : 25-30 gram pr. person til fiskefilet og andre lune retter."
+        },
+        "remoulade-maks": {
+          "verdi": 30,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Remoulade : 25-30 gram pr. person til fiskefilet og andre lune retter."
+        }
+      },
+      "tekst": {
+        "fiskefilet": "dc-julefrokost|Fiskefilet : Beregn 1-2 mindre fiskefileter pr. person, afhængigt af hvor mange andre retter du serverer.",
+        "aeg": "dc-julefrokost|Æg : Beregn et halvt til et helt æg pr. person, fx til halve æg med rejer eller mayonnaise.",
+        "brod": "dc-julefrokost|Rugbrød : 2-3 skiver pr. person til sild, fiskefilet og pålæg.",
+        "mange": "dc-julefrokost|Hvis du serverer mange forskellige kolde og varme retter, kan du med fordel beregne lidt mindre af hver."
+      }
+    },
+    {
+      "id": "reker-og-skalldyr",
+      "slug": "rejer",
+      "navn": "Rejer",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "barn": {
+          "verdi": 0.5,
+          "enhet": "porsjon",
+          "kilde": "mv-gaester",
+          "merknad": "Børn mellem cirka 4 og 10 år regnes som en halv voksenportion."
+        },
+        "hoved": {
+          "verdi": 250,
+          "enhet": "g",
+          "kilde": "arla-rejer",
+          "merknad": "Ca. 250 g rejer pr. person (med skal), hvis rejer er hoveddelen af måltidet"
+        },
+        "buffet": {
+          "verdi": 50,
+          "enhet": "g",
+          "kilde": "arla-rejer",
+          "merknad": "Ca. 50 g rejer pr. person (med skal) til buffet eller som en mindre del af måltidet"
+        },
+        "jul-min": {
+          "verdi": 30,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Beregn ca. 30-50 gram rejer pr. person, hvis de serveres som en del af det kolde bord."
+        },
+        "jul-maks": {
+          "verdi": 50,
+          "enhet": "g",
+          "kilde": "dc-julefrokost",
+          "merknad": "Beregn ca. 30-50 gram rejer pr. person, hvis de serveres som en del af det kolde bord."
+        }
+      },
+      "tekst": {
+        "skaldyr": "mv-gaester|Vær opmærksom på, at skaldyr med skal kræver en større indkøbsmængde, fordi en del af vægten går fra ved rensning."
+      }
+    },
+    {
+      "id": "laks",
+      "slug": "laks",
+      "navn": "Laks",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "barn": {
+          "verdi": 0.5,
+          "enhet": "porsjon",
+          "kilde": "mv-gaester",
+          "merknad": "Børn mellem cirka 4 og 10 år regnes som en halv voksenportion."
+        },
+        "hoved-min": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "mv-laks",
+          "merknad": "Jeg beregner normalt 150-200 gram laks pr. voksen, når fisken serveres som hovedret."
+        },
+        "hoved-maks": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "mv-laks",
+          "merknad": "Jeg beregner normalt 150-200 gram laks pr. voksen, når fisken serveres som hovedret."
+        },
+        "tilbehor": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "mv-laks",
+          "merknad": "Er der meget tilbehør, kan 150 gram ofte være tilstrækkeligt."
+        },
+        "filet-min": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "mv-perperson",
+          "merknad": "Til en almindelig hovedret vil 150-200 gram rå laksefilet uden ben pr. person ofte være passende."
+        },
+        "filet-maks": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "mv-perperson",
+          "merknad": "Til en almindelig hovedret vil 150-200 gram rå laksefilet uden ben pr. person ofte være passende."
+        }
+      }
+    },
+    {
+      "id": "lam",
+      "slug": "lam",
+      "navn": "Lam",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "barn": {
+          "verdi": 0.5,
+          "enhet": "porsjon",
+          "kilde": "mv-gaester",
+          "merknad": "Børn mellem cirka 4 og 10 år regnes som en halv voksenportion."
+        },
+        "uden-min": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "mv-lam",
+          "merknad": "Beregn omkring 150-200 gram udbenet lammekød pr. person."
+        },
+        "uden-maks": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "mv-lam",
+          "merknad": "Beregn omkring 150-200 gram udbenet lammekød pr. person."
+        },
+        "ben-min": {
+          "verdi": 250,
+          "enhet": "g",
+          "kilde": "mv-lam",
+          "merknad": "Ved udskæringer med ben skal du beregne en større mængde, typisk omkring 250-350 gram afhængigt af udskæringen."
+        },
+        "ben-maks": {
+          "verdi": 350,
+          "enhet": "g",
+          "kilde": "mv-lam",
+          "merknad": "Ved udskæringer med ben skal du beregne en større mængde, typisk omkring 250-350 gram afhængigt af udskæringen."
+        }
+      },
+      "tekst": {
+        "uden": "mv-lam|Beregn omkring 150-200 gram udbenet lammekød pr. person. Ved udskæringer med ben skal du beregne en større mængde, typisk omkring 250-350 gram afhængigt af udskæringen."
+      }
+    },
+    {
+      "id": "julemat",
+      "slug": "julemad",
+      "navn": "Julemad",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-16",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "barn": {
+          "verdi": 0.5,
+          "enhet": "porsjon",
+          "kilde": "mv-gaester",
+          "merknad": "Børn mellem cirka 4 og 10 år regnes som en halv voksenportion."
+        },
+        "flaesk-ben": {
+          "verdi": 300,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Flæskesteg med ben som eneste kød | 300 g"
+        },
+        "flaesk-uden": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Flæskesteg uden ben, som eneste kød | 200 g"
+        },
+        "kartofler": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Hvide kartofler | 200 g"
+        },
+        "roedkaal": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Rødkål | 150 g"
+        },
+        "sovs": {
+          "verdi": 2,
+          "enhet": "dl",
+          "kilde": "dc-julemad",
+          "merknad": "Sovs | 2 dl"
+        },
+        "risalamande": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Risalamande, ekskl. sauce | 200 g"
+        },
+        "chips-min": {
+          "verdi": 150,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Til middagen juleaften kan du regne med cirka 150 til 200 gram franske kartofler eller chips pr. person"
+        },
+        "chips-maks": {
+          "verdi": 200,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Til middagen juleaften kan du regne med cirka 150 til 200 gram franske kartofler eller chips pr. person"
+        },
+        "medister": {
+          "verdi": 175,
+          "enhet": "g",
+          "kilde": "dc-julemad",
+          "merknad": "Medister : ca. 175 gram rå vægt pr. voksen"
+        }
+      },
+      "tekst": {
+        "sovs4": "dc-julemad|Derfor er en god rettesnor mindst 8 deciliter sovs, hvis I er 4 personer til middagen.",
+        "smaa": "dc-julemad|Som udgangspunkt kan du regne med 200 gram hvide kartofler og 125 gram små kartofler til brunede pr. voksen."
       }
     }
   ]

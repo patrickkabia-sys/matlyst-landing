@@ -225,6 +225,140 @@ export const TEKST = {
       soster: [['/sv/tillagningstid/lax-i-ugn/', 'Lax i ugn: tid och temperatur'], ['/sv/airfryer/lax/', 'Lax i airfryer'], ['/sv/julbord/', 'Julbord hemma: planering, mängder och inköpslista']],
     }),
   },
+
+  'reker-og-skalldyr': {
+    varianter: [V('Oskalade räkor som huvudrätt', 'huvud'), V('Oskalade räkor på buffé', 'buffe')],
+    tekst: (h) => ({
+      ord: 'räkor',
+      title: 'Hur mycket räkor per person? Kalkylator och tabell',
+      h1: 'Hur mycket räkor per person?',
+      description: `Arla (2026): cirka ${h.t('huvud')} oskalade räkor per person som huvudrätt och ${h.t('buffe')} på buffé. Kalkylator, tabell för 2 till 12 personer och källa.`,
+      lead: `Är räkorna huvudrätten räknar Arla med cirka ${h.t('huvud')} oskalade räkor per person. På en buffé räcker ${h.t('buffe')}. Skriv in hur många ni är, så får du hela mängden.`,
+      svar: `<b>Cirka ${h.t('huvud')} oskalade räkor per person som huvudrätt</b>, och ${h.t('buffe')} på buffé (${h.kp('arlarakor')}). Till 4 personer blir det ${h.sum('huvud', 4)} oskalade räkor.`,
+      avsnitt: [
+        ['Med skal', p(`Arlas siffror gäller oskalade räkor, alltså vikten med skal. För skalade räkor anger Arla ingen siffra, så den lämnar vi därhän.`, BARN)],
+        ['Storleken på räkorna', p(`${h.s('storlek')} ${h.s('vanligast')}`, 'Storleken säger alltså något om hur många räkor det blir på en given vikt, men inte hur många gram du ska räkna per person.')],
+        ['Räkor som del av ett större bord', p(`Står räkorna på en buffé bland andra rätter räknar Arla ${h.t('buffe')} oskalade räkor per person. Till 10 personer blir det ${h.sum('buffe', 10)}, mot ${h.sum('huvud', 10)} om räkorna är huvudrätten.`)],
+      ],
+      faq: [
+        ['Hur mycket räkor per person?', `${h.k('arlarakor')} räknar cirka ${h.t('huvud')} oskalade räkor per person om räkorna är huvudrätten, och ${h.t('buffe')} på buffé.`],
+        ['Hur mycket räkor till 8 personer?', `Som huvudrätt blir det ${h.sum('huvud', 8)} oskalade räkor, och på buffé ${h.sum('buffe', 8)}.`],
+        ['Hur mycket räkor till 4 personer?', `Som huvudrätt blir det ${h.sum('huvud', 4)} oskalade räkor.`],
+      ],
+      soster: [S('lax', 'Hur mycket lax per person?'), S('buffe', 'Hur mycket mat per person på buffé?'), S('midsommar', 'Hur mycket mat per person till midsommar?')],
+    }),
+  },
+
+  kylling: {
+    varianter: [V('Kött eller fågel till varmrätt', 'varmratt'), V('Hel kyckling, vikt före tillagning', ['hel-min', 'hel-maks'])],
+    tekst: (h) => ({
+      ord: 'kyckling',
+      title: 'Hur mycket kyckling per person? Kalkylator och tabell',
+      h1: 'Hur mycket kyckling per person?',
+      description: `Arla (2026): cirka ${h.t('varmratt')} kött eller fågel per person till varmrätt, och en hel kyckling på 1,2 till 1,5 kg räcker till 4 personer. Kalkylator och tabell.`,
+      lead: `Arla räknar cirka ${h.t('varmratt')} kött eller fågel per person till varmrätt. En hel kyckling på 1,2 till 1,5 kg räcker normalt till ca 4 personer. Skriv in hur många ni är, så får du hela mängden.`,
+      svar: `<b>Cirka ${h.t('varmratt')} kött eller fågel per person till varmrätt</b> (${h.kp('arlamid')}). Till 4 personer blir det ${h.sum('varmratt', 4)}.`,
+      avsnitt: [
+        ['Hel kyckling', p(`${h.k('arlakyckling')} skriver att en hel kyckling som väger 1,2 till 1,5 kg normalt räcker till ca 4 personer. Delat på 4 blir det ${h.pp('hel-min')} till ${h.pp('hel-maks')} hel kyckling per person, med ben och skrov. Samma kyckling ger ${h.r('kott-min', 'kott-maks')}.`, 'Källan anger inte hur mycket av vikten som är ben och skrov, så vi räknar inte om det till kött per person.')],
+        ['Kyckling i filéer och bitar', p(`Arlas ${h.t('varmratt')} gäller kött eller fågel utan att skilja på kycklingfilé, lår eller annan del. Ska kycklingen serveras med ben behöver du räkna mer än köttvikten, men Arla anger ingen särskild siffra för det.`, BARN)],
+      ],
+      faq: [
+        ['Hur mycket kyckling per person?', `${h.k('arlamid')} räknar cirka ${h.t('varmratt')} kött eller fågel per person till varmrätt.`],
+        ['Hur många räcker en hel kyckling till?', `${h.k('arlakyckling')} skriver att en hel kyckling på 1,2 till 1,5 kg normalt räcker till ca 4 personer.`],
+        ['Hur mycket kyckling till 10 personer?', `Med ${h.t('varmratt')} per person blir det ${h.sum('varmratt', 10)} kött eller fågel till 10 personer.`],
+      ],
+      soster: [S('kott', 'Hur mycket kött per person?'), S('buffe', 'Hur mycket mat per person på buffé?'), ['/sv/tillagningstid/hel-kyckling/', 'Hel kyckling: tid och innertemperatur']],
+    }),
+  },
+
+  kalv: {
+    varianter: [V('Grytbitar', 'gryt'), V('Bog, bringa eller högrev utan ben', 'bog-utan'), V('Bog, bringa eller högrev med ben', ['bog-ben-min', 'bog-ben-maks']), V('Benfri kotlettrad', 'kotlett-fri'), V('Kotlett med ben', 'kotlett-ben'), V('Kalvfilé', 'file'), V('Kalvstek', 'stek'), V('Rostbiff', 'rostbiff'), V('Entrecôte', ['entre-min', 'entre-maks'])],
+    tekst: (h) => ({
+      ord: 'kalvkött',
+      title: 'Hur mycket kalvkött per person? Kalkylator och tabell',
+      h1: 'Hur mycket kalvkött per person?',
+      description: `Svenskt Kött (2026): ${h.t('file')} kalvfilé, ${h.t('stek')} kalvstek och ${h.t('gryt')} grytbitar per person. Kalkylator, tabell för 2 till 12 personer och källa.`,
+      lead: `Svenskt Kött anger mängd per person för varje styckningsdel av kalv, från ${h.t('gryt')} grytbitar till ${h.t('stek')} stek. Välj delen i kalkylatorn och skriv in hur många ni är.`,
+      svar: `<b>${h.t('file')} kalvfilé, ${h.t('stek')} kalvstek och ${h.t('gryt')} grytbitar per person</b> (${h.kp('skkalv')}). Till 4 personer blir det ${h.sum('stek', 4)} kalvstek.`,
+      avsnitt: [
+        ['Del för del', p(`Bog, bringa och högrev räknar Svenskt Kött som ${h.t('bog-utan')} per person utan ben och ${h.r('bog-ben-min', 'bog-ben-maks')} med ben. Av kotlettraden räknas ${h.t('kotlett-fri')} per person benfri och putsad (ytterfilé), och ${h.t('kotlett-ben')} med ben.`, `Rostbiff är ${h.t('rostbiff')} per person och entrecôte ${h.r('entre-min', 'entre-maks')}. För gryta med ben anger källan ${h.t('gryt-ben')}.`)],
+        ['Hel kalvsadel', p(`${h.s('sadel')}`, BARN)],
+      ],
+      faq: [
+        ['Hur mycket kalvkött per person?', `Det beror på delen. ${h.k('skkalv')} anger ${h.t('file')} kalvfilé, ${h.t('stek')} kalvstek och ${h.t('gryt')} grytbitar per person.`],
+        ['Hur mycket kalvstek till 6 personer?', `Med ${h.t('stek')} per person blir det ${h.sum('stek', 6)} kalvstek till 6 personer.`],
+        ['Hur många räcker en kalvsadel till?', `${h.s('sadel')}`],
+      ],
+      soster: [S('biff', 'Hur mycket nötkött per person?'), S('kott', 'Hur mycket kött per person?'), S('lam', 'Hur mycket lammkött per person?')],
+    }),
+  },
+
+  salat: {
+    varianter: [V('Potatissallad', ['pot-min', 'pot-maks']), V('Potatis, sallader och andra tillbehör', 'tillbehor')],
+    tekst: (h) => ({
+      ord: 'sallad',
+      title: 'Hur mycket potatissallad per person? Tabell',
+      h1: 'Hur mycket sallad per person?',
+      description: `Arla (2026): ${h.r('pot-min', 'pot-maks')} potatissallad per person, och cirka ${h.t('tillbehor')} för potatis, sallader och andra tillbehör. Kalkylator och tabell för 2 till 12 personer.`,
+      lead: `Arla räknar ${h.r('pot-min', 'pot-maks')} potatissallad per person. Skriv in hur många ni är, så får du hela mängden.`,
+      svar: `<b>${h.r('pot-min', 'pot-maks')} potatissallad per person</b> (${h.kp('arlapotsal')}). Till 8 personer blir det ${h.sumR('pot-min', 'pot-maks', 8)}.`,
+      avsnitt: [
+        ['Tillbehör eller huvudrätt', p(`${h.s('beror')} Arlas spann går från ${h.t('pot-min')} till ${h.t('pot-maks')} per person, så du väljer själv var i spannet du lägger dig.`)],
+        ['Allt tillbehör tillsammans', p(`I sina midsommartips räknar Arla cirka ${h.t('tillbehor')} potatis, sallader och andra tillbehör sammanlagt per person. Där ingår alltså potatisen, så siffran ska inte läggas ovanpå potatissalladen.`, 'Källan anger ingen siffra för grönsallad eller pastasallad, så de räknar vi inte på.', BARN)],
+      ],
+      faq: [
+        ['Hur mycket potatissallad per person?', `${h.k('arlapotsal')} anger ${h.r('pot-min', 'pot-maks')} per person, beroende på om salladen är tillbehör eller står i centrum.`],
+        ['Hur mycket potatissallad till 10 personer?', `Med Arlas spann blir det ${h.sumR('pot-min', 'pot-maks', 10)} till 10 personer.`],
+        ['Hur mycket potatis och tillbehör per person?', `${h.k('arlamid')} räknar cirka ${h.t('tillbehor')} potatis, sallader och andra tillbehör per person.`],
+      ],
+      soster: [S('potatis', 'Hur mycket potatis per person?'), S('midsommar', 'Hur mycket mat per person till midsommar?'), S('buffe', 'Hur mycket mat per person på buffé?')],
+    }),
+  },
+
+  midsommar: {
+    varianter: [V('Sill och annan fisk', 'sill'), V('Färskpotatis, sallader och tillbehör', 'potatis'), V('Kött eller fågel till varmrätt', 'kott')],
+    tekst: (h) => ({
+      ord: 'midsommarmat',
+      title: 'Hur mycket mat per person till midsommar? Tabell',
+      h1: 'Hur mycket mat per person till midsommar?',
+      description: `Arla (2026): cirka ${h.t('sill')} sill och annan fisk, ${h.t('potatis')} potatis och tillbehör och ${h.t('kott')} kött eller fågel per person. Kalkylator och tabell.`,
+      lead: `Arla ger tre standardmått för midsommarbordet: ${h.t('sill')} sill och annan fisk, ${h.t('potatis')} potatis, sallader och tillbehör, och ${h.t('kott')} kött eller fågel per person.`,
+      svar: `<b>Cirka ${h.t('sill')} sill, ${h.t('potatis')} potatis och tillbehör och ${h.t('kott')} kött eller fågel per person</b> (${h.kp('arlamid')}). Till 8 personer blir det ${h.sum('sill', 8)} sill.`,
+      avsnitt: [
+        ['Det säger Arla', p(`${h.k('arlamid')} skriver att det inte är lätt att veta exakt hur mycket folk äter, och att det beror på vad ni ska äta. Siffrorna är standardberäkningar att utgå ifrån.`, `Sill och annan fisk är ${h.t('sill')} per person, potatis med sallader och andra tillbehör ${h.t('potatis')} och kött eller fågel till varmrätt ${h.t('kott')}.`, BARN)],
+        ['Till flera personer', p(`Till 12 personer blir det ${h.sum('sill', 12)} sill och annan fisk, ${h.sum('potatis', 12)} potatis och tillbehör och ${h.sum('kott', 12)} kött eller fågel, om alla tre delar serveras.`)],
+      ],
+      faq: [
+        ['Hur mycket sill per person till midsommar?', `${h.k('arlamid')} räknar cirka ${h.t('sill')} sill och annan fisk per person.`],
+        ['Hur mycket färskpotatis per person?', `Cirka ${h.t('potatis')} potatis, sallader och andra tillbehör per person, enligt ${h.k('arlamid')}.`],
+        ['Hur mycket sill till 10 personer?', `Med ${h.t('sill')} per person blir det ${h.sum('sill', 10)} sill och annan fisk till 10 personer.`],
+      ],
+      soster: [S('salat', 'Hur mycket sallad per person?'), S('potatis', 'Hur mycket potatis per person?'), S('lax', 'Hur mycket lax per person?')],
+    }),
+  },
+
+  buffe: {
+    varianter: [V('Kött eller proteinrätt på buffé, per rätt', 'rett'), V('Benfritt kött till middag', ['middag-min', 'middag-maks']), V('Kött med ben till middag', 'ben'), V('Färsrätt', 'fars')],
+    tekst: (h) => ({
+      ord: 'buffé',
+      title: 'Hur mycket kött per person på buffé? Kalkylator',
+      h1: 'Hur mycket mat per person på buffé?',
+      description: `Svenskt Kött (2024): cirka ${h.t('rett')} per portion och rätt på buffé, ${h.r('middag-min', 'middag-maks')} benfritt kött vid middag. Kalkylator och tabell för 2 till 12 personer.`,
+      lead: `På en buffé räknar Svenskt Kött med cirka ${h.t('rett')} kött eller annat protein per portion och rätt. Vid en middagsbjudning är det ${h.r('middag-min', 'middag-maks')} benfritt kött per person. Skriv in hur många ni är, så får du hela mängden.`,
+      svar: `<b>Cirka ${h.t('rett')} per portion och rätt på buffé</b>, och ${h.r('middag-min', 'middag-maks')} benfritt kött per person vid middag (${h.kp('skbuffe')}). Med ben är det ${h.t('ben')}.`,
+      avsnitt: [
+        ['Buffé', p(`Svenskt Kött skriver att cirka ${h.t('rett')} per portion och rätt är en bra tumregel när du serverar flera proteinalternativ. ${h.s('fler')}`, `Räknar du tre rätter à ${h.t('rett')} blir det ${h.sum('rett', 3)} per person tillsammans. Till 12 personer är det ${h.sum('rett', 12)} per rätt.`)],
+        ['Middagsbjudning', p(`Vid middag räknar Svenskt Kött ${h.r('middag-min', 'middag-maks')} benfritt kött per person. Har köttet ben, till exempel kotlett eller karré med ben, är det ${h.t('ben')}. För färsrätter går det åt ${h.t('fars')} per portion.`, BARN)],
+        ['Mindre matsvinn', p(`${h.s('tranchera')}`)],
+      ],
+      faq: [
+        ['Hur mycket kött per person på buffé?', `${h.k('skbuffe')} räknar cirka ${h.t('rett')} per portion och rätt när du serverar flera proteinalternativ.`],
+        ['Hur mycket kött per person vid middag?', `${h.k('skbuffe')} räknar ${h.r('middag-min', 'middag-maks')} benfritt kött per person, och ${h.t('ben')} med ben.`],
+        ['Hur mycket färs per person?', `För färsrätter räknar ${h.k('skbuffe')} ${h.t('fars')} per portion.`],
+      ],
+      soster: [S('kott', 'Hur mycket kött per person?'), S('salat', 'Hur mycket sallad per person?'), S('rakor', 'Hur mycket räkor per person?')],
+    }),
+  },
 };
 
 /** Samlingssidan: rubrik, ingress, kort svar och avsnitt. `per` har varje rads första variant och källa. */
@@ -249,7 +383,7 @@ export function nav({ rader, h, per, p: pp, esc }) {
         'Där källorna anger mängden för flera personer, till exempel till 4 personer, delar vi den med antalet personer. Där källorna är oeniga visar sidan båda siffrorna.',
         'Barn: vi har inte hittat en svensk källa som anger hur mycket barn äter jämfört med vuxna. Därför räknar kalkylatorn personer, och vi ger ingen siffra för barn.',
       )],
-      ['Till fest och helg', pp(`På ett traditionellt julbord anger Svenskt Kött ${jul.r('jul-min', 'jul-maks')} julskinka per person (${jul.kp('skjul')}).`) + `<ul><li><a href="${M}julskinka/">Hur mycket julskinka per person?</a></li><li><a href="${M}laks/">Hur mycket lax per person?</a></li></ul>`],
+      ['Till fest och helg', pp(`På ett traditionellt julbord anger Svenskt Kött ${jul.r('jul-min', 'jul-maks')} julskinka per person (${jul.kp('skjul')}).`) + `<ul><li><a href="${M}julskinka/">Hur mycket julskinka per person?</a></li><li><a href="${M}laks/">Hur mycket lax per person?</a></li><li><a href="${M}midsommar/">Hur mycket mat per person till midsommar?</a></li><li><a href="${M}buffe/">Hur mycket mat per person på buffé?</a></li></ul>`],
     ],
     faq: [
       ['Hur mycket pasta per person?', `${pasta.k('arlapasta')} räknar ${pasta.t('arla')} okokt pasta per portion i sina recept.`],

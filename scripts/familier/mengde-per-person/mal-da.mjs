@@ -225,7 +225,7 @@ export function navSide(data, rader) {
       `Børn: hvert barn tæller som en halv voksen i omregneren. Madens Verden skriver: »Børn mellem cirka ${tallTekst(4)} og ${tallTekst(10)} år regnes som en halv voksenportion.« (Madens Verden, ${data.kilder[barn.kilde].aar}). Arla skriver, at man som regel kan halvere mængden til børn.`,
       'Hvor kilderne er uenige, viser siden begge tal og siger, hvilket omregneren bruger. Oftest er det det første, der står i listen.',
     )}`,
-    `<h2>Til jul og gæster</h2>${p(`Til juleaften eller gæstemiddag regner Danish Crown med ${delTekst(jul.verdi, jul.verdi, jul.enhet)} rå flæskesteg pr. voksen (Danish Crown, ${data.kilder[jul.kilde].aar}).`)}<ul><li><a href="${sti(flaesk.rad)}">Hvor meget flæskesteg pr. person?</a></li><li><a href="${sti(per.find((x) => x.rad.id === 'kalkun').rad)}">Hvor meget kalkun pr. person?</a></li><li><a href="${sti(gaester.rad)}">Hvor meget mad pr. person til gæster?</a></li></ul>`,
+    `<h2>Til jul og gæster</h2>${p(`Til juleaften eller gæstemiddag regner Danish Crown med ${delTekst(jul.verdi, jul.verdi, jul.enhet)} rå flæskesteg pr. voksen (Danish Crown, ${data.kilder[jul.kilde].aar}).`)}<ul><li><a href="${sti(flaesk.rad)}">Hvor meget flæskesteg pr. person?</a></li><li><a href="${sti(per.find((x) => x.rad.id === 'kalkun').rad)}">Hvor meget kalkun pr. person?</a></li><li><a href="${sti(gaester.rad)}">Hvor meget mad pr. person til gæster?</a></li>${['julemat', 'julefrokost', 'and', 'risalamande'].map((id) => per.find((x) => x.rad.id === id)).filter(Boolean).map(({ rad }) => `<li><a href="${sti(rad)}">${esc(TEKST[rad.id].tekst({ ...lagH(rad, data, new Set()), p }).h1)}</a></li>`).join('')}</ul>`,
     APP,
     kildeliste(data, brukt),
   ].join('\n');

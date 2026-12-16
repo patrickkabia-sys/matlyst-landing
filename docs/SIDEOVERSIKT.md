@@ -6,15 +6,15 @@ Dokumentet ligger i `docs/`, som ikke publiseres (se `exclude` i `_config.yml`),
 
 ## Totaler
 
-Sider i sitemap: **1492**. Sider utenfor sitemap (noindex og tjenestesider): 26.
+Sider i sitemap: **1505**. Sider utenfor sitemap (noindex og tjenestesider): 26.
 
 | Språk | Sider |
 |---|---:|
 | nb | 410 |
-| sv | 369 |
-| da | 343 |
+| sv | 375 |
+| da | 350 |
 | en | 370 |
-| Sum | 1492 |
+| Sum | 1505 |
 
 | Sidetype | nb | sv | da | en | Sum |
 |---|---:|---:|---:|---:|---:|
@@ -22,7 +22,7 @@ Sider i sitemap: **1492**. Sider utenfor sitemap (noindex og tjenestesider): 26.
 | forside | 1 | 1 | 1 | 1 | 4 |
 | guide-gammel | 3 |  |  |  | 3 |
 | guide-kort | 11 | 14 | 14 | 14 | 53 |
-| guide-lang | 149 | 111 | 111 | 170 | 541 |
+| guide-lang | 149 | 117 | 118 | 170 | 554 |
 | juss | 3 | 3 | 3 | 3 | 12 |
 | omregner | 233 | 232 | 206 | 174 | 845 |
 
@@ -71,7 +71,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | familie:frysing | Hvor lenge kan mat ligge i fryseren? Tabell med kilder | guide-lang | `/frysing/` (14) | `/sv/frysa/` (12) | `/da/kan-man-fryse/` (9) | `/en/can-you-freeze/` (22) | scripts/familier/frysing/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/frysing/data.da.json, scripts/familier/frysing/data.en.json, scripts/familier/frysing/data.nb.json, scripts/familier/frysing/data.sv.json | 2026-12-08 |
 | familie:holdbarhet | Hvor lenge holder maten seg i kjøleskapet? Tabell med kilder | guide-lang | `/holdbarhet/` (8) | `/sv/hallbarhet/` (11) | `/da/holdbarhed/` (11) | `/en/how-long-does-it-last/` (22) | scripts/familier/holdbarhet/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/holdbarhet/data.da.json, scripts/familier/holdbarhet/data.en.json, scripts/familier/holdbarhet/data.nb.json, scripts/familier/holdbarhet/data.sv.json | 2026-12-08 |
 | familie:kjernetemperatur | Kjernetemperatur: tabell for kjøtt og fisk | guide-lang | `/kjernetemperatur/` (15) | `/sv/innertemperatur/` (7) | `/da/kernetemperatur/` (13) | `/en/internal-temperature/` (16) | scripts/familier/kjernetemperatur/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/kjernetemperatur/data.da.json, scripts/familier/kjernetemperatur/data.en.json, scripts/familier/kjernetemperatur/data.nb.json, scripts/familier/kjernetemperatur/data.sv.json | 2026-12-08 |
-| familie:mengde-per-person | Hvor mye mat per person? Kalkulator og tabell | guide-lang | `/mengde-per-person/` (24) | `/sv/hur-mycket-per-person/` (12) | `/da/hvor-meget-pr-person/` (11) | `/en/how-much-per-person/` (16) | scripts/familier/mengde-per-person/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/mengde-per-person/data.da.json, scripts/familier/mengde-per-person/data.en.json, scripts/familier/mengde-per-person/data.nb.json, scripts/familier/mengde-per-person/data.sv.json | 2026-12-08 |
+| familie:mengde-per-person | Hvor mye mat per person? Kalkulator og tabell | guide-lang | `/mengde-per-person/` (24) | `/sv/hur-mycket-per-person/` (18) | `/da/hvor-meget-pr-person/` (18) | `/en/how-much-per-person/` (16) | scripts/familier/mengde-per-person/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/mengde-per-person/data.da.json, scripts/familier/mengde-per-person/data.en.json, scripts/familier/mengde-per-person/data.nb.json, scripts/familier/mengde-per-person/data.sv.json | 2026-12-16 |
 | familie:rester | Hva kan jeg lage med det jeg har? | guide-lang | `/hva-kan-jeg-lage/` (16) | `/sv/recept-pa-ingredienser/` (14) | `/da/opskrifter-ud-fra-ingredienser/` (15) | `/en/recipes-by-ingredients/` (13) | scripts/familier/rester/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/rester/data.da.json, scripts/familier/rester/data.en.json, scripts/familier/rester/data.nb.json, scripts/familier/rester/data.sv.json | 2026-12-08 |
 | familie:steketid | Steketid: hvor lenge skal maten stekes? | guide-lang | `/steketid/` (13) | `/sv/tillagningstid/` (12) | `/da/stegetid/` (12) | `/en/cooking-times/` (16) | scripts/familier/steketid/ (mal-da.mjs, mal-en.mjs, mal-felles-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/steketid/data.da.json, scripts/familier/steketid/data.en.json, scripts/familier/steketid/data.nb.json, scripts/familier/steketid/data.sv.json | 2026-12-08 |
 | familie:ukemeny | Ukemenyer: sju middager med handleliste | guide-lang | `/ukemenyer/` (6) | `/sv/veckomenyer/` (6) | `/da/madplaner/` (6) | `/en/weekly-meal-plans/` (6) | scripts/familier/ukemeny/ (mal-da.mjs, mal-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/ukemeny/data.da.json, scripts/familier/ukemeny/data.en.json, scripts/familier/ukemeny/data.nb.json, scripts/familier/ukemeny/data.sv.json | 2026-11-21 |
@@ -99,7 +99,7 @@ Ingen.
 | familie:frysing | 38 | nb: 25 (bacon, casseroles, cooked-chicken, cooked-pasta, cooked-rice, deli-meat, ...); sv: 27 (bacon, baer, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); da: 30 (bacon, baer, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); en: 17 (baer, brod, fisk, frukt-og-gronnsaker, frysa-om, gurka-og-salat, ...) |
 | familie:holdbarhet | 36 | nb: 31 (bacon, baer, brod, casseroles, cooked-chicken, cooked-pasta, ...); sv: 28 (bacon, baer, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); da: 28 (bacon, brod, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); en: 17 (baer, brod, elavbrott, fisk, framme, frukt-og-gronnsaker, ...) |
 | familie:kjernetemperatur | 23 | nb: 12 (and, egg, gris, kalkundeig, kalv, kjottkake, ...); sv: 20 (and, biff, egg, entrecote, kalkundeig, kalv, ...); da: 14 (egg, entrecote, gris, kalkundeig, kjottkake, laks, ...); en: 11 (and, entrecote, gris, kalv, lammefilet, not-og-lamm, ...) |
-| familie:mengde-per-person | 35 | nb: 14 (burgers, flaeskesteg, groensager, ham, korv, mashed-potatoes, ...); sv: 26 (burgers, fisk, flaeskesteg, grillmat, groensager, ham, ...); da: 27 (biff, burgers, grillmat, ham, julemat, kjott, ...); en: 21 (biff, fisk, grillmat, groensager, julemat, kjott, ...) |
+| familie:mengde-per-person | 40 | nb: 20 (and, buffe, burgers, flaeskesteg, groensager, ham, ...); sv: 26 (and, burgers, fisk, flaeskesteg, grillmat, groensager, ...); da: 26 (biff, buffe, burgers, grillmat, ham, kalv, ...); en: 27 (and, biff, buffe, fisk, grillmat, groensager, ...) |
 | familie:rester | 10 | nb: 4 (and, flaeskesteg, rotisserie-chicken, turkey-leftovers); sv: 6 (and, epler, flaeskesteg, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); da: 5 (epler, kokt-skinke, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); en: 7 (and, bananer, brod, epler, flaeskesteg, poteter, ...) |
 | familie:steketid | 19 | nb: 13 (and, biff-i-panna, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); sv: 14 (and, bakt-potet, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); da: 14 (biff-i-panna, brisket, corned-beef, kalkunbryst, kalkunlar, kalkunmetoder, ...); en: 8 (and, bakt-potet, biff-i-panna, laks-i-ovn, potatis, poteter-og-ris, ...) |
 | omregner:volum | 146 | nb: 74 (enhet-cl-msk, enhet-cl-spsk, enhet-cl-tsk, enhet-cups-msk, enhet-cups-spsk, enhet-cups-tsk, ...); sv: 74 (enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cups-spsk, enhet-cups-ss, enhet-cups-ts, ...); da: 100 (enhet-cl-krm, enhet-cl-msk, enhet-cl-ss, enhet-cl-ts, enhet-cups-krm, enhet-cups-msk, ...); en: 146 (enhet-cl-krm, enhet-cl-msk, enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cl-tsk, ...) |
@@ -163,7 +163,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 ## Alle adresser
 
-1492 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
+1505 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
 
 ### forside
 
@@ -1213,61 +1213,74 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/mengde-per-person/biff/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/fisk/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/grillmat/ (2026-11-21)
-- https://matlyst-app.no/mengde-per-person/julemat/ (2026-11-21)
+- https://matlyst-app.no/mengde-per-person/julemat/ (2026-12-15)
 - https://matlyst-app.no/mengde-per-person/kalkun/ (2026-12-08)
 - https://matlyst-app.no/mengde-per-person/kjott/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/kjottdeig/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/koldtbord/ (2026-11-21)
-- https://matlyst-app.no/mengde-per-person/kylling/ (2026-11-21)
-- https://matlyst-app.no/mengde-per-person/laks/ (2026-11-21)
-- https://matlyst-app.no/mengde-per-person/lam/ (2026-11-21)
+- https://matlyst-app.no/mengde-per-person/kylling/ (2026-12-15)
+- https://matlyst-app.no/mengde-per-person/laks/ (2026-12-15)
+- https://matlyst-app.no/mengde-per-person/lam/ (2026-12-15)
 - https://matlyst-app.no/mengde-per-person/lutefisk/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/mat-til-selskap/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/pasta/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/pinnekjott/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/poteter/ (2026-11-21)
-- https://matlyst-app.no/mengde-per-person/reker-og-skalldyr/ (2026-11-21)
+- https://matlyst-app.no/mengde-per-person/reker-og-skalldyr/ (2026-12-15)
 - https://matlyst-app.no/mengde-per-person/ribbe/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/ris/ (2026-11-21)
-- https://matlyst-app.no/mengde-per-person/salat/ (2026-11-21)
+- https://matlyst-app.no/mengde-per-person/salat/ (2026-12-15)
 - https://matlyst-app.no/mengde-per-person/spekemat/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/suppe/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/svin/ (2026-11-21)
 
-**sv** (12)
+**sv** (18)
 
-- https://matlyst-app.no/sv/hur-mycket-per-person/ (2026-11-21)
-- https://matlyst-app.no/sv/hur-mycket-per-person/biff/ (2026-11-21)
-- https://matlyst-app.no/sv/hur-mycket-per-person/julskinka/ (2026-11-21)
-- https://matlyst-app.no/sv/hur-mycket-per-person/korv/ (2026-11-21)
-- https://matlyst-app.no/sv/hur-mycket-per-person/kott/ (2026-11-21)
-- https://matlyst-app.no/sv/hur-mycket-per-person/kottfars/ (2026-11-21)
-- https://matlyst-app.no/sv/hur-mycket-per-person/lam/ (2026-11-21)
-- https://matlyst-app.no/sv/hur-mycket-per-person/lax/ (2026-11-21)
-- https://matlyst-app.no/sv/hur-mycket-per-person/pasta/ (2026-11-21)
-- https://matlyst-app.no/sv/hur-mycket-per-person/potatis/ (2026-11-21)
-- https://matlyst-app.no/sv/hur-mycket-per-person/ris/ (2026-11-21)
-- https://matlyst-app.no/sv/hur-mycket-per-person/svin/ (2026-11-21)
+- https://matlyst-app.no/sv/hur-mycket-per-person/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/biff/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/buffe/ (2026-12-16)
+- https://matlyst-app.no/sv/hur-mycket-per-person/julskinka/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/kalv/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/korv/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/kott/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/kottfars/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/kyckling/ (2026-12-16)
+- https://matlyst-app.no/sv/hur-mycket-per-person/lam/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/lax/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/midsommar/ (2026-12-16)
+- https://matlyst-app.no/sv/hur-mycket-per-person/pasta/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/potatis/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/rakor/ (2026-12-16)
+- https://matlyst-app.no/sv/hur-mycket-per-person/ris/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/sallad/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/svin/ (2026-12-15)
 
-**da** (11)
+**da** (18)
 
-- https://matlyst-app.no/da/hvor-meget-pr-person/ (2026-11-21)
+- https://matlyst-app.no/da/hvor-meget-pr-person/ (2026-12-15)
+- https://matlyst-app.no/da/hvor-meget-pr-person/and/ (2026-12-16)
 - https://matlyst-app.no/da/hvor-meget-pr-person/fisk/ (2026-11-21)
 - https://matlyst-app.no/da/hvor-meget-pr-person/flaeskesteg/ (2026-11-21)
 - https://matlyst-app.no/da/hvor-meget-pr-person/gaester/ (2026-11-21)
 - https://matlyst-app.no/da/hvor-meget-pr-person/groentsager/ (2026-11-21)
 - https://matlyst-app.no/da/hvor-meget-pr-person/hakket-koed/ (2026-11-21)
+- https://matlyst-app.no/da/hvor-meget-pr-person/julefrokost/ (2026-12-16)
+- https://matlyst-app.no/da/hvor-meget-pr-person/julemad/ (2026-12-16)
 - https://matlyst-app.no/da/hvor-meget-pr-person/kalkun/ (2026-12-08)
 - https://matlyst-app.no/da/hvor-meget-pr-person/kartofler/ (2026-11-21)
-- https://matlyst-app.no/da/hvor-meget-pr-person/kylling/ (2026-11-21)
+- https://matlyst-app.no/da/hvor-meget-pr-person/kylling/ (2026-12-15)
+- https://matlyst-app.no/da/hvor-meget-pr-person/laks/ (2026-12-16)
+- https://matlyst-app.no/da/hvor-meget-pr-person/lam/ (2026-12-16)
 - https://matlyst-app.no/da/hvor-meget-pr-person/pasta/ (2026-12-08)
+- https://matlyst-app.no/da/hvor-meget-pr-person/rejer/ (2026-12-15)
 - https://matlyst-app.no/da/hvor-meget-pr-person/ris/ (2026-11-21)
+- https://matlyst-app.no/da/hvor-meget-pr-person/risalamande/ (2026-12-16)
 
 **en** (16)
 
 - https://matlyst-app.no/en/how-much-per-person/ (2026-11-21)
 - https://matlyst-app.no/en/how-much-per-person/burgers/ (2026-11-21)
-- https://matlyst-app.no/en/how-much-per-person/chicken/ (2026-11-21)
+- https://matlyst-app.no/en/how-much-per-person/chicken/ (2026-12-15)
 - https://matlyst-app.no/en/how-much-per-person/ham/ (2026-11-21)
 - https://matlyst-app.no/en/how-much-per-person/mashed-potatoes/ (2026-11-21)
 - https://matlyst-app.no/en/how-much-per-person/meat-for-a-party/ (2026-11-21)
@@ -1275,7 +1288,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/en/how-much-per-person/potato-salad/ (2026-11-21)
 - https://matlyst-app.no/en/how-much-per-person/prime-rib/ (2026-11-21)
 - https://matlyst-app.no/en/how-much-per-person/rice/ (2026-11-21)
-- https://matlyst-app.no/en/how-much-per-person/salad/ (2026-11-21)
+- https://matlyst-app.no/en/how-much-per-person/salad/ (2026-12-15)
 - https://matlyst-app.no/en/how-much-per-person/stuffing/ (2026-11-21)
 - https://matlyst-app.no/en/how-much-per-person/tacos/ (2026-11-21)
 - https://matlyst-app.no/en/how-much-per-person/thanksgiving-dinner/ (2026-11-21)
