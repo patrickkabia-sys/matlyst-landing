@@ -296,7 +296,7 @@
       "vis": "1,5 kg",
       "kilde": "mv-flaesk",
       "hva": "vægten på svinekammen i Madens Verdens opskrift",
-      "sitat": "En flæskesteg på 1,5 kilo passer godt til seks personer og giver ofte også lidt kød til næste dag."
+      "sitat": "Jeg steger en svinekam på 1,5 kg ved 225 grader varmluft i cirka 1 time og 15 minutter."
     },
     "fl-temp": {
       "vis": "225 °C varmluft",
@@ -322,14 +322,14 @@
       "vis": "65 °C",
       "kilde": "mv-flaesk",
       "hva": "kernetemperatur, når flæskestegen tages ud",
-      "sitat": "Tag flæskestegen ud, når kernetemperaturen er 65 grader."
+      "sitat": "Jeg anbefaler altid at bruge et stegetermometer og tage flæskestegen ud, når kernetemperaturen er 65 grader."
     },
     "fl-hvile": {
       "vis": "cirka 15 minutter",
       "kilde": "mv-flaesk",
       "hva": "hviletid, inden flæskestegen skæres ud",
       "min": 15,
-      "sitat": "Lad gerne flæskestegen hvile i cirka 15 minutter, inden den skæres ud."
+      "sitat": "Lad flæskestegen hvile cirka 15 minutter inden udskæring."
     },
     "fl-mv-min": {
       "vis": "200 til 250 g",
@@ -339,7 +339,7 @@
         200,
         250
       ],
-      "sitat": "Beregn som udgangspunkt 200-250 gram rå flæskesteg pr. voksen."
+      "sitat": "Beregn cirka 200-250 g rå flæskesteg pr. voksen."
     },
     "fl-arla": {
       "vis": "200 til 300 g",
@@ -554,19 +554,19 @@
     },
     "fl-seks": {
       "kilde": "mv-flaesk",
-      "sitat": "Denne opskrift er til en svinekam på 1,5 kilo og passer til cirka seks personer."
+      "sitat": "Opskriftens 1,5 kg passer derfor til omkring seks personer."
     },
     "fl-vandret": {
       "kilde": "mv-flaesk",
-      "sitat": "Sværen skal ligge vandret"
+      "sitat": "Det er også vigtigt, at sværen ligger helt vandret i ovnen."
     },
     "fl-utildaekt": {
       "kilde": "mv-flaesk",
-      "sitat": "Lad den stå utildækket, så sværen bevarer sin sprødhed."
+      "sitat": "Jeg lader den stå utildækket, så dampen ikke gør de sprøde svær bløde."
     },
     "fl-dagen": {
       "kilde": "mv-flaesk",
-      "sitat": "Kan flæskestegen forberedes dagen før? Ja."
+      "sitat": "Kan flæskesteg forberedes dagen før? Ja."
     },
     "fl-arla-dagen": {
       "kilde": "arla-flaesk",
@@ -586,7 +586,7 @@
     },
     "fl-vaegt-tid": {
       "kilde": "mv-flaesk",
-      "sitat": "Ikke nødvendigvis i direkte forhold til vægten."
+      "sitat": "Du kan derfor ikke beregne stegetiden ud fra vægten alene."
     },
     "and-fyld": {
       "kilde": "mv-and",
