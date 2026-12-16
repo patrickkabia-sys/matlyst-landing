@@ -248,6 +248,281 @@
           "merknad": "Over 70 grader i flere minutter dreper de aller fleste bakterier."
         }
       }
+    },
+    {
+      "id": "middag-for-to",
+      "slug": "middag-for-to",
+      "navn": "Middag for to",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "rester_min": {
+          "verdi": 2,
+          "enhet": "dager",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Restemat holder seg i kjøleskap i to til fire dager."
+        },
+        "rester_maks": {
+          "verdi": 4,
+          "enhet": "dager",
+          "kilde": "mt-oppbevaring"
+        },
+        "avkjol_fra": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Senk temperaturen fra 60 °C til 10 °C så raskt som mulig, senest i løpet av to timer."
+        },
+        "avkjol_til": {
+          "verdi": 10,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring"
+        },
+        "kjoleskap": {
+          "verdi": 4,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Kjøleskapet bør være under 4 °C."
+        },
+        "oppvarming": {
+          "verdi": 70,
+          "enhet": "grader",
+          "kilde": "mt-kjokken",
+          "merknad": "Over 70 grader i flere minutter dreper de aller fleste bakterier."
+        },
+        "fryser_kv_min": {
+          "verdi": 3,
+          "enhet": "måneder",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Kvaliteten på frossen mat reduseres etter 3 til 12 måneder, avhengig av produktet."
+        },
+        "fryser_kv_maks": {
+          "verdi": 12,
+          "enhet": "måneder",
+          "kilde": "mt-oppbevaring"
+        }
+      }
+    },
+    {
+      "id": "kjottdeig",
+      "slug": "kjottdeig",
+      "navn": "Kjøttdeig",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "rester_min": {
+          "verdi": 2,
+          "enhet": "dager",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Restemat holder seg i kjøleskap i to til fire dager."
+        },
+        "rester_maks": {
+          "verdi": 4,
+          "enhet": "dager",
+          "kilde": "mt-oppbevaring"
+        },
+        "avkjol_fra": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Senk temperaturen fra 60 °C til 10 °C så raskt som mulig, senest i løpet av to timer."
+        },
+        "avkjol_til": {
+          "verdi": 10,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring"
+        },
+        "kjoleskap": {
+          "verdi": 4,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Kjøleskapet bør være under 4 °C."
+        },
+        "oppvarming": {
+          "verdi": 70,
+          "enhet": "grader",
+          "kilde": "mt-kjokken",
+          "merknad": "Over 70 grader i flere minutter dreper de aller fleste bakterier."
+        },
+        "fryser_kv_min": {
+          "verdi": 3,
+          "enhet": "måneder",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Kvaliteten på frossen mat reduseres etter 3 til 12 måneder, avhengig av produktet."
+        },
+        "fryser_kv_maks": {
+          "verdi": 12,
+          "enhet": "måneder",
+          "kilde": "mt-oppbevaring"
+        }
+      }
+    },
+    {
+      "id": "fisk",
+      "slug": "fisk",
+      "navn": "Fisk",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "rester_min": {
+          "verdi": 2,
+          "enhet": "dager",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Restemat holder seg i kjøleskap i to til fire dager."
+        },
+        "rester_maks": {
+          "verdi": 4,
+          "enhet": "dager",
+          "kilde": "mt-oppbevaring"
+        },
+        "avkjol_fra": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Senk temperaturen fra 60 °C til 10 °C så raskt som mulig, senest i løpet av to timer."
+        },
+        "avkjol_til": {
+          "verdi": 10,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring"
+        },
+        "kjoleskap": {
+          "verdi": 4,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Kjøleskapet bør være under 4 °C."
+        },
+        "oppvarming": {
+          "verdi": 70,
+          "enhet": "grader",
+          "kilde": "mt-kjokken",
+          "merknad": "Over 70 grader i flere minutter dreper de aller fleste bakterier."
+        },
+        "fryser_kv_min": {
+          "verdi": 3,
+          "enhet": "måneder",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Kvaliteten på frossen mat reduseres etter 3 til 12 måneder, avhengig av produktet."
+        },
+        "fryser_kv_maks": {
+          "verdi": 12,
+          "enhet": "måneder",
+          "kilde": "mt-oppbevaring"
+        }
+      }
+    },
+    {
+      "id": "kylling",
+      "slug": "kylling",
+      "navn": "Kylling",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "rester_min": {
+          "verdi": 2,
+          "enhet": "dager",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Restemat holder seg i kjøleskap i to til fire dager."
+        },
+        "rester_maks": {
+          "verdi": 4,
+          "enhet": "dager",
+          "kilde": "mt-oppbevaring"
+        },
+        "avkjol_fra": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Senk temperaturen fra 60 °C til 10 °C så raskt som mulig, senest i løpet av to timer."
+        },
+        "avkjol_til": {
+          "verdi": 10,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring"
+        },
+        "kjoleskap": {
+          "verdi": 4,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Kjøleskapet bør være under 4 °C."
+        },
+        "oppvarming": {
+          "verdi": 70,
+          "enhet": "grader",
+          "kilde": "mt-kjokken",
+          "merknad": "Over 70 grader i flere minutter dreper de aller fleste bakterier."
+        },
+        "fryser_kv_min": {
+          "verdi": 3,
+          "enhet": "måneder",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Kvaliteten på frossen mat reduseres etter 3 til 12 måneder, avhengig av produktet."
+        },
+        "fryser_kv_maks": {
+          "verdi": 12,
+          "enhet": "måneder",
+          "kilde": "mt-oppbevaring"
+        }
+      }
+    },
+    {
+      "id": "raske-middager",
+      "slug": "raske-middager",
+      "navn": "Raske middager",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "rester_min": {
+          "verdi": 2,
+          "enhet": "dager",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Restemat holder seg i kjøleskap i to til fire dager."
+        },
+        "rester_maks": {
+          "verdi": 4,
+          "enhet": "dager",
+          "kilde": "mt-oppbevaring"
+        },
+        "avkjol_fra": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Senk temperaturen fra 60 °C til 10 °C så raskt som mulig, senest i løpet av to timer."
+        },
+        "avkjol_til": {
+          "verdi": 10,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring"
+        },
+        "kjoleskap": {
+          "verdi": 4,
+          "enhet": "°C",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Kjøleskapet bør være under 4 °C."
+        },
+        "oppvarming": {
+          "verdi": 70,
+          "enhet": "grader",
+          "kilde": "mt-kjokken",
+          "merknad": "Over 70 grader i flere minutter dreper de aller fleste bakterier."
+        },
+        "fryser_kv_min": {
+          "verdi": 3,
+          "enhet": "måneder",
+          "kilde": "mt-oppbevaring",
+          "merknad": "Kvaliteten på frossen mat reduseres etter 3 til 12 måneder, avhengig av produktet."
+        },
+        "fryser_kv_maks": {
+          "verdi": 12,
+          "enhet": "måneder",
+          "kilde": "mt-oppbevaring"
+        }
+      }
     }
   ]
 }
