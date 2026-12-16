@@ -17,7 +17,7 @@ const type = (sti) => sider.find((s) => s.sti === sti)?.type;
 
 test('hver publiserbar HTML-fil får én type og én nøkkel', () => {
   // 905 inkluderer /oda/ (bare norsk funksjonsside). 899: de tre samlesidene på sv, da og en var egne sider i grunnlaget (guide-kort) og er nå familiens samlesider (guide-lang), så de telles bare én gang.
-  assert.equal(sider.length, 905 + familieAntall().omregner + familieAntall()['guide-lang'], 'nye sider: forklar endringen i commit-meldingen og rett tallet');
+  assert.equal(sider.length, 909 + familieAntall().omregner + familieAntall()['guide-lang'], 'nye sider: forklar endringen i commit-meldingen og rett tallet');
   for (const s of sider) {
     assert.ok(TYPER.includes(s.type), s.sti);
     assert.equal(s.nokkel, s.type === 'tjeneste' ? `tjeneste:${tjenestefamilie(s.sti)}` : s.type, s.sti);
@@ -28,10 +28,10 @@ test('hver side har en familie, og omregnerne fordeler seg på enhetsgrupper', (
   for (const s of sider) assert.equal(typeof s.familie, 'string', s.sti);
   for (const s of sider.filter((x) => x.type !== 'omregner' && !x.familie.startsWith('fam:'))) assert.equal(s.familie, s.nokkel, s.sti);
   const tell = (f) => sider.filter((s) => s.familie === f).length;
-  assert.equal(tell('omregner:nav'), 4);
-  // «nav» er nøyaktig de fire hubbene. En ny side som havner der, må få en egen familie (se oppgave 5) i stedet for å regnes som håndskrevet.
+  assert.equal(tell('omregner:nav'), 8);
+  // «nav» er nøyaktig de åtte hubbene: enhetsomregnerne og samlesidene for verktøy. En ny side som havner der, må få en egen familie (se oppgave 5) i stedet for å regnes som håndskrevet.
   assert.deepEqual(sider.filter((s) => s.familie === 'omregner:nav').map((s) => s.sti).sort(),
-    ['/da/vaerktoejer/enhedsomregner/', '/en/tools/unit-converter/', '/sv/verktyg/enhetsomvandlare/', '/verktoy/enhetsomregner/']);
+    ['/da/vaerktoejer/', '/da/vaerktoejer/enhedsomregner/', '/en/tools/', '/en/tools/unit-converter/', '/sv/verktyg/', '/sv/verktyg/enhetsomvandlare/', '/verktoy/', '/verktoy/enhetsomregner/']);
   const fam = new Set(sider.filter((s) => s.type === 'omregner' && !s.familie.startsWith('fam:')).map((s) => s.familie));
   assert.deepEqual([...fam].sort(), ['omregner:lengde', 'omregner:nav', 'omregner:temperatur', 'omregner:vekt', 'omregner:volum']);
   assert.equal(sider.filter((s) => s.type === 'omregner' && !s.familie.startsWith('fam:')).length, ['volum', 'vekt', 'lengde', 'temperatur', 'nav'].reduce((n, g) => n + tell(`omregner:${g}`), 0));
@@ -40,13 +40,13 @@ test('hver side har en familie, og omregnerne fordeler seg på enhetsgrupper', (
   assert.equal(erGenerertFamilie('fam:dl-til-gram'), true);
   assert.equal(erGenerertFamilie('guide-lang'), false);
 });
-test('omregnerne er alle parene pluss fire hubber', () => {
+test('omregnerne er alle parene pluss åtte hubber (fire enhetsomregnere og fire samlesider)', () => {
   const par = ['nb', 'sv', 'da', 'en'].reduce((n, l) => n + allePar(l).length, 0);
-  assert.equal(sider.filter((s) => s.type === 'omregner').length, par + 4 + familieAntall().omregner);
+  assert.equal(sider.filter((s) => s.type === 'omregner').length, par + 8 + familieAntall().omregner);
 });
 test('typene har de målte antallene', () => {
   const fa = familieAntall();
-  assert.deepEqual(TYPER.map((t) => sider.filter((s) => s.type === t).length), [4, 714 + fa.omregner, 59 + fa['guide-lang'], 53, 3, 34, 12, 26]);
+  assert.deepEqual(TYPER.map((t) => sider.filter((s) => s.type === t).length), [4, 718 + fa.omregner, 59 + fa['guide-lang'], 53, 3, 34, 12, 26]);
 });
 test('kjente sider får riktig type', () => {
   for (const [sti, forventet] of [

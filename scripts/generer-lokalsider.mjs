@@ -13,6 +13,7 @@ const amerikanskeAppsider = utvid('en', tynneAmerikanskeAppsider);
 const rikeSider = RIKE.en;
 import { svenskeAppsider, danskeAppsider } from './nordiske-appsider.mjs';
 import { appCta } from './app-cta.mjs';
+import { verktoyNivaa } from './verktoy-samle.mjs';
 import { sprakvelger as skallSprakvelger } from './skall.mjs';
 import { middagssider } from './middagssider.mjs';
 import {
@@ -729,9 +730,12 @@ export function guidePage(lang, v) {
   const faq = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:v.faq.map(([q,a]) => ({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
   const howTo = {'@context':'https://schema.org','@type':'HowTo',name:v.stegTittel,step:v.steg.map(([name,text],i) => ({'@type':'HowToStep',position:i+1,name,text:text.replace(/<[^>]+>/gu,'')}))};
   const artikkel = {'@context':'https://schema.org','@type':'Article',headline:v.title,description:v.description,image:[`${base}/images/og.jpg`],inLanguage:lang,datePublished:v.publisert,dateModified:v.publisert,mainEntityOfPage:`${base}/${lang}/${v.path}`,author:{'@type':'Organization',name:'Matlyst',url:base},publisher:{'@type':'Organization',name:'Matlyst',url:base}};
+  // Omregnerne har «Verktøy»-nivået (samlesiden, scripts/verktoy-samle.mjs) mellom forsiden og seg selv.
+  const verktoy = verktoyNivaa(lang, v.path);
   const crumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
     {'@type':'ListItem',position:1,name:common[lang].home,item:`${base}/${lang}/`},
-    {'@type':'ListItem',position:2,name:v.h1,item:`${base}/${lang}/${v.path}`},
+    ...(verktoy ? [{'@type':'ListItem',position:2,name:verktoy.navn,item:`${base}${verktoy.adresse}`}] : []),
+    {'@type':'ListItem',position:verktoy ? 3 : 2,name:v.h1,item:`${base}/${lang}/${v.path}`},
   ]};
   return `${head({lang,path:v.path,title:`${v.title} | Matlyst`,description:v.description,schema:[crumbs,...(v.schemas ?? ['howto','faq']).map((skjema) => skjemaFor(skjema, { howto: howTo, faq, article: artikkel }))]})}<body data-locale="${lang}">
 ${nav(lang,v.path)}<main id="hovedinnhold"><header class="locale-page-hero"><p class="eyebrow">${v.eyebrow}</p><h1 class="disp">${v.h1}</h1><p class="lead">${v.lead}</p>${v.topp ?? ''}</header>

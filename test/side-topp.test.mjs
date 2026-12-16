@@ -79,6 +79,8 @@ test('sider uten topp gir nøyaktig samme hero og lesedel-åpning som de publise
   const avvik = [];
   for (const rel of nbSider(kopi)) {
     if (rel.startsWith('verktoy/proeve-topp')) continue;
+    // Samlesiden for verktøy (scripts/verktoy-samle.mjs) leser dl-til-gram fra registeret, som kopien har byttet ut med prøvefamilien.
+    if (rel === 'verktoy/index.html') continue;
     if (!existsSync(join(ROT, rel))) continue;
     const generert = HERO.exec(readFileSync(join(kopi, rel), 'utf8'));
     const publisert = HERO.exec(readFileSync(join(ROT, rel), 'utf8'));

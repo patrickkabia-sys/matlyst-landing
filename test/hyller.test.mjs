@@ -9,7 +9,7 @@ import { alleSider } from '../scripts/sidetyper.mjs';
 import { gruppeForSti } from '../scripts/locale-sider.mjs';
 
 const rot = fileURLToPath(new URL('..', import.meta.url));
-const SKJULTE = ['Porsjoner', 'Kakeform', 'Steketid', 'Pizzadeig', 'Gjær', 'Alle kalkulatorer'];
+const SKJULTE = ['Porsjoner', 'Kakeform', 'Steketid', 'Pizzadeig', 'Gjær'];
 
 // Leser de seks hyllene ut av menyen i det godkjente prototypet. Kaster hvis noe mangler.
 function hyllerFraPrototyp() {
@@ -51,11 +51,12 @@ test('hver synlige lenke peker på en side som finnes', () => {
   }
 });
 
-test('kalkulatorene som ikke finnes ennå, og oversikten, vises ikke (Dl til gram finnes og vises)', () => {
+test('kalkulatorene som ikke finnes ennå, vises ikke (Dl til gram og oversikten «Alle kalkulatorer» finnes og vises)', () => {
   const verktoy = HYLLER.nb.find((h) => h.id === 'verktoy');
   const manglerSider = verktoy.lenker.filter((l) => l.finnes === false).map((l) => l.tekst);
   assert.deepEqual(manglerSider.slice(0, 5), ['Porsjoner', 'Kakeform', 'Steketid', 'Pizzadeig', 'Gjær']);
   assert.ok(synligeLenker(verktoy).some((l) => l.tekst === 'Dl til gram'));
+  assert.ok(synligeLenker(verktoy).some((l) => l.tekst === 'Alle kalkulatorer' && l.href === '/verktoy/'));
   assert.ok(!synligeLenker(verktoy).some((l) => l.finnes === false));
 });
 
@@ -78,18 +79,18 @@ test('hyllene er identiske med prototypet: navn, flis og lenketekster i rekkefø
   );
 });
 
-test('nøyaktig disse seks lenkene er skjult', () => {
+test('nøyaktig disse fem lenkene er skjult', () => {
   const skjulte = HYLLER.nb.flatMap((h) => h.lenker.filter((l) => l.finnes === false).map((l) => l.tekst));
   assert.deepEqual(skjulte, SKJULTE);
 });
 
-test('synligeLenker beholder alt unntatt de skjulte, 42 totalt', () => {
+test('synligeLenker beholder alt unntatt de skjulte, 43 totalt', () => {
   const proto = hyllerFraPrototyp();
   HYLLER.nb.forEach((h, i) => {
     // «Om Matlyst» (ikkeProto) og de nye familielenkene (bareNb) er ikke i prototypet.
     assert.deepEqual(synligeLenker(h).filter((l) => !l.bareNb && !l.ikkeProto).map((l) => l.tekst), proto[i].lenker.filter((t) => !SKJULTE.includes(t)), h.navn);
   });
-  assert.equal(HYLLER.nb.flatMap(synligeLenker).length, 42);
+  assert.equal(HYLLER.nb.flatMap(synligeLenker).length, 43);
 });
 
 // Falsk tekst: hver nøkkel får en synlig verdi, så testene ser adressene og ikke oversettelsen.

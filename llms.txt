@@ -73,6 +73,7 @@ Matlyst henter oppskriften fra lenken, videoen eller bildet du deler, oversetter
 
 ## Norsk: Verktøy
 
+- [Omregning på kjøkkenet: dl, gram, cups og grader](https://matlyst-app.no/verktoy/): 204 gratis omregnere for kjøkkenet, uten innlogging: dl til gram, cups til ml, unser til gram, °F til °C og mange flere, hver med tabell og formel.
 - [Dl til gram: kalkulator og tabell for 29 varer](https://matlyst-app.no/verktoy/dl-til-gram/): Hva veier 1 dl? Regn om dl, ss, ts og gram for 29 varer, fra mel og sukker til smør og melk, med kilde på hvert tall.
 - [Enhetsomregner for mat: dl, ml, cups, gram og °F](https://matlyst-app.no/verktoy/enhetsomregner/): Gratis enhetsomregner for matlaging: dl til ml, cups til ml, unser til gram, pund til kilo, °F til °C og mer, med tabeller og tips til kjøkkenet.
 
@@ -132,6 +133,7 @@ Matlyst henter opskriften fra det link, den video eller det billede, du deler, o
 
 ## Dansk: Værktøjer
 
+- [Omregnere til køkkenet: dl, gram, cups og grader](https://matlyst-app.no/da/vaerktoejer/): 178 gratis omregnere til køkkenet, uden login: dl til gram, cups til ml, ounces til gram, °F til °C og mange flere, hver med tabel og formel.
 - [Dl til gram: omregner og tabel for 28 ingredienser](https://matlyst-app.no/da/vaerktoejer/dl-til-gram/): Hvad vejer 1 dl? Regn dl, spsk, tsk og gram om for 28 ingredienser, fra mel og sukker til smør og mælk, med kilde på hvert tal.
 - [Enhedsomregner til køkkenet: dl, ml, cup, g, °F](https://matlyst-app.no/da/vaerktoejer/enhedsomregner/): Gratis enhedsomregner til køkkenet: ml til dl, cup til ml, ounces til gram, pund til kilo og °F til °C. Med tabeller og tips til opskrifter.
 
@@ -191,6 +193,7 @@ Matlyst hämtar receptet från länken, videon eller bilden du delar, översätt
 
 ## Svenska: Verktyg
 
+- [Köksomvandlare: dl, gram, cup och grader](https://matlyst-app.no/sv/verktyg/): 204 gratis omvandlare för köket, utan inloggning: dl till gram, cup till ml, uns till gram, °F till °C och många fler, var och en med tabell och formel.
 - [Dl till gram: tabell för 28 ingredienser](https://matlyst-app.no/sv/verktyg/dl-till-gram/): Vad väger 1 dl? Räkna om dl, msk, tsk och gram för 28 ingredienser, från mjöl och socker till smör och mjölk, med källa på varje tal.
 - [Enhetsomvandlare för matlagning: dl, ml, cup, °F](https://matlyst-app.no/sv/verktyg/enhetsomvandlare/): Gratis enhetsomvandlare för matlagning med alla kombinationer: ml till dl, cup till ml, uns till g, pund till kg, °F till °C. Med tabeller och köksråd.
 
@@ -256,6 +259,7 @@ Matlyst imports a recipe from a shared link, video or photo, translates it into 
 
 ## English: Tools
 
+- [Kitchen conversion calculators: cups, grams, °F](https://matlyst-app.no/en/tools/): 132 free kitchen conversion calculators, no sign-in: cups to grams, cups to ml, ounces to grams, °F to °C and many more, each with a chart and a formula.
 - [Cups to grams: chart for 42 ingredients](https://matlyst-app.no/en/tools/cups-to-grams/): How much does a cup weigh? Convert cups, tablespoons, and teaspoons to grams and ounces for 42 ingredients, with USDA numbers.
 - [Cooking unit converter: cups, ml, oz, grams, °F](https://matlyst-app.no/en/tools/unit-converter/): Free cooking unit converter for every combination: ml to dl, cups to ml, oz to g, lb to kg, °F to °C and more, with charts and kitchen tips.
 

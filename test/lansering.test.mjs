@@ -70,9 +70,9 @@ for (const lang of ['sv', 'da', 'en']) {
 test('det norske sitemapet er fortsatt bare norske sider', () => {
   const sitemap = les('sitemap.xml');
   assert.doesNotMatch(sitemap, /matlyst-app\.no\/(?:sv|da|en)\//u);
-  // 24 sider + bloggforsiden, 9 håndskrevne bloggartikler, kjøperguiden, familien dl til gram (samleside og 29 varer), ukemenyene (samleside og ti menyer), holdbarhet (samleside og 7) og frysing (samleside og 13), mengde per person (samleside og 23), kjernetemperatur (samleside og 14), steketid (samleside og 12), airfryer (samleside og 19), erstatning (samleside og 18), restesidene under hva kan jeg lage (15), de tre sammenligningssidene, Mealime-siden (22.11.2026) og autoartiklene.
+  // 24 sider + bloggforsiden, 9 håndskrevne bloggartikler, kjøperguiden, familien dl til gram (samleside og 29 varer), ukemenyene (samleside og ti menyer), holdbarhet (samleside og 7) og frysing (samleside og 13), mengde per person (samleside og 23), kjernetemperatur (samleside og 14), steketid (samleside og 12), airfryer (samleside og 19), erstatning (samleside og 18), restesidene under hva kan jeg lage (15), de tre sammenligningssidene, Mealime-siden (22.11.2026), samlesiden /verktoy/ og autoartiklene.
   const auto = autoArtikler('nb', pathToFileURL(`${ROOT}/`));
-  assert.equal((sitemap.match(/<url>/gu) ?? []).length, 411 + auto.length);
+  assert.equal((sitemap.match(/<url>/gu) ?? []).length, 412 + auto.length);
   assert.match(sitemap, /<loc>https:\/\/matlyst-app\.no\/slett-konto\.html<\/loc>/u);
 });
 

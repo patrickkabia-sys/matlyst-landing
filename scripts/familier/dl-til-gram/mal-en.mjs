@@ -138,8 +138,8 @@ const kildeliste = (kilder) => `<h2>Sources</h2>\n<ol class="kilder" id="sources
 const APPKORT = `<h2>Stop converting by hand</h2>
 <aside class="i-appen i-enheter"><div class="i-appen-tekst"><p class="i-appen-tittel"><img src="/images/icon-64.png" width="22" height="22" alt="">In Matlyst</p><p>Converting by hand gets old fast, especially when a whole recipe is in the wrong units. When you import a recipe into Matlyst, you choose how amounts are shown.</p><a class="more" href="/en/recipe-book-app/">About the app</a></div><div class="i-appen-media"><img class="tel" src="/images/en-guide/matlyst-settings-units-language-400.webp" srcset="/images/en-guide/matlyst-settings-units-language-400.webp 400w, /images/en-guide/matlyst-settings-units-language-800.webp 800w" sizes="200px" width="400" height="870" loading="lazy" decoding="async" alt="Settings screen with Units set to US and the language set to English"></div></aside>`;
 
-const EYEBROW_VARE = `Tools<span aria-hidden="true"> › </span><a href="${ROT}">Cups to grams</a>`;
-const EYEBROW_NAV = 'Tools<span aria-hidden="true"> › </span>Cups to grams';
+const EYEBROW_VARE = `<a href="/en/tools/">Tools</a><span aria-hidden="true"> › </span><a href="${ROT}">Cups to grams</a>`;
+const EYEBROW_NAV = '<a href="/en/tools/">Tools</a><span aria-hidden="true"> › </span>Cups to grams';
 const STEG = [['Type an amount', 'The calculator converts as you type.']];
 const SKJELETT = { stegTittel: 'How to use the calculator', forst: '', alternativ: '', grense: '', seksjoner: [], cta: 'Convert recipes in Matlyst' };
 
