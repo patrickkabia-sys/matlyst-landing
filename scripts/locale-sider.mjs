@@ -104,14 +104,22 @@ export function gruppeForSti(sti) {
   return GRUPPE_FOR_STI.get(sti) ?? null;
 }
 
+// Sidens canonical når den ikke er seg selv (blogginnlegg som samler signalene på en temaside), ellers null.
+export function kanoniskMaal(sti) {
+  return gruppeForSti(sti)?.kanonisk?.[sti] ?? null;
+}
+
 export function alternativerFor(sti) {
   const gruppe = gruppeForSti(sti);
   if (!gruppe) throw new Error(`Mangler sidegruppe for ${sti}`);
+  // Sider med canonical til en annen side har ingen hreflang, og de andre sidene peker ikke til dem.
+  if (kanoniskMaal(sti)) return [];
+  const sider = gruppe.hreflangSider ?? gruppe.sider;
   const alternativer = SPRAKREKKEFOLGE
-    .filter((sprak) => gruppe.sider[sprak])
-    .map((sprak) => [SPRAKKODER[sprak], gruppe.sider[sprak]]);
-  const standard = ['en', ...SPRAKREKKEFOLGE].find((sprak) => gruppe.sider[sprak]);
-  return [...alternativer, ['x-default', gruppe.sider[standard]]];
+    .filter((sprak) => sider[sprak])
+    .map((sprak) => [SPRAKKODER[sprak], sider[sprak]]);
+  const standard = ['en', ...SPRAKREKKEFOLGE].find((sprak) => sider[sprak]);
+  return [...alternativer, ['x-default', sider[standard]]];
 }
 
 export function filForSti(sti) {

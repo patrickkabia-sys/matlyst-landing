@@ -40,10 +40,13 @@ for (const lang of ['sv', 'da', 'en']) {
     assert.match(xml, /^<\?xml version="1\.0" encoding="UTF-8"\?>\n<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9" xmlns:xhtml="http:\/\/www\.w3\.org\/1999\/xhtml">/u);
     const blokker = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/gu)].map(([, blokk]) => blokk);
     const loc = blokker.map((blokk) => blokk.match(/<loc>([^<]+)<\/loc>/u)[1]);
+    // Blogginnlegg med canonical til en temaside (BLOGG_KANONISK) står ikke i sidekartet: sidens egen adresse er ikke canonical.
     const forventet = finnHtml(join(ROOT, lang))
-      .map((fil) => readFileSync(fil, 'utf8'))
-      .filter((html) => !html.includes('content="noindex'))
-      .map((html) => html.match(/<link rel="canonical" href="([^"]+)">/u)[1])
+      .map((fil) => [fil, readFileSync(fil, 'utf8')])
+      .filter(([, html]) => !html.includes('content="noindex'))
+      .map(([fil, html]) => [fil, html.match(/<link rel="canonical" href="([^"]+)">/u)[1]])
+      .filter(([fil, canonical]) => urlTilFil(canonical) === fil)
+      .map(([, canonical]) => canonical)
       .sort();
     assert.ok(forventet.length >= 24, `${lang}: ${forventet.length} indekserbare sider`);
     assert.deepEqual([...loc].sort(), forventet);
@@ -69,7 +72,7 @@ test('det norske sitemapet er fortsatt bare norske sider', () => {
   assert.doesNotMatch(sitemap, /matlyst-app\.no\/(?:sv|da|en)\//u);
   // 24 sider + bloggforsiden, 9 håndskrevne bloggartikler, kjøperguiden, familien dl til gram (samleside og 29 varer), ukemenyene (samleside og fem menyer), holdbarhet (samleside og 7) og frysing (samleside og 13), mengde per person (samleside og 23), kjernetemperatur (samleside og 14), steketid (samleside og 12), airfryer (samleside og 19), erstatning (samleside og 18), restesidene under hva kan jeg lage (15), de tre sammenligningssidene, Mealime-siden (22.11.2026) og autoartiklene.
   const auto = autoArtikler('nb', pathToFileURL(`${ROOT}/`));
-  assert.equal((sitemap.match(/<url>/gu) ?? []).length, 411 + auto.length);
+  assert.equal((sitemap.match(/<url>/gu) ?? []).length, 406 + auto.length);
   assert.match(sitemap, /<loc>https:\/\/matlyst-app\.no\/slett-konto\.html<\/loc>/u);
 });
 

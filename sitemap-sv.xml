@@ -211,47 +211,9 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/blogg/ersatta-agg/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/blogg/erstatte-egg/"/>
+    <lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/blogg/ersatta-agg/"/>
-    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/blog/erstat-aeg/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/blogg/erstatte-egg/"/>
-  </url>
-  <url>
-    <loc>https://matlyst-app.no/sv/blogg/innertemperatur/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/blogg/kjernetemperatur/"/>
-    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/blogg/innertemperatur/"/>
-    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/blog/kernetemperatur/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/blog/safe-internal-temperatures/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/blog/safe-internal-temperatures/"/>
-  </url>
-  <url>
-    <loc>https://matlyst-app.no/sv/blogg/mat-i-frysen/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/blogg/mat-i-fryseren/"/>
-    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/blogg/mat-i-frysen/"/>
-    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/blog/mad-i-fryseren/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/blog/freezer-storage-times/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/blog/freezer-storage-times/"/>
-  </url>
-  <url>
-    <loc>https://matlyst-app.no/sv/blogg/rester-i-kylen/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/blogg/rester-i-kjoleskapet/"/>
-    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/blogg/rester-i-kylen/"/>
-    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/blog/rester-i-koeleskabet/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/blog/leftovers-in-the-fridge/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/blog/leftovers-in-the-fridge/"/>
-  </url>
-  <url>
-    <loc>https://matlyst-app.no/sv/blogg/ugnsrecept-i-airfryer/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/blogg/ovnsoppskrift-i-airfryer/"/>
-    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/blogg/ugnsrecept-i-airfryer/"/>
-    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/blog/ovnopskrift-i-airfryer/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/blog/oven-to-air-fryer/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/blog/oven-to-air-fryer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/sv/blogg/ersatta-agg/"/>
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/blogg/valj-receptapp/</loc>
