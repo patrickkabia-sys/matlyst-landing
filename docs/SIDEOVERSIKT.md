@@ -47,30 +47,30 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | om | Om Matlyst: hvem som lager appen | guide-lang | `/om/` (1) | `/sv/om/` (1) | `/da/om/` (1) | `/en/about/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
 | bytt-fra-paprika | Flytt oppskrifter fra Paprika til Matlyst | guide-kort | `/bytt-fra-paprika/` (1) | `/sv/byt-fran-paprika/` (1) | `/da/skift-fra-paprika/` (1) | `/en/import-recipes-from-paprika/` (1) | import-guider-lokale.mjs |  | 2026-11-21 |
 | dr-mad | Lagre oppskrifter fra DR Mad | guide-kort | `/importer-fra-dr-mat/` (1) | `/sv/dr-mad/` (1) | `/da/dr-mad/` (1) | `/en/dr-food/` (1) | undersider-alle-sprak.mjs |  | 2026-11-20 |
-| enkel-middag | Enkel middag: 14 raske retter på under 30 minutter | guide-kort | `/enkel-middag/` (1) | `/sv/enkel-middag/` (1) | `/da/nem-mad/` (1) | `/en/easy-dinner/` (1) | middagssider.mjs, undersider-alle-sprak.mjs |  | 2026-11-21 |
+| enkel-middag | Enkel middag: 14 raske retter på under 30 minutter | guide-kort | `/enkel-middag/` (1) | `/sv/enkel-middag/` (1) | `/da/nem-mad/` (1) | `/en/easy-dinner/` (1) | middagssider.mjs, undersider-alle-sprak.mjs |  | 2026-12-16 |
 | finn-oppskrifter | Finn oppskriftene dine: søk og filtrer | guide-gammel, guide-kort | `/finn-oppskrifter/` (1) | `/sv/hitta-recept/` (1) | `/da/find-opskrifter/` (1) | `/en/find-recipes/` (1) | undersider-alle-sprak.mjs |  | 2026-12-08 |
-| handleliste | Handleliste-app: lages fra oppskriftene dine | guide-lang | `/handleliste/` (1) | `/sv/inkopslista/` (1) | `/da/indkoebsliste-app/` (1) | `/en/shopping-list/` (1) | da-rike-sider.mjs, en-appsider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, nordiske-appsider.mjs, sv-rike-sider.mjs, undersider-alle-sprak.mjs |  | 2026-12-15 |
+| handleliste | Handleliste-app: lages fra oppskriftene dine | guide-lang | `/handleliste/` (1) | `/sv/inkopslista/` (1) | `/da/indkoebsliste-app/` (1) | `/en/shopping-list/` (1) | da-rike-sider.mjs, en-appsider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, nordiske-appsider.mjs, sv-rike-sider.mjs, undersider-alle-sprak.mjs |  | 2026-12-16 |
 | handskrevne-oppskrifter | Skann håndskrevne oppskrifter og kokebøker | guide-kort | `/handskrevne-oppskrifter/` (1) | `/sv/handskrivna-recept/` (1) | `/da/haandskrevne-opskrifter/` (1) | `/en/import-recipes-from-photos/` (1) | import-guider-lokale.mjs |  | 2026-11-20 |
 | importer-oppskrifter | Importer oppskrift fra lenke, YouTube og nettsider | guide-kort | `/importer-oppskrifter/` (1) | `/sv/importera-recept/` (1) | `/da/importer-opskrifter/` (1) | `/en/import-recipes/` (1) | import-guider-lokale.mjs |  | 2026-11-20 |
 | instagram-oppskrifter | Lagre oppskrifter fra Instagram og reels | guide-lang | `/lagre-oppskrifter-fra-instagram/` (1) | `/sv/spara-recept-fran-instagram/` (1) | `/da/gem-opskrifter-fra-instagram/` (1) | `/en/import-recipes-from-instagram/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, import-guider-lokale.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
 | koket | Lagre oppskrifter fra Köket.se | guide-kort | `/importer-fra-koket/` (1) | `/sv/koket/` (1) | `/da/koket/` (1) | `/en/koket/` (1) | undersider-alle-sprak.mjs |  | 2026-11-20 |
 | landleys-kok | Lagre oppskrifter fra Landleys Kök | guide-kort | `/importer-fra-landleys-kok/` (1) | `/sv/landleys-kok/` (1) | `/da/landleys-kok/` (1) | `/en/landleys-kok/` (1) | undersider-alle-sprak.mjs |  | 2026-11-20 |
 | matprat | Lagre Matprat-oppskrifter i Matlyst | guide-gammel, guide-kort | `/importer-fra-matprat/` (1) | `/sv/matprat/` (1) | `/da/matprat/` (1) | `/en/matprat/` (1) | undersider-alle-sprak.mjs |  | 2026-11-20 |
-| middagsforslag | Middagstips: 22 middagsforslag til hverdagen | guide-kort | `/middagsforslag/` (1) | `/sv/vad-ska-jag-laga/` (1) | `/da/middagsforslag/` (1) | `/en/dinner-ideas/` (1) | middagssider.mjs, undersider-alle-sprak.mjs |  | 2026-11-21 |
+| middagsforslag | Middagstips: 22 middagsforslag til hverdagen | guide-kort | `/middagsforslag/` (1) | `/sv/vad-ska-jag-laga/` (1) | `/da/middagsforslag/` (1) | `/en/dinner-ideas/` (1) | middagssider.mjs, undersider-alle-sprak.mjs |  | 2026-12-16 |
 | oppskrifts-app | Digital oppskriftsbok og oppskriftsapp | guide-lang | `/oppskriftsbok-app/` (1) | `/sv/receptbok-app/` (1) | `/da/opskrifts-app/` (1) | `/en/recipe-book-app/` (1) | da-rike-sider.mjs, en-appsider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, nordiske-appsider.mjs, sv-rike-sider.mjs, undersider-alle-sprak.mjs |  | 2026-11-21 |
 | personvern | Personvern: Matlyst | juss | `/personvern.html` (1) | `/sv/integritet/` (1) | `/da/privatliv/` (1) | `/en/privacy/` (1) | juridisk-tekster.mjs |  | 2026-12-14 |
 | skapere | For matskapere og bloggere | guide-gammel, guide-kort | `/skapere/` (1) | `/sv/receptskapare/` (1) | `/da/opskriftsskabere/` (1) | `/en/recipe-creators/` (1) | undersider-alle-sprak.mjs |  | 2026-11-19 |
 | slett-konto | Slett konto: Matlyst | juss | `/slett-konto.html` (1) | `/sv/radera-konto/` (1) | `/da/slet-konto/` (1) | `/en/delete-account/` (1) | juridisk-tekster.mjs |  | 2026-11-19 |
-| spiskammer | Spiskammer-app: se hva du har og lag mat av det | guide-lang | `/spiskammer-app/` (1) | `/sv/skafferi-app/` (1) | `/da/spisekammer-app/` (1) | `/en/pantry-app/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs, undersider-alle-sprak.mjs |  | 2026-12-08 |
+| spiskammer | Spiskammer-app: se hva du har og lag mat av det | guide-lang | `/spiskammer-app/` (1) | `/sv/skafferi-app/` (1) | `/da/spisekammer-app/` (1) | `/en/pantry-app/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs, undersider-alle-sprak.mjs |  | 2026-12-16 |
 | tiktok-oppskrifter | Slik lagrer du oppskrifter fra TikTok | guide-lang | `/lagre-oppskrifter-fra-tiktok/` (1) | `/sv/spara-recept-fran-tiktok/` (1) | `/da/gem-opskrifter-fra-tiktok/` (1) | `/en/import-recipes-from-tiktok/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, import-guider-lokale.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
 | tom-kjoleskapet | Tøm kjøleskapet med lagrede oppskrifter | guide-kort | `/tom-kjoleskapet/` (1) | `/sv/tom-kylskapet/` (1) | `/da/toem-koeleskabet/` (1) | `/en/empty-the-fridge/` (1) | undersider-alle-sprak.mjs |  | 2026-11-22 |
-| ukemeny | Ukemeny-app: planlegg middagene for uka | guide-kort | `/ukemeny/` (1) | `/sv/veckomeny-app/` (1) | `/da/madplan-app/` (1) | `/en/meal-plan-app/` (1) | en-appsider.mjs, nordiske-appsider.mjs, undersider-alle-sprak.mjs |  | 2026-12-15 |
+| ukemeny | Ukemeny-app: planlegg middagene for uka | guide-kort | `/ukemeny/` (1) | `/sv/veckomeny-app/` (1) | `/da/madplan-app/` (1) | `/en/meal-plan-app/` (1) | en-appsider.mjs, nordiske-appsider.mjs, undersider-alle-sprak.mjs |  | 2026-12-16 |
 | vilkar | Brukervilkår: Matlyst | juss | `/vilkar.html` (1) | `/sv/villkor/` (1) | `/da/vilkaar/` (1) | `/en/terms/` (1) | juridisk-tekster.mjs |  | 2026-11-19 |
-| familie:airfryer | Airfryer: tid og temperatur for vanlig mat | guide-lang | `/airfryer/` (20) | `/sv/airfryer/` (17) | `/da/airfryer/` (12) | `/en/air-fryer/` (18) | scripts/familier/airfryer/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/airfryer/data.da.json, scripts/familier/airfryer/data.en.json, scripts/familier/airfryer/data.nb.json, scripts/familier/airfryer/data.sv.json | 2026-12-08 |
+| familie:airfryer | Airfryer: tid og temperatur for vanlig mat | guide-lang | `/airfryer/` (20) | `/sv/airfryer/` (17) | `/da/airfryer/` (12) | `/en/air-fryer/` (18) | scripts/familier/airfryer/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/airfryer/data.da.json, scripts/familier/airfryer/data.en.json, scripts/familier/airfryer/data.nb.json, scripts/familier/airfryer/data.sv.json | 2026-12-16 |
 | familie:dl-til-gram | Dl til gram: kalkulator og tabell for 29 varer | omregner | `/verktoy/dl-til-gram/` (30) | `/sv/verktyg/dl-till-gram/` (29) | `/da/vaerktoejer/dl-til-gram/` (29) | `/en/tools/cups-to-grams/` (43) | scripts/familier/dl-til-gram/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-nordisk.mjs, mal-sv.mjs) | scripts/familier/dl-til-gram/data.da.json, scripts/familier/dl-til-gram/data.en.json, scripts/familier/dl-til-gram/data.nb.json, scripts/familier/dl-til-gram/data.sv.json | 2026-11-21 |
-| familie:erstatning | Erstatning: hva kan jeg bruke i stedet? | guide-lang | `/erstatning/` (19) | `/sv/ersatta/` (7) | `/da/erstatning/` (9) | `/en/substitutes/` (23) | scripts/familier/erstatning/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/erstatning/data.da.json, scripts/familier/erstatning/data.en.json, scripts/familier/erstatning/data.nb.json, scripts/familier/erstatning/data.sv.json | 2026-12-08 |
-| familie:frysing | Hvor lenge kan mat ligge i fryseren? Tabell med kilder | guide-lang | `/frysing/` (14) | `/sv/frysa/` (12) | `/da/kan-man-fryse/` (9) | `/en/can-you-freeze/` (22) | scripts/familier/frysing/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/frysing/data.da.json, scripts/familier/frysing/data.en.json, scripts/familier/frysing/data.nb.json, scripts/familier/frysing/data.sv.json | 2026-12-08 |
-| familie:holdbarhet | Hvor lenge holder maten seg i kjøleskapet? Tabell med kilder | guide-lang | `/holdbarhet/` (8) | `/sv/hallbarhet/` (11) | `/da/holdbarhed/` (11) | `/en/how-long-does-it-last/` (22) | scripts/familier/holdbarhet/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/holdbarhet/data.da.json, scripts/familier/holdbarhet/data.en.json, scripts/familier/holdbarhet/data.nb.json, scripts/familier/holdbarhet/data.sv.json | 2026-12-08 |
+| familie:erstatning | Erstatning: hva kan jeg bruke i stedet? | guide-lang | `/erstatning/` (19) | `/sv/ersatta/` (7) | `/da/erstatning/` (9) | `/en/substitutes/` (23) | scripts/familier/erstatning/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/erstatning/data.da.json, scripts/familier/erstatning/data.en.json, scripts/familier/erstatning/data.nb.json, scripts/familier/erstatning/data.sv.json | 2026-12-16 |
+| familie:frysing | Hvor lenge kan mat ligge i fryseren? Tabell med kilder | guide-lang | `/frysing/` (14) | `/sv/frysa/` (12) | `/da/kan-man-fryse/` (9) | `/en/can-you-freeze/` (22) | scripts/familier/frysing/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/frysing/data.da.json, scripts/familier/frysing/data.en.json, scripts/familier/frysing/data.nb.json, scripts/familier/frysing/data.sv.json | 2026-12-16 |
+| familie:holdbarhet | Holdbarhet: hvor lenge holder maten i kjøleskapet? | guide-lang | `/holdbarhet/` (8) | `/sv/hallbarhet/` (11) | `/da/holdbarhed/` (11) | `/en/how-long-does-it-last/` (22) | scripts/familier/holdbarhet/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/holdbarhet/data.da.json, scripts/familier/holdbarhet/data.en.json, scripts/familier/holdbarhet/data.nb.json, scripts/familier/holdbarhet/data.sv.json | 2026-12-16 |
 | familie:kjernetemperatur | Kjernetemperatur: tabell for kjøtt og fisk | guide-lang | `/kjernetemperatur/` (15) | `/sv/innertemperatur/` (7) | `/da/kernetemperatur/` (13) | `/en/internal-temperature/` (16) | scripts/familier/kjernetemperatur/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/kjernetemperatur/data.da.json, scripts/familier/kjernetemperatur/data.en.json, scripts/familier/kjernetemperatur/data.nb.json, scripts/familier/kjernetemperatur/data.sv.json | 2026-12-08 |
 | familie:mengde-per-person | Hvor mye mat per person? Kalkulator og tabell | guide-lang | `/mengde-per-person/` (24) | `/sv/hur-mycket-per-person/` (18) | `/da/hvor-meget-pr-person/` (18) | `/en/how-much-per-person/` (16) | scripts/familier/mengde-per-person/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/mengde-per-person/data.da.json, scripts/familier/mengde-per-person/data.en.json, scripts/familier/mengde-per-person/data.nb.json, scripts/familier/mengde-per-person/data.sv.json | 2026-12-16 |
 | familie:rester | Hva kan jeg lage med det jeg har? | guide-lang | `/hva-kan-jeg-lage/` (16) | `/sv/recept-pa-ingredienser/` (14) | `/da/opskrifter-ud-fra-ingredienser/` (15) | `/en/recipes-by-ingredients/` (13) | scripts/familier/rester/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/rester/data.da.json, scripts/familier/rester/data.en.json, scripts/familier/rester/data.nb.json, scripts/familier/rester/data.sv.json | 2026-12-08 |
@@ -398,7 +398,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **sv** (1)
 
-- https://matlyst-app.no/sv/enkel-middag/ (2026-11-21)
+- https://matlyst-app.no/sv/enkel-middag/ (2026-12-16)
 
 **da** (1)
 
@@ -434,7 +434,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **sv** (1)
 
-- https://matlyst-app.no/sv/inkopslista/ (2026-11-21)
+- https://matlyst-app.no/sv/inkopslista/ (2026-12-16)
 
 **da** (1)
 
@@ -560,7 +560,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **sv** (1)
 
-- https://matlyst-app.no/sv/vad-ska-jag-laga/ (2026-11-21)
+- https://matlyst-app.no/sv/vad-ska-jag-laga/ (2026-12-16)
 
 **da** (1)
 
@@ -646,7 +646,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **nb** (1)
 
-- https://matlyst-app.no/spiskammer-app/ (2026-12-08)
+- https://matlyst-app.no/spiskammer-app/ (2026-12-16)
 
 **sv** (1)
 
@@ -704,7 +704,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **sv** (1)
 
-- https://matlyst-app.no/sv/veckomeny-app/ (2026-11-21)
+- https://matlyst-app.no/sv/veckomeny-app/ (2026-12-16)
 
 **da** (1)
 
@@ -759,22 +759,22 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **sv** (17)
 
-- https://matlyst-app.no/sv/airfryer/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/bacon/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/bakad-potatis/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/fiskpinnar/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/flaskfile/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/gronsaker/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/hamburgare/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/hel-kyckling/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/klyftpotatis/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/koka-agg/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/kottbullar/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/kycklingben/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/kycklingfile/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/kycklingvingar/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/lax/ (2026-11-21)
-- https://matlyst-app.no/sv/airfryer/pommes-frites/ (2026-11-21)
+- https://matlyst-app.no/sv/airfryer/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/bacon/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/bakad-potatis/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/fiskpinnar/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/flaskfile/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/gronsaker/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/hamburgare/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/hel-kyckling/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/klyftpotatis/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/koka-agg/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/kottbullar/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/kycklingben/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/kycklingfile/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/kycklingvingar/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/lax/ (2026-12-16)
+- https://matlyst-app.no/sv/airfryer/pommes-frites/ (2026-12-16)
 - https://matlyst-app.no/sv/airfryer/ugn-till-airfryer/ (2026-11-21)
 
 **da** (12)
@@ -969,7 +969,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/erstatning/egg/ (2026-11-21)
 - https://matlyst-app.no/erstatning/floete/ (2026-12-08)
 - https://matlyst-app.no/erstatning/friske-og-torkede-urter/ (2026-11-21)
-- https://matlyst-app.no/erstatning/gjaer/ (2026-12-08)
+- https://matlyst-app.no/erstatning/gjaer/ (2026-12-16)
 - https://matlyst-app.no/erstatning/hvetemel/ (2026-11-21)
 - https://matlyst-app.no/erstatning/hvitlok/ (2026-11-21)
 - https://matlyst-app.no/erstatning/hvitvin/ (2026-11-21)
@@ -1036,8 +1036,8 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 - https://matlyst-app.no/frysing/ (2026-11-21)
 - https://matlyst-app.no/frysing/baer/ (2026-11-21)
-- https://matlyst-app.no/frysing/brod/ (2026-12-08)
-- https://matlyst-app.no/frysing/egg/ (2026-11-21)
+- https://matlyst-app.no/frysing/brod/ (2026-12-16)
+- https://matlyst-app.no/frysing/egg/ (2026-12-16)
 - https://matlyst-app.no/frysing/fisk/ (2026-11-21)
 - https://matlyst-app.no/frysing/frukt-og-gronnsaker/ (2026-11-21)
 - https://matlyst-app.no/frysing/kaker/ (2026-11-21)
@@ -1105,12 +1105,12 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **nb** (8)
 
-- https://matlyst-app.no/holdbarhet/ (2026-12-08)
-- https://matlyst-app.no/holdbarhet/egg/ (2026-12-08)
+- https://matlyst-app.no/holdbarhet/ (2026-12-16)
+- https://matlyst-app.no/holdbarhet/egg/ (2026-12-16)
 - https://matlyst-app.no/holdbarhet/kjott/ (2026-11-21)
 - https://matlyst-app.no/holdbarhet/kjottdeig-og-kylling/ (2026-11-21)
 - https://matlyst-app.no/holdbarhet/kokt-ris-og-pasta/ (2026-12-08)
-- https://matlyst-app.no/holdbarhet/kokte-egg/ (2026-12-08)
+- https://matlyst-app.no/holdbarhet/kokte-egg/ (2026-12-16)
 - https://matlyst-app.no/holdbarhet/rester/ (2026-12-08)
 - https://matlyst-app.no/holdbarhet/skalldyr/ (2026-11-21)
 
@@ -1241,7 +1241,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/mengde-per-person/fisk/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/grillmat/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/julemat/ (2026-12-15)
-- https://matlyst-app.no/mengde-per-person/kalkun/ (2026-12-08)
+- https://matlyst-app.no/mengde-per-person/kalkun/ (2026-12-16)
 - https://matlyst-app.no/mengde-per-person/kjott/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/kjottdeig/ (2026-11-21)
 - https://matlyst-app.no/mengde-per-person/koldtbord/ (2026-11-21)

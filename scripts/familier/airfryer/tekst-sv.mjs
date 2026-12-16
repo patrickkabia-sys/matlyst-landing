@@ -1,13 +1,13 @@
 // Text för familjen «airfryer» (sv): tid och temperatur per vara. Varje mening återger vad en namngiven källa säger.
 // Siffror skrivs aldrig här: h.t(fält) läser dem ur data.sv.json, och h.s(id) ger en hel mening ur källan, ordagrant.
 // Källor: Arla (receptsidorna «... i airfryer» och artikeln om airfryer), Findus (produktsida), OBH Nordica (köpguide) och Svensk Fågel (innertemperatur kyckling).
-// Tiderna gäller de recept och produkter källan beskriver och är veiledande: modell, mängd och bitarnas storlek ändrar dem. Inga egna råd om mattrygghet.
+// Tiderna gäller de recept och produkter källan beskriver och är vägledande: modell, mängd och bitarnas storlek ändrar dem. Inga egna råd om mattrygghet.
 // Undvik orden laga, steg, ugn, timer, plan, vecka, meny, köp, spara, recept, hitta i h2: scripts/app-bevis.mjs kopplar dem till appkort.
 
 const A = '/sv/airfryer/';
 const T = '/sv/tillagningstid/';
 const L = (slug, text) => [`${A}${slug}/`, text];
-const VEILEDENDE = 'Tiderna är veiledande: modell, mängd och bitarnas storlek ändrar dem.';
+const VEILEDENDE = 'Tiderna är vägledande: modell, mängd och bitarnas storlek ändrar dem.';
 
 export const TEKST = {
   'ovn-til-airfryer': (h) => ({
@@ -165,9 +165,9 @@ export const TEKST = {
 
   'pommes-frites': (h) => ({
     ord: 'pommes frites',
-    title: 'Pommes frites i airfryer: tid och temperatur',
+    title: `Pommes frites airfryer: ${h.t('temp')} i cirka ${h.t('tid')}`,
     h1: 'Pommes frites i airfryer: tid och temperatur',
-    description: `Arla (2026): hemgjorda pommes frites i airfryer ${h.t('temp')} i cirka ${h.t('tid')}, av potatisstavar på ${h.t('tjock')}. Så blir de krispiga enligt Arla.`,
+    description: `Pommes frites i airfryer: ${h.t('temp')} i cirka ${h.t('tid')} för hemgjorda stavar på ${h.t('tjock')}, enligt Arla (2026). Torka potatisen helt torr för krispigt resultat.`,
     lead: `Arla anger ${h.t('temp')} i cirka ${h.t('tid')} för pommes frites av potatis, skuren i stavar på ${h.t('tjock')}. Siffrorna gäller färsk potatis, inte frysta pommes frites. ${VEILEDENDE}`,
     kilder: [
       `Om torkning: ${h.s('torr')}`,
@@ -245,10 +245,10 @@ export const TEKST = {
 
   hamburger: (h) => ({
     ord: 'hamburgare',
-    title: 'Hamburgare i airfryer: tid och temperatur',
+    title: `Hamburgare i airfryer: ${h.t('tid1')} på ${h.t('temp')}`,
     h1: 'Hamburgare i airfryer: tid och temperatur',
-    description: `Arla (2026): hamburgare i airfryer ${h.t('tid1')} på ${h.t('temp')}, och sedan ytterligare ${h.t('tid2')} efter att de vänts.`,
-    lead: `Arla anger ${h.t('tid1')} på ${h.t('temp')}. Sedan vänds burgarna och tillagas ytterligare ${h.t('tid2')}. ${VEILEDENDE}`,
+    description: `Hamburgare i airfryer, tid och temperatur: ${h.t('temp')} i ${h.t('tid1')}, sedan ytterligare ${h.t('tid2')} efter vändning, enligt Arla (2026). Tiderna är vägledande.`,
+    lead: `Hamburgare i airfryer: Arla anger ${h.t('tid1')} på ${h.t('temp')}. Sedan vänds burgarna och tillagas ytterligare ${h.t('tid2')}. Burgarna ska ligga i ett jämnt lager i korgen och formas jämntjocka. ${VEILEDENDE}`,
     kilder: [`Om korgen: ${h.s('lager')}`, `Om formen: Arla säger att burgarna ska formas till jämntjocka burgare. ${h.s('tjock')}`],
     tabell: { tittel: 'Hamburgare enligt Arla', kilde: 'aburgare', intro: 'Arlas recept med ostburgare.', kolonner: ['Moment', 'Siffra'], rader: [['Temperatur', 'temp'], ['Första omgången', 'tid1'], ['Efter vändning', 'tid2']] },
     faq: [['Hur länge ska hamburgare vara i airfryer?', `${h.k('aburgare')} anger ${h.t('tid1')} på ${h.t('temp')}, och sedan ytterligare ${h.t('tid2')} efter vändning.`], ['Får burgarna ligga på varandra?', `${h.s('lager')}`]],
@@ -352,7 +352,7 @@ export function nav({ data, rader, sti, h, p, esc }) {
     title: 'Airfryer: tid och temperatur för kyckling, potatis, lax och mer',
     h1: 'Tid och temperatur i airfryer',
     description: `Hur länge ska kycklingfilé vara i airfryer? ${rader.length} sidor med tid och temperatur från Arla, Findus och OBH Nordica, med omvandling från ugn och källa på varje siffra.`,
-    lead: `Siffrorna på de här sidorna kommer från svenska källor, främst Arlas receptsidor för airfryer. Arla säger att du kan sänka ugnens temperatur med ${ugn.t('sank-arla')} i airfryern. Tiderna är veiledande: modell och mängd ändrar dem.`,
+    lead: `Siffrorna på de här sidorna kommer från svenska källor, främst Arlas receptsidor för airfryer. Arla säger att du kan sänka ugnens temperatur med ${ugn.t('sank-arla')} i airfryern. Tiderna är vägledande: modell och mängd ändrar dem.`,
     rik: [
       `<h2>Det här säger källorna</h2>${p([
         `${ugn.k('arlaart')} anger att man kan sänka temperaturen på ugnsrecept med ${ugn.t('sank-arla')}, och ${ugn.k('obh')} anger cirka ${ugn.t('sank-obh')}.`,

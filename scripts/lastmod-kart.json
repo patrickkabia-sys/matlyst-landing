@@ -3072,8 +3072,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/erstatning/gjaer/": {
-  "hash": "74e42d7d9e588513",
-  "dato": "2026-12-08"
+  "hash": "643c43a8ff30f240",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/erstatning/hvetemel/": {
   "hash": "714b1bb8b229e9ff",
@@ -3132,12 +3132,12 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/frysing/brod/": {
-  "hash": "de30cb9017edef86",
-  "dato": "2026-12-08"
+  "hash": "0ed4d4a783605b0b",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/frysing/egg/": {
-  "hash": "8d98b5bdf68b1a41",
-  "dato": "2026-11-21"
+  "hash": "b09b3bea42dacef6",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/frysing/fisk/": {
   "hash": "87005547e3123791",
@@ -3188,12 +3188,12 @@
   "dato": "2026-11-20"
  },
  "https://matlyst-app.no/holdbarhet/": {
-  "hash": "2932ecb2d0f1e3c0",
-  "dato": "2026-12-08"
+  "hash": "f27852d9f785cd49",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/holdbarhet/egg/": {
-  "hash": "bdb20fd98e37e2d3",
-  "dato": "2026-12-08"
+  "hash": "cebdd4a1336fb8d5",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/holdbarhet/kjott/": {
   "hash": "811acaa06e49c256",
@@ -3208,8 +3208,8 @@
   "dato": "2026-12-08"
  },
  "https://matlyst-app.no/holdbarhet/kokte-egg/": {
-  "hash": "099bd62097dee865",
-  "dato": "2026-12-08"
+  "hash": "7bfb179b1a8ff056",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/holdbarhet/rester/": {
   "hash": "ad5201b9bfdf5332",
@@ -3408,8 +3408,8 @@
   "dato": "2026-12-15"
  },
  "https://matlyst-app.no/mengde-per-person/kalkun/": {
-  "hash": "5fc188c840a01948",
-  "dato": "2026-12-08"
+  "hash": "fbe909ef0a94dc1a",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/mengde-per-person/kjott/": {
   "hash": "4fa6f658794680c9",
@@ -3516,8 +3516,8 @@
   "dato": "2026-11-19"
  },
  "https://matlyst-app.no/spiskammer-app/": {
-  "hash": "355f868dfb77336f",
-  "dato": "2026-12-08"
+  "hash": "88fc7c9a3147ceb0",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/steketid/": {
   "hash": "c78be7414deac191",
@@ -3576,68 +3576,68 @@
   "dato": "2026-11-20"
  },
  "https://matlyst-app.no/sv/airfryer/": {
-  "hash": "27952016ca077443",
-  "dato": "2026-11-21"
+  "hash": "096eb8c74fb45790",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/bacon/": {
-  "hash": "4f4f906c78050128",
-  "dato": "2026-11-21"
+  "hash": "438d4829dd6ee86f",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/bakad-potatis/": {
-  "hash": "06f4f26bd0240c36",
-  "dato": "2026-11-21"
+  "hash": "a30927d10cba5ac3",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/fiskpinnar/": {
-  "hash": "30a2f2f2f2b4351c",
-  "dato": "2026-11-21"
+  "hash": "13947309bb3e4b63",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/flaskfile/": {
-  "hash": "a15908c3dacbe53e",
-  "dato": "2026-11-21"
+  "hash": "b384611adcde64e3",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/gronsaker/": {
-  "hash": "82a545c2ea50cbae",
-  "dato": "2026-11-21"
+  "hash": "e266c6abbec3462f",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/hamburgare/": {
-  "hash": "5b7d2f6c9fbd28c3",
-  "dato": "2026-11-21"
+  "hash": "a5d8bbb31f8cb97c",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/hel-kyckling/": {
-  "hash": "f01569b9db54603d",
-  "dato": "2026-11-21"
+  "hash": "1dae7afe73942c6b",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/klyftpotatis/": {
-  "hash": "f7a749065c63748f",
-  "dato": "2026-11-21"
+  "hash": "f7659f26bc2a1d20",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/koka-agg/": {
-  "hash": "10b7456f6929dafb",
-  "dato": "2026-11-21"
+  "hash": "446e78eb7cd70a6a",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/kottbullar/": {
-  "hash": "fdde40d6d8298272",
-  "dato": "2026-11-21"
+  "hash": "15a577e7335f2835",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/kycklingben/": {
-  "hash": "ddbf57b010cd1449",
-  "dato": "2026-11-21"
+  "hash": "fc5487e03bde89a3",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/kycklingfile/": {
-  "hash": "84bb966ce9212066",
-  "dato": "2026-11-21"
+  "hash": "66e4b427f1e65dfd",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/kycklingvingar/": {
-  "hash": "d6801eceda2fde91",
-  "dato": "2026-11-21"
+  "hash": "5352c0ad24a7be62",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/lax/": {
-  "hash": "b4b162aed9fc32b3",
-  "dato": "2026-11-21"
+  "hash": "d84d736c51258aa9",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/pommes-frites/": {
-  "hash": "a8b676886cd8cf2a",
-  "dato": "2026-11-21"
+  "hash": "be325c6a6fdbf2ac",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/airfryer/ugn-till-airfryer/": {
   "hash": "d600bce46e57e263",
@@ -3704,8 +3704,8 @@
   "dato": "2026-11-20"
  },
  "https://matlyst-app.no/sv/enkel-middag/": {
-  "hash": "e6e08a6afed9a37a",
-  "dato": "2026-11-21"
+  "hash": "bf76db074dced494",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/ersatta/": {
   "hash": "a0ce7bc46f8f417a",
@@ -3916,8 +3916,8 @@
   "dato": "2026-11-20"
  },
  "https://matlyst-app.no/sv/inkopslista/": {
-  "hash": "c6cb47065012182a",
-  "dato": "2026-11-21"
+  "hash": "ce219e4c34a881a4",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/innertemperatur/": {
   "hash": "62195b7434050a49",
@@ -4112,12 +4112,12 @@
   "dato": "2026-11-22"
  },
  "https://matlyst-app.no/sv/vad-ska-jag-laga/": {
-  "hash": "2c1e0e7e1c76f3e7",
-  "dato": "2026-11-21"
+  "hash": "5d6e338ccc0e2e5a",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/veckomeny-app/": {
-  "hash": "ac77a2c3852ae62b",
-  "dato": "2026-11-21"
+  "hash": "08943a00a329fc2e",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/veckomenyer/": {
   "hash": "e561e4b882180d2e",
