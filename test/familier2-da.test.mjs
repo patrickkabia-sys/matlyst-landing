@@ -102,7 +102,7 @@ test('samme rad-id på nb, da og en gir hreflang, og en vare uten norsk motstykk
   assert.deepEqual(g('auto-fam-steketid-flaeskesteg').sider, { da: '/da/stegetid/flaeskesteg/' });
   assert.deepEqual(g('auto-fam-airfryer-egg').sider, { nb: '/airfryer/egg/', sv: '/sv/airfryer/koka-agg/', da: '/da/airfryer/aeg/', en: '/en/air-fryer/hard-boiled-eggs/' });
   assert.deepEqual(g('auto-fam-airfryer-andebryst').sider, { da: '/da/airfryer/andebryst/' });
-  assert.deepEqual(g('auto-fam-erstatning-egg').sider, { nb: '/erstatning/egg/', da: '/da/erstatning/aeg/', en: '/en/substitutes/eggs/' });
+  assert.deepEqual(g('auto-fam-erstatning-egg').sider, { nb: '/erstatning/egg/', sv: '/sv/ersatta/agg/', da: '/da/erstatning/aeg/', en: '/en/substitutes/eggs/' });
   assert.deepEqual(g('auto-fam-erstatning-nav').sider.da, '/da/erstatning/');
   assert.deepEqual(g('auto-fam-mengde-per-person-ris').sider, { nb: '/mengde-per-person/ris/', sv: '/sv/hur-mycket-per-person/ris/', da: '/da/hvor-meget-pr-person/ris/', en: '/en/how-much-per-person/rice/' });
   assert.deepEqual(g('auto-fam-mengde-per-person-flaeskesteg').sider, { da: '/da/hvor-meget-pr-person/flaeskesteg/' });

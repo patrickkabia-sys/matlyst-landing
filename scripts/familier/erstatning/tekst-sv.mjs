@@ -1,7 +1,7 @@
 // Text för familjen «erstatning» (sv): vad du kan använda i stället för en vara du saknar. Varje mening återger vad en namngiven svensk källa säger.
 // Siffror skrivs aldrig här: h.t(fält) läser dem ur data.sv.json, och h.s(id) ger en hel mening ur källan, ordagrant.
-// Källor: KronJäst (jäst), Kungsörnen (mjöl) och Dansukker (socker). Där källorna inte ger en mängd står det, och sidan ger inget tal.
-// Vi har inte hittat en svensk källa som kan kontrolleras med mängder för att ersätta ägg, filmjölk, smör, bakpulver eller grädde, så de varorna har ingen egen sida.
+// Källor: KronJäst (jäst), Kungsörnen (mjöl), Dansukker (socker) och Allergimat (ägg). Där källorna inte ger en mängd står det, och sidan ger inget tal.
+// Vi har inte hittat en svensk källa som kan kontrolleras med mängder för att ersätta filmjölk, smör, bakpulver eller grädde, så de varorna har ingen egen sida.
 // Inga egna recept och inga råd om allergi. Undvik orden laga, steg, ugn, timer, plan, vecka, meny, köp, spara, recept, hitta i h2: scripts/app-bevis.mjs kopplar dem till appkort.
 
 const E = '/sv/ersatta/';
@@ -33,6 +33,47 @@ export const TEKST = {
     ],
     soster: L('vaniljsocker', 'Ersätta vaniljsocker'),
     andre: [L('lantvetemjol', 'Ersätta lantvetemjöl')],
+  }),
+
+  egg: (h) => ({
+    ord: 'ägg',
+    title: 'Ersätta ägg i bakning: 7 alternativ och mängder',
+    h1: 'Ersätta ägg i bakning: 7 alternativ och mängder',
+    description: `Allergimat (2025): ${h.t('chia')} chiafrön med ${h.t('chia-vatten')} vatten, ${h.t('spad')} kikärtsspad eller en halv banan ersätter ett ägg. 7 alternativ, med källa.`,
+    lead: `Allergimat anger vad som ersätter 1 ägg: ${h.t('chia')} chiafrön med ${h.t('chia-vatten')} vatten, ${h.t('spad')} kikärtsspad eller en halv mosad banan. Vilken ersättning som passar beror på vad ägget gör i bakverket.`,
+    kilder: [
+      `Om valet: ${h.s('funktion')} ${h.s('prova')}`,
+      `Om chiafrön: ${h.k('allergimat')} anger att du blandar ${h.t('chia')} krossade linfrön eller chiafrön med ${h.t('chia-vatten')} vatten och låter det svälla i ${h.t('chia-tid')}.`,
+      `Om banan: ${h.s('banan')} ${h.s('sot')}`,
+      `Om äppelmos: ${h.k('allergimat')} anger ${h.t('mos')} osötat äppelmos per ägg.`,
+      `Om silken tofu: ${h.k('allergimat')} anger ungefär ${h.t('tofu')} mixad silken tofu per ägg.`,
+      `Om kikärtsspad: ${h.k('allergimat')} anger att ${h.t('spad')} kikärtsspad motsvarar 1 ägg. ${h.s('vispa')}`,
+      `Om olja, vinäger och bakpulver: ${h.k('allergimat')} anger att du blandar ${h.t('olja')} vegetabilisk olja, ${h.t('vinager')} vinäger och ${h.t('bakpulver')} bakpulver för att ersätta 1 ägg.`,
+      `Om färdiga blandningar: ${h.s('pulver')}`,
+    ],
+    tabell: {
+      tittel: 'Så mycket ersätter ett ägg', kilde: 'allergimat', intro: 'Mängderna gäller 1 ägg, enligt Allergimat.',
+      kolonner: ['Ersättning', 'Mängd per ägg'],
+      rader: [
+        ['Chiafrön och vatten', { tekst: `${h.t('chia')} chiafrön och ${h.t('chia-vatten')} vatten` }],
+        ['Banan', { tekst: 'En halv mosad banan' }],
+        ['Äppelmos', { tekst: `${h.t('mos')} osötat` }],
+        ['Silken tofu', { tekst: `${h.t('tofu')} mixad` }],
+        ['Kikärtsspad (aquafaba)', { tekst: h.t('spad') }],
+        ['Olja, vinäger och bakpulver', { tekst: `${h.t('olja')} olja, ${h.t('vinager')} vinäger och ${h.t('bakpulver')} bakpulver` }],
+        ['Färdig äggersättning', { tekst: 'Ingen mängd anges i källan' }],
+      ],
+      etter: ['Källan anger ingen mängd för färdiga blandningar, så vi ger ingen. Mängderna är en utgångspunkt, och ersättningarna fungerar olika bra beroende på bakverket.'],
+    },
+    faq: [
+      ['Vad kan man ersätta ägg med i bakning?', `${h.k('allergimat')} nämner chiafrön eller linfrön med vatten, banan, äppelmos, silken tofu, kikärtsspad, olja med vinäger och bakpulver samt färdiga äggersättningar.`],
+      ['Hur ersätter man ett ägg med chiafrön?', `${h.k('allergimat')} anger att du blandar ${h.t('chia')} krossade linfrön eller chiafrön med ${h.t('chia-vatten')} vatten och låter det svälla i ${h.t('chia-tid')}.`],
+      ['Hur mycket kikärtsspad motsvarar ett ägg?', `${h.k('allergimat')} anger att ${h.t('spad')} kikärtsspad motsvarar 1 ägg.`],
+      ['Kan man ersätta ägg med banan?', `${h.s('banan')} ${h.s('sot')}`],
+      ['Hur mycket äppelmos ersätter ett ägg?', `${h.k('allergimat')} anger ${h.t('mos')} osötat äppelmos per ägg.`],
+    ],
+    soster: L('jast', 'Ersätta färsk jäst med torrjäst'),
+    andre: [L('brun-farin', 'Ersätta strösocker med brun farin')],
   }),
 
   hvetemel: (h) => ({
@@ -151,6 +192,7 @@ export function nav({ data, rader, sti, h, p, esc }) {
   const farin = h(rader.find((r) => r.id === 'brun-farin'));
   const OVERSIKT = {
     gjaer: ['Torrjäst per paket färsk jäst', (x) => `${x.t('torr-g')} per ${x.t('farsk-g')}`, 'kron'],
+    egg: ['Ersättning för 1 ägg', (x) => `${x.t('chia')} chiafrön och ${x.t('chia-vatten')} vatten`, 'allergimat'],
     hvetemel: ['Ersättning för lantvetemjöl', (x) => `${x.t('vete')} Vetemjöl Special och ${x.t('rag')} Rågsikt`, 'kungs'],
     'brun-farin': ['Strösocker mot Brun Farin Strö', () => 'Samma mängd', 'dbfs'],
     florsocker: ['100 g florsocker', (x) => x.t('hundra-dl'), 'dflor'],
@@ -165,7 +207,7 @@ export function nav({ data, rader, sti, h, p, esc }) {
   return {
     title: 'Ersätta ingredienser: vad kan man använda i stället?',
     h1: 'Ersätta ingredienser: vad kan man använda i stället?',
-    description: `Vad kan man använda i stället för jäst, lantvetemjöl, florsocker eller vaniljsocker? ${rader.length} sidor med mängder från KronJäst, Kungsörnen och Dansukker, med källa på varje siffra.`,
+    description: `Vad kan man använda i stället för jäst, ägg, lantvetemjöl, florsocker eller vaniljsocker? ${rader.length} sidor med mängder från KronJäst, Kungsörnen, Dansukker och Allergimat, med källa på varje siffra.`,
     lead: `Mängderna på de här sidorna kommer från svenska källor. KronJäst säger till exempel att ${jast.t('torr-g')} torrjäst motsvarar ${jast.t('farsk-g')} färsk jäst. Hittar vi ingen mängd, skriver vi det.`,
     rik: [
       `<h2>Det här säger källorna</h2>${p([
@@ -173,14 +215,14 @@ export function nav({ data, rader, sti, h, p, esc }) {
         `${farin.k('dbfs')} anger att strösocker kan bytas mot Brun Farin Strö i samma mängd.`,
       ])}`,
       `<h2>Mängder för varje vara</h2><p>Välj en vara för alla siffror, vad de bygger på och källorna. Källan står i sista kolumnen.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Ersättningar"><table class="sprik"><thead><tr><th scope="col">Vara</th><th scope="col">Vad</th><th scope="col">Siffra</th><th scope="col">Källa</th></tr></thead><tbody>${radene}</tbody></table></div>`,
-      '<h2>Varor som inte finns här</h2><p>Vi anger bara en mängd när vi har hittat den på en svensk källsida som vi kan kontrollera. För ägg, filmjölk, smör, bakpulver och grädde har vi inte hittat en sådan källa, så de har ingen egen sida. Vi hittar inte på egna mängder.</p>',
+      '<h2>Varor som inte finns här</h2><p>Vi anger bara en mängd när vi har hittat den på en svensk källsida som vi kan kontrollera. För filmjölk, smör, bakpulver och grädde har vi inte hittat en sådan källa, så de har ingen egen sida. Vi hittar inte på egna mängder.</p>',
       '<div class="related"><h2>Läs också</h2><ul><li><a href="/sv/recept-pa-ingredienser/">Vad kan jag laga med det jag har hemma?</a></li><li><a href="/sv/hallbarhet/">Hur länge håller maten i kylen?</a></li></ul></div>',
     ].join('\n'),
     faqTittel: 'Frågor om ersättningar',
     faq: [
       ['Hur mycket torrjäst motsvarar färsk jäst?', `${jast.k('kron')} anger att ${jast.t('torr-g')} torrjäst motsvarar ${jast.t('farsk-g')} färsk jäst.`],
       ['Kan man byta strösocker mot brun farin?', `${farin.k('dbfs')} anger att du kan byta strösocker mot Brun Farin Strö i samma mängd, men att smaken blir fylligare och färgen något mörkare.`],
-      ['Varför finns inte ägg, filmjölk och smör här?', 'Vi har inte hittat en svensk källa med mängder som vi kan kontrollera mot källsidan. Då skriver vi hellre att vi saknar siffran än hittar på en.'],
+      ['Varför finns inte filmjölk och smör här?', 'Vi har inte hittat en svensk källa med mängder som vi kan kontrollera mot källsidan. Då skriver vi hellre att vi saknar siffran än hittar på en.'],
     ],
   };
 }

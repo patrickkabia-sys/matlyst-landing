@@ -85,7 +85,7 @@ export const BLOGGTEMAER = {
 // Blogginnlegg som samler signalene på en temaside: innlegget får canonical til temasiden i samme språk,
 // står ikke i sidekart eller llms.txt, og har verken hreflang ut eller inn (Google krever hreflang mellom
 // kanoniske sider). Innlegget er fortsatt åpent, lenket fra bloggindeksene og fra karusellene.
-// tema → språk → temasidens sti. Temaer og språk som ikke står her er uendret (koketid, doble, eggtest, sv egg).
+// tema → språk → temasidens sti. Temaer og språk som ikke står her er uendret (koketid, doble, eggtest).
 // Målt i Search Console (28 dager): /blogg/kjernetemperatur/ fikk 2476 visninger på «kjernetemperatur kylling»
 // (plass 7, 0 klikk) mens temasidene delte resten.
 export const BLOGG_KANONISK = {
@@ -93,8 +93,7 @@ export const BLOGG_KANONISK = {
   rester: { nb: '/holdbarhet/', sv: '/sv/hallbarhet/', da: '/da/holdbarhed/', en: '/en/how-long-does-it-last/' },
   fryser: { nb: '/frysing/', sv: '/sv/frysa/', da: '/da/kan-man-fryse/', en: '/en/can-you-freeze/' },
   airfryer: { nb: '/airfryer/ovn-til-airfryer/', sv: '/sv/airfryer/ugn-till-airfryer/', da: '/da/airfryer/ovn-til-airfryer/', en: '/en/air-fryer/oven-to-air-fryer/' },
-  // Svensk egg mangler: det finnes ingen /sv/ersatta/agg/ (bare sockerersättningene), så det svenske innlegget er uendret.
-  egg: { nb: '/erstatning/egg/', da: '/da/erstatning/aeg/' },
+  egg: { nb: '/erstatning/egg/', sv: '/sv/ersatta/agg/', da: '/da/erstatning/aeg/' },
 };
 
 // Lenketeksten i boksen rett etter ingressen: [innledning, lenketekst]. Ingen tankestrek.
@@ -125,6 +124,7 @@ const BLOGG_KANONISK_TEKST = {
   },
   egg: {
     nb: ['Alle erstatningene samlet:', 'Erstatte egg i baking'],
+    sv: ['Alla ersättningarna samlade:', 'Ersätta ägg i bakning'],
     da: ['Alle erstatningerne samlet:', 'Erstatning for æg i bagning'],
   },
 };

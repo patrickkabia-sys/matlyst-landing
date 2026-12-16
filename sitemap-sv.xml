@@ -210,12 +210,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/blog/double-a-recipe/"/>
   </url>
   <url>
-    <loc>https://matlyst-app.no/sv/blogg/ersatta-agg/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/blogg/ersatta-agg/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/sv/blogg/ersatta-agg/"/>
-  </url>
-  <url>
     <loc>https://matlyst-app.no/sv/blogg/valj-receptapp/</loc>
     <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/blogg/velg-oppskriftsapp/"/>
@@ -253,7 +247,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/ersatta/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/erstatning/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/erstatning/"/>
@@ -261,8 +255,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/substitutes/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/sv/ersatta/agg/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/erstatning/egg/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/agg/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/erstatning/aeg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/substitutes/eggs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/substitutes/eggs/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/sv/ersatta/brun-farin/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/erstatning/brun-farin/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/brun-farin/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/substitutes/brown-sugar/"/>
@@ -270,13 +273,13 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/ersatta/florsocker/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/florsocker/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/sv/ersatta/florsocker/"/>
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/ersatta/jast/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/erstatning/gjaer/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/jast/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/substitutes/yeast/"/>
@@ -284,20 +287,20 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/ersatta/lantvetemjol/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/erstatning/hvetemel/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/lantvetemjol/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/erstatning/hvetemel/"/>
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/ersatta/syltsocker/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/syltsocker/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/sv/ersatta/syltsocker/"/>
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/ersatta/vaniljsocker/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/vaniljsocker/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/sv/ersatta/vaniljsocker/"/>
   </url>
