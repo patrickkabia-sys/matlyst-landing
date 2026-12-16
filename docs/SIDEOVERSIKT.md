@@ -71,7 +71,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | familie:erstatning | Erstatning: hva kan jeg bruke i stedet? | guide-lang | `/erstatning/` (19) | `/sv/ersatta/` (8) | `/da/erstatning/` (9) | `/en/substitutes/` (23) | scripts/familier/erstatning/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/erstatning/data.da.json, scripts/familier/erstatning/data.en.json, scripts/familier/erstatning/data.nb.json, scripts/familier/erstatning/data.sv.json | 2026-12-16 |
 | familie:frysing | Hvor lenge kan mat ligge i fryseren? Tabell med kilder | guide-lang | `/frysing/` (14) | `/sv/frysa/` (12) | `/da/kan-man-fryse/` (9) | `/en/can-you-freeze/` (22) | scripts/familier/frysing/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/frysing/data.da.json, scripts/familier/frysing/data.en.json, scripts/familier/frysing/data.nb.json, scripts/familier/frysing/data.sv.json | 2026-12-16 |
 | familie:holdbarhet | Holdbarhet: hvor lenge holder maten i kjøleskapet? | guide-lang | `/holdbarhet/` (8) | `/sv/hallbarhet/` (11) | `/da/holdbarhed/` (11) | `/en/how-long-does-it-last/` (22) | scripts/familier/holdbarhet/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/holdbarhet/data.da.json, scripts/familier/holdbarhet/data.en.json, scripts/familier/holdbarhet/data.nb.json, scripts/familier/holdbarhet/data.sv.json | 2026-12-16 |
-| familie:kjernetemperatur | Kjernetemperatur: tabell for kjøtt og fisk | guide-lang | `/kjernetemperatur/` (15) | `/sv/innertemperatur/` (7) | `/da/kernetemperatur/` (13) | `/en/internal-temperature/` (16) | scripts/familier/kjernetemperatur/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/kjernetemperatur/data.da.json, scripts/familier/kjernetemperatur/data.en.json, scripts/familier/kjernetemperatur/data.nb.json, scripts/familier/kjernetemperatur/data.sv.json | 2026-12-08 |
+| familie:kjernetemperatur | Kjernetemperatur: tabell for kjøtt og fisk | guide-lang | `/kjernetemperatur/` (15) | `/sv/innertemperatur/` (7) | `/da/kernetemperatur/` (13) | `/en/internal-temperature/` (16) | scripts/familier/kjernetemperatur/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/kjernetemperatur/data.da.json, scripts/familier/kjernetemperatur/data.en.json, scripts/familier/kjernetemperatur/data.nb.json, scripts/familier/kjernetemperatur/data.sv.json | 2026-12-16 |
 | familie:mengde-per-person | Hvor mye mat per person? Kalkulator og tabell | guide-lang | `/mengde-per-person/` (24) | `/sv/hur-mycket-per-person/` (18) | `/da/hvor-meget-pr-person/` (18) | `/en/how-much-per-person/` (16) | scripts/familier/mengde-per-person/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/mengde-per-person/data.da.json, scripts/familier/mengde-per-person/data.en.json, scripts/familier/mengde-per-person/data.nb.json, scripts/familier/mengde-per-person/data.sv.json | 2026-12-16 |
 | familie:rester | Hva kan jeg lage med det jeg har? | guide-lang | `/hva-kan-jeg-lage/` (16) | `/sv/recept-pa-ingredienser/` (14) | `/da/opskrifter-ud-fra-ingredienser/` (15) | `/en/recipes-by-ingredients/` (13) | scripts/familier/rester/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/rester/data.da.json, scripts/familier/rester/data.en.json, scripts/familier/rester/data.nb.json, scripts/familier/rester/data.sv.json | 2026-12-08 |
 | familie:steketid | Steketid: hvor lenge skal maten stekes? | guide-lang | `/steketid/` (13) | `/sv/tillagningstid/` (12) | `/da/stegetid/` (12) | `/en/cooking-times/` (16) | scripts/familier/steketid/ (mal-da.mjs, mal-en.mjs, mal-felles-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/steketid/data.da.json, scripts/familier/steketid/data.en.json, scripts/familier/steketid/data.nb.json, scripts/familier/steketid/data.sv.json | 2026-12-08 |
@@ -782,11 +782,11 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/da/airfryer/ (2026-11-21)
 - https://matlyst-app.no/da/airfryer/aeg/ (2026-11-21)
 - https://matlyst-app.no/da/airfryer/andebryst/ (2026-11-21)
-- https://matlyst-app.no/da/airfryer/bacon/ (2026-11-21)
+- https://matlyst-app.no/da/airfryer/bacon/ (2026-12-16)
 - https://matlyst-app.no/da/airfryer/flaeskesteg/ (2026-11-21)
 - https://matlyst-app.no/da/airfryer/frikadeller/ (2026-11-21)
 - https://matlyst-app.no/da/airfryer/hel-kylling/ (2026-11-21)
-- https://matlyst-app.no/da/airfryer/kyllingebryst/ (2026-11-21)
+- https://matlyst-app.no/da/airfryer/kyllingebryst/ (2026-12-16)
 - https://matlyst-app.no/da/airfryer/kyllingelaar/ (2026-11-21)
 - https://matlyst-app.no/da/airfryer/laks/ (2026-11-21)
 - https://matlyst-app.no/da/airfryer/ovn-til-airfryer/ (2026-11-21)
@@ -998,7 +998,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/da/erstatning/ (2026-11-21)
 - https://matlyst-app.no/da/erstatning/aeg/ (2026-12-16)
 - https://matlyst-app.no/da/erstatning/bagepulver/ (2026-11-21)
-- https://matlyst-app.no/da/erstatning/creme-fraiche/ (2026-11-21)
+- https://matlyst-app.no/da/erstatning/creme-fraiche/ (2026-12-16)
 - https://matlyst-app.no/da/erstatning/floede/ (2026-12-08)
 - https://matlyst-app.no/da/erstatning/kaernemaelk/ (2026-11-21)
 - https://matlyst-app.no/da/erstatning/natron/ (2026-11-21)
@@ -1053,15 +1053,15 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 **sv** (12)
 
 - https://matlyst-app.no/sv/frysa/ (2026-11-21)
-- https://matlyst-app.no/sv/frysa/agg/ (2026-11-21)
+- https://matlyst-app.no/sv/frysa/agg/ (2026-12-16)
 - https://matlyst-app.no/sv/frysa/brod/ (2026-11-21)
 - https://matlyst-app.no/sv/frysa/fisk/ (2026-11-21)
 - https://matlyst-app.no/sv/frysa/frukt-och-gront/ (2026-11-21)
 - https://matlyst-app.no/sv/frysa/frysa-om/ (2026-11-21)
 - https://matlyst-app.no/sv/frysa/gurka-och-sallad/ (2026-11-21)
-- https://matlyst-app.no/sv/frysa/kott/ (2026-11-21)
-- https://matlyst-app.no/sv/frysa/kottfars/ (2026-11-21)
-- https://matlyst-app.no/sv/frysa/matrester/ (2026-11-21)
+- https://matlyst-app.no/sv/frysa/kott/ (2026-12-16)
+- https://matlyst-app.no/sv/frysa/kottfars/ (2026-12-16)
+- https://matlyst-app.no/sv/frysa/matrester/ (2026-12-16)
 - https://matlyst-app.no/sv/frysa/mjolk-och-fil/ (2026-11-21)
 - https://matlyst-app.no/sv/frysa/ost/ (2026-11-21)
 
@@ -1121,12 +1121,12 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/sv/hallbarhet/agg/ (2026-11-21)
 - https://matlyst-app.no/sv/hallbarhet/brod/ (2026-11-21)
 - https://matlyst-app.no/sv/hallbarhet/elavbrott/ (2026-11-21)
-- https://matlyst-app.no/sv/hallbarhet/framme/ (2026-11-21)
+- https://matlyst-app.no/sv/hallbarhet/framme/ (2026-12-16)
 - https://matlyst-app.no/sv/hallbarhet/frukt-och-gront/ (2026-11-21)
 - https://matlyst-app.no/sv/hallbarhet/hardost/ (2026-11-21)
-- https://matlyst-app.no/sv/hallbarhet/kokt-ris-och-pasta/ (2026-11-21)
+- https://matlyst-app.no/sv/hallbarhet/kokt-ris-och-pasta/ (2026-12-16)
 - https://matlyst-app.no/sv/hallbarhet/kott/ (2026-11-21)
-- https://matlyst-app.no/sv/hallbarhet/kylskapstemperatur/ (2026-11-21)
+- https://matlyst-app.no/sv/hallbarhet/kylskapstemperatur/ (2026-12-16)
 - https://matlyst-app.no/sv/hallbarhet/matrester/ (2026-11-21)
 
 **da** (11)
@@ -1193,10 +1193,10 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/sv/innertemperatur/ (2026-11-21)
 - https://matlyst-app.no/sv/innertemperatur/griskott/ (2026-11-21)
 - https://matlyst-app.no/sv/innertemperatur/kalkon/ (2026-11-21)
-- https://matlyst-app.no/sv/innertemperatur/kottfars/ (2026-11-21)
+- https://matlyst-app.no/sv/innertemperatur/kottfars/ (2026-12-16)
 - https://matlyst-app.no/sv/innertemperatur/kyckling/ (2026-11-21)
-- https://matlyst-app.no/sv/innertemperatur/notkott-och-lamm/ (2026-11-21)
-- https://matlyst-app.no/sv/innertemperatur/vila/ (2026-11-21)
+- https://matlyst-app.no/sv/innertemperatur/notkott-och-lamm/ (2026-12-16)
+- https://matlyst-app.no/sv/innertemperatur/vila/ (2026-12-16)
 
 **da** (13)
 
@@ -1264,7 +1264,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **sv** (18)
 
-- https://matlyst-app.no/sv/hur-mycket-per-person/ (2026-12-15)
+- https://matlyst-app.no/sv/hur-mycket-per-person/ (2026-12-16)
 - https://matlyst-app.no/sv/hur-mycket-per-person/biff/ (2026-12-15)
 - https://matlyst-app.no/sv/hur-mycket-per-person/buffe/ (2026-12-16)
 - https://matlyst-app.no/sv/hur-mycket-per-person/julskinka/ (2026-12-15)

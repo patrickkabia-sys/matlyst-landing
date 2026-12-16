@@ -160,8 +160,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/da/airfryer/bacon/": {
-  "hash": "b467d23b2640b06b",
-  "dato": "2026-11-21"
+  "hash": "1858a7a852cd9dc3",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/airfryer/flaeskesteg/": {
   "hash": "70d45815958ff374",
@@ -176,8 +176,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/da/airfryer/kyllingebryst/": {
-  "hash": "4ae2181ad8b655ac",
-  "dato": "2026-11-21"
+  "hash": "8b2240358eb3ddc2",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/airfryer/kyllingelaar/": {
   "hash": "24a25240e58d9be3",
@@ -264,8 +264,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/da/erstatning/creme-fraiche/": {
-  "hash": "e158c41c258dfc2d",
-  "dato": "2026-11-21"
+  "hash": "f6e6a0750cfee22e",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/erstatning/floede/": {
   "hash": "b698f0f9cd7fbcc6",
@@ -352,7 +352,7 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/and/": {
-  "hash": "9b2c15b79bc6a885",
+  "hash": "ee256200a9eee603",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/fisk/": {
@@ -376,7 +376,7 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/julefrokost/": {
-  "hash": "39400a4ee1bd6a70",
+  "hash": "24578e19874e9ef1",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/julemad/": {
@@ -416,7 +416,7 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/risalamande/": {
-  "hash": "eef0aadd5bebe8d1",
+  "hash": "9d0abb1cd859f49e",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/importer-opskrifter/": {
@@ -3792,8 +3792,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/sv/frysa/agg/": {
-  "hash": "04b925206153fd7d",
-  "dato": "2026-11-21"
+  "hash": "1b9748623f4b7ab2",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/frysa/brod/": {
   "hash": "fee012e36f7418ba",
@@ -3816,16 +3816,16 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/sv/frysa/kott/": {
-  "hash": "9bfc3d314d0230fd",
-  "dato": "2026-11-21"
+  "hash": "64674fa36433548e",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/frysa/kottfars/": {
-  "hash": "a14dc60ae92a9418",
-  "dato": "2026-11-21"
+  "hash": "74ada0b3304a3854",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/frysa/matrester/": {
-  "hash": "bff28d7811957a5d",
-  "dato": "2026-11-21"
+  "hash": "a4dc71f19c2016cb",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/frysa/mjolk-och-fil/": {
   "hash": "4a2117db2bac6206",
@@ -3852,8 +3852,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/sv/hallbarhet/framme/": {
-  "hash": "d424c6c09d8d04e1",
-  "dato": "2026-11-21"
+  "hash": "0840ff0e5b6dc5c9",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/hallbarhet/frukt-och-gront/": {
   "hash": "81085f38c145e79c",
@@ -3864,16 +3864,16 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/sv/hallbarhet/kokt-ris-och-pasta/": {
-  "hash": "3db4831d586aa34a",
-  "dato": "2026-11-21"
+  "hash": "7582bd4ae460534f",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/hallbarhet/kott/": {
   "hash": "52cfb845674ede3c",
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/sv/hallbarhet/kylskapstemperatur/": {
-  "hash": "3b245aa593de29df",
-  "dato": "2026-11-21"
+  "hash": "312c0c5b291b0bbf",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/hallbarhet/matrester/": {
   "hash": "9ec54f3a6d0ea843",
@@ -3888,15 +3888,15 @@
   "dato": "2026-12-08"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/": {
-  "hash": "108b3853b56126d9",
-  "dato": "2026-12-15"
+  "hash": "b6a668bde859abbb",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/biff/": {
   "hash": "378a3891e4cd400e",
   "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/buffe/": {
-  "hash": "fb446a6b8b5810aa",
+  "hash": "d786936fa70d9f5b",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/julbord/": {
@@ -3936,7 +3936,7 @@
   "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/midsommar/": {
-  "hash": "e39b9963401fdf34",
+  "hash": "4865dda815fb8c2e",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/pasta/": {
@@ -3984,20 +3984,20 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/sv/innertemperatur/kottfars/": {
-  "hash": "4d090adf793f5025",
-  "dato": "2026-11-21"
+  "hash": "5f6e6b5c943ec50e",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/innertemperatur/kyckling/": {
   "hash": "b7dd744f8aa7ac22",
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/sv/innertemperatur/notkott-och-lamm/": {
-  "hash": "c78f4213976cdbbc",
-  "dato": "2026-11-21"
+  "hash": "30de0fd7b5f1c3b2",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/innertemperatur/vila/": {
-  "hash": "4032723f17e7c8d3",
-  "dato": "2026-11-21"
+  "hash": "efbf0c7c57eb1c37",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/integritet/": {
   "hash": "dd4c6d151eb58922",
