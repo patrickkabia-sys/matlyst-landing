@@ -2,6 +2,7 @@
 // Samme struktur som den engelske (en-enhetssider.mjs), men skrevet for norske kjøkken: dl, ss, ts og krm er førsteklasses enheter.
 // Statisk tekst bruker desimalkomma og mellomrom som tusenskille; kalkulatoren (site.js) tar seg av tallene i nettleseren.
 import { ENHETER, allePar, enheterFor, enhetsKort, kortSetning, konverter, ordVed, parSti, tall, tittelOgH1 } from './enheter.mjs';
+import { verktoyEyebrow } from './verktoy-samle.mjs';
 import { byggLese, byggRik } from './rik-sider.mjs';
 
 const esc = (s) => String(s).replace(/&/gu, '&amp;').replace(/</gu, '&lt;').replace(/"/gu, '&quot;');
@@ -257,7 +258,7 @@ export function sideForPar(fra, til) {
   return {
     title,
     description,
-    eyebrow: 'Enhetsomregner',
+    eyebrow: verktoyEyebrow('nb', 'Enhetsomregner'),
     h1,
     lead: `${stor(F.fl)} til ${T.fl}, med tabell, formel og tips til hva du bør passe på i en oppskrift.`,
     forst: 'Skriv inn en mengde, velg enhetene og les av svaret.',
@@ -292,7 +293,7 @@ export const enhetsSiderNb = {
   'verktoy/enhetsomregner/': {
     title: 'Enhetsomregner for mat: dl, ml, cups, gram og °F',
     description: 'Gratis enhetsomregner for matlaging: dl til ml, cups til ml, unser til gram, pund til kilo, °F til °C og mer, med tabeller og tips til kjøkkenet.',
-    eyebrow: 'Enhetsomregner',
+    eyebrow: verktoyEyebrow('nb', 'Enhetsomregner'),
     h1: 'Enhetsomregner for matlaging',
     lead: 'Alle kjøkkenmål samlet, med tabell og kalkulator for hver omregning.',
     forst: 'Velg to enheter og les av svaret.',

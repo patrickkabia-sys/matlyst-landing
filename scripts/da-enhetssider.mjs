@@ -2,6 +2,7 @@
 // Samme motor som den engelske (en-enhetssider.mjs), men med danske tekster, dansk decimalkomma
 // og danske husholdningsmål (1 tsk = 5 ml, 1 spsk = 15 ml, 1 dl = 100 ml).
 import { ENHETER, allePar, enheterFor, enhetsKort, kortSetning, konverter, ordVed, parSti, tall, tittelOgH1 } from './enheter.mjs';
+import { verktoyEyebrow } from './verktoy-samle.mjs';
 import { byggLese } from './rik-sider.mjs';
 
 const esc = (s) => String(s).replace(/&/gu, '&amp;').replace(/</gu, '&lt;').replace(/"/gu, '&quot;');
@@ -241,7 +242,7 @@ export function sideForPar(fra, til) {
   return {
     title,
     description: beskrivelse(F, T, kortSvar),
-    eyebrow: 'Enhedsomregner',
+    eyebrow: verktoyEyebrow('da', 'Enhedsomregner'),
     h1,
     lead: `${stor(F.fl)} til ${T.fl} med tabel, formel og det, du skal være opmærksom på i en opskrift.`,
     forst: 'Skriv en mængde, vælg enhederne, og aflæs svaret.',
@@ -269,7 +270,7 @@ function hub() {
   return {
     title: 'Enhedsomregner til køkkenet: dl, ml, cup, g, °F',
     description: 'Gratis enhedsomregner til køkkenet: ml til dl, cup til ml, ounces til gram, pund til kilo og °F til °C. Med tabeller og tips til opskrifter.',
-    eyebrow: 'Enhedsomregner',
+    eyebrow: verktoyEyebrow('da', 'Enhedsomregner'),
     h1: 'Enhedsomregner til køkkenet',
     lead: 'Alle køkkenomregninger samlet, med en omregner og en tabel til hver.',
     forst: 'Vælg to enheder, og aflæs svaret.',

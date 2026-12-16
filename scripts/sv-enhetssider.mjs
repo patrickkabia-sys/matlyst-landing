@@ -1,6 +1,7 @@
 // Enhetsomvandlare på svenska: en sida per enhetspar (ml till dl, cup till ml, °F till °C osv.) plus en hubbsida.
 // Samma motor och samma kalkylator (site.js) som de engelska sidorna; texten är skriven för svenska recept och svenska hushållsmått.
 import { ENHETER, allePar, enheterFor, enhetsKort, kortSetning, konverter, ordVed, parSti, tall, tittelOgH1 } from './enheter.mjs';
+import { verktoyEyebrow } from './verktoy-samle.mjs';
 import { byggLese } from './rik-sider.mjs';
 
 const esc = (s) => String(s).replace(/&/gu, '&amp;').replace(/</gu, '&lt;').replace(/"/gu, '&quot;');
@@ -262,7 +263,7 @@ export function sideForPar(fra, til) {
   return {
     title,
     description: beskrivningFor(F, T, kortSvar),
-    eyebrow: 'Enhetsomvandlare',
+    eyebrow: verktoyEyebrow('sv', 'Enhetsomvandlare'),
     h1,
     lead: `${stor(F.fl)} till ${T.fl}, med tabell, formel och det du bör se upp med i ett recept.`,
     forst: 'Skriv en mängd, välj enheter och läs av svaret.',
@@ -294,7 +295,7 @@ const enhetsHub = (() => {
 const hubSida = {
   title: 'Enhetsomvandlare för matlagning: dl, ml, cup, °F',
   description: 'Gratis enhetsomvandlare för matlagning med alla kombinationer: ml till dl, cup till ml, uns till g, pund till kg, °F till °C. Med tabeller och köksråd.',
-  eyebrow: 'Enhetsomvandlare',
+  eyebrow: verktoyEyebrow('sv', 'Enhetsomvandlare'),
   h1: 'Enhetsomvandlare för matlagning',
   lead: 'Alla köksomräkningar på ett ställe, med en tabell och en omvandlare för var och en.',
   forst: 'Välj två enheter och läs av svaret.',

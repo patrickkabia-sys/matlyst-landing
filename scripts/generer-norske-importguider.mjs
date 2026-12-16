@@ -7,6 +7,7 @@ import { norskeImportGuider } from './import-guider-lokale.mjs';
 import { kildesider, norskeFunksjonssider } from './undersider-alle-sprak.mjs';
 import { norskeAppsider } from './nordiske-appsider.mjs';
 import { appCta } from './app-cta.mjs';
+import { verktoyNivaa } from './verktoy-samle.mjs';
 import { STIL } from './skall-paa.mjs';
 import { RIK_DATO, RIKE, medRik, utvid } from './rike-sider-register.mjs';
 import { middagssider } from './middagssider.mjs';
@@ -35,10 +36,12 @@ function hode(v) {
   const sti = `/${v.path}`;
   const canonical = `${base}${kanoniskMaal(sti) ?? sti}`;
   const hreflang = alternativerFor(sti).map(([kode, href]) => `<link rel="alternate" hreflang="${kode}" href="${base}${href}">\n`).join('');
+  const verktoy = verktoyNivaa('nb', v.path);
   const schemas = v.schemas ?? [{
     '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       {'@type': 'ListItem', position: 1, name: 'Forside', item: `${base}/`},
-      {'@type': 'ListItem', position: 2, name: v.h1, item: canonical},
+      ...(verktoy ? [{'@type': 'ListItem', position: 2, name: verktoy.navn, item: `${base}${verktoy.adresse}`}] : []),
+      {'@type': 'ListItem', position: verktoy ? 3 : 2, name: v.h1, item: canonical},
     ],
   }, {
     '@context': 'https://schema.org', '@type': 'HowTo', name: v.stegTittel,

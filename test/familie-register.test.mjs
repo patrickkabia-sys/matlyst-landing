@@ -180,7 +180,7 @@ test('en familieside som får samme sti som en side i RIKE kaster med begge navn
 test('kollisjonen mot ekte RIKE fanges: verktoy/ med slug dl-til-kopp', async () => {
   const { RIKE } = await import('../scripts/rike-sider-register.mjs');
   assert.ok(RIKE.nb['verktoy/dl-til-kopp/'], 'forutsetning: siden finnes i RIKE');
-  await assert.rejects(familieSider('nb', [fam('kollisjon', { nb: { rot: 'verktoy/' } })], RIKE.nb), /verktoy\/dl-til-kopp\//u);
+  await assert.rejects(familieSider('nb', [fam('kollisjon', { nb: { rot: 'verktoy/' } })], RIKE.nb), /Sti-kollisjon på nb: \/verktoy\//u);
 });
 
 test('to familier som gir samme sti kaster, med begge familiene navngitt', async () => {

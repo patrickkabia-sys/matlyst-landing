@@ -82,8 +82,8 @@ export function lagMal(L, TEKST) {
   const APPKORT = `<h2>${L.appkort.h2}</h2>
 <aside class="i-appen i-enheter"><div class="i-appen-tekst"><p class="i-appen-tittel"><img src="/images/icon-64.png" width="22" height="22" alt="">I Matlyst</p><p>${L.appkort.tekst}</p><a class="more" href="${L.appkort.lenke}">${L.appkort.les}</a></div><div class="i-appen-media"><img class="tel" src="${L.appkort.bilde}-400.webp" srcset="${L.appkort.bilde}-400.webp 400w, ${L.appkort.bilde}-800.webp 800w" sizes="200px" width="400" height="867" loading="lazy" decoding="async" alt="${esc(L.appkort.alt)}"></div></aside>`;
 
-  const EYEBROW_VARE = `${L.eyebrowRot}<span aria-hidden="true"> › </span><a href="${ROT}">${L.navn}</a>`;
-  const EYEBROW_NAV = `${L.eyebrowRot}<span aria-hidden="true"> › </span>${L.navn}`;
+  const EYEBROW_VARE = `<a href="${L.samleSti}">${L.eyebrowRot}</a><span aria-hidden="true"> › </span><a href="${ROT}">${L.navn}</a>`;
+  const EYEBROW_NAV = `<a href="${L.samleSti}">${L.eyebrowRot}</a><span aria-hidden="true"> › </span>${L.navn}`;
   const SKJELETT = { stegTittel: L.skjelett.stegTittel, forst: '', alternativ: '', grense: '', seksjoner: [], cta: L.skjelett.cta };
   // Brødsmulene lager generatoren selv (som for «cups to grams»). Valutakoder står ikke på sv- og da-sider (test/locale-pages.test.mjs),
   // så kalkulatoren beskrives uten tilbud; den er gratis (isAccessibleForFree).

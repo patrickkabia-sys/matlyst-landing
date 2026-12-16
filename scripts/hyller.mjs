@@ -57,7 +57,7 @@ export const HYLLER = {
         { tekst: 'Steketid', href: '/verktoy/steketid/', finnes: false },
         { tekst: 'Pizzadeig', href: '/verktoy/pizzadeig/', finnes: false },
         { tekst: 'Gjær', href: '/verktoy/gjaer/', finnes: false },
-        { tekst: 'Alle kalkulatorer', href: '/verktoy/', finnes: false },
+        { tekst: 'Alle kalkulatorer', href: '/verktoy/' },
       ],
     },
     {

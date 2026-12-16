@@ -1,6 +1,7 @@
 // Enhetsomregnere på engelsk: én side per enhetspar (ml til dl, cups til ml, °F til °C osv.) pluss en hub.
 // Hver side har en kalkulator (site.js), en tabell, formel, kjøkkennotat, en grunn til å bruke Matlyst og lenker til beslektede omregninger.
 import { ENHETER, allePar, enhetsKort, kortSetning, konverter, ordVed, parSti, parSlug, tall, tittelOgH1 } from './enheter.mjs';
+import { verktoyEyebrow } from './verktoy-samle.mjs';
 import { animasjon, byggLese, skjerm } from './rik-sider.mjs';
 
 const esc = (s) => String(s).replace(/&/gu, '&amp;').replace(/</gu, '&lt;').replace(/"/gu, '&quot;');
@@ -151,7 +152,7 @@ export function sideForPar(fra, til) {
   return {
     title,
     description: `Convert ${F.fl} to ${T.fl} with a free calculator. ${kortSvar}. Includes a conversion chart, the formula, and kitchen tips.`,
-    eyebrow: 'Unit converter',
+    eyebrow: verktoyEyebrow('en', 'Unit converter'),
     h1,
     lead: `${stor(F.fl)} to ${T.fl}, with a chart, the formula, and what to watch for in a recipe.`,
     forst: 'Type an amount, pick the units, and read the answer.',

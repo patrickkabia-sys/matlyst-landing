@@ -6,11 +6,12 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FAMILIER, SPRAKMAPPE } from './familier/register.mjs';
 import { alleSider } from './sidetyper.mjs';
+import { ENHETSOMREGNER, SAMLE_STI } from './verktoy-samle.mjs';
 
 const BASE = 'https://matlyst-app.no';
 const SPRAK = ['nb', 'da', 'sv', 'en'];
 const BLOGGROT = { nb: '/blogg/', sv: '/sv/blogg/', da: '/da/blog/', en: '/en/blog/' };
-const VERKTOYHUB = { nb: '/verktoy/enhetsomregner/', sv: '/sv/verktyg/enhetsomvandlare/', da: '/da/vaerktoejer/enhedsomregner/', en: '/en/tools/unit-converter/' };
+const VERKTOYHUB = ENHETSOMREGNER;
 
 const ENTITETER = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 export function avkod(s) {
@@ -49,7 +50,7 @@ export function byggLlms(sider, tekst, familier = FAMILIER) {
     const roter = familieroter(familier, sprak);
     const andreNav = familiesamlesider(familier, sprak, (f) => !erOmregner(f));
     const underFamilie = (sti) => roter.some((rot) => sti.startsWith(rot) && sti !== rot);
-    const hub = av.filter((s) => s.sti === VERKTOYHUB[sprak] || nav.has(s.sti));
+    const hub = av.filter((s) => s.sti === SAMLE_STI[sprak] || s.sti === VERKTOYHUB[sprak] || nav.has(s.sti));
     const juss = av.filter((s) => s.type === 'juss');
     const forside = av.filter((s) => s.type === 'forside');
     const funksjoner = av.filter((s) => ['guide-kort', 'guide-lang', 'guide-gammel'].includes(s.type) && !s.sti.startsWith(BLOGGROT[sprak]) && !underFamilie(s.sti) && (!nav.has(s.sti) || andreNav.has(s.sti)));
