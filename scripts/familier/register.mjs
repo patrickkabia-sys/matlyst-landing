@@ -141,7 +141,40 @@ export async function familieSider(marked, familier = FAMILIER, basis = {}) {
     ut[m.rot] = kontroller(familie, marked, 'nav', mal.navSide(data, rader));
     for (const rad of rader) ut[`${m.rot}${rad.slug}/`] = kontroller(familie, marked, rad.id, mal.sideForRad(rad, data, rader));
   }
-  return ut;
+  return rettFamilieLenker(ut, marked, familier);
+}
+
+/**
+ * Tekstfilene (tekst-<marked>.mjs) skriver lenker til søsterrader med rad-id-en som stisegment, men sidene ligger på radens
+ * slug, som er markedets eget ord (id «egg» → /sv/frysa/agg/). Og en lenke kan peke på en rad som ikke finnes på språket.
+ * Dette er det ENE stedet som retter det: for hver lenke til en familierot på markedet byttes id-segmentet mot slug,
+ * og en lenke til en rad som ikke finnes utelates (listepunktet fjernes, ellers står bare lenketeksten igjen).
+ * Lenker til selve roten (samlesiden) og til sider utenfor familiene røres ikke.
+ */
+export function rettFamilieLenker(sider, marked, familier = FAMILIER) {
+  const prefiks = new Map(); // «/sv/hallbarhet/» → { slugs, idTilSlug }
+  for (const familie of familier) {
+    const m = familie.markeder[marked];
+    if (!m) continue;
+    const { rader } = lesFamilie(familie, marked);
+    prefiks.set(sti(marked, m.rot), { slugs: new Set(rader.map((r) => r.slug)), idTilSlug: new Map(rader.map((r) => [r.id, r.slug])) });
+  }
+  const erstatt = (tekst) => {
+    let ut = tekst;
+    for (const [pre, { slugs, idTilSlug }] of prefiks) {
+      const esc = pre.replace(/[.*+?^${}()|[\]\\]/gu, '\\$&');
+      const lenke = new RegExp(`(<li>)?<a ([^>]*?)href="((?:https://matlyst-app\\.no)?)${esc}([a-z0-9-]+)/"([^>]*)>([^<]*)</a>(</li>)?`, 'gu');
+      ut = ut.replace(lenke, (treff, li1, _a, _host, seg, _b, innhold, li2) => {
+        if (slugs.has(seg)) return treff;
+        const slug = idTilSlug.get(seg);
+        if (slug) return treff.replace(`${pre}${seg}/"`, `${pre}${slug}/"`);
+        return li1 && li2 ? '' : innhold;
+      });
+    }
+    return ut;
+  };
+  const gaa = (v) => (typeof v === 'string' ? erstatt(v) : Array.isArray(v) ? v.map(gaa) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, gaa(x)])) : v);
+  return gaa(sider);
 }
 
 /** Sidegrupper til SIDEGRUPPER: én for samlesiden og én per rad-id. Synkron, leser bare datafilene. */
