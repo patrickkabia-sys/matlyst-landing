@@ -536,28 +536,48 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/da/madplaner/": {
-  "hash": "84aef6f522a7c675",
-  "dato": "2026-11-21"
+  "hash": "9395059353198da9",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/da/madplaner/aftensmad-til-to/": {
+  "hash": "c2842c514d6374f0",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/madplaner/billig/": {
-  "hash": "bd528e1f8e3ff278",
-  "dato": "2026-11-21"
+  "hash": "eafff1fa43309f48",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/madplaner/boernefamilie/": {
-  "hash": "18153d9e89b038a1",
-  "dato": "2026-11-21"
+  "hash": "74b0ee3fd735069e",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/da/madplaner/fisk-og-laks/": {
+  "hash": "38560a9fef9a44a0",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/da/madplaner/hakket-oksekod/": {
+  "hash": "17f96a97c10e3f1a",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/da/madplaner/hurtig-aftensmad/": {
+  "hash": "2e54f77f66a53aa1",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/madplaner/klassiske-retter/": {
-  "hash": "5a0d4882c38ef13f",
-  "dato": "2026-11-21"
+  "hash": "22b3465f2f7db007",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/da/madplaner/kylling/": {
+  "hash": "ec3f719b80b4102a",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/madplaner/til-en/": {
-  "hash": "c05daa00a46d00a1",
-  "dato": "2026-11-21"
+  "hash": "b70e64569cb723f9",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/madplaner/vegetarisk/": {
-  "hash": "0ea883a004d90c69",
-  "dato": "2026-11-21"
+  "hash": "7a595a9eb977761f",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/matprat/": {
   "hash": "59e711ac18d8d22e",
@@ -3016,28 +3036,48 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/en/weekly-meal-plans/": {
-  "hash": "6a9f0015c813031f",
-  "dato": "2026-11-21"
+  "hash": "d8e4f3620ea4b98a",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/en/weekly-meal-plans/budget/": {
-  "hash": "dc57f93a0fe4ecb2",
-  "dato": "2026-11-21"
+  "hash": "af305a1a462e7cc2",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/en/weekly-meal-plans/chicken/": {
+  "hash": "da64e1718a9e6244",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/en/weekly-meal-plans/comfort-food/": {
-  "hash": "5feb791ff8dd45a0",
-  "dato": "2026-11-21"
+  "hash": "efdc94c1b6837e3a",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/en/weekly-meal-plans/dinner-for-two/": {
+  "hash": "fa9964f7bbf75fb7",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/en/weekly-meal-plans/family/": {
-  "hash": "72ed323cb78b1427",
-  "dato": "2026-11-21"
+  "hash": "71f0c7bd4ab6f14d",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/en/weekly-meal-plans/for-one/": {
-  "hash": "f67dd0acd4ca3689",
-  "dato": "2026-11-21"
+  "hash": "b49eaca8e931b2b6",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/en/weekly-meal-plans/ground-beef/": {
+  "hash": "1e378bf810cfd62f",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/en/weekly-meal-plans/quick-weeknight-dinners/": {
+  "hash": "11f3c0a4d7830dcf",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/en/weekly-meal-plans/salmon-and-fish/": {
+  "hash": "334fef20c983a020",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/en/weekly-meal-plans/vegetarian/": {
-  "hash": "d9edd5c928ceb267",
-  "dato": "2026-11-21"
+  "hash": "894f5b1366b41e34",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/enkel-middag/": {
   "hash": "34de3e3d89fa0ed4",
@@ -4124,28 +4164,48 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/veckomenyer/": {
-  "hash": "e561e4b882180d2e",
-  "dato": "2026-11-21"
+  "hash": "0b76c966bf6ae234",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/veckomenyer/barnfamilj/": {
-  "hash": "cf7b09f379f3b3ec",
-  "dato": "2026-11-21"
+  "hash": "530b47d481f77366",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/veckomenyer/billig/": {
-  "hash": "89879a30310e601c",
-  "dato": "2026-11-21"
+  "hash": "144625cf13b00527",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/sv/veckomenyer/fisk-och-lax/": {
+  "hash": "8b1b66faff096a93",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/veckomenyer/for-en-person/": {
-  "hash": "705e50231cd3b4e2",
-  "dato": "2026-11-21"
+  "hash": "c5c7e73276186de4",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/veckomenyer/husmanskost/": {
-  "hash": "bc4b6fe940ad669c",
-  "dato": "2026-11-21"
+  "hash": "583b9c01aa1b750a",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/sv/veckomenyer/kottfars/": {
+  "hash": "2e3089e9e8d5bcf6",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/sv/veckomenyer/kyckling/": {
+  "hash": "fc6882399dffddd8",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/sv/veckomenyer/middag-for-tva/": {
+  "hash": "63947e03cdb95488",
+  "dato": "2026-12-16"
+ },
+ "https://matlyst-app.no/sv/veckomenyer/snabba-middagar/": {
+  "hash": "2257c5ebd7f25369",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/veckomenyer/vegetarisk/": {
-  "hash": "755d959a1035233e",
-  "dato": "2026-11-21"
+  "hash": "e9b2a2e4a5411688",
+  "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/verktyg/celsius-till-fahrenheit/": {
   "hash": "549508d791f75465",
@@ -5100,7 +5160,7 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/ukemenyer/fisk/": {
-  "hash": "55a3f9807d3ccb70",
+  "hash": "c33d0141541930c0",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/ukemenyer/for-en/": {
@@ -5112,19 +5172,19 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/ukemenyer/kjottdeig/": {
-  "hash": "0cad89c723271d53",
+  "hash": "b77c164030c13fda",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/ukemenyer/kylling/": {
-  "hash": "a07196faaa05f3d2",
+  "hash": "b934abf9a7f0e7d7",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/ukemenyer/middag-for-to/": {
-  "hash": "e4926c626230d602",
+  "hash": "ae96e5e9750ec781",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/ukemenyer/raske-middager/": {
-  "hash": "da34743d30f97aac",
+  "hash": "9275ac395795a305",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/ukemenyer/vegetar/": {

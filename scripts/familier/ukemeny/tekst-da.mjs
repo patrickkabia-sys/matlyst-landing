@@ -2,12 +2,14 @@
 // Tallene og sitatene kommer fra data.da.json (Fødevarestyrelsen); denne fila skriver aldri et tall selv.
 const MAANEDER = ['januar', 'februar', 'marts', 'april', 'maj', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'december'];
 const og = (xs) => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} og ${xs.at(-1)}` : xs[0] ?? '');
+const gen = (n) => (/[sxz]$/u.test(n) ? n : `${n}s`);
+const eier = (kilder) => (kilder.length === 1 ? `Opskrifterne er ${gen(kilder[0].navn)}` : `Opskrifterne kommer fra ${og(kilder.map((k) => k.navn))}`);
 const ul = (xs) => `<ul>${xs.map((x) => `<li>${x}</li>`).join('')}</ul>`;
 const p = (...xs) => xs.map((x) => `<p>${x}</p>`).join('');
 const stor = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export const T = {
-  marked: 'da', rot: '/da/madplaner/', lest: 'Læst', anf: ['»', '«'],
+  marked: 'da', ukedagMidt: true, rot: '/da/madplaner/', lest: 'Læst', anf: ['»', '«'],
   dato: (iso) => { const [a, m, d] = iso.split('-').map(Number); return `${d}. ${MAANEDER[m - 1]} ${a}`; },
   tallNr: (v) => String(v).replace('.', ','),
   tallTekst: (x) => `${String(x.verdi).replace('.', ',')}${x.enhet === '°C' ? ' °C' : ` ${x.enhet}`}`,
@@ -18,7 +20,7 @@ export const T = {
   hjem: ['Forside', '/da/'],
   eyebrowRot: 'Madplaner',
   etikett: { hvorfor: 'Hvorfor denne dag', lagMer: 'Lav mere', rest: 'Bruger rester', framgang: 'Sådan gør du', oppskrift: 'Opskrift' },
-  oppskriftLenke: 'Opskriften hos Arla',
+  oppskriftLenke: (navn) => `Opskriften hos ${navn}`,
   restLinje: (x) => `${stor(x.rest.hva)} fra ${x.rest.fra}${x.rest.via === 'fryser' ? ', via fryseren' : ''}.${x.rest.iStedetFor ? ` Brug ${x.rest.hva} i stedet for ${x.rest.iStedetFor} i opskriften.` : ''}`,
   oversiktIntro: 'Dagene med »rester« bruger noget, du laver ekstra tidligere på ugen. Under tabellen kan du læse, hvorfor hver ret ligger på sin dag.',
   dagKolonne: 'Dag', middagKolonne: 'Aftensmad', restMerke: 'rester',
@@ -42,14 +44,14 @@ export const T = {
 <li><strong>Tilpas portionerne.</strong> Hvor ugen siger »lav mere«, sætter du antallet af portioner op på den opskrift, før du handler.</li>
 <li><strong>Læg ugen på indkøbslisten.</strong> Matlyst samler ens varer på én linje og sorterer listen efter afdeling, se <a href="/da/indkoebsliste-app/">indkøbslisten</a>. Inden varerne lægges ind, ser du listen og kan fjerne fluebenet ved det, du får fra resterne, for eksempel sovsen i en ret, der bruger sovsen fra en tidligere dag.</li>
 </ol>`
-    + p(`<strong>Gratis eller Pro:</strong> Madplanen og indkøbslisten er gratis. Import fra links er gratis for ${gratis} importer pr. kalendermåned, og i denne uge er der ${['ingen', 'ét', 'to', 'tre', 'fire', 'fem', 'seks', 'syv'][lenker]} links${over ? '. Med den gratis version kan du gemme resten måneden efter eller skrive dem ind selv' : ''}. Med Matlyst Pro er der ingen sådan grænse, og husstanden kan dele madplanen og indkøbslisten.`),
-  kildeIntro: (meny) => `${meny ? `Opskrifterne er Arlas. Vi linker til dem og gengiver dem ikke, og linkene blev åbnet ${meny.hentet}. Trinnene uden link er vores egne. ` : ''}Rådene om rester, nedkøling, opvarmning og optøning kommer fra Fødevarestyrelsen, den danske myndighed for fødevaresikkerhed.`,
+    + p(`<strong>Gratis eller Pro:</strong> Madplanen og indkøbslisten er gratis. Import fra links er gratis for ${gratis} importer pr. kalendermåned, og i denne uge er der ${['ingen', 'ét', 'to', 'tre', 'fire', 'fem', 'seks', 'syv'][lenker]} ${lenker === 1 ? 'link' : 'links'}${over ? '. Med den gratis version kan du gemme resten måneden efter eller skrive dem ind selv' : ''}. Med Matlyst Pro er der ingen sådan grænse, og husstanden kan dele madplanen og indkøbslisten.`),
+  kildeIntro: (meny, kilder) => `${meny ? `${eier(kilder)}. Vi linker til dem og gengiver dem ikke, og linkene blev åbnet ${meny.hentet}. Trinnene uden link er vores egne. ` : ''}Rådene om rester, nedkøling, opvarmning og optøning kommer fra Fødevarestyrelsen, den danske myndighed for fødevaresikkerhed.`,
   ingenTall: 'Vi oplyser ingen priser, kalorier eller portionsstørrelser, fordi vi ikke har en åben kilde til dem for hver ret. Har du fundet en fejl, eller virker et link ikke længere? Skriv til <a href="mailto:hei@matlyst-app.no">hei@matlyst-app.no</a>.',
   felleSpm: (h) => [
     ['Hvor længe kan resterne stå i køleskabet?', `${h.k('fvst-koel')} oplyser ikke en fast tid for rester på den side, vi bruger. Siden siger, at rester fra middagen skal opbevares i køleskab ved højst ${h.t('kjol')}. Vi bruger derfor resterne tidligt: Resterne i denne uge bruges senest to dage efter, eller de fryses.`],
     ['Kan jeg gemme madplanen i Matlyst?', 'Ja. Gem opskrifterne, læg dem på dagene i madplanen, og læg ugen på indkøbslisten. Matlyst laver ikke planen for dig, så du lægger den ind selv.'],
   ],
-  svar: ({ dager, rester, restOrd }) => `${stor(og(dager))}. ${rester === 0 ? 'Ingen' : stor(restOrd)} af aftensmåltiderne bruger rester fra en tidligere dag, og indkøbslisten nedenfor har alt, du skal bruge til hele ugen.`,
+  svar: ({ dager, rester, restOrd }) => `${stor(og(dager))}. ${rester === 0 ? 'Ingen' : rester === 1 ? 'Et' : stor(restOrd)} af aftensmåltiderne bruger rester fra en tidligere dag, og indkøbslisten nedenfor har alt, du skal bruge til hele ugen.`,
   fyll: (a) => a,
   sek: { dager: 'Madplanen dag for dag', rester: 'Sådan bruger du resterne', liste: 'Indkøbsliste til hele ugen', app: 'Gem ugen i Matlyst', kilder: 'Kilder', restRegler: 'Regler for resterne' },
   andre: 'Flere madplaner', alle: 'Alle madplaner',
@@ -66,18 +68,18 @@ export const T = {
   ],
   nav: {
     title: 'Madplaner: syv aftensmåltider med indkøbsliste',
-    description: 'Færdige madplaner med syv aftensmåltider, rester lagt ind i ugen og én indkøbsliste efter hylde: til børnefamilien, billig, vegetarisk, til én og klassiske retter.',
+    description: 'Færdige madplaner med syv aftensmåltider, rester lagt ind og indkøbsliste: børnefamilie, billig, vegetarisk, hakket oksekød, fisk, kylling og flere.',
     h1: 'Madplaner med indkøbsliste',
     lead: 'Syv aftensmåltider om ugen, sat op så ét måltid giver det næste, og med én indkøbsliste til hele ugen.',
-    steg: [['Vælg en madplan', 'Børnefamilie, billig, vegetarisk, til én eller klassiske retter.'], ['Handl én gang', 'Brug den samlede indkøbsliste.'], ['Brug resterne', 'Ugen viser, hvilke dage der giver mere.']],
+    steg: [['Vælg en madplan', 'Børnefamilie, billig, vegetarisk, til én, klassiske retter, aftensmad til to, hakket oksekød, fisk, kylling eller hurtig aftensmad.'], ['Handl én gang', 'Brug den samlede indkøbsliste.'], ['Brug resterne', 'Ugen viser, hvilke dage der giver mere.']],
     stegTittel: 'Sådan bruger du madplanerne', faqTittel: 'Spørgsmål om madplanerne',
     velg: 'Vælg en madplan',
     velgIntro: 'Alle madplaner går fra mandag til søndag og er bygget op på samme måde: dagene, resterne, indkøbslisten og vejen ind i appen.',
     oppsett: 'Sådan er madplanerne sat op',
-    punkter: [
+    punkter: (kilder) => [
       '<strong>Resterne er lagt ind.</strong> Hver uge har dage, der giver mere, og dage, der bruger det. Ingen rest står længere end to dage i køleskabet, og hverken ris eller pasta gemmes som rest.',
       '<strong>Én indkøbsliste til hele ugen.</strong> Varerne står én gang, sorteret efter de samme hylder som i Matlyst, med de dage, der skal bruge dem.',
-      '<strong>Opskrifterne er Arlas.</strong> Vi linker til dem og gengiver dem ikke. Hvor en ret ikke har en opskrift, står en kort fremgangsmåde, vi selv har skrevet.',
+      `<strong>${eier(kilder)}.</strong> Vi linker til dem og gengiver dem ikke. Hvor en ret ikke har en opskrift, står en kort fremgangsmåde, vi selv har skrevet.`,
       '<strong>Ingen tal uden kilde.</strong> Vi oplyser ingen priser, kalorier eller portionsstørrelser. Rådene om rester og nedkøling kommer fra Fødevarestyrelsen.',
     ],
     egne: 'Planlæg med dine egne opskrifter',

@@ -163,7 +163,28 @@
     "ägg": "Mejeri & ägg",
     "äggnudlar": "Torrvaror & konserver",
     "äpple": "Frukt & grönt",
-    "ättiksprit": "Kryddor & såser"
+    "ättiksprit": "Kryddor & såser",
+    "libabröd": "Bröd & bakverk",
+    "kikärtor på burk": "Torrvaror & konserver",
+    "tahini": "Torrvaror & konserver",
+    "avokado": "Frukt & grönt",
+    "krutonger": "Bröd & bakverk",
+    "ryggbiff": "Kött",
+    "grönpeppar": "Kryddor & såser",
+    "hamburgerbröd": "Bröd & bakverk",
+    "rödkål": "Frukt & grönt",
+    "inlagd gurka": "Torrvaror & konserver",
+    "rågmjöl": "Torrvaror & konserver",
+    "mango": "Frukt & grönt",
+    "kokosmjölk": "Torrvaror & konserver",
+    "rädisor": "Frukt & grönt",
+    "kycklingfilé": "Kött",
+    "färskost": "Mejeri & ägg",
+    "jalapeño": "Frukt & grönt",
+    "cashewnötter": "Torrvaror & konserver",
+    "bakpulver": "Torrvaror & konserver",
+    "varmrökt lax": "Fisk & skaldjur",
+    "pepparrot": "Kryddor & såser"
   },
   "menyer": {
     "familie": {
@@ -878,6 +899,672 @@
             "ägg"
           ]
         }
+      ]
+    },
+    "middag-for-to": {
+      "tittel": "Middag för två: veckomeny med sju middagar och inköpslista",
+      "h1": "Middag för två: veckomeny för hela veckan",
+      "beskrivelse": "Sju middagar för två från måndag till söndag, med länk till receptet för varje dag, rester inplanerade och en samlad inköpslista.",
+      "ingress": "Sju middagar för två med recept från Arla och Köket och en samlad inköpslista. Kycklingen du bakar onsdag blir fredagens sallad.",
+      "vinkel": "Flera av recepten är skrivna för fyra portioner, så halvera mängderna eller laga hela och spara resten. Onsdag bakar du några kycklinglår extra, och fredagens sallad är nästan klar innan du börjar. Resten av veckan består av rätter som går lika bra att laga för två.",
+      "dager": [
+        {
+          "dag": "måndag",
+          "rett": "Pasta carbonara",
+          "oppskrift": "https://www.arla.se/recept/pasta-carbonara/",
+          "hvorfor": "Pasta och carbonara går fort att laga för två. Halvera mängderna i receptet, så blir det lagom till en middag.",
+          "varer": [
+            "spaghetti",
+            "rökt fläsk",
+            "vispgrädde",
+            "riven ost",
+            "vitlök",
+            "ägg"
+          ]
+        },
+        {
+          "dag": "tisdag",
+          "rett": "Lax i ugn med spenat och citronsås",
+          "oppskrift": "https://www.arla.se/recept/lax-i-ugn-med-spenat-och-citronsas/",
+          "hvorfor": "Lax och spenat i ugnen tar inte lång tid. Använd två laxfiléer och halvera såsen.",
+          "varer": [
+            "laxfilé",
+            "bladspenat",
+            "citron",
+            "mjölk"
+          ]
+        },
+        {
+          "dag": "onsdag",
+          "rett": "Kycklinglår i ugn",
+          "oppskrift": "https://www.arla.se/recept/kycklinglar-i-ugn/",
+          "hvorfor": "Kycklinglår i ugn kräver lite arbete och blir saftiga. Baka några lår extra, så har du kyckling till fredag.",
+          "lagMer": "Baka fyra kycklinglår extra. Plocka köttet från benen när de har svalnat och ställ det kallt till fredag.",
+          "varer": [
+            "kycklinglår",
+            "soltorkade tomater",
+            "vitlök",
+            "vispgrädde",
+            "hönsbuljong",
+            "parmesan",
+            "ris"
+          ]
+        },
+        {
+          "dag": "torsdag",
+          "rett": "Halloumiwrap med hummus",
+          "oppskrift": "https://www.koket.se/halloumiwrap-med-hummus",
+          "hvorfor": "En vegetarisk dag mitt i veckan. Hummusen görs på kikärtor, och halloumin stekas precis innan servering.",
+          "varer": [
+            "halloumi",
+            "libabröd",
+            "kikärtor på burk",
+            "tahini",
+            "citron",
+            "vitlök",
+            "gurka",
+            "tomat",
+            "rödlök",
+            "paprikapulver"
+          ]
+        },
+        {
+          "dag": "fredag",
+          "rett": "Kycklingsallad",
+          "oppskrift": "https://www.arla.se/recept/kycklingsallad/",
+          "hvorfor": "Kycklingen från onsdag går rakt ner i salladen, så det enda som återstår är att skära grönsakerna och röra ihop dressingen.",
+          "rest": {
+            "fra": "onsdag",
+            "hva": "kycklingbitarna",
+            "iStedetFor": "den grillade kycklingen"
+          },
+          "varer": [
+            "grönsallad",
+            "tomat",
+            "gurka",
+            "avokado",
+            "gräddfil",
+            "citron",
+            "krutonger"
+          ]
+        },
+        {
+          "dag": "lördag",
+          "rett": "Snabb biffgryta med grönpeppar",
+          "oppskrift": "https://www.arla.se/recept/snabb-biffgryta-med-gronpeppar/",
+          "hvorfor": "Lördag är dagen för lite mer kött. Grytan går fort att laga, och ni har tid att sitta kvar vid bordet.",
+          "varer": [
+            "ryggbiff",
+            "gul lök",
+            "grönpeppar",
+            "vispgrädde",
+            "dijonsenap",
+            "potatis"
+          ]
+        },
+        {
+          "dag": "söndag",
+          "rett": "Svamprisotto",
+          "oppskrift": "https://www.arla.se/recept/svamprisotto/",
+          "hvorfor": "En stillsam söndagsmiddag på ris, svamp och ost. Risotton passar för två och går inte att laga i förväg.",
+          "varer": [
+            "champinjoner",
+            "purjolök",
+            "ris",
+            "crème fraiche",
+            "grönsaksbuljong",
+            "parmesan"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Var kommer recepten ifrån?",
+          "Recepten kommer från Arla och Köket. Vi länkar till dem och återger dem inte, så öppna länken för mängder och steg."
+        ],
+        [
+          "Måste jag halvera recepten?",
+          "Flera av recepten är skrivna för fyra portioner. Halvera mängderna, eller laga hela och spara resten i kylskåpet till en annan dag."
+        ],
+        [
+          "Hur gör jag med kycklingen från onsdag?",
+          "Kyl ner kycklingen snabbt, och ställ den i kylskåpet så fort den har svalnat. Den används i salladen på fredag, två dagar senare."
+        ]
+      ]
+    },
+    "kjottdeig": {
+      "tittel": "Köttfärs: veckomeny med sju middagar och inköpslista",
+      "h1": "Köttfärsrätter: veckomeny för hela veckan",
+      "beskrivelse": "Sju middagar med köttfärs, från köttfärssås och lasagne till tacos och köttbullar. Länk till receptet för varje dag, rester inplanerade och en inköpslista.",
+      "ingress": "Sju middagar med köttfärs från måndag till söndag, med recept från Coop, Arla och Köket och en samlad inköpslista.",
+      "vinkel": "Måndag gör du dubbel sats köttfärssås. Hälften blir lasagne på onsdag, så du slipper steka mer färs mitt i veckan. Resten av veckan växlar mellan hamburgare, pannbiff, tacos, köttfärslimpa och köttbullar, så ingen dag liknar den förra.",
+      "dager": [
+        {
+          "dag": "måndag",
+          "rett": "Spaghetti och köttfärssås",
+          "oppskrift": "https://www.coop.se/recept/kottfarssas-och-spagetti/",
+          "hvorfor": "Köttfärssås är lika mycket jobb att laga mycket av som lite. Gör dubbel sats, så är onsdag halvvägs klar.",
+          "lagMer": "Gör dubbel sats köttfärssås och ställ hälften kallt till onsdag.",
+          "varer": [
+            "nötfärs",
+            "gul lök",
+            "vitlök",
+            "krossade tomater",
+            "köttbuljong",
+            "torkad oregano",
+            "matlagningsgrädde",
+            "spaghetti",
+            "parmesan"
+          ]
+        },
+        {
+          "dag": "tisdag",
+          "rett": "Hamburgare",
+          "oppskrift": "https://www.arla.se/recept/hamburgare-for-alla/",
+          "hvorfor": "Hemmagjorda hamburgare av nötfärs går fort, och var och en bygger sin egen.",
+          "varer": [
+            "nötfärs",
+            "hamburgerbröd",
+            "isbergssallad",
+            "tomat",
+            "rödlök",
+            "hårdost"
+          ]
+        },
+        {
+          "dag": "onsdag",
+          "rett": "Klassisk lasagne",
+          "oppskrift": "https://www.coop.se/recept/klassisk-lasagne/",
+          "hvorfor": "Använd köttfärssåsen från måndag i stället för att göra en ny. Värm såsen så att den är rykande varm innan du varvar den med plattorna.",
+          "rest": {
+            "fra": "måndag",
+            "hva": "köttfärssåsen"
+          },
+          "varer": [
+            "lasagneplattor",
+            "mjölk",
+            "riven ost"
+          ]
+        },
+        {
+          "dag": "torsdag",
+          "rett": "Pannbiff med ugnsbakad lök",
+          "oppskrift": "https://www.arla.se/recept/pannbiff-med-ugnsbakad-lok/",
+          "hvorfor": "Pannbiff är husmanskost som alla känner igen. Löken bakas i ugnen medan biffarna steks.",
+          "varer": [
+            "nötfärs",
+            "gul lök",
+            "ströbröd",
+            "mjölk",
+            "ägg",
+            "färsk timjan",
+            "potatis"
+          ]
+        },
+        {
+          "dag": "fredag",
+          "rett": "Taco dinner kit",
+          "oppskrift": "https://www.koket.se/taco-dinner-kit",
+          "hvorfor": "Fredagsmat där alla fyller sina egna tacos. Färsen är klar på några minuter.",
+          "varer": [
+            "nötfärs",
+            "tacokrydda",
+            "tortillabröd eller tacoskal",
+            "tomat",
+            "gurka",
+            "isbergssallad",
+            "riven ost",
+            "gräddfil",
+            "tomatsalsa"
+          ]
+        },
+        {
+          "dag": "lördag",
+          "rett": "Köttfärslimpa med kokt potatis och gräddsås",
+          "oppskrift": "https://www.coop.se/recept/kottfarslimpa/",
+          "hvorfor": "Lördag har du tid att låta limpan stå i ugnen. Servera med gräddsås och rårörda lingon.",
+          "varer": [
+            "nötfärs",
+            "ströbröd",
+            "mjölk",
+            "ägg",
+            "gul lök",
+            "potatis",
+            "vispgrädde",
+            "köttbuljong",
+            "rårörda lingon"
+          ]
+        },
+        {
+          "dag": "söndag",
+          "rett": "Köttbullar med gräddsås och rödkål",
+          "oppskrift": "https://www.koket.se/kottbullar-med-graddsas-och-rodkal",
+          "hvorfor": "Söndagsmiddag med köttbullar, gräddsås och inlagd gurka. Köttbullarna rullas av blandfärs.",
+          "varer": [
+            "blandfärs",
+            "ströbröd",
+            "mjölk",
+            "ägg",
+            "gul lök",
+            "potatis",
+            "vispgrädde",
+            "kalvfond",
+            "rödkål",
+            "inlagd gurka"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Var kommer recepten ifrån?",
+          "Recepten kommer från Coop, Arla och Köket. Vi länkar till dem och återger dem inte, så öppna länken för mängder och steg."
+        ],
+        [
+          "Kan jag frysa köttfärssåsen?",
+          "Ja. Köttfärssåsen går bra att frysa när den har svalnat. Frys den i portioner och tina den i kylskåpet."
+        ],
+        [
+          "Kan jag byta nötfärs mot blandfärs?",
+          "I de flesta recepten går det bra. Kontrollera receptet för dagen och köp det som står där."
+        ]
+      ]
+    },
+    "fisk": {
+      "tittel": "Fisk och lax: veckomeny med sju middagar och inköpslista",
+      "h1": "Fisk och lax: veckomeny för hela veckan",
+      "beskrivelse": "Sju middagar med lax, torsk och strömming från måndag till söndag. Länk till receptet för varje dag, rester inplanerade och en samlad inköpslista.",
+      "ingress": "Sju middagar med fisk och lax, med recept från Arla och Köket och en samlad inköpslista.",
+      "vinkel": "Måndag bakar du lax i ugnen och sparar en bit till onsdagens laxpasta. Veckan växlar mellan lax, strömming och torsk, så ingen dag liknar den förra, och den slutar med en laxsoppa på söndag.",
+      "dager": [
+        {
+          "dag": "måndag",
+          "rett": "Lax i ugn",
+          "oppskrift": "https://www.arla.se/recept/lax-i-ugn/",
+          "hvorfor": "Lax i ugn går fort och kräver lite arbete. Köp en bit extra, så har du lax till onsdag.",
+          "lagMer": "Köp ungefär en tredjedel mer lax, grädda hela biten och ställ det som blir över kallt till onsdag.",
+          "varer": [
+            "laxfilé",
+            "fänkål",
+            "röd paprika",
+            "rosmarin",
+            "potatis",
+            "mjölk"
+          ]
+        },
+        {
+          "dag": "tisdag",
+          "rett": "Stekt strömming med potatismos",
+          "oppskrift": "https://www.koket.se/stekt-stromming-med-potatismos",
+          "hvorfor": "Stekt strömming är en klassisk vardagsrätt. Potatismoset kokas medan fisken steks.",
+          "varer": [
+            "strömmingsfilé",
+            "potatis",
+            "mjölk",
+            "rågmjöl",
+            "dijonsenap",
+            "rårörda lingon"
+          ]
+        },
+        {
+          "dag": "onsdag",
+          "rett": "Laxpasta med lime",
+          "oppskrift": "https://www.arla.se/recept/laxpasta-med-lime/",
+          "hvorfor": "Använd laxen från måndag i stället för rå lax. Lägg i den sist i såsen och värm den tills den är rykande varm.",
+          "rest": {
+            "fra": "måndag",
+            "hva": "laxbitarna",
+            "iStedetFor": "den råa laxen"
+          },
+          "varer": [
+            "pasta",
+            "crème fraiche",
+            "honung",
+            "grönsaksbuljong",
+            "lime"
+          ]
+        },
+        {
+          "dag": "torsdag",
+          "rett": "Fin fiskgratäng",
+          "oppskrift": "https://www.arla.se/recept/fin-fiskgratang/",
+          "hvorfor": "En gratäng med torsk, champinjoner och purjolök i sås. Potatismoset går runt kanten.",
+          "varer": [
+            "torskfilé",
+            "champinjoner",
+            "purjolök",
+            "mjölk",
+            "mandelspån",
+            "riven ost",
+            "potatis"
+          ]
+        },
+        {
+          "dag": "fredag",
+          "rett": "Fisktacos",
+          "oppskrift": "https://www.arla.se/recept/fisktacos/",
+          "hvorfor": "Fredagsmat med panerad fisk i tortillabröd. Var och en fyller sina egna tacos med mangosalsa och avokadokräm.",
+          "varer": [
+            "torskfilé",
+            "tortillabröd eller tacoskal",
+            "ströbröd",
+            "ägg",
+            "mango",
+            "avokado",
+            "tomat",
+            "rödlök",
+            "lime",
+            "koriander"
+          ]
+        },
+        {
+          "dag": "lördag",
+          "rett": "Krispig torsk i ugn",
+          "oppskrift": "https://www.koket.se/krispig-torsk-i-ugn",
+          "hvorfor": "Lördag har du tid att göra en krispig yta av bröd, ost och örter. Fisken bakas i ugnen.",
+          "varer": [
+            "torskfilé",
+            "ströbröd",
+            "hårdost",
+            "blandade örter",
+            "citron",
+            "broccoli"
+          ]
+        },
+        {
+          "dag": "söndag",
+          "rett": "Laxsoppa med spenat",
+          "oppskrift": "https://www.arla.se/recept/laxsoppa-med-spenat/",
+          "hvorfor": "En mild soppa på lax, potatis och spenat. Laxen behöver bara koka ett par minuter.",
+          "varer": [
+            "laxfilé",
+            "potatis",
+            "bladspenat",
+            "dill",
+            "gräslök",
+            "fiskbuljong",
+            "vispgrädde"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Var kommer recepten ifrån?",
+          "Recepten kommer från Arla och Köket. Vi länkar till dem och återger dem inte, så öppna länken för mängder och steg."
+        ],
+        [
+          "Kan jag använda fryst fisk?",
+          "Ja, till rätterna där fisken stekas eller kokas i sås. Tina fisken i kylskåpet och klappa den torr innan den steks."
+        ],
+        [
+          "Hur länge kan jag spara laxen från måndag?",
+          "Laxen används på onsdag, två dagar senare. Ställ den kallt så fort den har svalnat, och värm den tills den är rykande varm i pastasåsen."
+        ]
+      ]
+    },
+    "kylling": {
+      "tittel": "Kyckling: veckomeny med sju middagar och inköpslista",
+      "h1": "Kycklingrätter: veckomeny för hela veckan",
+      "beskrivelse": "Sju middagar med kyckling, från ugnsstekt hel kyckling och gryta till wok och quesadillas. Länk till receptet för varje dag och en inköpslista.",
+      "ingress": "Sju middagar med kyckling från måndag till söndag, med recept från Arla, Coop och Köket och en samlad inköpslista.",
+      "vinkel": "Måndag steker du en hel kyckling och sparar en del av köttet till onsdagens soppa. Resten av veckan växlar mellan gryta, wok, quesadillas, paj och ugnsbakad lårfilé, så ingen dag liknar den förra.",
+      "dager": [
+        {
+          "dag": "måndag",
+          "rett": "Hel kyckling i ugn",
+          "oppskrift": "https://www.arla.se/recept/hel-kyckling-i-ugn/",
+          "hvorfor": "Hel kyckling i ugn med rotfrukter är måndagsmat med lite arbete. En del av köttet blir soppa på onsdag.",
+          "lagMer": "Ta undan kött från ena sidan av kycklingen innan ni äter och ställ det kallt till onsdag.",
+          "varer": [
+            "hel kyckling",
+            "potatis",
+            "morot",
+            "gul lök",
+            "citron",
+            "färsk timjan"
+          ]
+        },
+        {
+          "dag": "tisdag",
+          "rett": "Kycklinggryta med curry",
+          "oppskrift": "https://www.coop.se/recept/kycklinggryta-med-curry/",
+          "hvorfor": "En mild gryta på kycklinglårfilé som går att laga på en kvart. Servera med ris.",
+          "varer": [
+            "kycklinglårfilé",
+            "gul lök",
+            "vitlök",
+            "curry",
+            "kokosmjölk",
+            "hönsbuljong",
+            "ris"
+          ]
+        },
+        {
+          "dag": "onsdag",
+          "rett": "Kycklingsoppa med purjo och rädisor",
+          "oppskrift": "https://www.koket.se/kycklingsoppa-med-purjo-och-radisor",
+          "hvorfor": "Receptet vill ha kokt eller stekt kyckling. Använd köttet från måndag och värm soppan tills den är rykande varm.",
+          "rest": {
+            "fra": "måndag",
+            "hva": "kycklingbitarna",
+            "iStedetFor": "den stekta kycklingen"
+          },
+          "varer": [
+            "potatis",
+            "morot",
+            "purjolök",
+            "rädisor",
+            "hönsbuljong"
+          ]
+        },
+        {
+          "dag": "torsdag",
+          "rett": "Kycklingwok",
+          "oppskrift": "https://www.arla.se/recept/kycklingwok/",
+          "hvorfor": "Äggnudlar, kyckling och grönsaker i en panna. En snabb middag som passar efter en lång dag.",
+          "varer": [
+            "äggnudlar",
+            "kycklinglårfilé",
+            "shiitakesvamp",
+            "rödlök",
+            "röd chili",
+            "broccoli",
+            "japansk soja",
+            "ostronsås",
+            "honung",
+            "lime",
+            "vitlök",
+            "färsk ingefära"
+          ]
+        },
+        {
+          "dag": "fredag",
+          "rett": "Quesadillas med jalapeño, kyckling och koriander",
+          "oppskrift": "https://www.arla.se/recept/quesadillas-med-jalapeno-kyckling-och-koriander/",
+          "hvorfor": "Fredagsmat som alla får fylla själva. Quesadillas stekas i panna och skärs i trianglar.",
+          "varer": [
+            "tortillabröd eller tacoskal",
+            "kycklingfilé",
+            "färskost",
+            "riven ost",
+            "rödlök",
+            "jalapeño",
+            "koriander",
+            "gräddfil"
+          ]
+        },
+        {
+          "dag": "lördag",
+          "rett": "Kycklingpaj",
+          "oppskrift": "https://www.arla.se/recept/kycklingpaj/",
+          "hvorfor": "Lördag har du tid för en paj. Degen vilar kallt medan fyllningen görs.",
+          "varer": [
+            "kycklingfilé",
+            "purjolök",
+            "röd paprika",
+            "crème fraiche",
+            "ägg",
+            "riven ost"
+          ]
+        },
+        {
+          "dag": "söndag",
+          "rett": "Kycklinglårfilé i ugn med vitlök",
+          "oppskrift": "https://www.coop.se/recept/kycklinglarfile-i-ugn-med-vitlok/",
+          "hvorfor": "Söndag ska vara enkelt. Allt går i en form i ugnen, och du kan lägga potatis bredvid.",
+          "varer": [
+            "kycklinglårfilé",
+            "vitlök",
+            "potatis",
+            "persilja"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Var kommer recepten ifrån?",
+          "Recepten kommer från Arla, Coop och Köket. Vi länkar till dem och återger dem inte, så öppna länken för mängder och steg."
+        ],
+        [
+          "Hur gör jag med kycklingen från måndag?",
+          "Kyl ner kycklingköttet snabbt och ställ det i kylskåpet. Det används i soppan på onsdag, två dagar senare, och värms tills det är rykande varmt."
+        ],
+        [
+          "Kan jag byta lårfilé mot bröstfilé?",
+          "I de flesta recepten går det bra. Stek bröstfilé en kortare tid så att den inte blir torr."
+        ]
+      ]
+    },
+    "raske-middager": {
+      "tittel": "Snabba middagar: veckomeny med sju middagar och inköpslista",
+      "h1": "Snabba middagar: veckomeny för hela veckan",
+      "beskrivelse": "Sju middagar som går fort att laga en vardag, från korv stroganoff och wok till quesadillas och pizza. Länk till receptet för varje dag och inköpslista.",
+      "ingress": "Sju middagar som går fort att laga, med recept från Arla och Köket och en samlad inköpslista.",
+      "vinkel": "Tisdag steker du dubbelt så mycket kyckling i woken. Hälften blir torsdagens quesadillas, så du slipper börja om med råvaran. Recepten är valda för att gå fort en vardag, och ingen dag liknar den förra.",
+      "dager": [
+        {
+          "dag": "måndag",
+          "rett": "Korv Stroganoff",
+          "oppskrift": "https://www.arla.se/recept/korv-stroganoff/",
+          "hvorfor": "Måndag behöver en rätt som går fort. Falukorv i krämig tomatsås med ris är klar medan riset kokar.",
+          "varer": [
+            "falukorv",
+            "gul lök",
+            "tomatpuré",
+            "crème fraiche",
+            "dijonsenap",
+            "ris"
+          ]
+        },
+        {
+          "dag": "tisdag",
+          "rett": "Snabb kyckling- och grönsakswok",
+          "oppskrift": "https://www.koket.se/monica-eisenmans-asiatiska-nudlar-och-smaratter/monica-eisenman/snabb-kyckling-och-gronsakswok",
+          "hvorfor": "Wok med kyckling och knapriga grönsaker. Stek extra kyckling, så är torsdagen nästan klar.",
+          "lagMer": "Stek dubbelt så mycket kyckling och ställ hälften kallt till torsdag.",
+          "varer": [
+            "kycklingfilé",
+            "morot",
+            "sockerärtor",
+            "cashewnötter",
+            "lime",
+            "japansk soja",
+            "vitlök",
+            "färsk ingefära",
+            "ris"
+          ]
+        },
+        {
+          "dag": "onsdag",
+          "rett": "Pytt i panna",
+          "oppskrift": "https://www.arla.se/recept/pytt-i-panna/",
+          "hvorfor": "Pytt i panna är husmanskost som går fort. Servera med stekt ägg och inlagda rödbetor.",
+          "varer": [
+            "potatis",
+            "falukorv",
+            "gul lök",
+            "ägg",
+            "inlagda rödbetor"
+          ]
+        },
+        {
+          "dag": "torsdag",
+          "rett": "Enkla quesadillas med ost och grillad kyckling",
+          "oppskrift": "https://www.koket.se/enkla-quesadillas-med-ost-och-grillad-kyckling",
+          "hvorfor": "Använd kycklingen från tisdag i stället för grillad kyckling. Stek quesadillan tills osten har smält och kycklingen är varm hela vägen.",
+          "rest": {
+            "fra": "tisdag",
+            "hva": "kycklingbitarna",
+            "iStedetFor": "den grillade kycklingen"
+          },
+          "varer": [
+            "tortillabröd eller tacoskal",
+            "mozzarella",
+            "riven ost",
+            "tomat",
+            "rödlök",
+            "lime",
+            "koriander",
+            "gräddfil"
+          ]
+        },
+        {
+          "dag": "fredag",
+          "rett": "Halloumitacos med avokadokräm",
+          "oppskrift": "https://www.koket.se/halloumitacos",
+          "hvorfor": "Fredagsmat utan kött. Halloumin stekas med tacokrydda och fylls i tortillabröd.",
+          "varer": [
+            "halloumi",
+            "tacokrydda",
+            "tortillabröd eller tacoskal",
+            "avokado",
+            "koriander",
+            "rödlök",
+            "lime"
+          ]
+        },
+        {
+          "dag": "lördag",
+          "rett": "Snabb pizzadeg utan jäst",
+          "oppskrift": "https://www.arla.se/recept/snabb-pizzadeg-utan-jast/",
+          "hvorfor": "Lördagspizza utan väntan. Degen görs med bakpulver, så den kan kavlas ut direkt.",
+          "varer": [
+            "bakpulver",
+            "tomatsås för pizza",
+            "mozzarella",
+            "riven ost",
+            "rökt skinka",
+            "champinjoner"
+          ]
+        },
+        {
+          "dag": "söndag",
+          "rett": "Laxpasta med färsk spenat",
+          "oppskrift": "https://www.koket.se/mitt-kok/jennie-wallden/laxpasta-med-farsk-spenat",
+          "hvorfor": "En gräddig pasta med varmrökt lax och spenat. Söndag slutar veckan med en rätt som går fort.",
+          "varer": [
+            "pasta",
+            "varmrökt lax",
+            "purjolök",
+            "crème fraiche",
+            "babyspenat",
+            "dill",
+            "pepparrot"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Var kommer recepten ifrån?",
+          "Recepten kommer från Arla och Köket. Vi länkar till dem och återger dem inte, så öppna länken för mängder och steg."
+        ],
+        [
+          "Hur länge kan jag spara kycklingen från tisdag?",
+          "Kycklingen används på torsdag, två dagar senare. Kyl ner den snabbt, och värm den tills den är rykande varm i quesadillan."
+        ],
+        [
+          "Kan jag byta ut en dag mot en rätt jag redan kan?",
+          "Ja. Flytta bara inköpen med, och håll avståndet mellan tisdag och torsdag så att kycklingen inte står för länge."
+        ]
       ]
     }
   }

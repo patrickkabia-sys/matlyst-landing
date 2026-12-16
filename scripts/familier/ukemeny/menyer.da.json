@@ -148,7 +148,49 @@
     "æg": "Mejeri & æg",
     "ægnudler": "Tørvarer & konserves",
     "ærter": "Frostvarer",
-    "østerssauce": "Krydderier & saucer"
+    "østerssauce": "Krydderier & saucer",
+    "blommetomater": "Frugt & grønt",
+    "rucola": "Frugt & grønt",
+    "agurk": "Frugt & grønt",
+    "frisk timian": "Frugt & grønt",
+    "frisk ingefær": "Frugt & grønt",
+    "fennikel": "Frugt & grønt",
+    "tomater": "Frugt & grønt",
+    "grønne bønner": "Frugt & grønt",
+    "grønne asparges": "Frugt & grønt",
+    "tørret rosmarin": "Krydderier & saucer",
+    "hvidvin": "Krydderier & saucer",
+    "kapers": "Krydderier & saucer",
+    "hvidløgspulver": "Krydderier & saucer",
+    "sherryeddike": "Krydderier & saucer",
+    "rødvin": "Krydderier & saucer",
+    "balsamico": "Krydderier & saucer",
+    "teriyakisauce": "Krydderier & saucer",
+    "riseddike": "Krydderier & saucer",
+    "stødt kanel": "Krydderier & saucer",
+    "sesamolie": "Krydderier & saucer",
+    "sød chilisauce": "Krydderier & saucer",
+    "stødt ingefær": "Krydderier & saucer",
+    "fiskesauce": "Krydderier & saucer",
+    "rød karrypasta": "Krydderier & saucer",
+    "salatost": "Mejeri & æg",
+    "mozzarella": "Mejeri & æg",
+    "pikant flødeost": "Mejeri & æg",
+    "hytteost": "Mejeri & æg",
+    "fladbrød": "Brød & bagværk",
+    "chorizo": "Kød",
+    "hakket kylling": "Kød",
+    "parmaskinke": "Kød",
+    "sorte bønner": "Tørvarer & konserves",
+    "sesamfrø": "Tørvarer & konserves",
+    "brun farin": "Tørvarer & konserves",
+    "majsmel": "Tørvarer & konserves",
+    "mandelflager": "Tørvarer & konserves",
+    "orzo": "Tørvarer & konserves",
+    "hasselnødder": "Tørvarer & konserves",
+    "pinjekerner": "Tørvarer & konserves",
+    "artiskokhjerter": "Tørvarer & konserves",
+    "gyoza": "Frostvarer"
   },
   "menyer": {
     "familie": {
@@ -859,6 +901,761 @@
             "blandet salat"
           ]
         }
+      ]
+    },
+    "middag-for-to": {
+      "tittel": "Aftensmad til to: madplan med syv retter og indkøbsliste",
+      "h1": "Aftensmad til to: madplan for hele ugen",
+      "beskrivelse": "Syv aftensmåltider til to med link til opskriften hver dag, kylling fra mandag brugt igen onsdag og én samlet indkøbsliste.",
+      "ingress": "Syv aftensmåltider til to fra mandag til søndag, med link til opskriften hver dag og én samlet indkøbsliste. Opskrifterne er fra Arla, Valdemarsro og Madens Verden.",
+      "vinkel": "Mandag steger du to ekstra kyllingefileter med i panden, og de kommer koldt i tarteletterne onsdag, så du ikke skal koge en hel høne. Resten af ugen skifter mellem pasta, fisk, æg og kød, så ingen aften ligner dagen før. Mange af opskrifterne er skrevet til fire, så halvér mængderne, eller lav det hele og spis resten dagen efter.",
+      "dager": [
+        {
+          "dag": "mandag",
+          "rett": "Marry me chicken",
+          "oppskrift": "https://www.arla.dk/opskrifter/marry-me-chicken/",
+          "hvorfor": "Cremet kylling i tomat og fløde med spinat. Du steger to fileter ekstra, mens panden alligevel er varm.",
+          "lagMer": "Steg to ekstra kyllingefileter, tag dem op, inden du laver saucen, og sæt dem koldt til onsdag.",
+          "varer": [
+            "kyllingefilet",
+            "løg",
+            "hvidløg",
+            "soltørrede tomater i olie",
+            "tomatpuré",
+            "chiliflager",
+            "hønsebouillon",
+            "piskefløde",
+            "spinat",
+            "basilikum"
+          ]
+        },
+        {
+          "dag": "tirsdag",
+          "rett": "Pasta med bagte tomater, kapers og oliven",
+          "oppskrift": "https://www.valdemarsro.dk/pasta-med-bagte-tomater-kapers-oliven/",
+          "hvorfor": "En kødfri aften efter mandagens kylling. Tomaterne står i ovnen, mens pastaen koger.",
+          "varer": [
+            "blommetomater",
+            "hvidløg",
+            "tørret rosmarin",
+            "hvidvin",
+            "kapers",
+            "pasta",
+            "rucola",
+            "oliven",
+            "parmigiano reggiano"
+          ]
+        },
+        {
+          "dag": "onsdag",
+          "rett": "Tarteletter med høns i asparges",
+          "oppskrift": "https://www.arla.dk/opskrifter/tarteletter-med-hons-i-asparges/",
+          "hvorfor": "Klassisk hverdagsmad, som kan laves på en halv time, når kyllingen allerede er stegt.",
+          "rest": {
+            "fra": "mandag",
+            "hva": "den kolde kylling",
+            "iStedetFor": "den kogte høne"
+          },
+          "varer": [
+            "tarteletter",
+            "hvide aspargessnitter",
+            "hønsebouillon",
+            "piskefløde",
+            "brøndkarse",
+            "løg"
+          ]
+        },
+        {
+          "dag": "torsdag",
+          "rett": "Laks med avocado og salat",
+          "oppskrift": "https://madensverden.dk/laks-med-avocado/",
+          "hvorfor": "Laksen steges i få minutter, og salaten skal bare skæres. En let aften midt i ugen.",
+          "varer": [
+            "laksefilet",
+            "citron",
+            "hvidløgspulver",
+            "avocado",
+            "blandet salat",
+            "cherrytomater",
+            "forårsløg",
+            "agurk",
+            "sherryeddike",
+            "dijonsennep"
+          ]
+        },
+        {
+          "dag": "fredag",
+          "rett": "Shakshuka",
+          "oppskrift": "https://www.arla.dk/opskrifter/shakshuka/",
+          "hvorfor": "Æg i krydret tomatsauce, der tager fredagen med ro. Server med fladbrød.",
+          "varer": [
+            "rødløg",
+            "hvidløg",
+            "rød chili",
+            "squash",
+            "stødt spidskommen",
+            "paprika",
+            "stødt koriander",
+            "hakkede tomater",
+            "æg",
+            "salatost",
+            "persille",
+            "fladbrød"
+          ]
+        },
+        {
+          "dag": "lørdag",
+          "rett": "Salsiccia pasta",
+          "oppskrift": "https://www.valdemarsro.dk/salsiccia-pasta/",
+          "hvorfor": "Lørdag er der tid til en cremet tomatsauce med pølse. Den er klar på den tid, pastaen koger.",
+          "varer": [
+            "salsiccia",
+            "løg",
+            "hvidløg",
+            "tørret timian",
+            "tørret rosmarin",
+            "hakkede tomater",
+            "piskefløde",
+            "pasta",
+            "basilikum",
+            "parmigiano reggiano"
+          ]
+        },
+        {
+          "dag": "søndag",
+          "rett": "Hakkebøffer i fad",
+          "oppskrift": "https://www.valdemarsro.dk/hakkeboeffer-i-fad/",
+          "hvorfor": "Søndagsmad fra ovnen med chorizo, champignon og tomatflødesauce. Server med ris.",
+          "varer": [
+            "hakket oksekød",
+            "champignoner",
+            "løg",
+            "porre",
+            "chorizo",
+            "tørret timian",
+            "hvidløg",
+            "røde peberfrugter",
+            "paprika",
+            "piskefløde",
+            "pikant flødeost",
+            "hakkede tomater",
+            "basmatiris"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hvor kommer opskrifterne fra?",
+          "Opskrifterne er fra Arla, Valdemarsro og Madens Verden. Vi linker til dem og gengiver dem ikke, så du læser selve opskriften hos dem."
+        ],
+        [
+          "Hvordan laver jeg opskrifterne til to?",
+          "De fleste opskrifter er skrevet til fire. Halvér mængderne, eller lav hele opskriften og spis resten dagen efter. I Matlyst ændrer du antallet af portioner på opskriften, så regnes mængderne om, og indkøbslisten følger med."
+        ]
+      ]
+    },
+    "kjottdeig": {
+      "tittel": "Hakket oksekød: madplan med syv aftensmåltider",
+      "h1": "Hakket oksekød: madplan for hele ugen",
+      "beskrivelse": "Syv aftensmåltider med hakket oksekød, fra bolognese og lasagne til enchiladas. Link til opskriften hver dag, rester og én indkøbsliste.",
+      "ingress": "Syv aftensmåltider med hakket oksekød fra mandag til søndag, med link til opskriften hver dag og én samlet indkøbsliste. Opskrifterne er fra Arla, Valdemarsro og Madens Verden.",
+      "vinkel": "Mandag laver du dobbelt så meget kødsauce. Halvdelen bliver til lasagne onsdag, så du slipper for at stege mere kød midt i ugen. Resten af ugen skifter mellem klassisk, asiatisk og mexicansk, så ingen ret ligner dagen før.",
+      "dager": [
+        {
+          "dag": "mandag",
+          "rett": "Spaghetti bolognese",
+          "oppskrift": "https://www.arla.dk/opskrifter/spaghetti-bolognese/",
+          "hvorfor": "Kødsauce er lige så meget arbejde, hvad enten du laver til to eller til fire. Lav dobbelt, så er onsdag halvt klar.",
+          "lagMer": "Lav dobbelt portion kødsauce, og sæt halvdelen koldt til onsdag.",
+          "varer": [
+            "salsiccia",
+            "hakket oksekød",
+            "mælk",
+            "bladselleri",
+            "løg",
+            "hvidløg",
+            "gulerødder",
+            "tomatpuré",
+            "rødvin",
+            "oksebouillon",
+            "laurbærblade",
+            "spaghetti",
+            "parmigiano reggiano"
+          ]
+        },
+        {
+          "dag": "tirsdag",
+          "rett": "Hakkebøffer med bløde løg",
+          "oppskrift": "https://www.valdemarsro.dk/hakkeboeffer-med-bloede-loeg/",
+          "hvorfor": "Klassisk hverdagsmad med brun sauce og kartofler. Hakkebøfferne steges hurtigt, mens løgene bliver bløde.",
+          "varer": [
+            "hakket oksekød",
+            "champignoner",
+            "løg",
+            "frisk timian",
+            "balsamico",
+            "grøntsagsbouillon",
+            "piskefløde",
+            "worcestershiresauce",
+            "majsstivelse",
+            "syltede agurker",
+            "kartofler"
+          ]
+        },
+        {
+          "dag": "onsdag",
+          "rett": "Hurtig lasagne",
+          "oppskrift": "https://www.valdemarsro.dk/hurtig-lasagne/",
+          "hvorfor": "Brug kødsaucen fra mandag i stedet for at lave en ny. Varm den, til den er dampende varm, før du skifter lagene.",
+          "rest": {
+            "fra": "mandag",
+            "hva": "kødsaucen",
+            "iStedetFor": "kødet og tomatsaucen"
+          },
+          "varer": [
+            "lasagneplader",
+            "mozzarella",
+            "piskefløde"
+          ]
+        },
+        {
+          "dag": "torsdag",
+          "rett": "Teriyaki stir fry med hakket oksekød",
+          "oppskrift": "https://www.valdemarsro.dk/teriyaki-stir-fry-med-hakket-oksekoed/",
+          "hvorfor": "Glaseret oksekød med nudler og masser af grøntsager. En lettere aften efter onsdagens ovnmad.",
+          "varer": [
+            "hakket oksekød",
+            "champignoner",
+            "løg",
+            "spidskål",
+            "røde peberfrugter",
+            "broccoli",
+            "sukkerærter",
+            "ægnudler",
+            "sesamolie",
+            "sesamfrø",
+            "teriyakisauce",
+            "soja",
+            "hvidløg",
+            "brun farin",
+            "majsstivelse",
+            "frisk ingefær",
+            "riseddike"
+          ]
+        },
+        {
+          "dag": "fredag",
+          "rett": "Nem enchiladas med oksekød",
+          "oppskrift": "https://www.valdemarsro.dk/nem-enchiladas-med-oksekoed/",
+          "hvorfor": "Fredagsmad med tortillas, bønner og ost, der gratineres i ovnen.",
+          "varer": [
+            "løg",
+            "hakket oksekød",
+            "gulerødder",
+            "squash",
+            "røde peberfrugter",
+            "hvidløg",
+            "stødt spidskommen",
+            "stødt koriander",
+            "stødt kanel",
+            "paprika",
+            "hakkede tomater",
+            "sorte bønner",
+            "majs",
+            "tortillaer",
+            "revet cheddar",
+            "koriander"
+          ]
+        },
+        {
+          "dag": "lørdag",
+          "rett": "Kålfad med hakket oksekød",
+          "oppskrift": "https://www.valdemarsro.dk/kaalfad-med-hakket-oksekoed/",
+          "hvorfor": "Alt i én pande, så lørdag bliver rolig. Spidskål og squash gør fadet blødt og cremet.",
+          "varer": [
+            "hakket oksekød",
+            "løg",
+            "hvidløg",
+            "stødt spidskommen",
+            "paprika",
+            "gulerødder",
+            "squash",
+            "spidskål",
+            "piskefløde",
+            "majsstivelse",
+            "grøntsagsbouillon",
+            "revet cheddar",
+            "persille",
+            "chiliflager"
+          ]
+        },
+        {
+          "dag": "søndag",
+          "rett": "Shepherds pie",
+          "oppskrift": "https://madensverden.dk/shepherds-pie/",
+          "hvorfor": "Kødsauce med kartoffelmos på toppen. Rolig søndagsmad, der kan stå i ovnen, mens du gør andet.",
+          "varer": [
+            "kartofler",
+            "mælk",
+            "hakket oksekød",
+            "løg",
+            "oksebouillon",
+            "tomatpuré",
+            "worcestershiresauce",
+            "gulerødder",
+            "ærter"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hvor kommer opskrifterne fra?",
+          "Opskrifterne er fra Arla, Valdemarsro og Madens Verden. Vi linker til dem og gengiver dem ikke, så du læser selve opskriften hos dem."
+        ],
+        [
+          "Kan jeg fryse kødsaucen til madplanen?",
+          "Ja. Køb hakket oksekød til hele ugen på én gang, og frys det, du ikke skal bruge de første dage. Fødevarestyrelsen skriver, at frosne madvarer bør tøs op i køleskabet. Kødsaucen fra mandag kan også fryses, hvis du ikke vil spise den onsdag."
+        ]
+      ]
+    },
+    "fisk": {
+      "tittel": "Fisk og laks: madplan med syv aftensmåltider og liste",
+      "h1": "Fisk og laks: madplan for hele ugen",
+      "beskrivelse": "Syv fiskemiddage med laks, torsk og rødspætte. Link til opskriften hver dag, ekstra laks fra torsdag brugt igen lørdag og én indkøbsliste.",
+      "ingress": "Syv fiskemiddage med laks, torsk og rødspætte fra mandag til søndag, med link til opskriften hver dag og én samlet indkøbsliste. Opskrifterne er fra Arla, Madens Verden og Valdemarsro.",
+      "vinkel": "Laks mandag, rødspætte tirsdag og torsk onsdag. Torsdag bager du ekstra laks, som bliver til laksebowl lørdag. Fisken til tirsdag, onsdag og fredag kan du købe frossen, så du kun skal handle frisk fisk mandag, torsdag og søndag.",
+      "dager": [
+        {
+          "dag": "mandag",
+          "rett": "Laks med pasta, spinat og ærter",
+          "oppskrift": "https://madensverden.dk/laks-med-pasta/",
+          "hvorfor": "Laks og pasta i en cremet sauce, klar på tyve minutter.",
+          "varer": [
+            "laksefilet",
+            "citron",
+            "champignoner",
+            "spinat",
+            "ærter",
+            "madlavningsfløde",
+            "hønsebouillon",
+            "basilikum",
+            "pasta"
+          ]
+        },
+        {
+          "dag": "tirsdag",
+          "rett": "Fiskefileter med remoulade",
+          "oppskrift": "https://www.arla.dk/opskrifter/fiskefileter/",
+          "hvorfor": "Panerede rødspættefileter med citron. Server med kogte kartofler og remoulade.",
+          "varer": [
+            "rødspættefilet",
+            "rasp",
+            "æg",
+            "citron",
+            "remoulade",
+            "kartofler"
+          ]
+        },
+        {
+          "dag": "onsdag",
+          "rett": "Torsk i ovn",
+          "oppskrift": "https://www.arla.dk/opskrifter/torsk-i-ovn/",
+          "hvorfor": "Torsk i fløde med rodfrugter. Ovnen gør det meste af arbejdet, så onsdagen bliver rolig.",
+          "varer": [
+            "torsk",
+            "citronpeber",
+            "løg",
+            "knoldselleri",
+            "gulerødder",
+            "madlavningsfløde",
+            "dild",
+            "kartofler"
+          ]
+        },
+        {
+          "dag": "torsdag",
+          "rett": "Ovnbagt laks med krydderrasp",
+          "oppskrift": "https://www.arla.dk/opskrifter/ovnbagt-laks/",
+          "hvorfor": "Laks med en sprød top af rasp og krydderurter. Bag en større side, så du har laks til lørdag.",
+          "lagMer": "Bag dobbelt så meget laks, og sæt halvdelen koldt til lørdag.",
+          "varer": [
+            "laksefilet",
+            "pankorasp",
+            "krydderurter",
+            "hvidløg",
+            "citron",
+            "kartofler"
+          ]
+        },
+        {
+          "dag": "fredag",
+          "rett": "Fiskefrikadeller",
+          "oppskrift": "https://www.arla.dk/opskrifter/fiskefrikadeller/",
+          "hvorfor": "Klassiske fiskefrikadeller af torsk og krydderurter. Server med rugbrød og remoulade.",
+          "varer": [
+            "torsk",
+            "krydderurter",
+            "mælk",
+            "æg",
+            "citron",
+            "remoulade",
+            "rugbrød"
+          ]
+        },
+        {
+          "dag": "lørdag",
+          "rett": "Laksebowl med ris og grøntsager",
+          "oppskrift": "https://madensverden.dk/laksebowl/",
+          "hvorfor": "Brug den kolde laks fra torsdag i stedet for at bage ny. Server den kold ovenpå ris, avocado og grøntsager.",
+          "rest": {
+            "fra": "torsdag",
+            "hva": "den kolde laks",
+            "iStedetFor": "den bagte laks"
+          },
+          "varer": [
+            "avocado",
+            "spinat",
+            "rødløg",
+            "broccoli",
+            "ris",
+            "soja",
+            "brun farin",
+            "sød chilisauce",
+            "stødt ingefær",
+            "hvidløg",
+            "majsstivelse",
+            "citron"
+          ]
+        },
+        {
+          "dag": "søndag",
+          "rett": "Laks i fad med kartofler og grøntsager",
+          "oppskrift": "https://www.valdemarsro.dk/laks-i-fad-med-kartofler-og-groentsager/",
+          "hvorfor": "Søndagsfad med laks, kartofler og grøntsager i fløde. Det hele går i ét fad.",
+          "varer": [
+            "porre",
+            "gulerødder",
+            "fennikel",
+            "løg",
+            "spidskål",
+            "kartofler",
+            "grøntsagsbouillon",
+            "hvidvin",
+            "piskefløde",
+            "dijonsennep",
+            "tørret timian",
+            "laksefilet",
+            "kapers",
+            "citron"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hvor kommer opskrifterne fra?",
+          "Opskrifterne er fra Arla, Madens Verden og Valdemarsro. Vi linker til dem og gengiver dem ikke, så du læser selve opskriften hos dem."
+        ],
+        [
+          "Kan jeg bruge frossen fisk i madplanen?",
+          "Ja, til de retter, hvor fisken steges eller koges i sauce. Tø fisken op i køleskabet, og dup den tør, før den steges. Fødevarestyrelsen skriver, at frosne madvarer bør tøs op i køleskabet."
+        ],
+        [
+          "Hvor længe kan den kolde laks stå?",
+          "Laksen fra torsdag bruges lørdag, altså to dage efter. Sæt den koldt, så snart den er afkølet, og server den kold i bowlen."
+        ]
+      ]
+    },
+    "kylling": {
+      "tittel": "Kylling: madplan med syv aftensmåltider og indkøbsliste",
+      "h1": "Kylling: madplan for hele ugen",
+      "beskrivelse": "Syv aftensmåltider med kylling, fra hel kylling i airfryer til tacos og karry. Link til opskriften hver dag, rester og én indkøbsliste.",
+      "ingress": "Syv aftensmåltider med kylling fra mandag til søndag, med link til opskriften hver dag og én samlet indkøbsliste. Opskrifterne er fra Madens Verden, Arla og Valdemarsro.",
+      "vinkel": "Mandag steger du en hel kylling i airfryeren. Kødet, der er tilovers, bliver til spidskålssalat onsdag, så du slipper for at koge mere kylling midt i ugen. Resten af ugen skifter mellem pasta, tacos, karry, frikadeller og en gryde.",
+      "dager": [
+        {
+          "dag": "mandag",
+          "rett": "Hel kylling i airfryer",
+          "oppskrift": "https://madensverden.dk/hel-kylling-i-airfryer/",
+          "hvorfor": "En hel kylling med sprødt skind, der passer sig selv. Server med kartofler.",
+          "lagMer": "Spis kun det halve af kyllingen, pil kødet af resten, og sæt det koldt til onsdag.",
+          "varer": [
+            "hel kylling",
+            "æbler",
+            "citron",
+            "løg",
+            "kartofler"
+          ]
+        },
+        {
+          "dag": "tirsdag",
+          "rett": "Pasta med kylling, spinat og tomat",
+          "oppskrift": "https://www.arla.dk/opskrifter/pasta-med-kylling/",
+          "hvorfor": "Cremet pasta med kylling og masser af grønt. Klar, mens pastaen koger.",
+          "varer": [
+            "fuldkornspasta",
+            "kyllingefilet",
+            "champignoner",
+            "løg",
+            "hvidløg",
+            "madlavningsfløde",
+            "parmigiano reggiano",
+            "citron",
+            "spinat",
+            "cherrytomater"
+          ]
+        },
+        {
+          "dag": "onsdag",
+          "rett": "Spidskålssalat med kylling og bønner",
+          "oppskrift": "https://madensverden.dk/spidskaalssalat-med-kylling/",
+          "hvorfor": "Brug den kolde kylling fra mandag. Salaten skal ikke koges, så onsdagen bliver kort.",
+          "rest": {
+            "fra": "mandag",
+            "hva": "kyllingekødet",
+            "iStedetFor": "kyllingebrystet"
+          },
+          "varer": [
+            "spidskål",
+            "rødløg",
+            "persille",
+            "grønne bønner",
+            "mandelflager",
+            "citron",
+            "balsamico",
+            "honning",
+            "dijonsennep",
+            "paprika",
+            "tørret oregano"
+          ]
+        },
+        {
+          "dag": "torsdag",
+          "rett": "Tacos med kylling",
+          "oppskrift": "https://www.arla.dk/opskrifter/tacos-med-kylling/",
+          "hvorfor": "Torsdag bygger hver sin taco. Tortillaerne laver du selv af hvede- og majsmel, og de tager kort tid.",
+          "varer": [
+            "kyllingefilet",
+            "hvidløg",
+            "honning",
+            "hønsebouillon",
+            "paprika",
+            "stødt spidskommen",
+            "majsmel",
+            "avocado",
+            "tomater",
+            "lime",
+            "rød chili",
+            "hytteost",
+            "koriander"
+          ]
+        },
+        {
+          "dag": "fredag",
+          "rett": "Kylling i karry",
+          "oppskrift": "https://www.arla.dk/opskrifter/kylling-i-karry/",
+          "hvorfor": "Klassisk kylling i karry med æble og grøntsager. Server med ris.",
+          "varer": [
+            "karry",
+            "løg",
+            "kyllingefilet",
+            "gulerødder",
+            "blomkål",
+            "forårsløg",
+            "grøntsagsbouillon",
+            "mælk",
+            "æbler",
+            "ris"
+          ]
+        },
+        {
+          "dag": "lørdag",
+          "rett": "Kyllingefrikadeller",
+          "oppskrift": "https://www.valdemarsro.dk/kyllingefrikadeller/",
+          "hvorfor": "Lørdag er der tid til at stege frikadeller. Server med kartofler, og gem de kolde til madpakken.",
+          "varer": [
+            "hakket kylling",
+            "løg",
+            "æg",
+            "mælk",
+            "kartofler"
+          ]
+        },
+        {
+          "dag": "søndag",
+          "rett": "Marry me chicken orzo med spinat",
+          "oppskrift": "https://www.valdemarsro.dk/marry-me-chicken-orzo-med-spinat/",
+          "hvorfor": "Søndagens gryde med kylling, orzo og spinat i en cremet tomatsauce.",
+          "varer": [
+            "kyllingefilet",
+            "løg",
+            "hvidløg",
+            "soltørrede tomater i olie",
+            "tørret oregano",
+            "tørret timian",
+            "tørret rosmarin",
+            "piskefløde",
+            "tomatpuré",
+            "hønsebouillon",
+            "orzo",
+            "basilikum",
+            "spinat",
+            "parmigiano reggiano"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hvor kommer opskrifterne fra?",
+          "Opskrifterne er fra Madens Verden, Arla og Valdemarsro. Vi linker til dem og gengiver dem ikke, så du læser selve opskriften hos dem."
+        ],
+        [
+          "Hvor længe kan kyllingekødet stå i køleskabet?",
+          "Kødet fra mandag bruges onsdag, altså to dage efter. Pil det af kyllingen, mens det er lunt, og sæt det koldt hurtigt. Fødevarestyrelsen skriver, at rester fra middagen skal opbevares i køleskab, så brug dem tidligt."
+        ]
+      ]
+    },
+    "raske-middager": {
+      "tittel": "Hurtig aftensmad: madplan med syv retter og indkøbsliste",
+      "h1": "Hurtig aftensmad: madplan for hele ugen",
+      "beskrivelse": "Syv hurtige aftensmåltider, der er klar på en halv time eller mindre. Link til opskriften hver dag, laks brugt to gange og én indkøbsliste.",
+      "ingress": "Syv aftensmåltider, der hurtigt er på bordet, fra mandag til søndag, med link til opskriften hver dag og én samlet indkøbsliste. Opskrifterne er fra Arla, Madens Verden og Valdemarsro.",
+      "vinkel": "Tirsdag steger du lidt mere laks, end aftenen kræver. Den kolde laks bliver til laksesalat torsdag, så torsdagen ikke kræver andet end at skære grønt. Resten af ugen er pasta, ovn, pande og fad, så ingen aften ligner dagen før.",
+      "dager": [
+        {
+          "dag": "mandag",
+          "rett": "Pasta med broccolicreme",
+          "oppskrift": "https://www.arla.dk/opskrifter/pasta-med-broccolicreme/",
+          "hvorfor": "Pastaen koger, mens broccolien blendes til en grøn sauce. Klar på en halv time.",
+          "varer": [
+            "broccoli",
+            "basilikum",
+            "salatost",
+            "piskefløde",
+            "hvidløg",
+            "citron",
+            "pasta",
+            "hasselnødder"
+          ]
+        },
+        {
+          "dag": "tirsdag",
+          "rett": "Laks med lynstegte grøntsager",
+          "oppskrift": "https://madensverden.dk/laks-med-lynstegte-groentsager/",
+          "hvorfor": "Laks og grøntsager steges på få minutter. Steg lidt mere laks, end du skal bruge.",
+          "lagMer": "Køb en større side laks, steg det hele, og sæt den kolde laks, du ikke spiser, til torsdag.",
+          "varer": [
+            "laksefilet",
+            "citron",
+            "paprika",
+            "forårsløg",
+            "hvidløg",
+            "røde peberfrugter",
+            "grønne asparges",
+            "cherrytomater",
+            "rucola"
+          ]
+        },
+        {
+          "dag": "onsdag",
+          "rett": "Gyoza i fad",
+          "oppskrift": "https://www.arla.dk/opskrifter/gyoza-i-fad/",
+          "hvorfor": "Frosne gyozaer i en cremet karrysauce med spinat. Ingen forberedelse, kun et fad.",
+          "varer": [
+            "madlavningsfløde",
+            "rød karrypasta",
+            "hvidløg",
+            "soja",
+            "fiskesauce",
+            "sesamolie",
+            "spinat",
+            "røde peberfrugter",
+            "gyoza",
+            "forårsløg",
+            "koriander",
+            "sesamfrø",
+            "spidskål"
+          ]
+        },
+        {
+          "dag": "torsdag",
+          "rett": "Laksesalat med bacon",
+          "oppskrift": "https://madensverden.dk/laksesalat-med-ovnbagt-laks-salat-tomat-foraarsloeg-og-bacon/",
+          "hvorfor": "Brug den kolde laks fra tirsdag, så skal du bare stege bacon og skære salat.",
+          "rest": {
+            "fra": "tirsdag",
+            "hva": "den kolde laks",
+            "iStedetFor": "den ovnbagte laks"
+          },
+          "varer": [
+            "bacon",
+            "blandet salat",
+            "cherrytomater",
+            "rødløg",
+            "balsamico",
+            "citron"
+          ]
+        },
+        {
+          "dag": "fredag",
+          "rett": "Tortillapizza",
+          "oppskrift": "https://www.arla.dk/opskrifter/tortillapizza/",
+          "hvorfor": "Fredagspizza på tortilla, der er færdig på ti minutter. Alle kan vælge deres eget pålæg.",
+          "varer": [
+            "creme fraiche",
+            "soltørrede tomater",
+            "artiskokhjerter",
+            "tortillaer",
+            "mozzarella",
+            "røde peberfrugter",
+            "tomatsalsa",
+            "parmaskinke",
+            "basilikum"
+          ]
+        },
+        {
+          "dag": "lørdag",
+          "rett": "Shakshuka",
+          "oppskrift": "https://www.arla.dk/opskrifter/shakshuka/",
+          "hvorfor": "Æg i krydret tomatsauce i én pande. Server med fladbrød.",
+          "varer": [
+            "rødløg",
+            "hvidløg",
+            "rød chili",
+            "squash",
+            "stødt spidskommen",
+            "paprika",
+            "stødt koriander",
+            "hakkede tomater",
+            "æg",
+            "salatost",
+            "persille",
+            "fladbrød"
+          ]
+        },
+        {
+          "dag": "søndag",
+          "rett": "Pesto pasta med spinat",
+          "oppskrift": "https://www.valdemarsro.dk/pesto-pasta/",
+          "hvorfor": "Søndag skal ikke tage lang tid. Pestoen blendes, mens pastaen koger.",
+          "varer": [
+            "pasta",
+            "spinat",
+            "basilikum",
+            "parmigiano reggiano",
+            "pinjekerner",
+            "hvidløg"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hvor kommer opskrifterne fra?",
+          "Opskrifterne er fra Arla, Madens Verden og Valdemarsro. Vi linker til dem og gengiver dem ikke, så du læser selve opskriften hos dem."
+        ],
+        [
+          "Hvor hurtigt er en hurtig aftensmad?",
+          "Hver opskrift er valgt, fordi den er klar på omkring en halv time eller mindre. Tiden står i opskriften, så læs den igennem, før du går i gang. Laksen fra tirsdag bruges torsdag, altså to dage efter."
+        ]
       ]
     }
   }

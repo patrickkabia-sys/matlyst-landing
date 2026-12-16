@@ -2,6 +2,8 @@
 // Numbers and quotes come from data.en.json (USDA FSIS); this file never writes a number itself.
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const and = (xs) => (xs.length > 2 ? `${xs.slice(0, -1).join(', ')}, and ${xs.at(-1)}` : xs.length === 2 ? `${xs[0]} and ${xs[1]}` : xs[0] ?? '');
+const gen = (n) => (n.endsWith('s') ? `${n}’` : `${n}’s`);
+const eier = (kilder) => (kilder.length === 1 ? `The recipes are ${gen(kilder[0].navn)}` : `The recipes come from ${and(kilder.map((k) => k.navn))}`);
 const ul = (xs) => `<ul>${xs.map((x) => `<li>${x}</li>`).join('')}</ul>`;
 const p = (...xs) => xs.map((x) => `<p>${x}</p>`).join('');
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -19,7 +21,7 @@ export const T = {
   hjem: ['Home', '/en/'],
   eyebrowRot: 'Weekly meal plans',
   etikett: { hvorfor: 'Why this day', lagMer: 'Cook extra', rest: 'Uses leftovers', framgang: 'How to', oppskrift: 'Recipe' },
-  oppskriftLenke: 'The recipe at Taste of Home',
+  oppskriftLenke: (navn) => `The recipe at ${navn}`,
   restLinje: (x) => `${cap(x.rest.hva)} from ${cap(x.rest.fra)}${x.rest.via === 'fryser' ? ', via the freezer' : ''}.${x.rest.iStedetFor ? ` Use it in place of ${x.rest.iStedetFor} in the recipe.` : ''}`,
   oversiktIntro: 'Days marked “leftovers” use something you cook extra earlier in the week. Below the table, each dinner has a note on why it’s on that day.',
   dagKolonne: 'Day', middagKolonne: 'Dinner', restMerke: 'leftovers',
@@ -43,8 +45,8 @@ export const T = {
 <li><strong>Adjust the servings.</strong> Where the week says “cook extra,” raise the number of servings on that recipe before you shop.</li>
 <li><strong>Add the week to the grocery list.</strong> Matlyst combines matching items into one line and groups the list by aisle (see the <a href="/en/shopping-list/">grocery list</a>). Before the items are added, you see the list and can uncheck what you get from the leftovers, such as the sauce in a dinner that uses the sauce from an earlier day.</li>
 </ol>`
-    + p(`<strong>Free or Pro:</strong> The meal plan and the grocery list are free. Importing from links is free for ${gratis} imports per calendar month, and this week has ${['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven'][lenker]} links${over ? '. On the free plan you can save the rest the next month, or type them in yourself' : ''}. With Matlyst Pro there is no such limit, and your household can share the meal plan and the grocery list.`),
-  kildeIntro: (meny) => `${meny ? `The recipes are Taste of Home’s. We link to them and don’t reproduce them, and the links were opened ${meny.hentet}. The steps without a link are our own. ` : ''}The advice on leftovers, cooling, reheating, and freezing is from the USDA Food Safety and Inspection Service, the US federal agency for food safety.`,
+    + p(`<strong>Free or Pro:</strong> The meal plan and the grocery list are free. Importing from links is free for ${gratis} imports per calendar month, and this week has ${['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven'][lenker]} ${lenker === 1 ? 'link' : 'links'}${over ? '. On the free plan you can save the rest the next month, or type them in yourself' : ''}. With Matlyst Pro there is no such limit, and your household can share the meal plan and the grocery list.`),
+  kildeIntro: (meny, kilder) => `${meny ? `${eier(kilder)}. We link to them and don’t reproduce them, and the links were opened ${meny.hentet}. The steps without a link are our own. ` : ''}The advice on leftovers, cooling, reheating, and freezing is from the USDA Food Safety and Inspection Service, the US federal agency for food safety.`,
   ingenTall: 'We list no prices, calories, or serving sizes, because we have no open source for them per dinner. Found a mistake, or has a link stopped working? Write to <a href="mailto:hei@matlyst-app.no">hei@matlyst-app.no</a>.',
   felleSpm: (h) => [
     ['How long do leftovers keep in the refrigerator?', `${h.k('fsis-leftovers')} says leftovers can be kept in the refrigerator for ${h.t('rester_min').replace(' days', '')} to ${h.t('rester_maks')}. Cool the food quickly and freeze what you won’t eat soon. The leftovers in this plan are used within two days.`],
@@ -67,18 +69,18 @@ export const T = {
   ],
   nav: {
     title: 'Weekly meal plans: seven dinners with a grocery list',
-    description: 'Ready-made weekly meal plans with seven dinners, leftovers planned in, and one grocery list by aisle: family, budget, vegetarian, for one, and comfort food.',
+    description: 'Ready-made weekly meal plans with seven dinners, leftovers planned in, and a grocery list: family, budget, vegetarian, ground beef, fish, chicken, and more.',
     h1: 'Weekly meal plans with a grocery list',
     lead: 'Seven dinners a week, set up so one dinner makes the next, with one grocery list for the whole week.',
-    steg: [['Pick a meal plan', 'Family, budget, vegetarian, for one, or comfort food.'], ['Shop once', 'Use the combined grocery list.'], ['Use the leftovers', 'The week shows which days make extra.']],
+    steg: [['Pick a meal plan', 'Family, budget, vegetarian, for one, comfort food, dinner for two, ground beef, salmon and fish, chicken, or quick weeknight dinners.'], ['Shop once', 'Use the combined grocery list.'], ['Use the leftovers', 'The week shows which days make extra.']],
     stegTittel: 'How to use the meal plans', faqTittel: 'Questions about the meal plans',
     velg: 'Pick a meal plan',
     velgIntro: 'Every meal plan runs from Monday to Sunday and is built the same way: the days, the leftovers, the grocery list, and the way into the app.',
     oppsett: 'How the meal plans are set up',
-    punkter: [
+    punkter: (kilder) => [
       '<strong>Leftovers are planned in.</strong> Each week has days that make extra and days that use it. No leftover waits longer than two days in the refrigerator, and rice and pasta are never saved as leftovers.',
       '<strong>One grocery list for the whole week.</strong> Each item appears once, grouped by the same aisles as in Matlyst, with the days that need it.',
-      '<strong>The recipes are Taste of Home’s.</strong> We link to them and don’t reproduce them. Where a dinner doesn’t need a recipe, we wrote a few short steps ourselves.',
+      `<strong>${eier(kilder)}.</strong> We link to them and don’t reproduce them. Where a dinner doesn’t need a recipe, we wrote a few short steps ourselves.`,
       '<strong>No numbers without a source.</strong> We list no prices, calories, or serving sizes. The advice on leftovers and cooling is from the USDA Food Safety and Inspection Service.',
     ],
     egne: 'Plan with your own recipes',

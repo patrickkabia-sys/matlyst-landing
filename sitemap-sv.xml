@@ -1067,7 +1067,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/veckomenyer/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemenyer/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomenyer/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplaner/"/>
@@ -1076,7 +1076,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/veckomenyer/barnfamilj/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemenyer/familie/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomenyer/barnfamilj/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplaner/boernefamilie/"/>
@@ -1085,7 +1085,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/veckomenyer/billig/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemenyer/billig/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomenyer/billig/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplaner/billig/"/>
@@ -1093,8 +1093,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/weekly-meal-plans/budget/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/sv/veckomenyer/fisk-och-lax/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemenyer/fisk/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomenyer/fisk-och-lax/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplaner/fisk-og-laks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/weekly-meal-plans/salmon-and-fish/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/weekly-meal-plans/salmon-and-fish/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/sv/veckomenyer/for-en-person/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemenyer/for-en/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomenyer/for-en-person/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplaner/til-en/"/>
@@ -1103,7 +1112,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/veckomenyer/husmanskost/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemenyer/husmannskost/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomenyer/husmanskost/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplaner/klassiske-retter/"/>
@@ -1111,8 +1120,44 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/weekly-meal-plans/comfort-food/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/sv/veckomenyer/kottfars/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemenyer/kjottdeig/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomenyer/kottfars/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplaner/hakket-oksekod/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/weekly-meal-plans/ground-beef/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/weekly-meal-plans/ground-beef/"/>
+  </url>
+  <url>
+    <loc>https://matlyst-app.no/sv/veckomenyer/kyckling/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemenyer/kylling/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomenyer/kyckling/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplaner/kylling/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/weekly-meal-plans/chicken/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/weekly-meal-plans/chicken/"/>
+  </url>
+  <url>
+    <loc>https://matlyst-app.no/sv/veckomenyer/middag-for-tva/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemenyer/middag-for-to/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomenyer/middag-for-tva/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplaner/aftensmad-til-to/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/weekly-meal-plans/dinner-for-two/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/weekly-meal-plans/dinner-for-two/"/>
+  </url>
+  <url>
+    <loc>https://matlyst-app.no/sv/veckomenyer/snabba-middagar/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemenyer/raske-middager/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomenyer/snabba-middagar/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplaner/hurtig-aftensmad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/weekly-meal-plans/quick-weeknight-dinners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/weekly-meal-plans/quick-weeknight-dinners/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/sv/veckomenyer/vegetarisk/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemenyer/vegetar/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomenyer/vegetarisk/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplaner/vegetarisk/"/>

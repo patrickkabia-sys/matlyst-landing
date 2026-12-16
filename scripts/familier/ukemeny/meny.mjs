@@ -19,19 +19,56 @@ export const DAGER_MARKED = Object.freeze({
   en: Object.freeze(['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']),
 });
 export const MAKS_DAGER_REST = 2;
-// Oppskriftslenkene skal gå til en kilde i landet: MatPrat (nb), Arla (sv og da) og Taste of Home (en).
+// Oppskriftslenkene skal gå til en kilde i landet, og krediteringen følger lenken: hver vert har et visningsnavn, så en meny kan
+// blande kilder (MatPrat og Oda, Arla og ICA, Arla.dk og Valdemarsro, amerikanske kilder). Siden krediterer akkurat vertene menyen bruker.
+// `utgiver` er en eventuell forklaring som står i parentes første gang kilden nevnes.
 export const KILDEVERTER_MARKED = Object.freeze({
-  nb: new Set(['www.matprat.no']),
-  sv: new Set(['www.arla.se']),
-  da: new Set(['www.arla.dk']),
-  en: new Set(['www.tasteofhome.com']),
+  nb: Object.freeze({
+    'www.matprat.no': Object.freeze({ navn: 'MatPrat', utgiver: 'Opplysningskontoret for egg og kjøtt' }),
+    'oda.com': Object.freeze({ navn: 'Oda' }),
+  }),
+  sv: Object.freeze({
+    'www.arla.se': Object.freeze({ navn: 'Arla' }),
+    'www.ica.se': Object.freeze({ navn: 'ICA' }),
+    'www.coop.se': Object.freeze({ navn: 'Coop' }),
+    'www.koket.se': Object.freeze({ navn: 'Köket' }),
+  }),
+  da: Object.freeze({
+    'www.arla.dk': Object.freeze({ navn: 'Arla' }),
+    'www.valdemarsro.dk': Object.freeze({ navn: 'Valdemarsro' }),
+    'www.dr.dk': Object.freeze({ navn: 'DR Mad' }),
+    'madensverden.dk': Object.freeze({ navn: 'Madens Verden' }),
+    'www.madensverden.dk': Object.freeze({ navn: 'Madens Verden' }),
+  }),
+  en: Object.freeze({
+    'www.tasteofhome.com': Object.freeze({ navn: 'Taste of Home' }),
+    'www.allrecipes.com': Object.freeze({ navn: 'Allrecipes' }),
+    'www.simplyrecipes.com': Object.freeze({ navn: 'Simply Recipes' }),
+    'www.budgetbytes.com': Object.freeze({ navn: 'Budget Bytes' }),
+    'www.seriouseats.com': Object.freeze({ navn: 'Serious Eats' }),
+  }),
 });
+
+/** Visningsnavnet for verten en oppskriftslenke går til, eller undefined når verten ikke er godkjent. */
+export function vertFor(adresse, marked) {
+  try { return KILDEVERTER_MARKED[marked][new URL(adresse).hostname]; } catch { return undefined; }
+}
+
+/** Kildene (unike, i den rekkefølgen de første gang brukes) til en eller flere menyer: [{ navn, utgiver? }]. */
+export function kilderIMenyer(menyer, marked) {
+  const sett = new Map();
+  for (const m of menyer) for (const x of m.dager) {
+    const v = x.oppskrift && vertFor(x.oppskrift, marked);
+    if (v && !sett.has(v.navn)) sett.set(v.navn, v);
+  }
+  return [...sett.values()];
+}
 
 const tekst = z.string().trim().min(1);
 const dagSkjema = (marked) => z.strictObject({
   dag: z.enum(DAGER_MARKED[marked]),
   rett: tekst,
-  oppskrift: z.string().refine((s) => { try { const u = new URL(s); return u.protocol === 'https:' && KILDEVERTER_MARKED[marked].has(u.hostname); } catch { return false; } }, 'må være en https-lenke til en godkjent oppskriftskilde i landet').optional(),
+  oppskrift: z.string().refine((s) => { try { const u = new URL(s); return u.protocol === 'https:' && Object.hasOwn(KILDEVERTER_MARKED[marked], u.hostname); } catch { return false; } }, 'må være en https-lenke til en godkjent oppskriftskilde i landet').optional(),
   framgang: z.array(tekst).min(1).optional(),
   hvorfor: tekst,
   lagMer: tekst.optional(),
