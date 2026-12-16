@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-16",
+  "sprak": "sv",
+  "emne_id": "e-0686e0da81d5e02b",
+  "slug": "middag-av-det-du-har-hemma",
+  "emne": "En praktisk guide om middagar utifrån råvarorna som redan finns hemma.",
+  "vinkel": "Visa hur läsaren kan gå från en snabb råvaruöversikt till konkreta middagsval.",
+  "appkoblinger": [
+    "bruk-det-jeg-har"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/sv.json"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-16",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 23,
+    "bestillinger": 23
+  },
+  "sprak": "sv",
+  "slug": "middag-av-det-du-har-hemma",
+  "bestilling_id": "2026-12-16-sv-middag-av-det-du-har-hemma"
+}
