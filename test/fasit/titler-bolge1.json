@@ -165,14 +165,14 @@
   "meta": "A recipe extractor for links, posts, photos, and text. Import from Instagram, TikTok, YouTube, recipe websites, Pinterest links, or a Paprika file."
  },
  "/en/import-recipes-from-instagram/": {
-  "tittel": "Save Instagram recipes from posts and reels | Matlyst",
+  "tittel": "Save recipes from Instagram posts and reels | Matlyst",
   "h1": "How to save recipes from Instagram",
-  "meta": "Save a recipe from an Instagram post or reel by sharing it to Matlyst. Steps for iPhone and Android, and what to do when the recipe is not in the caption."
+  "meta": "Instagram Save only bookmarks a post. Share a post or reel to Matlyst and the caption becomes a searchable recipe. Steps for iPhone and Android."
  },
  "/en/import-recipes-from-tiktok/": {
-  "tittel": "TikTok recipe app: save recipes step by step | Matlyst",
+  "tittel": "Save recipes from TikTok (copy the caption) | Matlyst",
   "h1": "Turn a TikTok into a recipe you can actually cook",
-  "meta": "Turn a TikTok recipe into ingredients and steps. Share the video to Matlyst, check the draft, and cook from it. Free to start, on iPhone and Android."
+  "meta": "Copy a recipe from a TikTok caption by hand, or share the video to Matlyst to get ingredients and steps. Works when the caption has the recipe."
  },
  "/en/import-recipes-from-paprika/": {
   "tittel": "Export recipes from Paprika, import into Matlyst | Matlyst",

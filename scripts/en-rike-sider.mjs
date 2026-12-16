@@ -120,7 +120,7 @@ const recipeBookApp = (() => {
 const ill = (fil, tekst) => animasjon({ fil: `matlyst-${fil}.mp4`, plakat: `matlyst-${fil}-poster.webp`, bredde: 540, hoyde: 960, tekst, bildetekst: `${tekst} A simplified illustration, not a screen recording.` });
 
 const instagram = byggRik({ ekstra: ekstraInstagram,
-  svarTekst: 'Open the post or reel, tap Share, choose Matlyst, and check the draft recipe it builds from the caption. Save it, and it becomes a searchable recipe with ingredients and steps, not a bookmark you will never find again. This works when the recipe is written in the caption.',
+  svarTekst: 'Instagram’s own Save button and Collections are free, but they only bookmark the post, not the recipe as text. To keep the recipe itself, tap Share on the post or reel and choose Matlyst. It turns the caption into ingredients and steps you can search. This works when the recipe is written in the caption.',
   seksjoner: [
     ['Three ways people save Instagram recipes, and where each breaks', p('Most people use one of these. All three work for a while, and then you need the recipe.')
       + '<h3>Instagram’s own Save button</h3>'
@@ -193,7 +193,7 @@ const instagram = byggRik({ ekstra: ekstraInstagram,
 }).html;
 
 const tiktok = byggRik({ ekstra: ekstraTiktok,
-  svarTekst: 'Open the TikTok, tap Share, choose Matlyst, and review the draft recipe built from the video’s caption. Save it, and you can search it, scale it, and shop from it. This works when the recipe is written in the caption. Short links like vm.tiktok.com work too.',
+  svarTekst: 'To copy a recipe from a TikTok caption by hand, expand the description, long-press the text, tap Copy, and paste it into a notes app. To skip that, tap Share on the video and choose Matlyst. It reads the caption and builds ingredients and steps. This works when the recipe is written in the caption.',
   seksjoner: [
     ['Why TikTok’s own Favorites are not enough', p('Favorites keep the video, not the recipe. You rewatch 40 seconds every time you cook, you can’t search by ingredient, and if the creator deletes the video, your recipe is gone.')],
     ['How to save a recipe from TikTok, step by step', ill('share-tiktok-video-to-matlyst', 'Sharing a TikTok to Matlyst in a few taps.')
@@ -498,14 +498,14 @@ export const rikeSider = {
     ],
   },
   'import-recipes-from-instagram/': {
-    title: 'Save Instagram recipes from posts and reels',
-    description: 'Save a recipe from an Instagram post or reel by sharing it to Matlyst. Steps for iPhone and Android, and what to do when the recipe is not in the caption.',
+    title: 'Save recipes from Instagram posts and reels',
+    description: 'Instagram Save only bookmarks a post. Share a post or reel to Matlyst and the caption becomes a searchable recipe. Steps for iPhone and Android.',
     h1: 'How to save recipes from Instagram',
     rik: instagram,
   },
   'import-recipes-from-tiktok/': {
-    title: 'TikTok recipe app: save recipes step by step',
-    description: 'Turn a TikTok recipe into ingredients and steps. Share the video to Matlyst, check the draft, and cook from it. Free to start, on iPhone and Android.',
+    title: 'Save recipes from TikTok (copy the caption)',
+    description: 'Copy a recipe from a TikTok caption by hand, or share the video to Matlyst to get ingredients and steps. Works when the caption has the recipe.',
     h1: 'Turn a TikTok into a recipe you can actually cook',
     rik: tiktok,
   },

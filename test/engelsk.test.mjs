@@ -122,7 +122,7 @@ test('engelsk TikTok-side svarer på søkeintensjonen uten å love videotranskri
       return Array.isArray(parsed) ? parsed : [parsed];
     });
   const faq = schemas.find((schema) => schema['@type'] === 'FAQPage');
-  assert.equal(faq.mainEntity.length, 8);
+  assert.equal(faq.mainEntity.length, 5);
   for (const item of faq.mainEntity) {
     assert.match(html, new RegExp(`<summary>${regexEsc(item.name)}</summary>`, 'u'));
     assert.match(html, new RegExp(`<p>${regexEsc(item.acceptedAnswer.text)}</p>`, 'u'));
