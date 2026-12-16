@@ -2,7 +2,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { alternativerFor } from './locale-sider.mjs';
+import { alternativerFor, kanoniskMaal } from './locale-sider.mjs';
 import { norskeImportGuider } from './import-guider-lokale.mjs';
 import { kildesider, norskeFunksjonssider } from './undersider-alle-sprak.mjs';
 import { norskeAppsider } from './nordiske-appsider.mjs';
@@ -33,8 +33,8 @@ const regexEsc = (verdi) => String(verdi).replace(/[.*+?^${}()|[\]\\]/gu, '\\$&'
 
 function hode(v) {
   const sti = `/${v.path}`;
-  const canonical = `${base}${sti}`;
-  const hreflang = alternativerFor(sti).map(([kode, href]) => `<link rel="alternate" hreflang="${kode}" href="${base}${href}">`).join('\n');
+  const canonical = `${base}${kanoniskMaal(sti) ?? sti}`;
+  const hreflang = alternativerFor(sti).map(([kode, href]) => `<link rel="alternate" hreflang="${kode}" href="${base}${href}">\n`).join('');
   const schemas = v.schemas ?? [{
     '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       {'@type': 'ListItem', position: 1, name: 'Forside', item: `${base}/`},
@@ -56,8 +56,7 @@ function hode(v) {
 <meta name="description" content="${esc(v.description)}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="${canonical}">
-${hreflang}
-<meta name="theme-color" content="#F7F3EC">
+${hreflang}<meta name="theme-color" content="#F7F3EC">
 <meta property="og:title" content="${esc(v.title)} | Matlyst">
 <meta property="og:description" content="${esc(v.description)}">
 <meta property="og:image" content="${base}/images/og.jpg">
@@ -149,6 +148,11 @@ const sitemapFil = `${root}/sitemap.xml`;
 let sitemap = readFileSync(sitemapFil, 'utf8');
 for (const v of [...alleNorskeGuider, ...nbBlogg]) {
   const loc = `${base}/${v.path}`;
+  if (kanoniskMaal(`/${v.path}`)) {
+    // Innlegg med canonical til en temaside står ikke i sidekartet.
+    sitemap = sitemap.replace(new RegExp(`  <url>\\s*<loc>${regexEsc(loc)}<\\/loc>[\\s\\S]*?<\\/url>\n?`, 'u'), '');
+    continue;
+  }
   const blokk = `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${v.lastmod ?? '2026-10-27'}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`;
   const monster = new RegExp(`  <url>\\s*<loc>${regexEsc(loc)}<\\/loc>[\\s\\S]*?<\\/url>`, 'u');
   sitemap = monster.test(sitemap) ? sitemap.replace(monster, blokk) : sitemap.replace('</urlset>', `${blokk}\n</urlset>`);

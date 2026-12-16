@@ -4,7 +4,7 @@ import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 
-import { SIDEGRUPPER, alternativerFor, filForSti } from '../scripts/locale-sider.mjs';
+import { SIDEGRUPPER, alternativerFor, filForSti, kanoniskMaal } from '../scripts/locale-sider.mjs';
 import { NORSKE_RESTORD } from './hjelp/restord.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url)) + '/..';
@@ -43,7 +43,10 @@ test('alle lokale sider har språk, canonical, hreflang og gyldig strukturert da
     if (erVervekort(fil)) continue;
     assert.match(html, new RegExp(`<link rel="canonical" href="https://matlyst-app\\.no/${lang}/[^"]*">`, 'u'), rel);
     const canonicalSti = new URL(html.match(/<link rel="canonical" href="([^"]+)">/u)[1]).pathname;
-    for (const [kode, href] of alternativerFor(canonicalSti)) {
+    // Innlegg med canonical til en temaside: canonical er temasiden, og hreflang er tom (test/blogg-canonical.test.mjs).
+    const egenSti = `/${rel.replace(/index\.html$/u, '')}`;
+    if (kanoniskMaal(egenSti)) assert.equal(canonicalSti, kanoniskMaal(egenSti), rel);
+    for (const [kode, href] of alternativerFor(kanoniskMaal(egenSti) ? egenSti : canonicalSti)) {
       assert.match(html, new RegExp(`<link rel="alternate" hreflang="${kode}" href="https://matlyst-app\\.no${regexEsc(href)}">`), `${rel}: ${kode}`);
     }
     const blokker = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gu)];
@@ -232,8 +235,10 @@ test('tokenbærende tekniske sider laster aldri nettstedsanalyse', () => {
 
 test('x-default peker på engelsk når gruppen har det, ellers på bokmål', () => {
   for (const gruppe of SIDEGRUPPER.filter(({ sider }) => sider.nb)) {
-    for (const sti of Object.values(gruppe.sider)) {
-      assert.deepEqual(alternativerFor(sti).at(-1), ['x-default', gruppe.sider.en ?? gruppe.sider.nb], sti);
+    // Innlegg med canonical til en temaside har ingen hreflang, og peker ikke på dem (se hreflangSider i blogg.mjs).
+    const sider = gruppe.hreflangSider ?? gruppe.sider;
+    for (const sti of Object.values(sider)) {
+      assert.deepEqual(alternativerFor(sti).at(-1), ['x-default', sider.en ?? sider.nb ?? Object.values(sider)[0]], sti);
     }
   }
 });

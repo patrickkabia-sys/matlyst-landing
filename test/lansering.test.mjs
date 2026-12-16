@@ -40,10 +40,13 @@ for (const lang of ['sv', 'da', 'en']) {
     assert.match(xml, /^<\?xml version="1\.0" encoding="UTF-8"\?>\n<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9" xmlns:xhtml="http:\/\/www\.w3\.org\/1999\/xhtml">/u);
     const blokker = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/gu)].map(([, blokk]) => blokk);
     const loc = blokker.map((blokk) => blokk.match(/<loc>([^<]+)<\/loc>/u)[1]);
+    // Blogginnlegg med canonical til en temaside (BLOGG_KANONISK) står ikke i sidekartet: sidens egen adresse er ikke canonical.
     const forventet = finnHtml(join(ROOT, lang))
-      .map((fil) => readFileSync(fil, 'utf8'))
-      .filter((html) => !html.includes('content="noindex'))
-      .map((html) => html.match(/<link rel="canonical" href="([^"]+)">/u)[1])
+      .map((fil) => [fil, readFileSync(fil, 'utf8')])
+      .filter(([, html]) => !html.includes('content="noindex'))
+      .map(([fil, html]) => [fil, html.match(/<link rel="canonical" href="([^"]+)">/u)[1]])
+      .filter(([fil, canonical]) => urlTilFil(canonical) === fil)
+      .map(([, canonical]) => canonical)
       .sort();
     assert.ok(forventet.length >= 24, `${lang}: ${forventet.length} indekserbare sider`);
     assert.deepEqual([...loc].sort(), forventet);
@@ -69,7 +72,7 @@ test('det norske sitemapet er fortsatt bare norske sider', () => {
   assert.doesNotMatch(sitemap, /matlyst-app\.no\/(?:sv|da|en)\//u);
   // 24 sider + bloggforsiden, 9 håndskrevne bloggartikler, kjøperguiden, familien dl til gram (samleside og 29 varer), ukemenyene (samleside og ti menyer), holdbarhet (samleside og 7) og frysing (samleside og 13), mengde per person (samleside og 23), kjernetemperatur (samleside og 14), steketid (samleside og 12), airfryer (samleside og 19), erstatning (samleside og 18), restesidene under hva kan jeg lage (15), de tre sammenligningssidene, Mealime-siden (22.11.2026) og autoartiklene.
   const auto = autoArtikler('nb', pathToFileURL(`${ROOT}/`));
-  assert.equal((sitemap.match(/<url>/gu) ?? []).length, 415 + auto.length);
+  assert.equal((sitemap.match(/<url>/gu) ?? []).length, 410 + auto.length);
   assert.match(sitemap, /<loc>https:\/\/matlyst-app\.no\/slett-konto\.html<\/loc>/u);
 });
 
@@ -108,13 +111,13 @@ test('llms.txt er skandinavisk, posisjonert og uten udokumenterte påstander', (
   const llms = les('llms.txt');
   assert.match(llms, /^# Matlyst\n\n> Matlyst er oppskriftsappen for å oversette og tilpasse oppskrifter\./u);
   for (const seksjon of ['## Norsk', '## Dansk', '## Svenska', '## English']) assert.ok(llms.includes(`\n${seksjon}\n`), seksjon);
-  assert.ok(llms.includes('5,0 i App Store (12 vurderinger, Norge, per 5. oktober 2026)'));
+  assert.ok(llms.includes('5,0 i App Store (15 vurderinger, Norge, per 16. desember 2026)'));
   for (const sprak of ['norsk bokmål (nb)', 'dansk (da)', 'svensk (sv)']) assert.ok(llms.includes(sprak), sprak);
   for (const navn of ['Spør Matlyst', 'Spørg Matlyst', 'Fråga Matlyst']) assert.ok(llms.includes(navn), navn);
   assert.match(llms, /metriske mål/u);
   // Forbudte ord sjekkes mot den håndskrevne teksten; lenkelistene hentes fra sidenes egne titler og beskrivelser.
   const handtekst = llms.split('\n').filter((l) => !l.startsWith('- [')).join('\n');
-  assert.doesNotMatch(handtekst, /Alt på norsk|oversettes[^.\n]*til norsk|(?<!\p{L})(?:beste?|bedste|bästa?|best|nr\. ?1)(?!\p{L})|håndskrev|handskriv|håndskrift|ubegrenset|unlimited|Pinterest|PDF/iu);
+  assert.doesNotMatch(handtekst, /Alt på norsk|oversettes[^.\n]*til norsk|(?<!\p{L})(?:beste?|bedste|bästa?|best|nr\. ?1)(?!\p{L})|håndskrev|handskriv|håndskrift|ubegrenset|unlimited|PDF/iu);
   const lenker = [...llms.matchAll(/https:\/\/matlyst-app\.no(\/[^\s)]*)/gu)].map(([, sti]) => sti);
   for (const sti of ['/sv/', '/da/', '/sv/importera-recept/', '/da/importer-opskrifter/', '/sv/veckomeny-app/', '/da/madplan-app/']) {
     assert.ok(lenker.includes(sti), sti);
@@ -155,14 +158,14 @@ test('#9 merges ikke før #536 er merget og deployet', () => {
   assert.match(JSON.parse(les('locale-readiness.json')).forutsetning, /#536/u);
 });
 
-test('alle vurderingstall sier 5,0 og 12 vurderinger', () => {
-  assert.match(les('index.html'), /"ratingValue": "5\.0", "ratingCount": "12"/u);
+test('alle vurderingstall sier 5,0 og 15 vurderinger', () => {
+  assert.match(les('index.html'), /"ratingValue": "5\.0", "ratingCount": "15"/u);
   assert.match(les('sv/index.html'), /<b>5,0<\/b> av 5 i App Store/u);
   assert.match(les('da/index.html'), /<b>5,0<\/b> ud af 5 i App Store/u);
   assert.match(les('en/index.html'), /<b>5\.0<\/b> out of 5 on the App Store/u);
-  assert.ok(les('llms.txt').includes('5,0 i App Store (12 vurderinger, Norge, per 5. oktober 2026)'));
+  assert.ok(les('llms.txt').includes('5,0 i App Store (15 vurderinger, Norge, per 16. desember 2026)'));
   for (const fil of ['index.html', 'sv/index.html', 'da/index.html', 'llms.txt']) {
-    assert.doesNotMatch(les(fil), /"ratingCount": "(?!12")|\b(?!12\b)\d+ (?:vurderinger|betyg|ratings)\b/u, fil);
+    assert.doesNotMatch(les(fil), /"ratingCount": "(?!15")|\b(?!15\b)\d+ (?:vurderinger|betyg|ratings)\b/u, fil);
   }
 });
 

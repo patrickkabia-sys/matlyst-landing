@@ -4,7 +4,7 @@ import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { legal, liste } from './juridisk-tekster.mjs';
 import { STIL } from './skall-paa.mjs';
-import { SIDEGRUPPER, SPRAKREKKEFOLGE, alternativerFor, filForSti, gruppeForSti } from './locale-sider.mjs';
+import { SIDEGRUPPER, SPRAKREKKEFOLGE, alternativerFor, filForSti, gruppeForSti, kanoniskMaal } from './locale-sider.mjs';
 import { lokaleImportGuider } from './import-guider-lokale.mjs';
 import { engelskeFunksjonssider, kildesider } from './undersider-alle-sprak.mjs';
 import { amerikanskeAppsider as tynneAmerikanskeAppsider } from './en-appsider.mjs';
@@ -125,8 +125,8 @@ function consentBanner(lang) {
 
 function head({ lang, path = '', title, description, image = '/images/og.jpg', noindex = false, schema }) {
   const c = common[lang];
-  const canonical = `${base}/${lang}/${path}`;
   const sti = sideSti(lang, path);
+  const canonical = `${base}${kanoniskMaal(sti) ?? `/${lang}/${path}`}`;
   const gruppe = gruppeForSti(sti);
   const brukerSprakredirect = gruppe.redirect !== false && Object.keys(gruppe.sider).length > 1;
   return `<!DOCTYPE html>
@@ -138,8 +138,7 @@ function head({ lang, path = '', title, description, image = '/images/og.jpg', n
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow'}">
 <link rel="canonical" href="${canonical}">
-${alternateLinks(sti)}
-<meta name="theme-color" content="#F7F3EC">
+${alternateLinks(sti) ? `${alternateLinks(sti)}\n` : ''}<meta name="theme-color" content="#F7F3EC">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:image" content="${base}${image}">
@@ -223,7 +222,7 @@ const hjem = {
     houseH2: 'Den samme plan<br><em>for hele husstanden.</em>',
     house: 'Med Matlyst Pro kan en husstand dele opskrifter, Madplan, Indkøbsliste og Spisekammer.',
     ctaH2: 'Dit køkken.<br><em>Dine opskrifter.</em>',
-    rating: '5,0 i den norske App Store den 5. oktober 2026, baseret på 12 vurderinger.',
+    rating: '5,0 i den norske App Store den 16. december 2026, baseret på 15 vurderinger.',
   },
   en: {
     title: 'The recipe app for everyday cooking | Matlyst',
@@ -772,11 +771,11 @@ avmeldTekst.en = {
 };
 
 const lokaleSider = [];
-function write(path, content) {
+function write(path, content, { iSitemap = true } = {}) {
   const file = fileURLToPath(new URL(path, import.meta.url));
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, content);
-  if (SPRAK.some((sprak) => path.startsWith(`../${sprak}/`)) && path.endsWith('index.html')) lokaleSider.push(content);
+  if (SPRAK.some((sprak) => path.startsWith(`../${sprak}/`)) && path.endsWith('index.html') && iSitemap) lokaleSider.push(content);
 }
 
 const sprakvelger = (gruppe, aktivtSprak, plassering) => skallSprakvelger(aktivtSprak, plassering === 'top' ? 'topp' : 'bunn', gruppe.sider);
@@ -860,8 +859,9 @@ for (const lang of SPRAK) {
   write(`../${lang}/${rel(BLOGGROT[lang])}index.html`, `${head({lang,path:rel(indeks.path),title:`${indeks.title} | Matlyst`,description:indeks.description,schema:indeks.schema})}<body data-locale="${lang}">
 ${nav(lang,rel(indeks.path))}${indeksMain(lang)}${footer(lang)}<script src="/site.js" defer></script></body></html>`);
   for (const a of bloggArtikler(lang)) {
+    // Innlegg med canonical til en temaside står ikke i sidekartet (BLOGG_KANONISK i blogg.mjs).
     write(`../${lang}/${rel(a.path)}index.html`, `${head({lang,path:rel(a.path),title:`${a.title} | Matlyst`,description:a.description,image:`/images/blogg/${lang}/${a.tema}/${a.karusell.bilder[0]}`,schema:artikkelSchema(a)})}<body data-locale="${lang}">
-${nav(lang,rel(a.path))}${artikkelMain(a, storeButtons(lang))}${footer(lang)}<script src="/site.js" defer></script></body></html>`);
+${nav(lang,rel(a.path))}${artikkelMain(a, storeButtons(lang))}${footer(lang)}<script src="/site.js" defer></script></body></html>`, { iSitemap: !kanoniskMaal(a.path) });
   }
   for (const a of autoArtikler(lang)) {
     write(`../${lang}/${rel(a.path)}index.html`, `${head({lang,path:rel(a.path),title:`${a.title} | Matlyst`,description:a.description,schema:autoArtikkelSchema(a)})}<body data-locale="${lang}">
@@ -877,10 +877,12 @@ for (const gruppe of SIDEGRUPPER) {
     if (!existsSync(fil)) throw new Error(`Finner ikke tabellført side: ${sti}`);
     let html = readFileSync(fil, 'utf8');
     const opprinneligHtml = html;
-    const canonical = `<link rel="canonical" href="${base}${sti}">`;
+    const kanoniskSide = gruppe.kanonisk?.[sti];
+    if (kanoniskSide && !existsSync(fileURLToPath(new URL(`../${filForSti(kanoniskSide)}`, import.meta.url)))) throw new Error(`Canonical-målet finnes ikke: ${kanoniskSide} (fra ${sti})`);
+    const canonical = `<link rel="canonical" href="${base}${kanoniskSide ?? sti}">`;
     const eksisterendeCanonical = html.match(/^(\s*)<link rel="canonical" href="[^"]+">/mu);
     const innrykk = eksisterendeCanonical?.[1] ?? '';
-    const forventedeAlternativer = alternateLinks(sti).split('\n').map((linje) => `${innrykk}${linje}`);
+    const forventedeAlternativer = alternateLinks(sti).split('\n').filter(Boolean).map((linje) => `${innrykk}${linje}`);
     const faktiskeAlternativer = [...html.matchAll(/^\s*<link rel="alternate" hreflang="[^"]+" href="[^"]+">\s*$/gmu)]
       .map(([linje]) => linje.trimEnd());
     const skalHaRedirect = gruppe.redirect !== false && Object.keys(gruppe.sider).length > 1;
