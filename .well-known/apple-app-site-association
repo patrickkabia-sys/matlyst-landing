@@ -2,12 +2,27 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["7M27YA42P2.app.matlyst"],
-        "components": [{"/": "/oda/callback"}]
+        "appIDs": [
+          "7M27YA42P2.app.matlyst"
+        ],
+        "components": [
+          {
+            "/": "/oda/callback"
+          },
+          {
+            "/": "/app",
+            "?": {
+              "k": "eckers-*"
+            },
+            "comment": "Eckers-plakatene: ny skanning åpner appen (2.0.1+)"
+          }
+        ]
       }
     ]
   },
   "webcredentials": {
-    "apps": ["7M27YA42P2.app.matlyst"]
+    "apps": [
+      "7M27YA42P2.app.matlyst"
+    ]
   }
 }
