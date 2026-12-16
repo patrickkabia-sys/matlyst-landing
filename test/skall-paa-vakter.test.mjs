@@ -157,7 +157,7 @@ test('alle 1494 sider med fullt skall har nøyaktig ett banner-landemerke', () =
   }
 });
 
-test('alle 1494 sider med fullt skall har nøyaktig ett banner-landemerke', () => {
+test('alle 1494 sider med fullt skall har én hopp-lenke og ett eksisterende mål', () => {
   assert.equal(fulltSkall.length, 1494);
   for (const s of fulltSkall) {
     const alle = elementer(s.etter);
