@@ -24,7 +24,8 @@ export function sideInfo(html) {
   const tittel = /<title>([^<]*)<\/title>/u.exec(html)?.[1];
   const beskrivelse = /<meta name="description" content="([^"]*)"/u.exec(html)?.[1];
   const noindex = /<meta name="robots" content="[^"]*noindex/u.test(html);
-  return { tittel: tittel && avkod(tittel).replace(/\s*\|\s*Matlyst\s*$/u, '').trim(), beskrivelse: beskrivelse && avkod(beskrivelse).trim(), noindex };
+  const canonical = /<link rel="canonical" href="([^"]*)"/u.exec(html)?.[1];
+  return { canonical, tittel: tittel && avkod(tittel).replace(/\s*\|\s*Matlyst\s*$/u, '').trim(), beskrivelse: beskrivelse && avkod(beskrivelse).trim(), noindex };
 }
 
 // Samlesidene til de registrerte familiene (scripts/familier/), per språk. Enkeltsidene under dem tas ikke med.
@@ -40,7 +41,9 @@ export function byggLlms(sider, tekst, familier = FAMILIER) {
   const liste = (xs) => xs.sort((a, b) => a.sti.localeCompare(b.sti)).map(linje);
   for (const sprak of SPRAK) {
     const t = tekst.sprak[sprak];
-    const av = sider.filter((s) => s.sprak === sprak && !s.noindex && s.tittel && s.beskrivelse);
+    // Sider med canonical til en annen side (blogginnlegg som samler signalene på en temaside) står ikke i listene.
+    const erKanonisk = (s) => !s.canonical || s.canonical === `${BASE}${s.sti}`;
+    const av = sider.filter((s) => s.sprak === sprak && !s.noindex && s.tittel && s.beskrivelse && erKanonisk(s));
     const blogg = av.filter((s) => s.sti.startsWith(BLOGGROT[sprak]));
     const nav = familiesamlesider(familier, sprak, erOmregner);
     const roter = familieroter(familier, sprak);

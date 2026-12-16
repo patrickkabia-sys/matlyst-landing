@@ -5,17 +5,19 @@
 > Matlyst er opskriftsappen, der oversætter og tilpasser dine opskrifter.
 > Matlyst is the recipe app for translating and adapting recipes.
 
-Fakta (kontrollert mot appens kode 5. oktober 2026):
+Fakta (kontrollert mot appens kode 16. desember 2026, appversjon 2.0.1):
 
 - Plattformer: iOS (iPhone og iPad) og Android.
-- Import: lenke til en nettside eller matblogg, Instagram (reel eller innlegg), Facebook, TikTok og YouTube, delt fra delingsmenyen eller limt inn. Bilde av en oppskrift fra kokebok, blad eller skjerm. Eksportfil fra Paprika Recipe Manager.
-- Oversetting: importerte oppskrifter oversettes til språket brukeren har valgt i appen: norsk bokmål (nb), dansk (da) eller svensk (sv).
-- Enheter: metriske mål (g, dl, ml, °C) er standard. I innstillingene kan brukeren velge å beholde amerikanske mål fra kilden.
-- Tilpassing: Spør Matlyst (dansk: Spørg Matlyst, svensk: Fråga Matlyst) kan bytte, fjerne og legge til ingredienser og endre porsjoner i en oppskrift. Svarene kommer på brukerens språk (nb, da eller sv). Spørsmål om en oppskrift er gratis; å lage eller endre oppskrifter krever Matlyst Pro.
+- Import: lenke til en nettside eller matblogg, Instagram (reel eller innlegg), Facebook, TikTok, YouTube (også hele spillelister) og Pinterest (oppskriften pinen lenker til), delt fra delingsmenyen eller limt inn. Bilde av en oppskrift fra kokebok, blad eller skjerm, også delt fra bildegalleriet. Eksportfil fra Paprika Recipe Manager. Oppskrifter som ligger bak betalingsmur hos kilden, importeres ikke.
+- Språk og oversetting: appen finnes på norsk bokmål (nb), dansk (da), svensk (sv) og amerikansk engelsk (en). Importerte oppskrifter oversettes til språket brukeren har valgt i appen.
+- Enheter: metriske mål (g, dl, ml, °C) er standard på alle språk. I innstillingene kan brukeren velge å beholde amerikanske mål (cups, °F) fra kilden.
+- Tilpassing: Spør Matlyst (dansk: Spørg Matlyst, svensk: Fråga Matlyst, engelsk: Ask Matlyst) kan bytte, fjerne og legge til ingredienser og endre porsjoner i en oppskrift. Svarene kommer på brukerens språk. Spørsmål om en oppskrift er gratis; å lage eller endre oppskrifter krever Matlyst Pro.
 - Planlegging: ukemeny, handleliste fra oppskriftene, spiskammer, mapper og favoritter. Kokemodus holder skjermen våken.
-- Gratis: fem importer i måneden og spørsmål om en oppskrift. Bildeimport og å lage eller endre oppskrifter med Spør Matlyst krever Matlyst Pro.
+- Oda (bare Norge): handlelista kan sendes til handlekurven hos nettbutikken Oda.
+- Næringsinnhold: anslått næringsinnhold og kalorier per oppskrift, med Matlyst Pro.
+- Gratis: fem importer i måneden og spørsmål om en oppskrift. Bildeimport, næringsinnhold og å lage eller endre oppskrifter med Spør Matlyst krever Matlyst Pro.
 - Ingen reklame og ingen annonsenettverk i appen.
-- Vurdering: 5,0 i App Store (12 vurderinger, Norge, per 5. oktober 2026).
+- Vurdering: 5,0 i App Store (15 vurderinger, Norge, per 16. desember 2026).
 
 ## Norsk
 
@@ -64,13 +66,8 @@ Matlyst henter oppskriften fra lenken, videoen eller bildet du deler, oversetter
 - [Kjøkkentips fra Matlyst](https://matlyst-app.no/blogg/): Kjøkkentips fra Matlyst: koketider, kjernetemperatur, rester, fryser, airfryer og eggtest, med tabeller du kan slå opp i.
 - [Doble en oppskrift: dette må du passe på](https://matlyst-app.no/blogg/doble-oppskrift/): Skal du lage dobbel porsjon? Mel og smør ganger du med to, men salt, krydder og steketid gjør du ikke. Her er hva du må passe på.
 - [Er egget ferskt? Slik tester du med et glass vann](https://matlyst-app.no/blogg/er-egget-ferskt/): Legg egget i et glass vann. Synker det, er det ferskt. Flyter det, er det gammelt. Her er testen, og hvordan egg holder seg best.
-- [Erstatte egg i baking: dette kan du bruke i stedet](https://matlyst-app.no/blogg/erstatte-egg/): Tom for egg midt i baksten? Banan, eplemos, linfrø eller kikertvann kan ta jobben, men ikke i alt.
 - [Slik sender du handlelisten fra Matlyst til Oda](https://matlyst-app.no/blogg/handleliste-til-oda/): Send handlelisten fra Matlyst rett til Oda-kurven. Du velger varene selv, betaler hos Oda og kan hente ordren inn i spiskammeret. For alle i Norge, også uten Pro.
-- [Kjernetemperatur for kylling, svin, lam og storfe](https://matlyst-app.no/blogg/kjernetemperatur/): Kylling er ferdig på 75 grader, sier Mattilsynet. Se tabellen for svin, lam, storfe og fisk, fra rødt til gjennomstekt, og hvor mye kjøttet stiger i hvile.
 - [Koketid for poteter, egg og ris](https://matlyst-app.no/blogg/koketider/): Poteter koker i 15 til 25 minutter, smilende egg i 7 til 8, sier MatPrat. Her er koketidene for egg, poteter og ris, og hvor lenge poteter står i ovnen.
-- [Hvor lenge kan mat ligge i fryseren?](https://matlyst-app.no/blogg/mat-i-fryseren/): Kjøttdeig holder fire måneder i fryseren og storfe 10 til 12 måneder, ifølge MatPrat (2023).
-- [Ovnsoppskrift i airfryer: slik regner du om tid og temperatur](https://matlyst-app.no/blogg/ovnsoppskrift-i-airfryer/): Fra 175 °C og 20 minutter i varmluftsovn blir det 165 °C og 16 minutter i airfryeren, ifølge Arla (2026). Her er regelen og noen eksempler.
-- [Hvor lenge holder kokt ris og rester i kjøleskap?](https://matlyst-app.no/blogg/rester-i-kjoleskapet/): Kokt ris og pasta holder seg 2 til 3 dager, annen restemat 2 til 4, ifølge MatPrat og Mattilsynet. Slik kjøler du ned restene raskt nok.
 - [Hvordan velge en oppskriftsapp](https://matlyst-app.no/blogg/velg-oppskriftsapp/): Ti ting å se etter i en oppskriftsapp, en test på ti minutter du kan kjøre på alle apper, og feilene folk gjør når de velger. Ingen rangering, bare kriterier.
 
 ## Norsk: Verktøy
@@ -129,12 +126,7 @@ Matlyst henter opskriften fra det link, den video eller det billede, du deler, o
 
 - [Køkkentips fra Matlyst](https://matlyst-app.no/da/blog/): Køkkentips fra Matlyst: kernetemperatur, rester, fryseren, airfryer og ægtest, med tabeller, du kan slå op i.
 - [Æggetest i vand: er ægget friskt?](https://matlyst-app.no/da/blog/er-aegget-friskt/): Læg ægget i et glas vand. Synker det, er det friskt. Flyder det, er det gammelt. Her er testen, og hvordan æg holder sig bedst.
-- [Erstat æg i bagning: det her kan du bruge i stedet](https://matlyst-app.no/da/blog/erstat-aeg/): Løbet tør for æg midt i bagningen? Banan, æblemos, hørfrø eller kikærtevand kan tage over, men ikke i alt.
 - [Fordoble en opskrift: det her skal du passe på](https://matlyst-app.no/da/blog/fordoble-opskrift/): Skal du lave dobbelt portion? Mel og smør ganger du med to, men salt, krydderier og tid gør du ikke. Her kan du se, hvad du skal passe på.
-- [Kernetemperatur for lam, oksekød, svin og kylling](https://matlyst-app.no/da/blog/kernetemperatur/): Lam er medium ved 60 til 65 grader og gennemstegt ved 75, siger MatPrat. Her er kernetemperaturerne for lam, oksekød, svin, kylling og fisk.
-- [Kan man fryse mad? Så længe holder det i fryseren](https://matlyst-app.no/da/blog/mad-i-fryseren/): Kan man fryse mad? Det meste går fint. Hakket kød holder fire måneder i fryseren, oksekød 10 til 12. Tider for kød, fisk, bagværk og rester.
-- [Ovnopskrift i airfryer: sådan omregner du tid og temperatur](https://matlyst-app.no/da/blog/ovnopskrift-i-airfryer/): Fra 175 °C og 20 minutter i varmluftsovn bliver det 165 °C og 16 minutter i airfryeren, ifølge Arla (2026). Her er reglen og et par eksempler.
-- [Hvor længe holder rester i køleskabet?](https://matlyst-app.no/da/blog/rester-i-koeleskabet/): Ifølge den norske fødevaremyndighed Mattilsynet (2026) holder madrester to til fire dage i køleskabet.
 - [Sådan vælger du en opskriftsapp](https://matlyst-app.no/da/blog/vaelg-opskriftsapp/): Ti ting at kigge efter i en opskriftsapp, en test på ti minutter, du kan køre på enhver app, og de fejl, folk begår, når de vælger. Fra dem bag Matlyst.
 
 ## Dansk: Værktøjer
@@ -195,10 +187,6 @@ Matlyst hämtar receptet från länken, videon eller bilden du delar, översätt
 - [Är ägget färskt? Så testar du med ett glas vatten](https://matlyst-app.no/sv/blogg/ar-agget-farskt/): Lägg ägget i ett glas vatten. Sjunker det är det färskt. Flyter det är det gammalt. Här är testet, och hur ägg håller sig bäst.
 - [Dubbla ett recept: det här ska du se upp med](https://matlyst-app.no/sv/blogg/dubbla-recept/): Ska du laga dubbel sats? Mjöl och smör tar du gånger två, men salt, kryddor och tid gör du inte. Här ser du vad du ska se upp med.
 - [Ersätta ägg i bakning: det här kan du använda i stället](https://matlyst-app.no/sv/blogg/ersatta-agg/): Slut på ägg mitt i bakningen? Banan, äppelmos, linfrön eller kikärtsspad kan ta över, men inte i allt.
-- [Innertemperatur för kött, kyckling och fisk](https://matlyst-app.no/sv/blogg/innertemperatur/): Kyckling är klar vid 75 grader, enligt Mattilsynet (2023). Lamm är medium vid 60 till 65 grader, enligt MatPrat (2020), och fisk i ugn är klar vid ca 60 (2026).
-- [Hur länge håller köttfärs och nötkött i frysen?](https://matlyst-app.no/sv/blogg/mat-i-frysen/): Kan man frysa mat? Det mesta går bra. Köttfärs håller fyra månader i frysen, nötkött 10 till 12. Tider för kött, fisk, bakverk och rester.
-- [Hur länge håller rester i kylen?](https://matlyst-app.no/sv/blogg/rester-i-kylen/): Enligt den norska livsmedelsmyndigheten Mattilsynet (2026) håller matrester två till fyra dagar i kylen.
-- [Ugnsrecept i airfryer: så räknar du om tid och temperatur](https://matlyst-app.no/sv/blogg/ugnsrecept-i-airfryer/): Från 175 °C och 20 minuter i varmluftsugn blir det 165 °C och 16 minuter i airfryern, enligt Arla (2026). Här är regeln och några exempel.
 - [Så väljer du receptapp: tio saker att kolla](https://matlyst-app.no/sv/blogg/valj-receptapp/): Tio saker att titta efter i en receptapp, ett test på tio minuter som du kan köra på vilken app som helst, och de vanligaste misstagen när man väljer.
 
 ## Svenska: Verktyg
@@ -214,7 +202,7 @@ Matlyst hämtar receptet från länken, videon eller bilden du delar, översätt
 
 ## English
 
-Matlyst imports a recipe from a shared link, video or photo, translates it into the language chosen in the app (Norwegian Bokmål, Danish or Swedish) and uses metric units by default. Users plan the week, send ingredients to a shopping list and keep track of a pantry. "Spør Matlyst" (Ask Matlyst) can swap, remove or add ingredients and change servings; answers come in the user's language. Questions about a recipe are free; creating or changing recipes requires Matlyst Pro. The app has no ads and no ad networks.
+Matlyst imports a recipe from a shared link, video or photo, translates it into the language chosen in the app (English, Norwegian Bokmål, Danish or Swedish) and uses metric units by default, with an option to keep US units (cups, °F) from the source. Users plan the week, send ingredients to the grocery list and keep track of a pantry. Ask Matlyst can swap, remove or add ingredients and change servings; answers come in the user's language. Questions about a recipe are free; creating or changing recipes requires Matlyst Pro. The app has no ads and no ad networks.
 
 - [The recipe app for everyday cooking](https://matlyst-app.no/en/): Save recipes from websites, Instagram, TikTok or a photo. Matlyst gives you the ingredients and method in English, helps you plan the week and builds your shopping list.
 - [About Matlyst: who makes the app](https://matlyst-app.no/en/about/): Matlyst is made by Patrick Kabia, a refrigeration technician by trade. See who is behind it, how every number on our pages gets a source and a date, and how to reach us.
@@ -265,10 +253,6 @@ Matlyst imports a recipe from a shared link, video or photo, translates it into 
 - [How to choose a recipe organizer app](https://matlyst-app.no/en/blog/choose-recipe-organizer-app/): Ten things to look for in a recipe organizer app, a ten minute test you can run on any app, and the mistakes people make when they choose.
 - [How to double or halve a recipe](https://matlyst-app.no/en/blog/double-a-recipe/): Doubling a recipe? Salt, spices, oil for the pan, and cooking time don't just double.
 - [How to tell if eggs are fresh: the float test](https://matlyst-app.no/en/blog/egg-float-test/): Not sure how old those eggs are? Put one in a bowl of water. If it sinks and lies flat, it's fresh. If it stands on end, it's getting old.
-- [How long can you freeze meat, fish, and leftovers?](https://matlyst-app.no/en/blog/freezer-storage-times/): For best quality, use frozen ground beef within 3 to 4 months and a whole chicken within a year. After that, it's still safe at 0°F.
-- [How long do leftovers last in the fridge?](https://matlyst-app.no/en/blog/leftovers-in-the-fridge/): Most leftovers last 3 to 4 days in the fridge. Here's how long the usual ones last, plus how to store and reheat them safely, based on USDA guidelines.
-- [How to convert an oven recipe to an air fryer](https://matlyst-app.no/en/blog/oven-to-air-fryer/): Air frying a recipe written for the oven? Turn the heat down 25 to 30°F and cut the time by 20%, then shake or flip halfway through.
-- [Safe internal temperatures for meat, chicken, and fish](https://matlyst-app.no/en/blog/safe-internal-temperatures/): Cook chicken and turkey to 165°F, ground beef to 160°F, and fish to 145°F. Steaks, roasts, and pork chops need 145°F plus a 3-minute rest.
 
 ## English: Tools
 

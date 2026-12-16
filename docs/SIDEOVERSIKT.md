@@ -6,19 +6,19 @@ Dokumentet ligger i `docs/`, som ikke publiseres (se `exclude` i `_config.yml`),
 
 ## Totaler
 
-Sider i sitemap: **1505**. Sider utenfor sitemap (noindex og tjenestesider): 26.
+Sider i sitemap: **1487**. Sider utenfor sitemap (noindex og tjenestesider): 44.
 
 | Språk | Sider |
 |---|---:|
-| nb | 410 |
-| sv | 375 |
-| da | 350 |
-| en | 370 |
-| Sum | 1505 |
+| nb | 405 |
+| sv | 371 |
+| da | 345 |
+| en | 366 |
+| Sum | 1487 |
 
 | Sidetype | nb | sv | da | en | Sum |
 |---|---:|---:|---:|---:|---:|
-| blogg | 10 | 8 | 8 | 8 | 34 |
+| blogg | 5 | 4 | 3 | 4 | 16 |
 | forside | 1 | 1 | 1 | 1 | 4 |
 | guide-gammel | 3 |  |  |  | 3 |
 | guide-kort | 11 | 14 | 14 | 14 | 53 |
@@ -33,7 +33,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 
 | Gruppe | Hva | Type | Rot nb | Rot sv | Rot da | Rot en | Generator / innholdskilde | Datafil | Siste endring |
 |---|---|---|---|---|---|---|---|---|---|
-| forside | Matlyst: oppskriftsappen for iPhone og Android | forside | `/` (1) | `/sv/` (1) | `/da/` (1) | `/en/` (1) | forside.mjs |  | 2026-11-20 |
+| forside | Matlyst: oppskriftsappen for iPhone og Android | forside | `/` (1) | `/sv/` (1) | `/da/` (1) | `/en/` (1) | forside.mjs |  | 2026-12-15 |
 | alletiders-kogebog | Lagre oppskrifter fra Alletiders Kogebog | guide-kort | `/importer-fra-alletiders-kokebok/` (1) | `/sv/alletiders-kogebog/` (1) | `/da/alletiders-kogebog/` (1) | `/en/alletiders-cookbook/` (1) | undersider-alle-sprak.mjs |  | 2026-11-20 |
 | beste-handleliste-app | Beste handleliste-app: sju apper sammenlignet | guide-lang | `/beste-handleliste-app/` (1) | `/sv/basta-inkopslista-app/` (1) | `/da/bedste-indkoebsliste-app/` (1) | `/en/best-grocery-list-app/` (1) | sammenligning/da.mjs, sammenligning/en.mjs, sammenligning/nb.mjs, sammenligning/sv.mjs |  | 2026-11-21 |
 | beste-oppskriftsapp | Beste oppskriftsapp: sju apper sammenlignet | guide-lang | `/beste-oppskriftsapp/` (1) | `/sv/basta-receptapp/` (1) | `/da/bedste-opskriftsapp/` (1) | `/en/best-recipe-app/` (1) | sammenligning/da.mjs, sammenligning/en.mjs, sammenligning/nb.mjs, sammenligning/sv.mjs |  | 2026-11-21 |
@@ -80,7 +80,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | omregner:temperatur | Enhetsomregnere for temperatur | omregner | `/verktoy/` (2) | `/sv/verktyg/` (2) | `/da/vaerktoejer/` (2) | `/en/tools/` (2) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
 | omregner:vekt | Enhetsomregnere for vekt | omregner | `/verktoy/` (12) | `/sv/verktyg/` (12) | `/da/vaerktoejer/` (12) | `/en/tools/` (12) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
 | omregner:volum | Enhetsomregnere for volum | omregner | `/verktoy/` (182) | `/sv/verktyg/` (182) | `/da/vaerktoejer/` (156) | `/en/tools/` (110) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
-| blogg | Bloggen (indeks og artikler) | blogg, guide-lang | `/blogg/` (11) | `/sv/blogg/` (9) | `/da/blog/` (9) | `/en/blog/` (9) | blogg.mjs, blogg-kilde/ (artikler) | blogg-kilde/, scripts/blogg.mjs | 2026-12-13 |
+| blogg | Bloggen (indeks og artikler) | blogg, guide-lang | `/blogg/` (6) | `/sv/blogg/` (5) | `/da/blog/` (4) | `/en/blog/` (5) | blogg.mjs, blogg-kilde/ (artikler) | blogg-kilde/, scripts/blogg.mjs | 2026-12-15 |
 | hoytider | Høytidssider (USA) | guide-lang |  |  |  | `/en/holidays/` (7) | en-hoytider/ |  | 2026-11-21 |
 
 ## Hull
@@ -103,7 +103,7 @@ Ingen.
 | familie:rester | 10 | nb: 4 (and, flaeskesteg, rotisserie-chicken, turkey-leftovers); sv: 6 (and, epler, flaeskesteg, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); da: 5 (epler, kokt-skinke, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); en: 7 (and, bananer, brod, epler, flaeskesteg, poteter, ...) |
 | familie:steketid | 19 | nb: 13 (and, biff-i-panna, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); sv: 14 (and, bakt-potet, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); da: 14 (biff-i-panna, brisket, corned-beef, kalkunbryst, kalkunlar, kalkunmetoder, ...); en: 8 (and, bakt-potet, biff-i-panna, laks-i-ovn, potatis, poteter-og-ris, ...) |
 | omregner:volum | 146 | nb: 74 (enhet-cl-msk, enhet-cl-spsk, enhet-cl-tsk, enhet-cups-msk, enhet-cups-spsk, enhet-cups-tsk, ...); sv: 74 (enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cups-spsk, enhet-cups-ss, enhet-cups-ts, ...); da: 100 (enhet-cl-krm, enhet-cl-msk, enhet-cl-ss, enhet-cl-ts, enhet-cups-krm, enhet-cups-msk, ...); en: 146 (enhet-cl-krm, enhet-cl-msk, enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cl-tsk, ...) |
-| blogg | 3 | sv: 1 (blogg-koketid); da: 1 (blogg-koketid); en: 1 (blogg-egg) |
+| blogg | 3 | nb: 1 (blogg-egg); sv: 1 (blogg-koketid); da: 2 (blogg-egg, blogg-koketid); en: 1 (blogg-egg) |
 
 ### Sider uten hreflang-makker der gruppa har språket
 
@@ -138,12 +138,26 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - /app/
 - /avmeld/
 - /bekreft/
+- /blogg/erstatte-egg/
+- /blogg/kjernetemperatur/
+- /blogg/mat-i-fryseren/
+- /blogg/ovnsoppskrift-i-airfryer/
+- /blogg/rester-i-kjoleskapet/
 - /christine/
 - /da/afmeld/
+- /da/blog/erstat-aeg/
+- /da/blog/kernetemperatur/
+- /da/blog/mad-i-fryseren/
+- /da/blog/ovnopskrift-i-airfryer/
+- /da/blog/rester-i-koeleskabet/
 - /da/hanna/
 - /da/tiktok-auth/
 - /da/tiktok/
 - /da/v/
+- /en/blog/freezer-storage-times/
+- /en/blog/leftovers-in-the-fridge/
+- /en/blog/oven-to-air-fryer/
+- /en/blog/safe-internal-temperatures/
 - /en/hanna/
 - /en/tiktok-auth/
 - /en/tiktok/
@@ -153,6 +167,10 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - /hanna/
 - /pinterest-55ce57abd0b250c89348ecc452354dac.html
 - /sv/avregistrera/
+- /sv/blogg/innertemperatur/
+- /sv/blogg/mat-i-frysen/
+- /sv/blogg/rester-i-kylen/
+- /sv/blogg/ugnsrecept-i-airfryer/
 - /sv/hanna/
 - /sv/tiktok-auth/
 - /sv/tiktok/
@@ -163,13 +181,13 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 ## Alle adresser
 
-1505 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
+1487 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
 
 ### forside
 
 **nb** (1)
 
-- https://matlyst-app.no/ (2026-11-20)
+- https://matlyst-app.no/ (2026-12-15)
 
 **sv** (1)
 
@@ -2258,55 +2276,37 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 ### blogg
 
-**nb** (11)
+**nb** (6)
 
 - https://matlyst-app.no/blogg/ (2026-12-13)
 - https://matlyst-app.no/blogg/doble-oppskrift/ (2026-12-08)
 - https://matlyst-app.no/blogg/er-egget-ferskt/ (2026-12-08)
-- https://matlyst-app.no/blogg/erstatte-egg/ (2026-12-08)
 - https://matlyst-app.no/blogg/handleliste-til-oda/ (2026-12-13)
-- https://matlyst-app.no/blogg/kjernetemperatur/ (2026-12-08)
 - https://matlyst-app.no/blogg/koketider/ (2026-12-08)
-- https://matlyst-app.no/blogg/mat-i-fryseren/ (2026-12-08)
-- https://matlyst-app.no/blogg/ovnsoppskrift-i-airfryer/ (2026-12-08)
-- https://matlyst-app.no/blogg/rester-i-kjoleskapet/ (2026-12-08)
 - https://matlyst-app.no/blogg/velg-oppskriftsapp/ (2026-11-21)
 
-**sv** (9)
+**sv** (5)
 
 - https://matlyst-app.no/sv/blogg/ (2026-12-08)
 - https://matlyst-app.no/sv/blogg/ar-agget-farskt/ (2026-12-08)
 - https://matlyst-app.no/sv/blogg/dubbla-recept/ (2026-12-08)
-- https://matlyst-app.no/sv/blogg/ersatta-agg/ (2026-12-08)
-- https://matlyst-app.no/sv/blogg/innertemperatur/ (2026-12-08)
-- https://matlyst-app.no/sv/blogg/mat-i-frysen/ (2026-12-08)
-- https://matlyst-app.no/sv/blogg/rester-i-kylen/ (2026-12-08)
-- https://matlyst-app.no/sv/blogg/ugnsrecept-i-airfryer/ (2026-12-08)
+- https://matlyst-app.no/sv/blogg/ersatta-agg/ (2026-12-15)
 - https://matlyst-app.no/sv/blogg/valj-receptapp/ (2026-11-21)
 
-**da** (9)
+**da** (4)
 
 - https://matlyst-app.no/da/blog/ (2026-12-08)
 - https://matlyst-app.no/da/blog/er-aegget-friskt/ (2026-12-08)
-- https://matlyst-app.no/da/blog/erstat-aeg/ (2026-12-08)
 - https://matlyst-app.no/da/blog/fordoble-opskrift/ (2026-12-08)
-- https://matlyst-app.no/da/blog/kernetemperatur/ (2026-12-08)
-- https://matlyst-app.no/da/blog/mad-i-fryseren/ (2026-12-08)
-- https://matlyst-app.no/da/blog/ovnopskrift-i-airfryer/ (2026-12-08)
-- https://matlyst-app.no/da/blog/rester-i-koeleskabet/ (2026-12-08)
 - https://matlyst-app.no/da/blog/vaelg-opskriftsapp/ (2026-11-21)
 
-**en** (9)
+**en** (5)
 
 - https://matlyst-app.no/en/blog/ (2026-11-21)
 - https://matlyst-app.no/en/blog/boiling-times/ (2026-11-21)
 - https://matlyst-app.no/en/blog/choose-recipe-organizer-app/ (2026-11-21)
 - https://matlyst-app.no/en/blog/double-a-recipe/ (2026-11-20)
 - https://matlyst-app.no/en/blog/egg-float-test/ (2026-11-20)
-- https://matlyst-app.no/en/blog/freezer-storage-times/ (2026-11-21)
-- https://matlyst-app.no/en/blog/leftovers-in-the-fridge/ (2026-11-21)
-- https://matlyst-app.no/en/blog/oven-to-air-fryer/ (2026-11-21)
-- https://matlyst-app.no/en/blog/safe-internal-temperatures/ (2026-11-20)
 
 ### hoytider
 

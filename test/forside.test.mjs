@@ -19,7 +19,7 @@ test('hodet er urørt: tittel, beskrivelse, hreflang og skjema', () => {
   assert.match(html, /<title>Matlyst: oppskriftsappen for iPhone og Android<\/title>/);
   assert.match(html, /<meta name="description" content="Oppskriftsappen som oversetter og tilpasser oppskriftene dine\. /);
   for (const [kode, href] of [['nb-NO', '/'], ['sv-SE', '/sv/'], ['da-DK', '/da/'], ['en', '/en/'], ['x-default', '/en/']]) assert.match(html, new RegExp(`<link rel="alternate" hreflang="${kode}" href="https://matlyst-app\\.no${href}">`));
-  assert.match(html, /"ratingValue": "5\.0", "ratingCount": "12"/);
+  assert.match(html, /"ratingValue": "5\.0", "ratingCount": "15"/);
   assert.match(html, /"@type":\s*"Organization"/);
   assert.match(html, /<meta name="theme-color" content="#FFFFFF">/);
 });

@@ -118,10 +118,11 @@ test('språkgjenkjenning skiller ekte avsnitt om tre temaer på nb, sv, da og en
 });
 
 test('nettstedindeksen leser hele metadata med apostrof', () => {
-  const side = nettsted.sider.find(({ sti }) => sti === '/en/blog/leftovers-in-the-fridge/');
+  // Innlegget om rester har canonical til temasiden og står ikke i sidekartet (BLOGG_KANONISK), så testen bruker doble-innlegget.
+  const side = nettsted.sider.find(({ sti }) => sti === '/en/blog/double-a-recipe/');
 
-  assert.match(side.meta, /Here's how long the usual ones last/);
-  assert.match(side.meta, /USDA guidelines\.$/);
+  assert.match(side.meta, /Doubling a recipe\? Salt, spices, oil for the pan, and cooking time don't just double\./);
+  assert.match(side.meta, /\.$/);
 });
 
 test('for lang tittel avvises', () => {

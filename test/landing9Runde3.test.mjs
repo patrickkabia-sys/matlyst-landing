@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import test from 'node:test';
 
-import { alternativerFor } from '../scripts/locale-sider.mjs';
+import { alternativerFor, kanoniskMaal } from '../scripts/locale-sider.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const les = (path) => readFileSync(join(ROOT, path), 'utf8');
@@ -77,6 +77,8 @@ test('nb-NO og x-default følger den felles sidetabellen', () => {
     if (/\/(?:sv|da|en)\/v\/index\.html$/u.test(fil)) continue;
     const html = readFileSync(fil, 'utf8');
     const sti = new URL(html.match(/<link rel="canonical" href="([^"]+)">/u)[1]).pathname;
+    // Innlegg med canonical til en temaside har ingen hreflang (test/blogg-canonical.test.mjs).
+    if (kanoniskMaal(`/${rel.replace(/index\.html$/u, '')}`)) continue;
     const forventet = Object.fromEntries(alternativerFor(sti));
     const nb = html.match(/hreflang="nb-NO" href="https:\/\/matlyst-app\.no([^"]+)"/u)?.[1];
     assert.equal(nb, forventet['nb-NO'], rel);
