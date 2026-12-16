@@ -6,15 +6,15 @@ Dokumentet ligger i `docs/`, som ikke publiseres (se `exclude` i `_config.yml`),
 
 ## Totaler
 
-Sider i sitemap: **1475**. Sider utenfor sitemap (noindex og tjenestesider): 44.
+Sider i sitemap: **1480**. Sider utenfor sitemap (noindex og tjenestesider): 44.
 
 | Språk | Sider |
 |---|---:|
-| nb | 406 |
+| nb | 411 |
 | sv | 365 |
 | da | 338 |
 | en | 366 |
-| Sum | 1475 |
+| Sum | 1480 |
 
 | Sidetype | nb | sv | da | en | Sum |
 |---|---:|---:|---:|---:|---:|
@@ -22,7 +22,7 @@ Sider i sitemap: **1475**. Sider utenfor sitemap (noindex og tjenestesider): 44.
 | forside | 1 | 1 | 1 | 1 | 4 |
 | guide-gammel | 3 |  |  |  | 3 |
 | guide-kort | 11 | 14 | 14 | 14 | 53 |
-| guide-lang | 150 | 111 | 111 | 170 | 542 |
+| guide-lang | 155 | 111 | 111 | 170 | 547 |
 | juss | 3 | 3 | 3 | 3 | 12 |
 | omregner | 233 | 232 | 206 | 174 | 845 |
 
@@ -75,7 +75,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | familie:mengde-per-person | Hvor mye mat per person? Kalkulator og tabell | guide-lang | `/mengde-per-person/` (24) | `/sv/hur-mycket-per-person/` (12) | `/da/hvor-meget-pr-person/` (11) | `/en/how-much-per-person/` (16) | scripts/familier/mengde-per-person/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/mengde-per-person/data.da.json, scripts/familier/mengde-per-person/data.en.json, scripts/familier/mengde-per-person/data.nb.json, scripts/familier/mengde-per-person/data.sv.json | 2026-12-08 |
 | familie:rester | Hva kan jeg lage med det jeg har? | guide-lang | `/hva-kan-jeg-lage/` (16) | `/sv/recept-pa-ingredienser/` (14) | `/da/opskrifter-ud-fra-ingredienser/` (15) | `/en/recipes-by-ingredients/` (13) | scripts/familier/rester/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/rester/data.da.json, scripts/familier/rester/data.en.json, scripts/familier/rester/data.nb.json, scripts/familier/rester/data.sv.json | 2026-12-08 |
 | familie:steketid | Steketid: hvor lenge skal maten stekes? | guide-lang | `/steketid/` (13) | `/sv/tillagningstid/` (12) | `/da/stegetid/` (12) | `/en/cooking-times/` (16) | scripts/familier/steketid/ (mal-da.mjs, mal-en.mjs, mal-felles-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/steketid/data.da.json, scripts/familier/steketid/data.en.json, scripts/familier/steketid/data.nb.json, scripts/familier/steketid/data.sv.json | 2026-12-08 |
-| familie:ukemeny | Ukemenyer: sju middager med handleliste | guide-lang | `/ukemenyer/` (6) | `/sv/veckomenyer/` (6) | `/da/madplaner/` (6) | `/en/weekly-meal-plans/` (6) | scripts/familier/ukemeny/ (mal-da.mjs, mal-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/ukemeny/data.da.json, scripts/familier/ukemeny/data.en.json, scripts/familier/ukemeny/data.nb.json, scripts/familier/ukemeny/data.sv.json | 2026-12-15 |
+| familie:ukemeny | Ukemenyer: sju middager med handleliste | guide-lang | `/ukemenyer/` (11) | `/sv/veckomenyer/` (6) | `/da/madplaner/` (6) | `/en/weekly-meal-plans/` (6) | scripts/familier/ukemeny/ (mal-da.mjs, mal-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/ukemeny/data.da.json, scripts/familier/ukemeny/data.en.json, scripts/familier/ukemeny/data.nb.json, scripts/familier/ukemeny/data.sv.json | 2026-12-16 |
 | omregner:lengde | Enhetsomregnere for lengde | omregner | `/verktoy/` (6) | `/sv/verktyg/` (6) | `/da/vaerktoejer/` (6) | `/en/tools/` (6) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
 | omregner:nav | Omregnernes samlesider og enhetsomregneren | omregner | `/verktoy/enhetsomregner/` (1) | `/sv/verktyg/enhetsomvandlare/` (1) | `/da/vaerktoejer/enhedsomregner/` (1) | `/en/tools/unit-converter/` (1) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
 | omregner:temperatur | Enhetsomregnere for temperatur | omregner | `/verktoy/` (2) | `/sv/verktyg/` (2) | `/da/vaerktoejer/` (2) | `/en/tools/` (2) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
@@ -103,6 +103,7 @@ Ingen.
 | familie:mengde-per-person | 35 | nb: 14 (burgers, flaeskesteg, groensager, ham, korv, mashed-potatoes, ...); sv: 26 (burgers, fisk, flaeskesteg, grillmat, groensager, ham, ...); da: 27 (biff, burgers, grillmat, ham, julemat, kjott, ...); en: 21 (biff, fisk, grillmat, groensager, julemat, kjott, ...) |
 | familie:rester | 10 | nb: 4 (and, flaeskesteg, rotisserie-chicken, turkey-leftovers); sv: 6 (and, epler, flaeskesteg, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); da: 5 (epler, kokt-skinke, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); en: 7 (and, bananer, brod, epler, flaeskesteg, poteter, ...) |
 | familie:steketid | 19 | nb: 13 (and, biff-i-panna, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); sv: 14 (and, bakt-potet, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); da: 14 (biff-i-panna, brisket, corned-beef, kalkunbryst, kalkunlar, kalkunmetoder, ...); en: 8 (and, bakt-potet, biff-i-panna, laks-i-ovn, potatis, poteter-og-ris, ...) |
+| familie:ukemeny | 5 | sv: 5 (fisk, kjottdeig, kylling, middag-for-to, raske-middager); da: 5 (fisk, kjottdeig, kylling, middag-for-to, raske-middager); en: 5 (fisk, kjottdeig, kylling, middag-for-to, raske-middager) |
 | omregner:volum | 146 | nb: 74 (enhet-cl-msk, enhet-cl-spsk, enhet-cl-tsk, enhet-cups-msk, enhet-cups-spsk, enhet-cups-tsk, ...); sv: 74 (enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cups-spsk, enhet-cups-ss, enhet-cups-ts, ...); da: 100 (enhet-cl-krm, enhet-cl-msk, enhet-cl-ss, enhet-cl-ts, enhet-cups-krm, enhet-cups-msk, ...); en: 146 (enhet-cl-krm, enhet-cl-msk, enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cl-tsk, ...) |
 | blogg | 3 | nb: 1 (blogg-egg); sv: 1 (blogg-koketid); da: 2 (blogg-egg, blogg-koketid); en: 1 (blogg-egg) |
 
@@ -183,7 +184,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 ## Alle adresser
 
-1475 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
+1480 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
 
 ### forside
 
@@ -1449,14 +1450,19 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 ### familie:ukemeny
 
-**nb** (6)
+**nb** (11)
 
-- https://matlyst-app.no/ukemenyer/ (2026-11-21)
-- https://matlyst-app.no/ukemenyer/billig/ (2026-12-15)
-- https://matlyst-app.no/ukemenyer/familie/ (2026-12-15)
-- https://matlyst-app.no/ukemenyer/for-en/ (2026-12-15)
-- https://matlyst-app.no/ukemenyer/husmannskost/ (2026-12-15)
-- https://matlyst-app.no/ukemenyer/vegetar/ (2026-12-15)
+- https://matlyst-app.no/ukemenyer/ (2026-12-16)
+- https://matlyst-app.no/ukemenyer/billig/ (2026-12-16)
+- https://matlyst-app.no/ukemenyer/familie/ (2026-12-16)
+- https://matlyst-app.no/ukemenyer/fisk/ (2026-12-16)
+- https://matlyst-app.no/ukemenyer/for-en/ (2026-12-16)
+- https://matlyst-app.no/ukemenyer/husmannskost/ (2026-12-16)
+- https://matlyst-app.no/ukemenyer/kjottdeig/ (2026-12-16)
+- https://matlyst-app.no/ukemenyer/kylling/ (2026-12-16)
+- https://matlyst-app.no/ukemenyer/middag-for-to/ (2026-12-16)
+- https://matlyst-app.no/ukemenyer/raske-middager/ (2026-12-16)
+- https://matlyst-app.no/ukemenyer/vegetar/ (2026-12-16)
 
 **sv** (6)
 
