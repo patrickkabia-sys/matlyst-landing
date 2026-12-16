@@ -30,6 +30,7 @@ for (const [sti, tittelRe, deler] of SIDER) {
     assert.ok(full.length <= 60, `${full.length} tegn: ${full}`);
     assert.ok(desc.length <= 165, `${desc.length} tegn: ${desc}`);
     for (const d of deler) assert.ok(desc.includes(d), `beskrivelsen mangler «${d}»: ${desc}`);
+    if (/^(holdbarhet|frysing)/.test(sti)) assert.ok(desc.indexOf('Mattilsynet') === 0, `Mattilsynet først: ${desc}`);
     assert.ok(!/[–—]/.test(full + desc));
     const lead = html.match(/<\/h1>[\s\S]*?<p[^>]*>([\s\S]*?)<\/p>/)?.[1] ?? '';
     assert.ok(ord(lead) >= 25, `ingressen er for kort: ${ord(lead)} ord`);

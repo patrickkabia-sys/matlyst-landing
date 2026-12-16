@@ -3132,11 +3132,11 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/frysing/brod/": {
-  "hash": "0ed4d4a783605b0b",
+  "hash": "06ea16bd1b7351b4",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/frysing/egg/": {
-  "hash": "b09b3bea42dacef6",
+  "hash": "db6d86f7cf247a51",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/frysing/fisk/": {
@@ -3188,11 +3188,11 @@
   "dato": "2026-11-20"
  },
  "https://matlyst-app.no/holdbarhet/": {
-  "hash": "f27852d9f785cd49",
+  "hash": "10e7011165f141d5",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/holdbarhet/egg/": {
-  "hash": "cebdd4a1336fb8d5",
+  "hash": "6a2a928e540f061b",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/holdbarhet/kjott/": {
@@ -3208,7 +3208,7 @@
   "dato": "2026-12-08"
  },
  "https://matlyst-app.no/holdbarhet/kokte-egg/": {
-  "hash": "7bfb179b1a8ff056",
+  "hash": "b6de3d35f29b9936",
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/holdbarhet/rester/": {

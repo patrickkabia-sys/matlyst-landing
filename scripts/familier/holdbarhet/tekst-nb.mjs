@@ -16,7 +16,7 @@ export const TEKST = {
     ord: 'egg',
     title: `Egg i kjøleskapet: holder ${h.t('hele')}`,
     h1: 'Hvor lenge holder egg seg i kjøleskapet?',
-    description: `Hele egg holder ${h.t('hele')} i kjøleskapet, eggeplommer ${h.t('plommer')} og eggehviter ${h.t('hviter')}, ifølge ${h.k('mp-kjoleskap')}. Mattilsynet: best før høyst ${h.t('mt-egg-dato')}.`,
+    description: `Mattilsynet: best før høyst ${h.t('mt-egg-dato')} etter legging. ${h.k('mp-kjoleskap')}: hele egg ${h.t('hele')}, eggeplommer ${h.t('plommer')}, eggehviter ${h.t('hviter')}.`,
     lead: `Datoen på kartongen er en «best før»-dato, satt til høyst ${h.t('mt-egg-dato')} etter at egget ble lagt, ifølge Mattilsynet. I kjøleskapet holder hele, rå egg seg ${h.t('hele')}, eggeplommer ${h.t('plommer')} og eggehviter ${h.t('hviter')}, ifølge ${h.k('mp-kjoleskap')}.`,
     mattilsynet: [
       `Pakkede egg er merket «best før». ${h.k('mt-egg')} skriver at det er norsk sedvane å sette holdbarheten til høyst ${h.t('mt-egg-dato')} etter at egget ble lagt.`,
@@ -47,7 +47,7 @@ export const TEKST = {
     ord: 'kokte egg',
     title: `Kokt egg i kjøleskapet: ${h.t('hardkokte')}`,
     h1: 'Hvor lenge holder kokte egg seg i kjøleskapet?',
-    description: `Hardkokte egg holder ${h.t('hardkokte')} i kjøleskapet, og eggeretter like lenge, ifølge ${h.k('mp-kjoleskap')}. Mattilsynet: kjøl dem raskt ned, under ${h.t('mt-kjol')}.`,
+    description: `Mattilsynet: kjøl maten raskt ned, kjøleskapet under ${h.t('mt-kjol')}. ${h.k('mp-kjoleskap')}: hardkokte egg holder ${h.t('hardkokte')}, eggeretter like lenge.`,
     lead: `Kjøl ned maten raskt, og hold kjøleskapet under ${h.t('mt-kjol')}, sier Mattilsynet. Hardkokte egg holder seg ${h.t('hardkokte')} i kjøleskapet, ifølge ${h.k('mp-kjoleskap')}. Eggeretter holder seg ${h.t('eggeretter-pose')} i pose, skål eller kartong, og ${h.t('eggeretter-vakuum')} vakuumpakket.`,
     mattilsynet: [HJEMME(h), AVKJOL(h), KJOL(h)],
     tabell: {
@@ -223,7 +223,7 @@ export function nav({ data, rader, sti, h, tabell, p, esc }) {
   return {
     title: 'Holdbarhet: hvor lenge holder maten i kjøleskapet?',
     h1: 'Hvor lenge holder maten seg i kjøleskapet?',
-    description: `Holdbarhet i kjøleskapet: ${rest ? `restemat ${rest.t('rester')} (Mattilsynet), ` : ''}egg, kjøttdeig, kylling og kokt ris. Tabell med kilde og lesedato på hvert tall.`,
+    description: `Mattilsynet: kjøleskapet under ${forste.t('mt-kjol')}${rest ? `, restemat ${rest.t('rester')}` : ''}. Tabell over egg, kjøttdeig, kylling og kokt ris med kilde og lesedato.`,
     lead: `Hold kjøleskapet under ${forste.t('mt-kjol')}, sier Mattilsynet.${rest ? ` Restemat, som gryterett og middagsrester, holder seg ${rest.t('rester')} i kjøleskapet, ifølge ${rest.k('mt-oppbevaring')}.` : ''} Her er hvor lenge vanlige varer holder seg i kjøleskapet, med kilde på hvert tall.`,
     rik: [
       `<h2>Dette sier Mattilsynet</h2>${p([

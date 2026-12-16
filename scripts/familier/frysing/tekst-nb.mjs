@@ -52,7 +52,7 @@ export const TEKST = {
     ord: 'frysing av egg',
     title: 'Kan man fryse egg? Ja, men ikke i skallet',
     h1: 'Kan man fryse egg?',
-    description: `Ja, men ikke i skallet. Sammenvispede egg holder ${h.t('hele')} i fryseren og eggehviter ${h.t('hviter')}, ifølge ${h.k('mp-fryser')}. Mattilsynet: fryseren skal holde ${h.t('mt-frys')}.`,
+    description: `Mattilsynet: fryseren skal holde ${h.t('mt-frys')}. ${h.k('mp-fryser')}: sammenvispede egg holder ${h.t('hele')} og eggehviter ${h.t('hviter')}. Ikke i skallet.`,
     lead: `Ja, men ikke i skallet. ${START(h)} Sammenvispede rå egg holder seg ${h.t('hele')} i fryseren, eggehviter ${h.t('hviter')} og eggeplommer ${h.t('plommer')}, ifølge ${h.k('mp-fryser')}.`,
     mattilsynet: [MT(h)],
     tabell: {
@@ -72,8 +72,8 @@ export const TEKST = {
     ord: 'frysing av brød',
     title: `Brød i fryseren: holder ${h.t('brod')}`,
     h1: 'Kan man fryse brød?',
-    description: `Brød og rundstykker kan ligge ${h.t('brod')} i fryseren, ifølge ${h.k('mp-fryser')}. Mattilsynet: fryseren skal holde ${h.t('mt-frys')} eller kaldere.`,
-    lead: `Ja. ${START(h)} Brød og rundstykker holder seg ${h.t('brod')} i fryseren, ifølge ${h.k('mp-fryser')}. Kvaliteten går ned etter ${h.t('mt-kv')}, avhengig av varen, skriver Mattilsynet.`,
+    description: `Mattilsynet: fryseren skal holde ${h.t('mt-frys')} eller kaldere. ${h.k('mp-fryser')}: brød og rundstykker holder ${h.t('brod')} i fryseren.`,
+    lead: `${h.k('mt-oppbevaring')} skriver at fryseren skal holde ${h.t('mt-frys')} eller kaldere, og at kvaliteten går ned etter ${h.t('mt-kv')}, avhengig av varen. Brød og rundstykker holder seg ${h.t('brod')} i fryseren, ifølge ${h.k('mp-fryser')}.`,
     mattilsynet: [
       MT(h),
       `Brød regnes ikke som lettbedervelig mat. ${h.k('mt-oppbevaring')} skriver at misfarging, lukt, smak eller synlig mugg kan være tegn på at du ikke bør spise det.`,
