@@ -9,8 +9,6 @@ import { fileURLToPath } from 'node:url';
 const ROT = fileURLToPath(new URL('..', import.meta.url));
 const HOPP = new Set(['node_modules', '.git', 'test', 'docs', 'qa', 'scripts', 'blogg-kilde', 'seo-data', 'seo-motor']);
 
-// MIDLERTIDIG unntaksliste: verktøy-samlesidene lages av en annen PR. Fjern linjene når den er merget.
-const MIDLERTIDIG_UNNTAK = ['/verktoy/', '/sv/verktyg/', '/da/vaerktoejer/', '/en/tools/'];
 
 function* htmlFiler(mappe) {
   for (const navn of readdirSync(mappe)) {
@@ -34,7 +32,6 @@ export function dodeLenker(html) {
   const ut = [];
   for (const [, href] of html.matchAll(/href="(\/[^"]*)"/gu)) {
     if (href.startsWith('//')) continue;
-    if (MIDLERTIDIG_UNNTAK.some((u) => href.startsWith(u))) continue;
     if (!finnes(href)) ut.push(href);
   }
   return ut;
