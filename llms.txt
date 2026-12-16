@@ -5,17 +5,19 @@
 > Matlyst er opskriftsappen, der oversætter og tilpasser dine opskrifter.
 > Matlyst is the recipe app for translating and adapting recipes.
 
-Fakta (kontrollert mot appens kode 5. oktober 2026):
+Fakta (kontrollert mot appens kode 16. desember 2026, appversjon 2.0.1):
 
 - Plattformer: iOS (iPhone og iPad) og Android.
-- Import: lenke til en nettside eller matblogg, Instagram (reel eller innlegg), Facebook, TikTok og YouTube, delt fra delingsmenyen eller limt inn. Bilde av en oppskrift fra kokebok, blad eller skjerm. Eksportfil fra Paprika Recipe Manager.
-- Oversetting: importerte oppskrifter oversettes til språket brukeren har valgt i appen: norsk bokmål (nb), dansk (da) eller svensk (sv).
-- Enheter: metriske mål (g, dl, ml, °C) er standard. I innstillingene kan brukeren velge å beholde amerikanske mål fra kilden.
-- Tilpassing: Spør Matlyst (dansk: Spørg Matlyst, svensk: Fråga Matlyst) kan bytte, fjerne og legge til ingredienser og endre porsjoner i en oppskrift. Svarene kommer på brukerens språk (nb, da eller sv). Spørsmål om en oppskrift er gratis; å lage eller endre oppskrifter krever Matlyst Pro.
+- Import: lenke til en nettside eller matblogg, Instagram (reel eller innlegg), Facebook, TikTok, YouTube (også hele spillelister) og Pinterest (oppskriften pinen lenker til), delt fra delingsmenyen eller limt inn. Bilde av en oppskrift fra kokebok, blad eller skjerm, også delt fra bildegalleriet. Eksportfil fra Paprika Recipe Manager. Oppskrifter som ligger bak betalingsmur hos kilden, importeres ikke.
+- Språk og oversetting: appen finnes på norsk bokmål (nb), dansk (da), svensk (sv) og amerikansk engelsk (en). Importerte oppskrifter oversettes til språket brukeren har valgt i appen.
+- Enheter: metriske mål (g, dl, ml, °C) er standard på alle språk. I innstillingene kan brukeren velge å beholde amerikanske mål (cups, °F) fra kilden.
+- Tilpassing: Spør Matlyst (dansk: Spørg Matlyst, svensk: Fråga Matlyst, engelsk: Ask Matlyst) kan bytte, fjerne og legge til ingredienser og endre porsjoner i en oppskrift. Svarene kommer på brukerens språk. Spørsmål om en oppskrift er gratis; å lage eller endre oppskrifter krever Matlyst Pro.
 - Planlegging: ukemeny, handleliste fra oppskriftene, spiskammer, mapper og favoritter. Kokemodus holder skjermen våken.
-- Gratis: fem importer i måneden og spørsmål om en oppskrift. Bildeimport og å lage eller endre oppskrifter med Spør Matlyst krever Matlyst Pro.
+- Oda (bare Norge): handlelista kan sendes til handlekurven hos nettbutikken Oda.
+- Næringsinnhold: anslått næringsinnhold og kalorier per oppskrift, med Matlyst Pro.
+- Gratis: fem importer i måneden og spørsmål om en oppskrift. Bildeimport, næringsinnhold og å lage eller endre oppskrifter med Spør Matlyst krever Matlyst Pro.
 - Ingen reklame og ingen annonsenettverk i appen.
-- Vurdering: 5,0 i App Store (12 vurderinger, Norge, per 5. oktober 2026).
+- Vurdering: 5,0 i App Store (15 vurderinger, Norge, per 16. desember 2026).
 
 ## Norsk
 
@@ -215,7 +217,7 @@ Matlyst hämtar receptet från länken, videon eller bilden du delar, översätt
 
 ## English
 
-Matlyst imports a recipe from a shared link, video or photo, translates it into the language chosen in the app (Norwegian Bokmål, Danish or Swedish) and uses metric units by default. Users plan the week, send ingredients to a shopping list and keep track of a pantry. "Spør Matlyst" (Ask Matlyst) can swap, remove or add ingredients and change servings; answers come in the user's language. Questions about a recipe are free; creating or changing recipes requires Matlyst Pro. The app has no ads and no ad networks.
+Matlyst imports a recipe from a shared link, video or photo, translates it into the language chosen in the app (English, Norwegian Bokmål, Danish or Swedish) and uses metric units by default, with an option to keep US units (cups, °F) from the source. Users plan the week, send ingredients to the grocery list and keep track of a pantry. Ask Matlyst can swap, remove or add ingredients and change servings; answers come in the user's language. Questions about a recipe are free; creating or changing recipes requires Matlyst Pro. The app has no ads and no ad networks.
 
 - [The recipe app for everyday cooking](https://matlyst-app.no/en/): Save recipes from websites, Instagram, TikTok or a photo. Matlyst gives you the ingredients and method in English, helps you plan the week and builds your shopping list.
 - [About Matlyst: who makes the app](https://matlyst-app.no/en/about/): Matlyst is made by Patrick Kabia, a refrigeration technician by trade. See who is behind it, how every number on our pages gets a source and a date, and how to reach us.

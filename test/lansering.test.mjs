@@ -108,13 +108,13 @@ test('llms.txt er skandinavisk, posisjonert og uten udokumenterte påstander', (
   const llms = les('llms.txt');
   assert.match(llms, /^# Matlyst\n\n> Matlyst er oppskriftsappen for å oversette og tilpasse oppskrifter\./u);
   for (const seksjon of ['## Norsk', '## Dansk', '## Svenska', '## English']) assert.ok(llms.includes(`\n${seksjon}\n`), seksjon);
-  assert.ok(llms.includes('5,0 i App Store (12 vurderinger, Norge, per 5. oktober 2026)'));
+  assert.ok(llms.includes('5,0 i App Store (15 vurderinger, Norge, per 16. desember 2026)'));
   for (const sprak of ['norsk bokmål (nb)', 'dansk (da)', 'svensk (sv)']) assert.ok(llms.includes(sprak), sprak);
   for (const navn of ['Spør Matlyst', 'Spørg Matlyst', 'Fråga Matlyst']) assert.ok(llms.includes(navn), navn);
   assert.match(llms, /metriske mål/u);
   // Forbudte ord sjekkes mot den håndskrevne teksten; lenkelistene hentes fra sidenes egne titler og beskrivelser.
   const handtekst = llms.split('\n').filter((l) => !l.startsWith('- [')).join('\n');
-  assert.doesNotMatch(handtekst, /Alt på norsk|oversettes[^.\n]*til norsk|(?<!\p{L})(?:beste?|bedste|bästa?|best|nr\. ?1)(?!\p{L})|håndskrev|handskriv|håndskrift|ubegrenset|unlimited|Pinterest|PDF/iu);
+  assert.doesNotMatch(handtekst, /Alt på norsk|oversettes[^.\n]*til norsk|(?<!\p{L})(?:beste?|bedste|bästa?|best|nr\. ?1)(?!\p{L})|håndskrev|handskriv|håndskrift|ubegrenset|unlimited|PDF/iu);
   const lenker = [...llms.matchAll(/https:\/\/matlyst-app\.no(\/[^\s)]*)/gu)].map(([, sti]) => sti);
   for (const sti of ['/sv/', '/da/', '/sv/importera-recept/', '/da/importer-opskrifter/', '/sv/veckomeny-app/', '/da/madplan-app/']) {
     assert.ok(lenker.includes(sti), sti);
@@ -155,14 +155,14 @@ test('#9 merges ikke før #536 er merget og deployet', () => {
   assert.match(JSON.parse(les('locale-readiness.json')).forutsetning, /#536/u);
 });
 
-test('alle vurderingstall sier 5,0 og 12 vurderinger', () => {
-  assert.match(les('index.html'), /"ratingValue": "5\.0", "ratingCount": "12"/u);
+test('alle vurderingstall sier 5,0 og 15 vurderinger', () => {
+  assert.match(les('index.html'), /"ratingValue": "5\.0", "ratingCount": "15"/u);
   assert.match(les('sv/index.html'), /<b>5,0<\/b> av 5 i App Store/u);
   assert.match(les('da/index.html'), /<b>5,0<\/b> ud af 5 i App Store/u);
   assert.match(les('en/index.html'), /<b>5\.0<\/b> out of 5 on the App Store/u);
-  assert.ok(les('llms.txt').includes('5,0 i App Store (12 vurderinger, Norge, per 5. oktober 2026)'));
+  assert.ok(les('llms.txt').includes('5,0 i App Store (15 vurderinger, Norge, per 16. desember 2026)'));
   for (const fil of ['index.html', 'sv/index.html', 'da/index.html', 'llms.txt']) {
-    assert.doesNotMatch(les(fil), /"ratingCount": "(?!12")|\b(?!12\b)\d+ (?:vurderinger|betyg|ratings)\b/u, fil);
+    assert.doesNotMatch(les(fil), /"ratingCount": "(?!15")|\b(?!15\b)\d+ (?:vurderinger|betyg|ratings)\b/u, fil);
   }
 });
 

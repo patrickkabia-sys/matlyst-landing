@@ -223,7 +223,7 @@ const hjem = {
     houseH2: 'Den samme plan<br><em>for hele husstanden.</em>',
     house: 'Med Matlyst Pro kan en husstand dele opskrifter, Madplan, Indkøbsliste og Spisekammer.',
     ctaH2: 'Dit køkken.<br><em>Dine opskrifter.</em>',
-    rating: '5,0 i den norske App Store den 5. oktober 2026, baseret på 12 vurderinger.',
+    rating: '5,0 i den norske App Store den 16. december 2026, baseret på 15 vurderinger.',
   },
   en: {
     title: 'The recipe app for everyday cooking | Matlyst',
