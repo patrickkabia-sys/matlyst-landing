@@ -127,11 +127,11 @@ export const middagssider = {
 
   sv: [{
     path: 'vad-ska-jag-laga/',
-    title: 'Middagstips: 22 middagsförslag till vardagen',
-    description: 'Middagsförslag när du har kört fast: snabba rätter, fisk, vegetariskt och familjefavoriter. Och ett enkelt sätt att slippa frågan varje dag.',
+    title: 'Middagsförslag: 22 middagstips för vardagen',
+    description: '22 middagsförslag när du har kört fast: snabba middagar på under 30 minuter, fisk, vegetariskt och familjefavoriter. Plus ett sätt att slippa frågan varje dag.',
     eyebrow: 'Middagstips',
     h1: 'Vad ska vi äta till middag? 22 förslag till vardagen',
-    lead: 'Klockan är fem, kylskåpet är halvtomt och ingen har en plan. Här är middagstips sorterade efter hur mycket tid och lust du har, och ett sätt att slippa frågan nästa vecka.',
+    lead: 'Klockan är fem, kylskåpet är halvtomt och ingen har en plan. Här är 22 middagsförslag sorterade efter hur mycket tid och lust du har: snabba middagar på under 30 minuter, fisk och skaldjur, vegetariskt och familjefavoriter. Sist kommer ett sätt att slippa frågan nästa vecka.',
     ideer: [
       ['Snabba middagar på under 30 minuter', [
         ['Pasta med pesto och kyckling', 'Stek kycklingen medan pastan kokar och vänd ner pesto och körsbärstomater.'],

@@ -114,10 +114,10 @@ export const TEKST = {
 
   gjaer: (T) => ({
     gruppe: 'Baking', kort: 'Fersk mot tørr gjær: en pakke mot en pose, og lenger heving.',
-    tittel: 'Fersk gjær til tørrgjær: 1 pakke tilsvarer 1 pose',
+    tittel: 'Tørrgjær vs fersk gjær: ' + T('pakke') + ' pakke tilsvarer ' + T('pose') + ' pose',
     h1: 'Hva kan jeg bruke i stedet for fersk gjær eller tørrgjær?',
-    beskrivelse: 'En pakke fersk gjær tilsvarer en pose tørrgjær, oppgir Idun. Se omregningen begge veier, hevetiden og hvor varm væsken kan være.',
-    ingress: 'Fersk gjær og tørrgjær kan bytte plass. Omregningen er enkel, men heving og væsketemperatur er ulik.',
+    beskrivelse: 'Hvor mye tørrgjær tilsvarer fersk gjær? Idun oppgir ' + T('pose') + ' pose for ' + T('pakke') + ' pakke (' + T('pakke-g') + ' g) og ca. ' + T('halv-ts') + ' ts for en halv pakke. Se også hevetid.',
+    ingress: T('pakke') + ' pakke fersk gjær (' + T('pakke-g') + ' g) tilsvarer ' + T('pose') + ' pose tørrgjær, og en halv pakke tilsvarer ca. ' + T('halv-ts') + ' ts tørrgjær, oppgir Idun. Tørrgjær trenger litt lenger hevetid. Væsken bør ikke bli varmere enn ' + T('vaeske-fersk') + ' grader med fersk gjær, mens tørrgjær tåler opptil ' + T('vaeske-torr') + ' grader.',
     svar: 'Idun oppgir at ' + T('pakke') + ' pakke fersk gjær tilsvarer ' + T('pose') + ' pose tørrgjær, og at en halv pakke fersk gjær tilsvarer ca. ' + T('halv-ts') + ' ts tørrgjær. Med tørrgjær må du regne med litt lenger hevetid.',
     steg: [['Regn om', T('pakke') + ' pakke fersk gjær er ' + T('pose') + ' pose tørrgjær.'], ['Regn lenger tid', 'Tørrgjær trenger litt lenger hevetid.'], ['Sjekk væsken', 'Under ' + T('vaeske-fersk') + ' grader for fersk, opptil ' + T('vaeske-torr') + ' grader for tørr.']],
     kilder: ['idun-gjaer-mengde', 'idun-gjaer', 'idun-baketips', 'idun-sporsmal', 'idun-heve'],

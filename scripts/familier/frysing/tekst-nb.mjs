@@ -50,10 +50,10 @@ export const TEKST = {
 
   egg: (h) => ({
     ord: 'frysing av egg',
-    title: 'Kan man fryse egg, og hvor lenge holder de seg?',
+    title: 'Kan man fryse egg? Ja, men ikke i skallet',
     h1: 'Kan man fryse egg?',
-    description: `Ja, men ikke i skallet. Sammenvispede rå egg holder seg ${h.t('hele')} i fryseren og eggehviter ${h.t('hviter')}, ifølge ${h.k('mp-fryser')}.`,
-    lead: `Ja, men ikke i skallet. ${START(h)} Sammenvispede rå egg holder seg ${h.t('hele')} i fryseren, ifølge ${h.k('mp-fryser')}.`,
+    description: `Mattilsynet: fryseren skal holde ${h.t('mt-frys')}. ${h.k('mp-fryser')}: sammenvispede egg holder ${h.t('hele')} og eggehviter ${h.t('hviter')}. Ikke i skallet.`,
+    lead: `Ja, men ikke i skallet. ${START(h)} Sammenvispede rå egg holder seg ${h.t('hele')} i fryseren, eggehviter ${h.t('hviter')} og eggeplommer ${h.t('plommer')}, ifølge ${h.k('mp-fryser')}.`,
     mattilsynet: [MT(h)],
     tabell: {
       tittel: 'Egg i fryseren', kilde: 'mp-fryser', intro: `${h.k('mp-fryser')} oppgir disse tidene:`, kolonner: ['', TID],
@@ -70,10 +70,10 @@ export const TEKST = {
 
   brod: (h) => ({
     ord: 'frysing av brød',
-    title: 'Hvor lenge kan brød ligge i fryseren?',
+    title: `Brød i fryseren: holder ${h.t('brod')}`,
     h1: 'Kan man fryse brød?',
-    description: `Brød og rundstykker holder seg ${h.t('brod')} i fryseren, ifølge ${h.k('mp-fryser')}. Med Mattilsynets råd om fryseren og om mugg på brød.`,
-    lead: `Ja. ${START(h)} Brød og rundstykker holder seg ${h.t('brod')} i fryseren, ifølge ${h.k('mp-fryser')}.`,
+    description: `Mattilsynet: fryseren skal holde ${h.t('mt-frys')} eller kaldere. ${h.k('mp-fryser')}: brød og rundstykker holder ${h.t('brod')} i fryseren.`,
+    lead: `${h.k('mt-oppbevaring')} skriver at fryseren skal holde ${h.t('mt-frys')} eller kaldere, og at kvaliteten går ned etter ${h.t('mt-kv')}, avhengig av varen. Brød og rundstykker holder seg ${h.t('brod')} i fryseren, ifølge ${h.k('mp-fryser')}.`,
     mattilsynet: [
       MT(h),
       `Brød regnes ikke som lettbedervelig mat. ${h.k('mt-oppbevaring')} skriver at misfarging, lukt, smak eller synlig mugg kan være tegn på at du ikke bør spise det.`,
