@@ -8,7 +8,7 @@ import { side as nyttarsmiddag } from './nb-jul/nyttarsmiddag.mjs';
 import { side as om } from './nb-om/om.mjs';
 import { side as mealime } from './flytting/nb.mjs';
 import { sider as sammenligning } from './sammenligning/nb.mjs';
-import { byggRik, founder, illustrasjon, scenario, scenarioNotat } from './rik-sider.mjs';
+import { byggRik, founder, illustrasjon, scenario, scenarioNotat, telefoner } from './rik-sider.mjs';
 
 const p = (...ps) => ps.map((t) => `<p>${t}</p>`).join('');
 const sn = () => scenarioNotat('nb');
@@ -295,6 +295,7 @@ const handleliste = byggRik({
       + p('Lista er sortert etter hylle i butikken, så du går gjennom butikken én gang i stedet for å krysse den to ganger for den ene tingen du glemte.')],
     ['Planlegg først, handle én gang', p('En handleliste er bare så god som planen bak. Sett ukas middager i <a href="/ukemeny/">ukemenyen</a>, legg hele uka på handlelista, og ta én tur i stedet for tre. Vil du se hvordan lagring, rydding og matlaging henger sammen, finner du det på siden om <a href="/oppskriftsbok-app/">oppskriftsappen</a>.')],
     ['Hopp over det du allerede har', p('Varer du allerede har i <a href="/spiskammer-app/">spiskammeret</a>, er fravalgt og merket «Har hjemme» når du legger til en oppskrift på lista. Det er en påminnelse, ikke en regel: du ser hva du har før du kjøper en ny boks. Sjekk spiskammeret før du handler, og oppdater det når du har laget mat.')],
+    ['Send lista til Oda', p('Er du bruker i Norge, kan du sende handlelista til handlekurven din hos Oda. Trykk <strong>Overfør handleliste</strong>, velg varene og legg dem i Oda-kurven. Du trenger ikke Matlyst Pro. Les mer på siden om <a href="/oda/">Matlyst og Oda</a>.')],
     ['Del lista med husstanden', p('Et Pro-medlem kan opprette en husstand for opptil 6 personer, og det er gratis å bli med. Handlelista, ukemenyen og spiskammeret deles og oppdateres direkte hos alle. Én planlegger, en annen handler, og den som står i butikken, krysser av for alle.')],
     ['Tre situasjoner, og hva du gjør', sn()
       + sc('Tenk deg at du planlegger fem middager for en familie på fire', {
@@ -312,7 +313,7 @@ const handleliste = byggRik({
         galt: 'Du regner om oppskriften i hodet og kjøper for lite.',
         gjor: 'Regn om porsjonene først, og legg så oppskriften på lista. Omregningen er lineær, så sjekk egg og hevemiddel selv når du baker.',
         matlyst: 'Endre antall porsjoner (mellom 1 og 20), og legg den så på handlelista.' })],
-    ['Hva handlelista ikke gjør', '<ul><li><strong>Den bestiller ikke varer.</strong> Det er en liste, ikke en butikk.</li>'
+    ['Hva handlelista ikke gjør', '<ul><li><strong>Den bestiller ikke varer selv.</strong> Det er en liste, ikke en butikk. Er du i Norge, kan du sende lista til handlekurven hos Oda og fullføre bestillingen der.</li>'
       + '<li><strong>Den regner ikke om enheter for deg.</strong> Like enheter legges sammen, og ulike enheter vises som egne linjer.</li>'
       + '<li><strong>Den kan lese en oppskrift feil.</strong> Matlyst bruker KI til å lese oppskrifter fra innlegg og bilder, så sjekk mengdene før du stoler på lista.</li></ul>'
       + p('Vil du se flere handleliste-apper side om side? Se <a href="/beste-handleliste-app/">sju handleliste-apper sammenlignet</a>, med kilde og dato.')],
@@ -389,6 +390,43 @@ const kjoperguide = byggRik({
       + '<li><strong>Å flytte alt den første dagen.</strong> Begynn med de ti oppskriftene du lager oftest.</li>'
       + '<li><strong>Å ikke lese importen.</strong> Sjekk alltid mengdene.</li>'
       + '<li><strong>Å overse eksport.</strong> Test den før du stoler på appen.</li></ul>'],
+  ],
+}).html;
+
+
+// Funksjonssiden for Oda (bare nb). Skjermbildene er de samme filene som blogginnlegget bruker (images/blogg/nb/oda/).
+const odaBilde = (fil, alt, tekst) => `<figure><img src="/images/blogg/nb/oda/${fil}.webp" width="800" height="1000" loading="lazy" decoding="async" alt="${alt}"><figcaption>${tekst}</figcaption></figure>`;
+const odaSkjermer = telefoner(
+  odaBilde('01-handleliste', 'Handlelisten i Matlyst med den oransje knappen «Overfør handleliste» øverst.', '1. Trykk «Overfør handleliste».'),
+  odaBilde('02-velg-vare', 'Helmelk har flere treff hos Oda, og du velger selv hvilken.', '2. Velg varen når det er flere treff.'),
+  odaBilde('03-legg-i-kurven', 'Valgte varer og knappen «Legg til i Oda-kurven».', '3. Legg varene i Oda-kurven.'),
+);
+
+const oda = byggRik({
+  lang: 'nb',
+  svarTekst: 'I Matlyst kan du sende handlelista til handlekurven din hos Oda. Du åpner handlelista, trykker «Overfør handleliste», velger varene og legger dem i Oda-kurven. Funksjonen er for brukere i Norge, og du trenger ikke Matlyst Pro. Bestillingen fullfører du hos Oda.',
+  seksjoner: [
+    ['Slik sender du handlelista til Oda', '<ol><li><strong>Åpne handlelista</strong> i Matlyst og trykk <strong>Overfør handleliste</strong>.</li>'
+      + '<li><strong>Koble til Oda</strong> første gang. Du logger inn hos Oda, ikke hos oss.</li>'
+      + '<li><strong>Velg varene.</strong> Matlyst søker opp hver vare hos Oda. Har en vare flere treff, velger du selv. Har du valgt feil, trykker du <strong>Bytt vare</strong>.</li>'
+      + '<li><strong>Trykk Legg til i Oda-kurven.</strong> Varene ligger nå i kurven din hos Oda.</li>'
+      + '<li><strong>Fullfør bestillingen hos Oda</strong> som vanlig. Der betaler du og velger levering.</li></ol>'
+      + odaSkjermer
+      + '<p class="merknad">Bildene er fra appen med testdata. Varene og prisene hos Oda kan være annerledes.</p>'
+      + p('Varene som er sendt, fjernes fra handlelista i Matlyst. Ombestemmer du deg, kan du trykke <strong>Angre</strong>, så kommer de tilbake på lista.')],
+    ['Fra oppskrift til handlekurv', p('Funksjonen er siste ledd i en kort kjede. Den fungerer best når uka er planlagt først.')
+      + '<ol><li><strong>Planlegg uka i Matlyst.</strong> Legg oppskriftene på dagene i <a href="/ukemeny/">ukemenyen</a>. Se <a href="/ukemenyer/">ferdige ukemenyer</a> hvis du vil ha et utgangspunkt.</li>'
+      + '<li><strong>Legg uka på <a href="/handleliste/">handlelista</a>.</strong> Like varer slås sammen, og lista er sortert etter hylle i butikken.</li>'
+      + '<li><strong>Send lista til Oda.</strong> Du slipper å lete opp hver vare på nytt.</li></ol>'
+      + p('Oppskriftene kan komme fra en nettside, Instagram eller TikTok, eller du kan ha skrevet dem inn selv. Det er ingredienslista som sendes.')],
+    ['Hvem funksjonen er for', p('Funksjonen er for brukere i Norge. Du må ha valgt Norge som land i profilen din i Matlyst. Det er Oda som avgjør om de leverer til adressen din.')
+      + p('Du trenger ikke Matlyst Pro, og det koster ingenting ekstra å bruke funksjonen. Du betaler for varene og leveringen hos Oda, til Odas priser.')],
+    ['Neste gang går det raskere', p('Vil du, kan Matlyst huske hvilke varer du valgte. Da er de samme varene valgt på forhånd neste gang. Du blir spurt først, og du kan slå det av i Innstillinger. Da slettes valgene med en gang.')],
+    ['Fra kurv til spiskammer', p('Når ordren er levert, kan du hente den inn i <a href="/spiskammer-app/">spiskammeret</a> i Matlyst. Du ser over varene og velger bare det du faktisk fikk. Da vet appen hva du har hjemme når du leter etter noe å lage.')],
+    ['Hva funksjonen ikke gjør', '<ul><li><strong>Den bestiller ikke for deg.</strong> Varene havner i kurven, og du fullfører bestillingen hos Oda.</li>'
+      + '<li><strong>Du får ikke alltid den samme varen.</strong> Hos Oda kan utvalg og priser være annerledes enn i bildene over, så sjekk kurven før du bestiller.</li>'
+      + '<li><strong>Den er ikke for brukere utenfor Norge.</strong></li></ul>'
+      + p('Les også blogginnlegget <a href="/blogg/handleliste-til-oda/">Slik sender du handlelisten fra Matlyst til Oda</a>.')],
   ],
 }).html;
 
@@ -483,7 +521,43 @@ export const rikeSider = {
       ['Sorterer lista varene etter hylle i butikken?', 'Ja. Varene er gruppert etter hylle, for eksempel frukt og grønt, kjøtt og meieri.'],
       ['Hva skjer når to oppskrifter trenger den samme ingrediensen?', 'Matlyst legger varer med samme navn på én linje. Er enhetene forskjellige, står mengdene sammen på linja, for eksempel «2 dl · 200 g».'],
       ['Kan jeg legge til ting som ikke står i en oppskrift?', 'Ja. Trykk på + og skriv det du trenger.'],
+      ['Kan jeg sende handlelista til Oda?', 'Ja, hvis du er bruker i Norge. Trykk Overfør handleliste, velg varene og legg dem i Oda-kurven. Du fullfører bestillingen hos Oda.'],
       ['Vet lista hva jeg allerede har hjemme?', 'Varer du har i spiskammeret, er fravalgt og merket «Har hjemme» når du legger til en oppskrift på lista, så du ser hva du har før du kjøper det.'],
+    ],
+  },
+  'oda/': {
+    title: 'Handleliste til Oda: fra oppskrift til handlekurv',
+    description: 'Send handlelista fra Matlyst til handlekurven din hos Oda. Planlegg uka, få varene sortert etter hylle og legg dem i Oda-kurven. Funksjonen er for brukere i Norge.',
+    eyebrow: 'Matlyst og Oda',
+    h1: 'Matlyst og Oda: fra oppskrift til handlekurv',
+    lead: 'Planlegg uka i Matlyst, og send handlelista rett til handlekurven din hos Oda. Funksjonen er for brukere i Norge, og du trenger ikke Matlyst Pro.',
+    forst: 'Du fullfører bestillingen hos Oda. Matlyst legger bare varene i kurven.',
+    stegTittel: 'Slik sender du handlelista til Oda',
+    steg: [
+      ['Trykk Overfør handleliste', 'Åpne handlelista i Matlyst og trykk Overfør handleliste. Koble til Oda første gang. Du logger inn hos Oda.'],
+      ['Velg varene', 'Matlyst søker opp hver vare hos Oda. Har en vare flere treff, velger du selv, og du kan bytte vare.'],
+      ['Legg i Oda-kurven', 'Trykk Legg til i Oda-kurven, og fullfør bestillingen hos Oda.'],
+    ],
+    alternativ: '',
+    grense: '',
+    seksjoner: [],
+    faqTittel: 'Spørsmål om Matlyst og Oda',
+    cta: 'Planlegg uka og send handlelista til Oda',
+    bilde: '03-handleliste',
+    bildeAlt: 'Handlelista i Matlyst sortert etter avdelingene i butikken',
+    appCtaTittel: 'Fra handleliste til Oda-kurv',
+    rik: oda,
+    faq: [
+      ['Kan jeg sende handlelista fra Matlyst til Oda?', 'Ja. Åpne handlelista, trykk Overfør handleliste og koble til Oda. Du velger varene og legger dem i Oda-kurven, og fullfører bestillingen hos Oda.'],
+      ['Hvem kan bruke Oda i Matlyst?', 'Funksjonen er for brukere i Norge. Du må ha valgt Norge som land i profilen din i Matlyst.'],
+      ['Koster det noe å sende handlelista til Oda?', 'Nei, det koster ingenting ekstra, og du trenger ikke Matlyst Pro. Du betaler for varene og leveringen hos Oda, til Odas priser.'],
+      ['Bestiller Matlyst varene for meg?', 'Nei. Matlyst legger varene i Oda-kurven din. Du betaler og velger levering hos Oda.'],
+      ['Hva om jeg velger feil vare?', 'Trykk Bytt vare og velg en annen. Har en vare flere treff hos Oda, velger du selv hvilken du vil ha.'],
+      ['Hva skjer med varene på handlelista etterpå?', 'Varene som er sendt, fjernes fra handlelista i Matlyst. Trykker du Angre, kommer de tilbake på lista.'],
+      ['Husker Matlyst hvilke Oda-varer jeg valgte?', 'Bare hvis du sier ja. Da er de samme varene valgt på forhånd neste gang. Du kan slå det av i Innstillinger, og da slettes valgene med en gang.'],
+      ['Må jeg logge inn hos Oda?', 'Ja, første gang. Du logger inn hos Oda, ikke hos Matlyst.'],
+      ['Hva sender Matlyst til Oda?', 'Navnene på varene i handlelista, som søk, og varene du velger til kurven. Matlyst sender ikke navnet ditt, e-postadressen din eller Matlyst-ID-en din til Oda. Mer står i personvernerklæringen.'],
+      ['Kan jeg bruke funksjonen sammen med ukemenyen?', 'Ja. Legg oppskriftene på dagene i ukemenyen, legg uka på handlelista og send lista til Oda.'],
     ],
   },
   'blogg/velg-oppskriftsapp/': {

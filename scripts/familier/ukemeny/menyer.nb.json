@@ -52,12 +52,27 @@
     "søtpotet": "Frukt & grønt",
     "tomat": "Frukt & grønt",
     "vårløk": "Frukt & grønt",
+    "cherrytomater": "Frukt & grønt",
+    "grønn chili": "Frukt & grønt",
+    "grønn paprika": "Frukt & grønt",
+    "jalapeño": "Frukt & grønt",
+    "crispisalat": "Frukt & grønt",
+    "avokado": "Frukt & grønt",
+    "frisk basilikum": "Frukt & grønt",
+    "frisk estragon": "Frukt & grønt",
+    "ruccula": "Frukt & grønt",
+    "eple": "Frukt & grønt",
+    "blomkål": "Frukt & grønt",
     "fiskeboller": "Fisk & sjømat",
     "hysefilet": "Fisk & sjømat",
     "laks": "Fisk & sjømat",
     "laksefilet": "Fisk & sjømat",
     "lettsaltet torsk": "Fisk & sjømat",
     "torskefilet": "Fisk & sjømat",
+    "scampi": "Fisk & sjømat",
+    "laksekotelett": "Fisk & sjømat",
+    "seifilet": "Fisk & sjømat",
+    "torskeloin": "Fisk & sjømat",
     "bacon": "Kjøtt",
     "benfri høyrygg av storfe": "Kjøtt",
     "hel kylling": "Kjøtt",
@@ -66,6 +81,12 @@
     "kjøttdeig": "Kjøtt",
     "kyllingfilet": "Kjøtt",
     "kyllinglår": "Kjøtt",
+    "kokt skinke": "Kjøtt",
+    "skinke": "Kjøtt",
+    "spekeskinke": "Kjøtt",
+    "mørbrad av storfe": "Kjøtt",
+    "kyllinglårfilet": "Kjøtt",
+    "grillet kyllinglår": "Kjøtt",
     "egg": "Meieri & egg",
     "fetaost": "Meieri & egg",
     "gresk yoghurt": "Meieri & egg",
@@ -77,6 +98,11 @@
     "revet cheddar": "Meieri & egg",
     "revet hvitost": "Meieri & egg",
     "revet ost": "Meieri & egg",
+    "crème fraîche": "Meieri & egg",
+    "matfløte": "Meieri & egg",
+    "naturell yoghurt": "Meieri & egg",
+    "kremost": "Meieri & egg",
+    "revet jarlsberg": "Meieri & egg",
     "frosne erter": "Frysevarer",
     "frossen lapskausblanding": "Frysevarer",
     "basmatiris": "Tørrvarer & hermetikk",
@@ -99,6 +125,17 @@
     "sesamfrø": "Tørrvarer & hermetikk",
     "tørkede svarte bønner": "Tørrvarer & hermetikk",
     "tomatpuré": "Tørrvarer & hermetikk",
+    "pasta": "Tørrvarer & hermetikk",
+    "tagliatelle": "Tørrvarer & hermetikk",
+    "byggris": "Tørrvarer & hermetikk",
+    "hermetiske svarte bønner": "Tørrvarer & hermetikk",
+    "kokosmelk": "Tørrvarer & hermetikk",
+    "hermetisk tunfisk": "Tørrvarer & hermetikk",
+    "sorte oliven": "Tørrvarer & hermetikk",
+    "kalamataoliven": "Tørrvarer & hermetikk",
+    "kapers": "Tørrvarer & hermetikk",
+    "sylteagurk": "Tørrvarer & hermetikk",
+    "hasselnøtter": "Tørrvarer & hermetikk",
     "dijonsennep": "Krydder & sauser",
     "eplecidereddik": "Krydder & sauser",
     "fiskebuljong": "Krydder & sauser",
@@ -127,9 +164,24 @@
     "tørket oregano": "Krydder & sauser",
     "woksaus": "Krydder & sauser",
     "østerssaus": "Krydder & sauser",
+    "karri": "Krydder & sauser",
+    "søt chilisaus": "Krydder & sauser",
+    "chilipulver": "Krydder & sauser",
+    "grønn currypaste": "Krydder & sauser",
+    "grønn pesto": "Krydder & sauser",
+    "malt anis": "Krydder & sauser",
+    "grovt salt": "Krydder & sauser",
+    "kajennepepper": "Krydder & sauser",
+    "tikka masala-krydder": "Krydder & sauser",
+    "hvitløksdressing": "Krydder & sauser",
     "griljermel": "Brød & bakst",
     "tacoskjell eller tortillalefser": "Brød & bakst",
-    "tortillalefser": "Brød & bakst"
+    "tortillalefser": "Brød & bakst",
+    "hamburgerbrød": "Brød & bakst",
+    "pitabrød": "Brød & bakst",
+    "nanbrød": "Brød & bakst",
+    "tørrgjær": "Brød & bakst",
+    "ferdig pizzadeig": "Brød & bakst"
   },
   "menyer": {
     "familie": {
@@ -230,6 +282,106 @@
       "faq": [
         ["Hva regnes som husmannskost?", "Tradisjonell norsk hverdagsmat laget av enkle råvarer, som kjøttkaker, fiskeboller, lapskaus og raspeballer. Uka her holder seg til slike retter, med helstekt kylling som søndagsmiddag."],
         ["Kan jeg bruke rester av poteter i raspeballer?", "Ja. Oppskriften bruker både rå og kokt potet, og den kokte delen kan være poteter du kokte tidligere i uka. Bruk dem innen Mattilsynets frist for rester."]
+      ]
+    },
+    "middag-for-to": {
+      "tittel": "Middag for to: ukemeny med sju middager og handleliste",
+      "h1": "Middag for to: ukemeny for hele uka",
+      "beskrivelse": "Sju middager for to med lenke til oppskriften for hver dag. Poteter fra onsdag brukes igjen fredag, og handlelista er samlet etter hylle.",
+      "ingress": "Sju middager for to, satt opp slik at du handler én gang og bruker poteter fra én dag videre i en annen.",
+      "vinkel": "Mange oppskrifter er skrevet for fire. Regn dem ned til to, og kjøp bare det de trenger. Onsdag koker du ekstra poteter som blir bondeomelett på fredag. Søndag er biffen skrevet for to og trenger litt mer tid.",
+      "dager": [
+        { "dag": "mandag", "rett": "Pasta med tunfisksaus", "oppskrift": "https://www.matprat.no/oppskrifter/familien/pasta-med-tunfisksaus/", "hvorfor": "Pasta og hermetikk kan ligge i skapet fra helga, så mandag trenger du bare purre og sitron. Regn mengdene ned til to.", "varer": ["pasta", "purre", "hvitløk", "matfløte", "hermetisk tunfisk", "sitron"] },
+        { "dag": "tirsdag", "rett": "Kylling lårfilet med kremet estragonsaus", "oppskrift": "https://www.matprat.no/oppskrifter/familien/kylling-larfilet-med-kremet-estragonsaus/", "hvorfor": "Kyllinglår i fløtesaus med erter og spinat, i én panne. Regn mengdene ned til to.", "varer": ["kyllinglårfilet", "løk", "hvitløk", "kremfløte", "frisk estragon", "frosne erter", "frisk spinat"] },
+        { "dag": "onsdag", "rett": "Stekt laks med gulrot og spinat", "oppskrift": "https://www.matprat.no/oppskrifter/familien/stekt-laks-med-gulrot-og-spinat/", "hvorfor": "Kjøp to laksekoteletter i stedet for fire, og regn tilbehøret ned til to.", "lagMer": "Kok dobbelt så mange poteter, og sett halvparten kaldt til fredag.", "varer": ["laksekotelett", "poteter", "gulrot", "frisk spinat"] },
+        { "dag": "torsdag", "rett": "Baked feta pasta", "oppskrift": "https://www.matprat.no/oppskrifter/kos/baked-feta-pasta/", "hvorfor": "Fetaost og tomater bakes sammen i ovnen mens pastaen koker. Regn pastamengden ned til to.", "varer": ["cherrytomater", "fetaost", "hvitløk", "tørket oregano", "pasta", "sitron", "frisk basilikum"] },
+        { "dag": "fredag", "rett": "Bondeomelett", "oppskrift": "https://www.matprat.no/oppskrifter/rask/bondeomelett1/", "hvorfor": "Oppskriften bruker kokte poteter, og dem har du fra onsdag. Regn mengdene ned til to, så blir det ikke rester.", "rest": { "fra": "onsdag", "hva": "potetene" }, "varer": ["kokt skinke", "purre", "egg", "matfløte", "cherrytomater"] },
+        { "dag": "lørdag", "rett": "Ovnsbakt sei med kremet purre", "oppskrift": "https://www.matprat.no/oppskrifter/familien/ovnsbakt-sei-med-kremet-purre/", "hvorfor": "Sei i ovnen og kremet purre ved siden av kokte poteter. En rolig fiskemiddag til helga.", "varer": ["seifilet", "purre", "dijonsennep", "matfløte", "melk", "dill", "sitron", "poteter"] },
+        { "dag": "søndag", "rett": "Biff for to", "oppskrift": "https://www.matprat.no/oppskrifter/sunn/biff-for-to/", "hvorfor": "Søndag har du tid til biff, bakte poteter og karamellisert løk. Oppskriften er skrevet for to.", "varer": ["mørbrad av storfe", "grovt salt", "poteter", "løk", "rødløk", "eplecidereddik", "cherrytomater", "frisk timian"] }
+      ],
+      "faq": [
+        ["Hvordan lager jeg mat for to når oppskriften er skrevet for fire?", "Del mengdene på to. I Matlyst endrer du antall porsjoner på oppskriften, så regnes mengdene om. Smak til krydder og salt selv, og bruk en mindre panne eller form."],
+        ["Hva gjør jeg hvis jeg lager for mye?", "Sett maten kaldt så fort den er avkjølt, og spis den innen Mattilsynets frist for restemat. Mattilsynet sier at kvaliteten på frossen mat går ned etter {fryser}, avhengig av produktet. Maten du ikke skal spise snart, fryser du med en gang, og frossen mat tines tryggest i kjøleskapet."]
+      ]
+    },
+    "kjottdeig": {
+      "tittel": "Kjøttdeig: ukemeny med sju middager og handleliste",
+      "h1": "Kjøttdeigfavoritter: ukemeny for hele uka",
+      "beskrivelse": "Sju middager med kjøttdeig, fra bolognese og hamburger til enchiladas. Lenke til oppskriften for hver dag, rester inne i uka og én handleliste.",
+      "ingress": "Sju middager med kjøttdeig fra mandag til søndag, med lenke til oppskriften for hver dag og én samlet handleliste.",
+      "vinkel": "Mandag lager du dobbelt av kjøttsausen. Halvparten blir fyll i bakt søtpotet onsdag, så du slipper å steke mer kjøttdeig midt i uka. Resten av uka bytter du mellom klassisk, asiatisk og meksikansk, så ingen rett ligner på dagen før.",
+      "dager": [
+        { "dag": "mandag", "rett": "Spagetti bolognese", "oppskrift": "https://www.matprat.no/oppskrifter/familien/spagetti-bolognese/", "hvorfor": "Kjøttsaus er like mye arbeid for to som for fire. Lag dobbelt, så er onsdag halvveis ferdig.", "lagMer": "Lag dobbel porsjon kjøttsaus, og sett halvparten kaldt til onsdag.", "varer": ["karbonadedeig", "gulrot", "løk", "stangselleri", "tomatpuré", "hermetiske tomater", "kjøttbuljong", "muskat", "fullkornspagetti"] },
+        { "dag": "tirsdag", "rett": "Hamburger", "oppskrift": "https://www.matprat.no/oppskrifter/familien/hamburger/", "hvorfor": "Hjemmelagde burgere av kjøttdeig, salt og pepper. Rask jobb, og alle bygger sin egen.", "varer": ["kjøttdeig", "crispisalat", "tomat", "rødløk", "sylteagurk", "hamburgerbrød"] },
+        { "dag": "onsdag", "rett": "Bakt søtpotet med kjøttdeig", "oppskrift": "https://www.matprat.no/oppskrifter/familien/bakt-sotpotet-med-kjottdeig/", "hvorfor": "Bruk kjøttsausen fra mandag i stedet for den stekte kjøttdeigen i oppskriften. Varm sausen til den er rykende varm.", "rest": { "fra": "mandag", "hva": "kjøttsausen" }, "varer": ["søtpotet", "cherrytomater", "agurk", "fetaost", "jalapeño", "lettrømme", "frisk koriander"] },
+        { "dag": "torsdag", "rett": "Asiatisk bowl med kjøttdeig", "oppskrift": "https://www.matprat.no/oppskrifter/rask/asiatisk-bowl-med-kjottdeig/", "hvorfor": "Glasert kjøttdeig på ris med friske grønnsaker. En lettere rett etter onsdagens ovnsmat.", "varer": ["kjøttdeig", "søt chilisaus", "soyasaus", "honning", "hvitløk", "fersk ingefær", "lime", "ris eller nudler", "hodekål", "agurk", "vårløk", "frisk spinat", "granateple", "sesamfrø", "frisk koriander"] },
+        { "dag": "fredag", "rett": "Enchiladas med kjøttdeig", "oppskrift": "https://www.matprat.no/oppskrifter/kos/enchiladas-med-kjottdeig/", "hvorfor": "Fredagsmat med tortilla, ost og toppinger. Oppskriften tar litt lengre tid enn ukedagenes retter.", "varer": ["tortillalefser", "revet ost", "hvitløk", "chilipulver", "tørket oregano", "spisskummen", "hermetiske tomater", "tomatpuré", "løk", "grønn paprika", "rød paprika", "kjøttdeig", "jalapeño", "rødløk", "lime", "lettrømme", "frisk koriander", "fetaost"] },
+        { "dag": "lørdag", "rett": "Fylt brød med tacokjøttdeig", "oppskrift": "https://www.matprat.no/oppskrifter/familien/fylt-brod-med-tacokjottdeig/", "hvorfor": "Lørdag har du tid til å bake. Brødet fylles med tacokrydret kjøttdeig og ost.", "varer": ["kjøttdeig", "tacokrydder", "revet ost", "grønn chili", "tørrgjær"] },
+        { "dag": "søndag", "rett": "Kjøttdeiggryte", "oppskrift": "https://www.matprat.no/oppskrifter/familien/kjottdeiggryte/", "hvorfor": "Gryte med kjøttdeig og grønnsaker, servert med potetmos. Rolig søndagsmat.", "varer": ["kjøttdeig", "purre", "hvitløk", "gulrot", "rød paprika", "tomat", "grønnsaksbuljong", "poteter", "melk", "muskat"] }
+      ],
+      "faq": [
+        ["Kan jeg fryse kjøttdeigen til ukemenyen?", "Ja. Kjøp kjøttdeig til hele uka på én gang, og frys pakkene du ikke skal bruke de første dagene. Mattilsynet sier at kvaliteten på frossen mat går ned etter {fryser}, avhengig av produktet. Maten du ikke skal spise snart, fryser du med en gang, og frossen mat tines tryggest i kjøleskapet."],
+        ["Kan jeg bruke karbonadedeig i stedet for kjøttdeig?", "Flere av oppskriftene sier selv «kjøttdeig eller karbonadedeig». Sjekk oppskriften for dagen, og kjøp det den oppgir."]
+      ]
+    },
+    "fisk": {
+      "tittel": "Fisk og laks: ukemeny med sju middager og handleliste",
+      "h1": "Fisk og laks: ukemeny for hele uka",
+      "beskrivelse": "Sju fiskemiddager med laks, torsk og sei. Lenke til oppskriften for hver dag, ekstra laks fra torsdag brukt igjen lørdag og én handleliste.",
+      "ingress": "Sju fiskemiddager med laks, torsk og sei, med lenke til oppskriften for hver dag og én samlet handleliste.",
+      "vinkel": "Laks mandag, sei tirsdag og hermetiske fiskeboller onsdag. Torsdag bakes ekstra laks som blir kremet fiskesuppe lørdag. Fisk til fredag og søndag kan du kjøpe frossen, så du trenger bare å handle fersk fisk mandag og torsdag.",
+      "dager": [
+        { "dag": "mandag", "rett": "Pasta med laks", "oppskrift": "https://www.matprat.no/oppskrifter/familien/pasta-med-laks/", "hvorfor": "Laks og pasta i en kremet saus med purre, paprika og dill.", "varer": ["pasta", "laksefilet", "purre", "rød paprika", "grønn chili", "dill", "crème fraîche", "sitron"] },
+        { "dag": "tirsdag", "rett": "Seikaker med gressløksaus", "oppskrift": "https://www.matprat.no/oppskrifter/familien/seikaker-med-gressloksaus/", "hvorfor": "Sei blir til fiskekaker i panna, med sprø salat og en kald saus av yoghurt og gressløk.", "varer": ["seifilet", "potetmel", "melk", "purre", "gulrot", "sukkererter", "hasselnøtter", "grønn salatmix", "naturell yoghurt", "hvitvinseddik", "hvitløk", "gressløk"] },
+        { "dag": "onsdag", "rett": "Fiskeboller i karrisaus", "oppskrift": "https://www.matprat.no/oppskrifter/familien/fiskeboller-i-karrisaus/", "hvorfor": "Hermetiske fiskeboller i karrisaus, med råkost av gulrot og eple. Midt i uka er det lov å gjøre det enkelt.", "varer": ["fiskeboller", "karri", "melk", "gulrot", "eple", "sitron"] },
+        { "dag": "torsdag", "rett": "Ovnsbakt laks med spinat og blomkål", "oppskrift": "https://www.matprat.no/oppskrifter/rask/ovnsbakt-laks-med-spinat-og-blomkal/", "hvorfor": "Laks i ovnen med spinat og blomkål, og lite å gjøre mens ovnen jobber. Bak mer laks enn du trenger i dag.", "lagMer": "Bak en ekstra bit laks uten tilbehør, og sett den kaldt til lørdag.", "varer": ["laksefilet", "hvitløk", "grønn chili", "lime", "frisk spinat", "blomkål", "muskat"] },
+        { "dag": "fredag", "rett": "Fisketaco", "oppskrift": "https://www.matprat.no/oppskrifter/rask/fisketaco/", "hvorfor": "Torsk i tortilla med guacamole og rødkålsalat. På fredag bygger hver sin egen.", "varer": ["torskeloin", "spisskummen", "paprikapulver", "kajennepepper", "avokado", "lime", "frisk koriander", "rødkål", "rødløk", "sitron", "tortillalefser", "grønn chili"] },
+        { "dag": "lørdag", "rett": "Kremet fiskesuppe", "oppskrift": "https://www.matprat.no/oppskrifter/familien/kremet-fiskesuppe/", "hvorfor": "Suppen skal ha både laks og hvit fisk. Bruk laksen fra torsdag i stedet for rå laks, og tilsett den til slutt så den bare varmes.", "rest": { "fra": "torsdag", "hva": "laksen" }, "varer": ["fiskebuljong", "gulrot", "melk", "torskefilet", "frosne erter", "kremfløte", "gressløk"] },
+        { "dag": "søndag", "rett": "Fiskegrateng", "oppskrift": "https://www.matprat.no/oppskrifter/familien/fiskegrateng/", "hvorfor": "Klassisk grateng med torsk og makaroni, laget i ovnen på en dag med tid.", "varer": ["makaroni", "melk", "purre", "torskefilet", "egg", "revet hvitost", "griljermel"] }
+      ],
+      "faq": [
+        ["Kan jeg bruke frossen fisk i ukemenyen?", "Ja, til rettene der fisken skal stekes eller kokes i saus. Tin fisken i kjøleskapet, og klapp den tørr før den stekes. Mattilsynet sier at kvaliteten på frossen mat går ned etter {fryser}, avhengig av produktet. Maten du ikke skal spise snart, fryser du med en gang, og frossen mat tines tryggest i kjøleskapet."],
+        ["Hvor lenge kan restene av laksen stå?", "Laksen fra torsdag brukes lørdag. Det er innenfor Mattilsynets ramme for restemat i kjøleskap, så sett den kaldt så fort den er avkjølt, og varm den til den er rykende varm i suppen."]
+      ]
+    },
+    "kylling": {
+      "tittel": "Kylling: ukemeny med sju middager og handleliste",
+      "h1": "Oppskrifter med kylling: ukemeny for hele uka",
+      "beskrivelse": "Sju middager med kylling, fra curry og wok til helstekt kylling i helga. Lenke til oppskriften for hver dag, rester inne i uka og én handleliste.",
+      "ingress": "Sju middager med kylling, fra curry og wok til helstekt kylling i helga, med lenke til oppskriften for hver dag.",
+      "vinkel": "Mandag lager du hele kyllingcurryen og setter en porsjon kaldt til tirsdag. Lørdag steker du en hel kylling, og kjøttet du plukker av blir søndagens enchiladas. Midt i uka er det raske retter med kyllingfilet.",
+      "dager": [
+        { "dag": "mandag", "rett": "Kyllingcurry med søtpotet", "oppskrift": "https://www.matprat.no/oppskrifter/familien/kyllingcurry-med-sotpotet/", "hvorfor": "Curry med lårfilet, søtpotet og kokosmelk. Lag hele oppskriften, for tirsdag er allerede løst.", "lagMer": "Sett en porsjon av curryen kaldt så fort den er avkjølt, til tirsdag.", "varer": ["løk", "hvitløk", "fersk ingefær", "rød chili", "tomatpuré", "malt koriander", "spisskummen", "kyllinglårfilet", "kokosmelk", "hønsebuljong", "søtpotet", "aspargesbønner", "frisk mynte", "frisk koriander"] },
+        { "dag": "tirsdag", "rett": "Kyllingcurry fra mandag med ris", "framgang": ["Ta curryen fra mandag ut av kjøleskapet.", "Varm den i en kjele til den er rykende varm.", "Kok ris, og server."], "hvorfor": "Middagen er laget fra før. Du koker bare risen.", "rest": { "fra": "mandag", "hva": "curryen" }, "varer": ["basmatiris"] },
+        { "dag": "onsdag", "rett": "Kyllingfilet med pasta, chili og kapers", "oppskrift": "https://www.matprat.no/oppskrifter/rask/kyllingfilet-med-pasta-chili-og-kapers/", "hvorfor": "Rask pastarett med kylling, oliven og kapers. Gir deg en pause fra gryteretter.", "varer": ["pasta", "kyllingfilet", "hvitløk", "rød chili", "kalamataoliven", "kapers", "bladpersille"] },
+        { "dag": "torsdag", "rett": "Kylling i pita", "oppskrift": "https://www.matprat.no/oppskrifter/familien/kylling-i-pita/", "hvorfor": "Kyllingfilet med tikka masala-krydder og yoghurt i pitabrød. Rask og lett å dele ut.", "varer": ["kyllingfilet", "gul paprika", "rød paprika", "vårløk", "tikka masala-krydder", "naturell yoghurt", "pitabrød", "crispisalat"] },
+        { "dag": "fredag", "rett": "Kyllingwok med grønnsaker", "oppskrift": "https://www.matprat.no/oppskrifter/familien/kyllingwok-med-gronnsaker/", "hvorfor": "Wok med strimlet kyllingfilet og grønnsaker på fredag, med ferdig woksaus og ris.", "varer": ["kyllingfilet", "gulrot", "rødløk", "brokkoli", "babymais", "sukkererter", "basmatiris", "woksaus"] },
+        { "dag": "lørdag", "rett": "Helstekt kylling med hvitløkssmør", "oppskrift": "https://www.matprat.no/oppskrifter/familien/helstekt-kylling-med-hvitlokssmor/", "hvorfor": "Hel kylling i ovnen på en dag med tid. Du trenger ikke mer enn halve kyllingen til middagen i dag.", "lagMer": "Plukk kjøttet av den ene halvdelen av kyllingen før dere spiser, og sett det kaldt til søndag.", "varer": ["hel kylling", "paprikapulver", "chiliflak", "cherrytomater", "hvitløk", "frisk salvie", "bladpersille"] },
+        { "dag": "søndag", "rett": "Enchiladas med kylling", "oppskrift": "https://www.matprat.no/oppskrifter/familien/enchiladas-med-kylling/", "hvorfor": "Oppskriften ber selv om grillet kylling eller rester av kylling. Kjøttet du plukket av lørdag er klart.", "rest": { "fra": "lørdag", "hva": "kyllingkjøttet" }, "varer": ["tortillalefser", "revet hvitost", "vårløk", "frisk koriander", "løk", "hvitløk", "hermetiske svarte bønner", "hakkede tomater", "hønsebuljong", "malt anis", "spisskummen"] }
+      ],
+      "faq": [
+        ["Kan jeg bruke kyllinglår i stedet for kyllingfilet?", "Det går an i mange av rettene, men steketiden endrer seg. Sjekk at kjøttet er gjennomstekt før du serverer."],
+        ["Hvor lenge kan restene av kyllingen stå?", "Curryen fra mandag brukes tirsdag, og kyllingkjøttet fra lørdag brukes søndag. Det er innenfor Mattilsynets ramme for restemat i kjøleskap. Sett maten kaldt så fort den er avkjølt, og varm den til den er rykende varm."]
+      ]
+    },
+    "raske-middager": {
+      "tittel": "Raske middager: ukemeny med sju middager og handleliste",
+      "h1": "Raske middager: ukemeny for hverdagene",
+      "beskrivelse": "Sju middager som alle står med under tjue minutters tilberedning hos MatPrat. Lenke til oppskriften for hver dag og én handleliste etter hylle.",
+      "ingress": "Sju middager som alle står med under tjue minutters tilberedning hos MatPrat, med lenke til hver oppskrift og én handleliste.",
+      "vinkel": "Mandag steker du to hakkebøffer ekstra, og de blir kebab i pita på tirsdag. Resten av uka er pasta, kylling, pizza og fisk. Sett vann på kok før du begynner å hakke, så blir de raske oppskriftene raske også hjemme hos deg.",
+      "dager": [
+        { "dag": "mandag", "rett": "Dansk hakkebøf", "oppskrift": "https://www.matprat.no/oppskrifter/rask/dansk-hakkebof/", "hvorfor": "Kjøttdeig, salt og pepper i panna. Server med poteter, og kok dem mens du steker.", "lagMer": "Stek to hakkebøffer ekstra, og sett dem kaldt til tirsdag.", "varer": ["kjøttdeig", "poteter"] },
+        { "dag": "tirsdag", "rett": "Wannabe kebab", "oppskrift": "https://www.matprat.no/oppskrifter/rask/wannabe-kebab/", "hvorfor": "Oppskriften bruker ferdigstekte hamburgere eller karbonader, og dem har du fra mandag. Varm dem til de er rykende varme.", "rest": { "fra": "mandag", "hva": "hakkebøffene" }, "varer": ["pitabrød", "agurk", "tomat", "hvitløksdressing"] },
+        { "dag": "onsdag", "rett": "Pasta med skinke, pesto og ruccula", "oppskrift": "https://www.matprat.no/oppskrifter/rask/pasta-med-skinke-pesto-og-ruccula/", "hvorfor": "Pasta, skinke og pesto med ruccula på toppen.", "varer": ["pasta", "rødløk", "ruccula", "grønn pesto", "skinke"] },
+        { "dag": "torsdag", "rett": "Kyllinglår i kokosmelk", "oppskrift": "https://www.matprat.no/oppskrifter/rask/kyllinglar-i-kokosmelk/", "hvorfor": "Ferdig grillede kyllinglår i en saus med kokosmelk og karri, med ris og nanbrød.", "varer": ["grillet kyllinglår", "grønn squash", "eple", "vårløk", "karri", "kokosmelk", "grønn currypaste", "ris eller nudler", "nanbrød"] },
+        { "dag": "fredag", "rett": "Pizza med kremost og spekeskinke", "oppskrift": "https://www.matprat.no/oppskrifter/rask/pizza-med-kremost-og-spekeskinke/", "hvorfor": "Fredagspizza på ferdig pizzadeig, med få ting på toppen.", "varer": ["ferdig pizzadeig", "kremost", "rødløk", "revet jarlsberg", "spekeskinke"] },
+        { "dag": "lørdag", "rett": "Scampi pasta", "oppskrift": "https://www.matprat.no/oppskrifter/rask/scampi-pasta/", "hvorfor": "Scampi, hvitløk og chili i smør, med tagliatelle. Kjøper du scampien frossen, tin den i kjøleskapet i forveien.", "varer": ["hvitløk", "rød chili", "scampi", "tagliatelle", "bladpersille", "sitron"] },
+        { "dag": "søndag", "rett": "Foliepakke med laks", "oppskrift": "https://www.matprat.no/oppskrifter/rask/foliepakke-med-laks/", "hvorfor": "Laks, grønnsaker og crème fraîche i en foliepakke. Lite oppvask på kvelden.", "varer": ["laksefilet", "grønn squash", "sukkererter", "vårløk", "crème fraîche", "sitron", "bladpersille"] }
+      ],
+      "faq": [
+        ["Hvor lang tid tar en rask middag egentlig?", "Tiden står på hver oppskrift hos MatPrat, og alle sju står med under tjue minutter. Pasta og ris trenger vann som koker, så sett på vannet først."],
+        ["Kan jeg gjøre uka enda raskere?", "Ja. Kjøp ferdig kuttede grønnsaker, og bytt friske urter mot det du har i skapet. Retter med rester, som tirsdag her, krever bare oppvarming."]
       ]
     }
   }

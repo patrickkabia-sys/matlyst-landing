@@ -59,12 +59,14 @@ export const norskeAppsider = [{
   seksjoner: [
     ['Middagsplanlegger uten stress', avsnitt('En ukemeny skal gå fort å lage. Legg en oppskrift på mandag, en på onsdag, og la helga stå åpen. Det tar et par minutter, ikke en hel søndag ettermiddag.', 'Vil du ha et utgangspunkt? Se <a href="/ukemenyer/">ferdige ukemenyer med handleliste</a>. Vet du ikke hvor mye du skal handle? Se <a href="/mengde-per-person/">hvor mye mat du regner per person</a>.', 'Vurderer du flere apper? Se <a href="/beste-ukemeny-app/">sju ukemeny-apper sammenlignet</a>, med kilde og dato.')],
     ['Én handleliste for hele uka', avsnitt('Alt du planlegger, havner på samme liste. Like varer slås sammen til én linje, og lista er sortert etter avdelingene i butikken, så du slipper å gå tilbake etter løken.', 'Les mer om <a href="/handleliste/">handlelista</a>.')],
+    ['Fra ukemeny til Oda-kurv', avsnitt('Er du bruker i Norge, kan du sende handlelista til handlekurven din hos Oda når uka er planlagt. Se <a href="/oda/">Matlyst og Oda</a>.')],
     ['Planlegg sammen', avsnitt('Med Matlyst Pro deler husstanden ukemenyen og handlelista. Én legger inn middagene, en annen handler, og alle ser den samme uka.')],
     ['Lag maten når dagen kommer', avsnitt('Åpne oppskriften i kokemodus og kryss av stegene underveis. Når et steg nevner en tid, foreslår Matlyst en tidtaker. Ny i Matlyst? Begynn med å <a href="/oppskriftsbok-app/">samle oppskriftene dine</a>.')],
   ],
   faqTittel: 'Spørsmål om ukemenyen',
   faq: [
     ['Finnes det en gratis ukemeny-app med handleliste?', 'Ja. Ukemenyen og handlelista i Matlyst er gratis. Du planlegger med oppskrifter du selv har lagret fra TikTok, Instagram, nettsider eller oppskrifter du har skrevet inn selv.'],
+    ['Kan jeg sende ukas varer til Oda?', 'Ja, hvis du er bruker i Norge. Legg uka på handlelista, trykk Overfør handleliste og legg varene i Oda-kurven. Du fullfører bestillingen hos Oda.'],
     ['Kan appen lage handlelista for meg?', 'Ja. Legg en oppskrift eller en hel dag fra ukemenyen i handlelista, så slår Matlyst sammen like ingredienser til én linje.'],
     ['Lager Matlyst ukemenyen for meg?', 'Nei. Du velger oppskriftene selv. Trenger du idéer, får du middagsforslag fra de lagrede oppskriftene dine på Hjem.'],
     ['Kan vi dele ukemenyen i familien?', 'Ja, med Matlyst Pro. Inviter dem du bor med, så deler dere ukemenyen og handlelista.'],
