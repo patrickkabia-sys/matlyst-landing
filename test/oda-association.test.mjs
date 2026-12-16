@@ -2,13 +2,16 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 
-test('Oda HTTPS callback associates only the intended iOS app and path', () => {
+test('Universal links cover only the Oda callback and the Eckers poster link', () => {
   const file = new URL('../.well-known/apple-app-site-association', import.meta.url)
   const association = JSON.parse(readFileSync(file, 'utf8'))
   assert.deepEqual(association.webcredentials.apps, ['7M27YA42P2.app.matlyst'])
   assert.deepEqual(association.applinks.details, [{
     appIDs: association.webcredentials.apps,
-    components: [{ '/': '/oda/callback' }],
+    components: [
+      { '/': '/oda/callback' },
+      { '/': '/app', '?': { k: 'eckers-*' }, comment: 'Eckers-plakatene: ny skanning åpner appen (2.0.1+)' },
+    ],
   }])
   assert.ok(Buffer.byteLength(JSON.stringify(association)) < 128 * 1024)
 })
