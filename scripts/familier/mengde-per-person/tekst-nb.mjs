@@ -415,12 +415,17 @@ export const TEKST = {
   kalkun: {
     varianter: [V('Hel kalkun', 'hel'), V('Kalkunfilet eller kalkunbryst', 'filet'), V('Skinkestek, reinsdyrstek og andre steker', 'stek')],
     tekst: (h) => ({
-      title: 'Hvor stor kalkun til 8, 10 og 12 personer?',
+      title: `Kalkun til 8, 10 og 12 personer: ${h.sum('hel', 8)}, ${h.sum('hel', 10)}, ${h.sum('hel', 12)}`,
       h1: 'Hvor mye kalkun per person?',
-      description: `Regn ${h.t('hel')} hel kalkun eller ${h.t('filet')} kalkunfilet per person, sier MatPrat. En kalkun på ${h.t('kilo-stor')} holder til ${h.t('personer-stor')}. Kalkulator og tabell.`,
-      lead: `Regn ${h.t('hel')} hel kalkun per person, eller ${h.t('filet')} hvis du steker kalkunfilet eller kalkunbryst.`,
+      description: `Regn ${h.t('hel')} hel kalkun per person, sier MatPrat: ${h.sum('hel', 8)} til 8 personer, ${h.sum('hel', 10)} til 10 og ${h.sum('hel', 12)} til 12. Kalkunfilet er ${h.t('filet')}. Tabell og kalkulator.`,
+      lead: `Regn ${h.t('hel')} hel kalkun per person, eller ${h.t('filet')} hvis du steker kalkunfilet eller kalkunbryst. Det gir ${h.sum('hel', 8)} hel kalkun til 8 personer, ${h.sum('hel', 10)} til 10 personer og ${h.sum('hel', 12)} til 12 personer, ifølge ${h.k('mp-julemat')}.`,
       svar: `<b>Hel kalkun: ${h.t('hel')} per person.</b> Kalkunfilet: ${h.t('filet')}. En kalkun på ${h.t('kilo-stor')} holder til ${h.t('personer-stor')}.`,
       avsnitt: [
+        ['Kalkun til 8, 10 og 12 personer', ul([
+          `<strong>8 personer:</strong> 8 × ${h.t('hel')} = ${h.sum('hel', 8)} hel kalkun, eller 8 × ${h.t('filet')} = ${h.sum('filet', 8)} kalkunfilet`,
+          `<strong>10 personer:</strong> 10 × ${h.t('hel')} = ${h.sum('hel', 10)} hel kalkun, eller 10 × ${h.t('filet')} = ${h.sum('filet', 10)} kalkunfilet`,
+          `<strong>12 personer:</strong> 12 × ${h.t('hel')} = ${h.sum('hel', 12)} hel kalkun, eller 12 × ${h.t('filet')} = ${h.sum('filet', 12)} kalkunfilet`,
+        ])],
         ['Hvor stor kalkun trenger du?', p(
           `MatPrat regner ${h.t('hel-faq')} per person, og viser regnestykket: en kalkun på ${h.t('kilo-stor')} holder til ${h.t('personer-stor')} (${h.kp('mp-julefaq')}). Til ${h.t('personer-stor')} i tabellen over står det samme tallet, ${h.sum('hel', 12)}.`,
         )],

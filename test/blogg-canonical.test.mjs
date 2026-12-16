@@ -18,15 +18,15 @@ const alleSprak = ['nb', 'sv', 'da', 'en'];
 
 // [tema, lang, innlegg, temaside] for hvert innlegg som skal ha canonical.
 const kanoniske = Object.entries(BLOGG_KANONISK).flatMap(([tema, per]) => Object.entries(per).map(([lang, maal]) => [tema, lang, innleggSti(tema, lang), maal]));
-// Alle andre innlegg (koketid, doble, eggtest og svensk egg).
+// Alle andre innlegg (koketid, doble og eggtest).
 const uendrede = Object.keys(BLOGGTEMAER).flatMap((tema) => Object.keys(BLOGGTEMAER[tema]).map((lang) => [tema, lang, innleggSti(tema, lang)]))
   .filter(([tema, lang]) => !BLOGG_KANONISK[tema]?.[lang]);
 const sitemapFiler = ['sitemap.xml', 'sitemap-sv.xml', 'sitemap-da.xml', 'sitemap-en.xml'];
 
-test('kartet dekker nøyaktig de avtalte temaene og 18 innlegg', () => {
+test('kartet dekker nøyaktig de avtalte temaene og 19 innlegg', () => {
   assert.deepEqual(Object.keys(BLOGG_KANONISK).sort(), ['airfryer', 'egg', 'fryser', 'kjernetemp', 'rester']);
-  assert.equal(kanoniske.length, 18);
-  assert.equal(BLOGG_KANONISK.egg.sv, undefined);
+  assert.equal(kanoniske.length, 19);
+  assert.equal(BLOGG_KANONISK.egg.sv, '/sv/ersatta/agg/');
   for (const tema of ['koketid', 'doble', 'eggtest']) assert.equal(BLOGG_KANONISK[tema], undefined);
 });
 
@@ -59,20 +59,11 @@ test('de andre temaene er uendret: egen canonical, ingen lenkeboks, hreflang til
     assert.ok(html.includes(`<link rel="canonical" href="${BASE}${sti}">`), `${sti}: egen canonical`);
     assert.ok(!html.includes('data-kanonisk-lenke'), `${sti}: ingen lenkeboks`);
     assert.equal(bloggKanonisk(sti), null, `${tema} ${lang}`);
-    if (tema === 'egg') continue; // svensk egg står alene i hreflang-gruppa, se under
     assert.ok(html.includes(`hreflang="${lang === 'en' ? 'en' : { nb: 'nb-NO', sv: 'sv-SE', da: 'da-DK' }[lang]}" href="${BASE}${sti}"`), `${sti}: hreflang til seg selv`);
     assert.ok(html.includes('rel="alternate" hreflang="x-default"'), `${sti}: x-default`);
   }
   // Koketid har fortsatt hreflang til alle språkene det finnes på.
   for (const lang of Object.keys(BLOGGTEMAER.koketid)) assert.ok(alternativerFor(innleggSti('koketid', lang)).length >= 3);
-});
-
-test('svensk egg er uendret i canonical, men peker ikke på kanoniserte søsken', () => {
-  const sti = innleggSti('egg', 'sv');
-  const html = les(sti);
-  assert.ok(html.includes(`<link rel="canonical" href="${BASE}${sti}">`));
-  const alt = [...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/gu)].map(([, , href]) => href);
-  assert.deepEqual([...new Set(alt)], [`${BASE}${sti}`]);
 });
 
 test('ingen side har hreflang som peker til et kanonisert innlegg', () => {

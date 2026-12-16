@@ -35,7 +35,7 @@ Matlyst henter oppskriften fra lenken, videoen eller bildet du deler, oversetter
 - [Hvor lenge kan mat ligge i fryseren? Tabell med kilder](https://matlyst-app.no/frysing/): Hvor lenge holder kjøtt, fisk, brød, ost og rester seg i fryseren? Tider fra MatPrat (2023), med Mattilsynets råd om frysing og tining.
 - [Handleliste-app: lages fra oppskriftene dine](https://matlyst-app.no/handleliste/): Handleliste-app som lages fra oppskriftene dine. Like varer slås sammen og sorteres etter hylle. Gratis å komme i gang, deling med husstanden krever Pro.
 - [Skann håndskrevne oppskrifter og kokebøker](https://matlyst-app.no/handskrevne-oppskrifter/): Ta bilde av et håndskrevet oppskriftskort, en kokebokside eller et skjermbilde, og få en ryddig oppskrift du kan søke i. Bildeimport krever Pro.
-- [Hvor lenge holder maten seg i kjøleskapet? Tabell med kilder](https://matlyst-app.no/holdbarhet/): Egg, kjøttdeig, kylling, kokt ris og rester: se hvor lenge maten holder seg i kjøleskapet, i én tabell med kilde og lesedato på hvert tall.
+- [Holdbarhet: hvor lenge holder maten i kjøleskapet?](https://matlyst-app.no/holdbarhet/): Mattilsynet: kjøleskapet under 4 °C, restemat 2 til 4 dager. Tabell over egg, kjøttdeig, kylling og kokt ris med kilde og lesedato.
 - [Hva kan jeg lage med det jeg har?](https://matlyst-app.no/hva-kan-jeg-lage/): Velg varen du har til overs, fra kjøttdeig og kylling til poteter, ris og brød, og se hvilke typer retter som passer og hvordan resten oppbevares.
 - [Lagre oppskrifter fra Alletiders Kogebog](https://matlyst-app.no/importer-fra-alletiders-kokebok/): Slik lagrer du en oppskrift fra Alletiders Kogebog i Matlyst med kilden bevart.
 - [Lagre oppskrifter fra DR Mad](https://matlyst-app.no/importer-fra-dr-mat/): Slik lagrer du en oppskrift fra DR Mad i Matlyst med kilden bevart.
@@ -154,7 +154,7 @@ Matlyst hämtar receptet från länken, videon eller bilden du delar, översätt
 - [Flytta recept från Paprika till Matlyst](https://matlyst-app.no/sv/byt-fran-paprika/): Flytta recepten från Paprika till Matlyst: exportera filen från Paprika, importera den i Matlyst, välj recepten och kontrollera resultatet.
 - [Spara recept från DR Mad](https://matlyst-app.no/sv/dr-mad/): Så sparar du ett recept från DR Mad i Matlyst, med källan kvar.
 - [Enkel middag: 14 snabba rätter på under 30 minuter](https://matlyst-app.no/sv/enkel-middag/): Enkel och snabb middag för stressiga vardagar: 14 rätter på under 30 minuter och tips som gör kvällen lättare.
-- [Ersätta ingredienser: vad kan man använda i stället?](https://matlyst-app.no/sv/ersatta/): Vad kan man använda i stället för jäst, lantvetemjöl, florsocker eller vaniljsocker? 6 sidor med mängder från KronJäst, Kungsörnen och Dansukker, med källa på varje siffra.
+- [Ersätta ingredienser: vad kan man använda i stället?](https://matlyst-app.no/sv/ersatta/): Vad kan man använda i stället för jäst, ägg, lantvetemjöl, florsocker eller vaniljsocker? 7 sidor med mängder från KronJäst, Kungsörnen, Dansukker och Allergimat, med källa på varje siffra.
 - [Kan man frysa det? Hur länge håller maten i frysen](https://matlyst-app.no/sv/frysa/): Kan man frysa köttfärs, ost, ägg, bröd, matrester och mer? Svar från Livsmedelsverket och Svenskt Kött, med källa på varje siffra. Vi skriver bara det källorna säger.
 - [Hur länge håller maten? Förvaring i kylen, med källor](https://matlyst-app.no/sv/hallbarhet/): Hur länge håller matrester, ägg, kött, ost och bröd? Siffror från Livsmedelsverket och Svenskt Kött, med källa på varje siffra. Vi skriver bara det källorna säger.
 - [Skanna handskrivna recept och kokböcker](https://matlyst-app.no/sv/handskrivna-recept/): Fota ett handskrivet receptkort, en kokbokssida eller en skärmbild och få ett tydligt recept som du kan söka i. Fotoimport kräver Pro.
@@ -178,7 +178,7 @@ Matlyst hämtar receptet från länken, videon eller bilden du delar, översätt
 - [TikTok-recept: så sparar du dem steg för steg](https://matlyst-app.no/sv/spara-recept-fran-tiktok/): Gör ett TikTok-recept till ingredienser och steg. Dela videon med Matlyst, kontrollera utkastet och laga efter det, sök och räkna om. Gratis att börja.
 - [Tillagningstider: hur länge ska maten vara i ugnen?](https://matlyst-app.no/sv/tillagningstid/): Hur länge ska kalkonen vara i ugnen, hur länge ska ägget koka? 11 sidor med tider och temperaturer från Svensk Fågel, Svenskt Kött, Svenska Ägg, Kronfågel, Findus och Arla, med källa på varje siffra.
 - [Töm kylskåpet med recept](https://matlyst-app.no/sv/tom-kylskapet/): Använd det du redan har genom att matcha Skafferi mot din egen receptsamling.
-- [Middagstips: 22 middagsförslag till vardagen](https://matlyst-app.no/sv/vad-ska-jag-laga/): Middagsförslag när du har kört fast: snabba rätter, fisk, vegetariskt och familjefavoriter. Och ett enkelt sätt att slippa frågan varje dag.
+- [Middagsförslag: 22 middagstips för vardagen](https://matlyst-app.no/sv/vad-ska-jag-laga/): 22 middagsförslag när du har kört fast: snabba middagar på under 30 minuter, fisk, vegetariskt och familjefavoriter. Plus ett sätt att slippa frågan varje dag.
 - [Veckomeny-app: planera veckans middagar](https://matlyst-app.no/sv/veckomeny-app/): Planera veckans middagar med recept du redan gillar. Ingredienserna går till en inköpslista sorterad efter avdelning. Gratis för iPhone och Android.
 - [Veckomenyer: sju middagar med inköpslista](https://matlyst-app.no/sv/veckomenyer/): Färdiga veckomenyer med sju middagar, rester inplanerade och inköpslista: barnfamilj, billig, vegetarisk, köttfärs, fisk, kyckling och fler.
 
@@ -187,7 +187,6 @@ Matlyst hämtar receptet från länken, videon eller bilden du delar, översätt
 - [Kökstips från Matlyst](https://matlyst-app.no/sv/blogg/): Kökstips från Matlyst: innertemperatur, rester, frysen, airfryer och äggtest, med tabeller att slå upp i.
 - [Är ägget färskt? Så testar du med ett glas vatten](https://matlyst-app.no/sv/blogg/ar-agget-farskt/): Lägg ägget i ett glas vatten. Sjunker det är det färskt. Flyter det är det gammalt. Här är testet, och hur ägg håller sig bäst.
 - [Dubbla ett recept: det här ska du se upp med](https://matlyst-app.no/sv/blogg/dubbla-recept/): Ska du laga dubbel sats? Mjöl och smör tar du gånger två, men salt, kryddor och tid gör du inte. Här ser du vad du ska se upp med.
-- [Ersätta ägg i bakning: det här kan du använda i stället](https://matlyst-app.no/sv/blogg/ersatta-agg/): Slut på ägg mitt i bakningen? Banan, äppelmos, linfrön eller kikärtsspad kan ta över, men inte i allt.
 - [Så väljer du receptapp: tio saker att kolla](https://matlyst-app.no/sv/blogg/valj-receptapp/): Tio saker att titta efter i en receptapp, ett test på tio minuter som du kan köra på vilken app som helst, och de vanligaste misstagen när man väljer.
 
 ## Svenska: Verktyg

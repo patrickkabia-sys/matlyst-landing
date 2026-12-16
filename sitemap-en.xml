@@ -1270,8 +1270,9 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/en/substitutes/eggs/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/erstatning/egg/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/agg/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/erstatning/aeg/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/substitutes/eggs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/substitutes/eggs/"/>

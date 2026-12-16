@@ -13,15 +13,15 @@ import { synligTekst, tallUtenforData } from './hjelp/familievakt.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const ROT = { steketid: 'tillagningstid/', airfryer: 'airfryer/', erstatning: 'ersatta/', 'mengde-per-person': 'hur-mycket-per-person/' };
-const ANTALL = { steketid: 11, airfryer: 16, erstatning: 6, 'mengde-per-person': 17 };
+const ANTALL = { steketid: 11, airfryer: 16, erstatning: 7, 'mengde-per-person': 17 };
 const FAM = Object.keys(ROT);
 const familie = (id) => FAMILIER.find((f) => f.id === id);
 const data = (id) => lesData(fileURLToPath(familie(id).mappe), 'sv');
 const mal = (id) => import(new URL('mal-sv.mjs', familie(id).mappe));
 const sider = async (id) => Object.entries(await familieSider('sv', [familie(id)]));
 // Svenske kilder: myndighet, bransjeorganisasjon eller produsent/merke med navngitt side. Aldri norske kilder.
-const UTGIVERE = new Set(['Arla', 'Svenskt Kött', 'Svensk Fågel', 'Svenska Ägg', 'Kronfågel', 'Findus', 'OBH Nordica', 'Kungsörnen', 'Dansukker', 'KronJäst']);
-const DOMENER = /^https:\/\/(?:www\.arla\.se|svensktkott\.se|svenskfagel\.se|www\.svenskaagg\.se|www\.kronfagel\.se|www\.findus\.se|www\.obhnordica\.se|www\.kungsornen\.se|forum\.kungsornen\.se|www\.dansukker\.se|kronjast\.se)\//u;
+const UTGIVERE = new Set(['Arla', 'Svenskt Kött', 'Svensk Fågel', 'Svenska Ägg', 'Kronfågel', 'Findus', 'OBH Nordica', 'Kungsörnen', 'Dansukker', 'KronJäst', 'Allergimat']);
+const DOMENER = /^https:\/\/(?:www\.arla\.se|svensktkott\.se|svenskfagel\.se|www\.svenskaagg\.se|www\.kronfagel\.se|www\.findus\.se|www\.obhnordica\.se|www\.kungsornen\.se|forum\.kungsornen\.se|www\.dansukker\.se|kronjast\.se|allergimat\.se)\//u;
 
 test('adressene er låst: samleside og varesider per familie under /sv/', async () => {
   for (const id of FAM) {
@@ -100,7 +100,7 @@ test('samme rad-id på nb og sv gir hreflang, og en vare uten norsk motstykke st
   assert.equal(g('auto-fam-airfryer-ovn-til-airfryer').sider.sv, '/sv/airfryer/ugn-till-airfryer/');
   assert.deepEqual(g('auto-fam-airfryer-hel-kylling').sider, { sv: '/sv/airfryer/hel-kyckling/', da: '/da/airfryer/hel-kylling/' });
   assert.equal(g('auto-fam-erstatning-gjaer').sider.sv, '/sv/ersatta/jast/');
-  assert.equal(g('auto-fam-erstatning-egg').sider.sv, undefined, 'äggsidan handlade bara om storlek och är borttagen');
+  assert.deepEqual(g('auto-fam-erstatning-egg').sider, { nb: '/erstatning/egg/', sv: '/sv/ersatta/agg/', da: '/da/erstatning/aeg/', en: '/en/substitutes/eggs/' });
   assert.deepEqual(g('auto-fam-erstatning-florsocker').sider, { sv: '/sv/ersatta/florsocker/' });
   assert.equal(g('auto-fam-mengde-per-person-ris').sider.sv, '/sv/hur-mycket-per-person/ris/');
   assert.equal(g('auto-fam-mengde-per-person-nav').sider.sv, '/sv/hur-mycket-per-person/');
