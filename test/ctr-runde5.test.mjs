@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 const SIDER = [
   ['erstatning/gjaer', /^Tørrgjær vs fersk gjær: 1 pakke tilsvarer 1 pose$/, ['tørrgjær', '2,25 ts']],
   ['holdbarhet/egg', /^Egg i kjøleskapet: holder 3 til 4 måneder$/, ['eggeplommer 2 til 3 dager', 'Mattilsynet:']],
-  ['holdbarhet/kokte-egg', /^Kokt egg i kjøleskapet: 2 til 3 dager$/, ['Hardkokte egg', 'Mattilsynet:']],
+  ['holdbarhet/kokte-egg', /^Kokt egg i kjøleskapet: 2 til 3 dager$/, ['hardkokte egg holder 2 til 3 dager', 'Mattilsynet:']],
   ['frysing/egg', /^Kan man fryse egg\? Ja, men ikke i skallet$/, ['eggehviter 8 måneder', 'Mattilsynet:']],
   ['frysing/brod', /^Brød i fryseren: holder 6 til 7 måneder$/, ['6 til 7 måneder', 'Mattilsynet:']],
   ['holdbarhet', /^Holdbarhet: hvor lenge holder maten i kjøleskapet\?$/, ['restemat 2 til 4 dager', 'Mattilsynet']],
