@@ -9,7 +9,7 @@ const ul = (xs) => `<ul>${xs.map((x) => `<li>${x}</li>`).join('')}</ul>`;
 const p = (...xs) => xs.map((x) => `<p>${x}</p>`).join('');
 
 export const T = {
-  marked: 'sv', rot: '/sv/veckomenyer/', lest: 'Läst', anf: ['”', '”'],
+  marked: 'sv', ukedagMidt: true, rot: '/sv/veckomenyer/', lest: 'Läst', anf: ['”', '”'],
   dato: (iso) => { const [a, m, d] = iso.split('-').map(Number); return `${d} ${MAANEDER[m - 1]} ${a}`; },
   tallNr: (v) => String(v).replace('.', ','),
   tallTekst: (x) => `${String(x.verdi).replace('.', ',')}${x.enhet === '°C' ? ' °C' : ` ${x.verdi === 1 ? (ETT[x.enhet] ?? x.enhet) : x.enhet}`}`,
@@ -44,7 +44,7 @@ export const T = {
 <li><strong>Justera portionerna.</strong> Där veckan säger ”gör mer” ökar du antalet portioner på det receptet innan du handlar.</li>
 <li><strong>Lägg veckan på inköpslistan.</strong> Matlyst slår ihop likadana varor på en rad och sorterar listan efter avdelning, se <a href="/sv/inkopslista/">inköpslistan</a>. Innan varorna läggs in ser du listan och kan bocka ur det du får från resterna, till exempel såsen i en rätt som använder såsen från en tidigare dag.</li>
 </ol>`
-    + p(`<strong>Gratis eller Pro:</strong> Veckomenyn och inköpslistan är gratis. Import från länkar är gratis för ${gratis} importer per kalendermånad, och den här veckan har ${['inga', 'en', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju'][lenker]} länkar${over ? '. Med gratisversionen kan du spara resten månaden efter, eller skriva in dem själv' : ''}. Med Matlyst Pro finns ingen sådan gräns, och hushållet kan dela veckomenyn och inköpslistan.`),
+    + p(`<strong>Gratis eller Pro:</strong> Veckomenyn och inköpslistan är gratis. Import från länkar är gratis för ${gratis} importer per kalendermånad, och den här veckan har ${['inga', 'en', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju'][lenker]} ${lenker === 1 ? 'länk' : 'länkar'}${over ? '. Med gratisversionen kan du spara resten månaden efter, eller skriva in dem själv' : ''}. Med Matlyst Pro finns ingen sådan gräns, och hushållet kan dela veckomenyn och inköpslistan.`),
   kildeIntro: (meny, kilder) => `${meny ? `${eier(kilder)}. Vi länkar till dem och återger dem inte, och länkarna öppnades ${meny.hentet}. Stegen utan länk är våra egna. ` : ''}Råden om rester, kylning och frysning kommer från Livsmedelsverket, den svenska myndigheten för livsmedelssäkerhet.`,
   ingenTall: 'Vi anger inga priser, kalorier eller portionsstorlekar, eftersom vi inte har en öppen källa för dem per rätt. Hittade du ett fel, eller har en länk slutat fungera? Skriv till <a href="mailto:hei@matlyst-app.no">hei@matlyst-app.no</a>.',
   felleSpm: (h) => [

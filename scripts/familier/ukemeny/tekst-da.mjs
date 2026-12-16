@@ -9,7 +9,7 @@ const p = (...xs) => xs.map((x) => `<p>${x}</p>`).join('');
 const stor = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export const T = {
-  marked: 'da', rot: '/da/madplaner/', lest: 'Læst', anf: ['»', '«'],
+  marked: 'da', ukedagMidt: true, rot: '/da/madplaner/', lest: 'Læst', anf: ['»', '«'],
   dato: (iso) => { const [a, m, d] = iso.split('-').map(Number); return `${d}. ${MAANEDER[m - 1]} ${a}`; },
   tallNr: (v) => String(v).replace('.', ','),
   tallTekst: (x) => `${String(x.verdi).replace('.', ',')}${x.enhet === '°C' ? ' °C' : ` ${x.enhet}`}`,
@@ -44,14 +44,14 @@ export const T = {
 <li><strong>Tilpas portionerne.</strong> Hvor ugen siger »lav mere«, sætter du antallet af portioner op på den opskrift, før du handler.</li>
 <li><strong>Læg ugen på indkøbslisten.</strong> Matlyst samler ens varer på én linje og sorterer listen efter afdeling, se <a href="/da/indkoebsliste-app/">indkøbslisten</a>. Inden varerne lægges ind, ser du listen og kan fjerne fluebenet ved det, du får fra resterne, for eksempel sovsen i en ret, der bruger sovsen fra en tidligere dag.</li>
 </ol>`
-    + p(`<strong>Gratis eller Pro:</strong> Madplanen og indkøbslisten er gratis. Import fra links er gratis for ${gratis} importer pr. kalendermåned, og i denne uge er der ${['ingen', 'ét', 'to', 'tre', 'fire', 'fem', 'seks', 'syv'][lenker]} links${over ? '. Med den gratis version kan du gemme resten måneden efter eller skrive dem ind selv' : ''}. Med Matlyst Pro er der ingen sådan grænse, og husstanden kan dele madplanen og indkøbslisten.`),
+    + p(`<strong>Gratis eller Pro:</strong> Madplanen og indkøbslisten er gratis. Import fra links er gratis for ${gratis} importer pr. kalendermåned, og i denne uge er der ${['ingen', 'ét', 'to', 'tre', 'fire', 'fem', 'seks', 'syv'][lenker]} ${lenker === 1 ? 'link' : 'links'}${over ? '. Med den gratis version kan du gemme resten måneden efter eller skrive dem ind selv' : ''}. Med Matlyst Pro er der ingen sådan grænse, og husstanden kan dele madplanen og indkøbslisten.`),
   kildeIntro: (meny, kilder) => `${meny ? `${eier(kilder)}. Vi linker til dem og gengiver dem ikke, og linkene blev åbnet ${meny.hentet}. Trinnene uden link er vores egne. ` : ''}Rådene om rester, nedkøling, opvarmning og optøning kommer fra Fødevarestyrelsen, den danske myndighed for fødevaresikkerhed.`,
   ingenTall: 'Vi oplyser ingen priser, kalorier eller portionsstørrelser, fordi vi ikke har en åben kilde til dem for hver ret. Har du fundet en fejl, eller virker et link ikke længere? Skriv til <a href="mailto:hei@matlyst-app.no">hei@matlyst-app.no</a>.',
   felleSpm: (h) => [
     ['Hvor længe kan resterne stå i køleskabet?', `${h.k('fvst-koel')} oplyser ikke en fast tid for rester på den side, vi bruger. Siden siger, at rester fra middagen skal opbevares i køleskab ved højst ${h.t('kjol')}. Vi bruger derfor resterne tidligt: Resterne i denne uge bruges senest to dage efter, eller de fryses.`],
     ['Kan jeg gemme madplanen i Matlyst?', 'Ja. Gem opskrifterne, læg dem på dagene i madplanen, og læg ugen på indkøbslisten. Matlyst laver ikke planen for dig, så du lægger den ind selv.'],
   ],
-  svar: ({ dager, rester, restOrd }) => `${stor(og(dager))}. ${rester === 0 ? 'Ingen' : stor(restOrd)} af aftensmåltiderne bruger rester fra en tidligere dag, og indkøbslisten nedenfor har alt, du skal bruge til hele ugen.`,
+  svar: ({ dager, rester, restOrd }) => `${stor(og(dager))}. ${rester === 0 ? 'Ingen' : rester === 1 ? 'Et' : stor(restOrd)} af aftensmåltiderne bruger rester fra en tidligere dag, og indkøbslisten nedenfor har alt, du skal bruge til hele ugen.`,
   fyll: (a) => a,
   sek: { dager: 'Madplanen dag for dag', rester: 'Sådan bruger du resterne', liste: 'Indkøbsliste til hele ugen', app: 'Gem ugen i Matlyst', kilder: 'Kilder', restRegler: 'Regler for resterne' },
   andre: 'Flere madplaner', alle: 'Alle madplaner',

@@ -306,3 +306,26 @@ test('hver ny meny navngir kildene sine i FAQ-en', () => {
     }
   }
 });
+
+test('sv og da: ukedager står med liten bokstav midt i en setning (bare den første i svaret har stor), og dansk bøyer «et af aftensmåltiderne»', () => {
+  const DAG = { sv: ['Måndag', 'Tisdag', 'Onsdag', 'Torsdag', 'Fredag', 'Lördag', 'Söndag'], da: ['Mandag', 'Tirsdag', 'Onsdag', 'Torsdag', 'Fredag', 'Lørdag', 'Søndag'] };
+  for (const mk of ['sv', 'da']) {
+    const rot = `${mk}/${OPPSETT[mk].rot}`;
+    const sider = ['', ...SLUGS[mk]].map((s) => hoved(`${rot}${s}`));
+    for (const [i, side] of sider.entries()) {
+      // Brødtekst uten overskrifter, tabellceller og definisjonslister (der står dagene med stor bokstav som navn): sjekk avsnittene.
+      for (const [, avsnitt] of side.matchAll(/<p>([\s\S]*?)<\/p>/gu)) {
+        const tekst = avsnitt.replace(/<[^>]+>/gu, '');
+        for (const d of DAG[mk]) assert.doesNotMatch(tekst.replace(/(?:^|[.:!?] )[A-ZÅÄÖÆØ]/gu, ' '), new RegExp(`[a-zåäöæø,] ${d}\\b`, 'u'), `${rot}${SLUGS[mk][i - 1] ?? ''}: «${d}» midt i en setning: ${tekst.slice(0, 80)}`);
+      }
+    }
+    // Svaret øverst: første ord har stor bokstav, resten av dagene liten.
+    for (const slug of SLUGS[mk]) {
+      const side = hoved(`${rot}${slug}`);
+      const forste = side.match(new RegExp(`(${DAG[mk][0]} [^<]*?, ${DAG[mk][1].toLowerCase()} )`, 'u'));
+      assert.ok(forste, `${mk}/${slug}: svaret har første dag med stor og andre dag med liten bokstav`);
+    }
+  }
+  assert.doesNotMatch(hoved(`da/${OPPSETT.da.rot}${SLUGS.da[5]}`), /Én af aftensmåltiderne/u);
+  assert.match(hoved(`da/${OPPSETT.da.rot}${SLUGS.da[5]}`), /Et af aftensmåltiderne bruger rester/u);
+});

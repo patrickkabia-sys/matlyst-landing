@@ -120,7 +120,7 @@ export function lagMal(T) {
 
   const svarFor = (meny) => {
     const rester = meny.dager.filter((x) => x.rest).length;
-    return T.svar({ dager: meny.dager.map((x) => `${dagNavn(x.dag)} ${liten(esc(x.rett))}`), rester, restOrd: T.ord[rester] });
+    return T.svar({ dager: meny.dager.map((x) => `${T.ukedagMidt ? liten(x.dag) : dagNavn(x.dag)} ${liten(esc(x.rett))}`), rester, restOrd: T.ord[rester] });
   };
 
   /** Tallene siden kan vise: radens tall og sitater, kildenes år og lesedatoer, appens gratisgrense og menyens hentedato. */
