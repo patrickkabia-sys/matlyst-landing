@@ -7,56 +7,56 @@
       "utgiver": "Arla",
       "aar": 2026,
       "adresse": "https://www.arla.dk/opskrifter/leksikon/viden/maengder-til-hverdagsmad/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "mv-perperson": {
       "navn": "Mad pr. person: hvor meget skal du beregne?",
       "utgiver": "Madens Verden",
       "aar": 2025,
       "adresse": "https://madensverden.dk/mad-per-person-til-aftensmad/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "mv-gaester": {
       "navn": "Mad til gæster: mængder pr. person og beregner",
       "utgiver": "Madens Verden",
       "aar": 2025,
       "adresse": "https://madensverden.dk/mad-til-gaester/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "mv-pasta": {
       "navn": "Pasta: typer, kogetid, mængder og gode råd",
       "utgiver": "Madens Verden",
       "aar": 2026,
       "adresse": "https://madensverden.dk/pasta/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "mv-flaesk": {
       "navn": "Flæskesteg i ovn: sprøde svær og stegetid",
       "utgiver": "Madens Verden",
       "aar": 2026,
       "adresse": "https://madensverden.dk/perfekt-flaeskesteg-i-ovn/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "arla-flaesk": {
       "navn": "Flæskesteg med sprød svær",
       "utgiver": "Arla",
       "aar": 2026,
       "adresse": "https://www.arla.dk/opskrifter/flaskesteg-med-sprod-svar/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "dc-flaesk": {
       "navn": "Flæskesteg med sprøde svær",
       "utgiver": "Danish Crown",
       "aar": 2026,
       "adresse": "https://www.danishcrown.com/da-dk/opskrifter/flaeskesteg-med-sproede-svaer/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "mv-kalkun": {
       "navn": "Stegetid på kalkun: tid pr. kilo og kernetemperatur",
       "utgiver": "Madens Verden",
       "aar": 2024,
       "adresse": "https://madensverden.dk/stegetid-paa-kalkun-pr-kilo-ovn/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-16"
     },
     "dc-julemad": {
       "navn": "Hvor meget julemad per person?",
@@ -107,7 +107,7 @@
       "slug": "ris",
       "navn": "Ris",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "barn": {
@@ -165,7 +165,7 @@
       "slug": "pasta",
       "navn": "Pasta",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "barn": {
@@ -289,7 +289,7 @@
       "slug": "kartofler",
       "navn": "Kartofler",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "barn": {
@@ -370,7 +370,7 @@
       "slug": "flaeskesteg",
       "navn": "Flæskesteg",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "barn": {
@@ -383,13 +383,13 @@
           "verdi": 200,
           "enhet": "g",
           "kilde": "mv-flaesk",
-          "merknad": "Beregn som udgangspunkt 200-250 gram rå flæskesteg pr. voksen."
+          "merknad": "Beregn cirka 200-250 g rå flæskesteg pr. voksen."
         },
         "mv-maks": {
           "verdi": 250,
           "enhet": "g",
           "kilde": "mv-flaesk",
-          "merknad": "Beregn som udgangspunkt 200-250 gram rå flæskesteg pr. voksen."
+          "merknad": "Beregn cirka 200-250 g rå flæskesteg pr. voksen."
         },
         "arla-min": {
           "verdi": 200,
@@ -473,12 +473,12 @@
           "verdi": 1.5,
           "enhet": "kg",
           "kilde": "mv-flaesk",
-          "merknad": "En flæskesteg på 1,5 kilo passer godt til seks personer"
+          "merknad": "Opskriftens 1,5 kg passer derfor til omkring seks personer"
         }
       },
       "tekst": {
         "afhaenger": "mv-flaesk|Den præcise mængde afhænger af appetit, mængden af tilbehør og ønsket om rester.",
-        "dagen": "mv-flaesk|En flæskesteg på 1,5 kilo passer godt til seks personer og giver ofte også lidt kød til næste dag."
+        "dagen": "mv-flaesk|Opskriftens 1,5 kg passer derfor til omkring seks personer og giver ofte også lidt kød til næste dag."
       }
     },
     {
@@ -486,7 +486,7 @@
       "slug": "kalkun",
       "navn": "Kalkun",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "barn": {
@@ -514,7 +514,7 @@
       "slug": "kylling",
       "navn": "Kylling",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "barn": {
@@ -583,7 +583,7 @@
       "slug": "fisk",
       "navn": "Fisk",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "barn": {
@@ -652,7 +652,7 @@
       "slug": "hakket-koed",
       "navn": "Hakket kød",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "barn": {
@@ -708,7 +708,7 @@
       "slug": "groentsager",
       "navn": "Grøntsager og salat",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "barn": {
@@ -782,7 +782,7 @@
       "slug": "gaester",
       "navn": "Mad til gæster",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-16",
       "oppdatert": "2026-11-21",
       "tall": {
         "barn": {

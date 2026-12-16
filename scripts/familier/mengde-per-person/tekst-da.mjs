@@ -127,7 +127,7 @@ export const TEKST = {
       ],
       faq: [
         ['Hvor meget flæskesteg pr. person til juleaften?', `${h.k('dc-flaesk')} regner med ${h.t('dc-jul')} rå flæskesteg pr. voksen til juleaften eller gæstemiddag.`],
-        ['Hvor stor skal en flæskesteg være til seks personer?', `${h.k('mv-flaesk')} skriver, at en flæskesteg på ${h.t('mv-steg')} passer godt til seks personer.`],
+        ['Hvor stor skal en flæskesteg være til seks personer?', `${h.k('mv-flaesk')} skriver, at opskriftens ${h.t('mv-steg')} passer til omkring seks personer.`],
         ['Hvor meget flæskesteg til sandwich?', `${h.k('dc-flaesk')} skriver ${h.r('dc-sandwich-min', 'dc-sandwich-maks')} pr. person.`],
       ],
       soster: [['/da/stegetid/flaeskesteg/', 'Hvor længe skal flæskestegen have i ovnen?'], L('kartofler', 'Hvor mange kartofler pr. person?'), L('kalkun', 'Hvor meget kalkun pr. person?'), ['/da/juleaften/', 'Juleaften: tidsplan, mængder og stegetid']],
