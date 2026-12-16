@@ -3,6 +3,8 @@
 const MAANEDER = ['januari', 'februari', 'mars', 'april', 'maj', 'juni', 'juli', 'augusti', 'september', 'oktober', 'november', 'december'];
 const ETT = { dagar: 'dag', veckor: 'vecka', timmar: 'timme', månader: 'månad', grader: 'grad' };
 const og = (xs) => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} och ${xs.at(-1)}` : xs[0] ?? '');
+const gen = (n) => (/^[A-ZÅÄÖ]{2,}$/u.test(n) ? `${n}:s` : /[sxz]$/u.test(n) ? n : `${n}s`);
+const eier = (kilder) => (kilder.length === 1 ? `Recepten är ${gen(kilder[0].navn)}` : `Recepten kommer från ${og(kilder.map((k) => k.navn))}`);
 const ul = (xs) => `<ul>${xs.map((x) => `<li>${x}</li>`).join('')}</ul>`;
 const p = (...xs) => xs.map((x) => `<p>${x}</p>`).join('');
 
@@ -18,7 +20,7 @@ export const T = {
   hjem: ['Hem', '/sv/'],
   eyebrowRot: 'Veckomenyer',
   etikett: { hvorfor: 'Varför den här dagen', lagMer: 'Gör mer', rest: 'Använder rester', framgang: 'Så här gör du', oppskrift: 'Recept' },
-  oppskriftLenke: 'Receptet hos Arla',
+  oppskriftLenke: (navn) => `Receptet hos ${navn}`,
   restLinje: (x) => `${x.rest.hva.charAt(0).toUpperCase()}${x.rest.hva.slice(1)} från ${x.rest.fra}${x.rest.via === 'fryser' ? ', via frysen' : ''}.${x.rest.iStedetFor ? ` De ersätter ${x.rest.iStedetFor} i receptet.` : ''}`,
   oversiktIntro: 'Dagarna märkta ”rester” använder något du lagar extra tidigare i veckan. Under tabellen står varför varje rätt ligger där den ligger.',
   dagKolonne: 'Dag', middagKolonne: 'Middag', restMerke: 'rester',
@@ -43,7 +45,7 @@ export const T = {
 <li><strong>Lägg veckan på inköpslistan.</strong> Matlyst slår ihop likadana varor på en rad och sorterar listan efter avdelning, se <a href="/sv/inkopslista/">inköpslistan</a>. Innan varorna läggs in ser du listan och kan bocka ur det du får från resterna, till exempel såsen i en rätt som använder såsen från en tidigare dag.</li>
 </ol>`
     + p(`<strong>Gratis eller Pro:</strong> Veckomenyn och inköpslistan är gratis. Import från länkar är gratis för ${gratis} importer per kalendermånad, och den här veckan har ${['inga', 'en', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju'][lenker]} länkar${over ? '. Med gratisversionen kan du spara resten månaden efter, eller skriva in dem själv' : ''}. Med Matlyst Pro finns ingen sådan gräns, och hushållet kan dela veckomenyn och inköpslistan.`),
-  kildeIntro: (meny) => `${meny ? `Recepten är Arlas. Vi länkar till dem och återger dem inte, och länkarna öppnades ${meny.hentet}. Stegen utan länk är våra egna. ` : ''}Råden om rester, kylning och frysning kommer från Livsmedelsverket, den svenska myndigheten för livsmedelssäkerhet.`,
+  kildeIntro: (meny, kilder) => `${meny ? `${eier(kilder)}. Vi länkar till dem och återger dem inte, och länkarna öppnades ${meny.hentet}. Stegen utan länk är våra egna. ` : ''}Råden om rester, kylning och frysning kommer från Livsmedelsverket, den svenska myndigheten för livsmedelssäkerhet.`,
   ingenTall: 'Vi anger inga priser, kalorier eller portionsstorlekar, eftersom vi inte har en öppen källa för dem per rätt. Hittade du ett fel, eller har en länk slutat fungera? Skriv till <a href="mailto:hei@matlyst-app.no">hei@matlyst-app.no</a>.',
   felleSpm: (h) => [
     ['Hur länge håller resterna i kylskåpet?', `${h.k('matlada')} skriver att tillagad mat håller upp till en vecka i kylskåpet, om kylskåpet håller ${h.n('kjol')} grader. Kyl maten snabbt, och frys det du inte ska äta snart. Resterna i den här veckan används senast två dagar senare.`],
@@ -66,18 +68,18 @@ export const T = {
   ].map(([q, a]) => [q, a]),
   nav: {
     title: 'Veckomenyer: sju middagar med inköpslista',
-    description: 'Färdiga veckomenyer med sju middagar, rester inplanerade och en inköpslista efter hylla: för barnfamiljen, billig, vegetarisk, för en och husmanskost.',
+    description: 'Färdiga veckomenyer med sju middagar, rester inplanerade och inköpslista: barnfamilj, billig, vegetarisk, köttfärs, fisk, kyckling och fler.',
     h1: 'Veckomenyer med inköpslista',
     lead: 'Sju middagar per vecka, upplagda så att en middag ger nästa, och med en inköpslista för hela veckan.',
-    steg: [['Välj en veckomeny', 'Barnfamilj, billig, vegetarisk, för en eller husmanskost.'], ['Handla en gång', 'Använd den gemensamma inköpslistan.'], ['Använd resterna', 'Veckan visar vilka dagar som ger mer.']],
+    steg: [['Välj en veckomeny', 'Barnfamilj, billig, vegetarisk, för en, husmanskost, middag för två, köttfärs, fisk, kyckling eller snabba middagar.'], ['Handla en gång', 'Använd den gemensamma inköpslistan.'], ['Använd resterna', 'Veckan visar vilka dagar som ger mer.']],
     stegTittel: 'Så använder du veckomenyerna', faqTittel: 'Frågor om veckomenyerna',
     velg: 'Välj en veckomeny',
     velgIntro: 'Alla veckomenyer går från måndag till söndag och är byggda på samma sätt: dagarna, resterna, inköpslistan och vägen in i appen.',
     oppsett: 'Så är veckomenyerna upplagda',
-    punkter: [
+    punkter: (kilder) => [
       '<strong>Resterna är inplanerade.</strong> Varje vecka har dagar som ger mer och dagar som använder det. Ingen rest står längre än två dagar i kylskåpet, och varken ris eller pasta sparas som rest.',
       '<strong>En inköpslista för hela veckan.</strong> Varorna står en gång, ordnade efter samma hyllor som i Matlyst, med dagarna som behöver dem.',
-      '<strong>Recepten är Arlas.</strong> Vi länkar till dem och återger dem inte. Där en rätt inte behöver recept står ett kort steg-för-steg som vi har skrivit själva.',
+      `<strong>${eier(kilder)}.</strong> Vi länkar till dem och återger dem inte. Där en rätt inte behöver recept står ett kort steg-för-steg som vi har skrivit själva.`,
       '<strong>Inga siffror utan källa.</strong> Vi anger inga priser, kalorier eller portionsstorlekar. Råden om rester och kylning kommer från Livsmedelsverket.',
     ],
     egne: 'Planera med dina egna recept',

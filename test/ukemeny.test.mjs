@@ -7,7 +7,7 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { lesData, publiserbare } from '../scripts/familier/felles.mjs';
 import { FAMILIER, familieForSti } from '../scripts/familier/register.mjs';
-import { DAGER, lesMenyer, validerMenyer } from '../scripts/familier/ukemeny/meny.mjs';
+import { DAGER, kilderIMenyer, lesMenyer, validerMenyer, vertFor } from '../scripts/familier/ukemeny/meny.mjs';
 
 const ROT = fileURLToPath(new URL('..', import.meta.url));
 const FAMILIE = FAMILIER.find((f) => f.id === 'ukemeny');
@@ -142,4 +142,17 @@ test('klyngen: samlesiden lenker til alle de fem menyene, og hver side har appbi
     assert.match(side, /<img class="tel"[^>]*matlyst-meal-plan-week/u, id);
     assert.match(side, /<img class="tel"[^>]*matlyst-grocery-list-sections/u, id);
   }
+});
+
+test('kreditering per vert (nb): Oda er en godkjent vert, kilder samles i den rekkefølgen de brukes, og andre verter avvises', () => {
+  const kopi = () => structuredClone(JSON.parse(readFileSync(new URL('../scripts/familier/ukemeny/menyer.nb.json', import.meta.url), 'utf8')));
+  const a = kopi();
+  a.menyer.familie.dager[0].oppskrift = 'https://oda.com/no/recipes/1234-test/';
+  assert.doesNotThrow(() => validerMenyer(a));
+  assert.deepEqual(kilderIMenyer([a.menyer.familie], 'nb').map((k) => k.navn), ['Oda', 'MatPrat']);
+  assert.equal(vertFor('https://oda.com/no/recipes/1234-test/', 'nb').navn, 'Oda');
+  const b = kopi();
+  b.menyer.familie.dager[0].oppskrift = 'https://www.example.com/oppskrift/';
+  assert.throws(() => validerMenyer(b), /godkjent oppskriftskilde/u);
+  assert.deepEqual(kilderIMenyer([MENYER.menyer.familie], 'nb').map((k) => k.navn), ['MatPrat'], 'en ren MatPrat-meny krediterer bare MatPrat');
 });

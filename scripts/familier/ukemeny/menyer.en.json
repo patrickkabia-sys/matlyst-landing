@@ -139,7 +139,71 @@
     "wheat crackers": "Dry & canned goods",
     "whole milk": "Dairy & eggs",
     "yellow summer squash": "Produce",
-    "zucchini": "Produce"
+    "zucchini": "Produce",
+    "Alfredo sauce": "Spices & sauces",
+    "Worcestershire sauce": "Spices & sauces",
+    "angel hair pasta": "Dry & canned goods",
+    "apple cider vinegar": "Spices & sauces",
+    "beef sirloin steak": "Meat",
+    "bone-in pork loin chops": "Meat",
+    "boneless skinless chicken breasts": "Meat",
+    "boneless skinless chicken thighs": "Meat",
+    "burger seasoning": "Spices & sauces",
+    "buttery round crackers": "Dry & canned goods",
+    "canned corn": "Dry & canned goods",
+    "capers": "Spices & sauces",
+    "cherry tomatoes": "Produce",
+    "coleslaw mix": "Produce",
+    "corn tortillas": "Bread & bakery",
+    "cream cheese": "Dairy & eggs",
+    "deli roast beef": "Meat",
+    "dried dill weed": "Spices & sauces",
+    "dried rosemary": "Spices & sauces",
+    "dried sage": "Spices & sauces",
+    "dry red wine": "Dry & canned goods",
+    "fingerling potatoes": "Produce",
+    "frozen broccoli": "Frozen",
+    "frozen spinach": "Frozen",
+    "frozen stir-fry vegetables": "Frozen",
+    "ground turkey": "Meat",
+    "hamburger buns": "Bread & bakery",
+    "heavy cream": "Dairy & eggs",
+    "honey": "Dry & canned goods",
+    "instant rice": "Dry & canned goods",
+    "jalapeños": "Produce",
+    "jumbo pasta shells": "Dry & canned goods",
+    "ketchup": "Spices & sauces",
+    "large shrimp": "Fish & seafood",
+    "mayonnaise": "Spices & sauces",
+    "onion powder": "Spices & sauces",
+    "orange juice": "Dry & canned goods",
+    "orzo": "Dry & canned goods",
+    "pizza dough": "Bread & bakery",
+    "plain bread crumbs": "Dry & canned goods",
+    "pork tenderloin": "Meat",
+    "precooked bacon": "Meat",
+    "prepared pesto": "Spices & sauces",
+    "refried beans": "Dry & canned goods",
+    "rice": "Dry & canned goods",
+    "rubbed sage": "Spices & sauces",
+    "salt-free garlic seasoning blend": "Spices & sauces",
+    "salted peanuts": "Dry & canned goods",
+    "seasoning salt": "Spices & sauces",
+    "shallots": "Produce",
+    "shredded Monterey Jack cheese": "Dairy & eggs",
+    "shredded cabbage": "Produce",
+    "smoked mozzarella cheese": "Dairy & eggs",
+    "smoked paprika": "Spices & sauces",
+    "sourdough bread": "Bread & bakery",
+    "sriracha": "Spices & sauces",
+    "sun-dried tomatoes": "Dry & canned goods",
+    "taco sauce": "Spices & sauces",
+    "taco seasoning": "Spices & sauces",
+    "thick rice noodles": "Dry & canned goods",
+    "tilapia fillets": "Fish & seafood",
+    "whole cloves": "Spices & sauces",
+    "whole wheat buns": "Bread & bakery",
+    "yellow mustard": "Spices & sauces"
   },
   "menyer": {
     "familie": {
@@ -814,6 +878,717 @@
             "sandwich bread"
           ]
         }
+      ]
+    },
+    "middag-for-to": {
+      "tittel": "Dinner for two: seven dinners and a grocery list",
+      "h1": "Dinner for two: a week of small-batch dinners",
+      "beskrivelse": "Seven dinners sized for two, with links to the recipes, a roast chicken that feeds two meals, and one grocery list sorted by aisle.",
+      "ingress": "Seven dinners for two from Monday to Sunday, with a link to the recipe for each day and one shared grocery list. The recipes come from Taste of Home and Budget Bytes.",
+      "vinkel": "Monday’s roast chicken is the one big cook of the week. It feeds the two of you that night, and the meat you pull off the bones turns into Wednesday’s paninis. The rest of the week is small recipes written for two, so nothing waits in the refrigerator to be finished.",
+      "dager": [
+        {
+          "dag": "monday",
+          "rett": "Slow-cooker roast chicken",
+          "oppskrift": "https://www.tasteofhome.com/recipes/slow-cooker-roast-chicken/",
+          "hvorfor": "The slow cooker does the work while you’re away from the stove, and a whole chicken is far more than two people eat in one sitting.",
+          "lagMer": "After dinner, pull the leftover meat off the bones and refrigerate it for Wednesday.",
+          "varer": [
+            "roasting chicken",
+            "carrots",
+            "onion",
+            "garlic",
+            "dried parsley flakes",
+            "dried oregano",
+            "rubbed sage",
+            "chili powder"
+          ]
+        },
+        {
+          "dag": "tuesday",
+          "rett": "Beef orange stir-fry",
+          "oppskrift": "https://www.tasteofhome.com/recipes/beef-orange-stir-fry/",
+          "hvorfor": "A recipe written for two, ready fast after the long Monday cook.",
+          "varer": [
+            "beef sirloin steak",
+            "orange juice",
+            "soy sauce",
+            "sesame oil",
+            "cornstarch",
+            "crushed red pepper flakes",
+            "frozen stir-fry vegetables",
+            "garlic",
+            "rice"
+          ]
+        },
+        {
+          "dag": "wednesday",
+          "rett": "Chicken panini",
+          "oppskrift": "https://www.tasteofhome.com/recipes/rotisserie-chicken-panini/",
+          "hvorfor": "The chicken is already cooked, so this is a ten-minute sandwich night. It also uses two slices of cheese and little else.",
+          "rest": {
+            "fra": "monday",
+            "hva": "the roast chicken",
+            "iStedetFor": "the sliced rotisserie chicken"
+          },
+          "varer": [
+            "sourdough bread",
+            "mayonnaise",
+            "Parmesan cheese",
+            "lemons",
+            "prepared pesto",
+            "precooked bacon",
+            "smoked mozzarella cheese",
+            "red onion",
+            "tomatoes"
+          ]
+        },
+        {
+          "dag": "thursday",
+          "rett": "Cod tacos",
+          "oppskrift": "https://www.tasteofhome.com/recipes/southwestern-fish-tacos/",
+          "hvorfor": "Fish cooks in minutes, and the recipe makes enough for two without any math.",
+          "varer": [
+            "mayonnaise",
+            "sour cream",
+            "fresh cilantro",
+            "taco seasoning",
+            "cod or haddock",
+            "lemons",
+            "taco shells",
+            "shredded cabbage"
+          ]
+        },
+        {
+          "dag": "friday",
+          "rett": "Barbecue meatloaf dinner",
+          "oppskrift": "https://www.budgetbytes.com/sheet-pan-bbq-meatloaf-dinner/",
+          "hvorfor": "Two small meatloaves, a sweet potato and broccoli all roast on one pan, so there is one pan to wash.",
+          "varer": [
+            "sweet potatoes",
+            "frozen broccoli",
+            "ground beef",
+            "eggs",
+            "plain bread crumbs",
+            "barbecue sauce",
+            "smoked paprika",
+            "garlic powder",
+            "seasoning salt"
+          ]
+        },
+        {
+          "dag": "saturday",
+          "rett": "Herbed lemon pork chops",
+          "oppskrift": "https://www.tasteofhome.com/recipes/herbed-lemon-pork-chops/",
+          "hvorfor": "Two chops, a handful of dried herbs and a lemon. A quiet Saturday dinner with almost no prep.",
+          "varer": [
+            "bone-in pork loin chops",
+            "salt-free garlic seasoning blend",
+            "dried basil",
+            "dried oregano",
+            "dried parsley flakes",
+            "garlic powder",
+            "dried rosemary",
+            "lemons"
+          ]
+        },
+        {
+          "dag": "sunday",
+          "rett": "Beef burgundy over noodles",
+          "oppskrift": "https://www.tasteofhome.com/recipes/beef-burgundy-over-noodles/",
+          "hvorfor": "A slow, saucy dinner for Sunday, written for two people and one pan.",
+          "varer": [
+            "beef sirloin steak",
+            "onion",
+            "mushrooms",
+            "beef broth",
+            "fresh parsley",
+            "bay leaves",
+            "whole cloves",
+            "egg noodles"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Can I roast a smaller chicken for two?",
+          "You can, but the leftover meat is the point of Monday. A whole chicken gives you dinner that night and the meat for Wednesday’s paninis. If you roast less, buy a rotisserie chicken or plan another day for the leftovers."
+        ],
+        [
+          "Where do the recipes come from?",
+          "The recipes are from Taste of Home and Budget Bytes. We link to each one and don’t reproduce it, so the amounts and steps are always the ones on their pages."
+        ],
+        [
+          "How long can the extra chicken stay in the freezer?",
+          "USDA says leftovers can be frozen for {fryser}. Pull the meat off the bones first, and freeze what you won’t use by Wednesday."
+        ]
+      ]
+    },
+    "kjottdeig": {
+      "tittel": "Ground beef meal plan: seven dinners and a grocery list",
+      "h1": "Ground beef dinners: a meal plan for the whole week",
+      "beskrivelse": "Seven dinners built on ground beef, from bolognese and smash burgers to meatloaf. A recipe link for every day, leftovers planned in, and one list.",
+      "ingress": "Seven ground beef dinners from Monday to Sunday, with a link to the recipe for each day and one grocery list. The recipes come from Budget Bytes and Taste of Home.",
+      "vinkel": "Monday’s bolognese makes a big pot. Half goes over spaghetti that night, and the other half fills Wednesday’s stuffed shells, so you skip browning more beef midweek. The rest of the week moves between burgers, tacos, sloppy joes, a rice bowl and a classic meatloaf, so no night looks like the one before.",
+      "dager": [
+        {
+          "dag": "monday",
+          "rett": "Bolognese",
+          "oppskrift": "https://www.budgetbytes.com/bolognese/",
+          "hvorfor": "A slow-simmered meat sauce is the same work for two pots as for one, so make the full batch.",
+          "lagMer": "Cook the whole batch of sauce, and set half aside cold for Wednesday.",
+          "varer": [
+            "ground beef",
+            "onion",
+            "celery",
+            "carrots",
+            "garlic",
+            "milk",
+            "dry red wine",
+            "crushed tomatoes",
+            "spaghetti"
+          ]
+        },
+        {
+          "dag": "tuesday",
+          "rett": "Smash burgers",
+          "oppskrift": "https://www.budgetbytes.com/smash-burger/",
+          "hvorfor": "Pressed thin on a hot pan, these cook in minutes. It is a fast night after Monday’s long simmer.",
+          "varer": [
+            "ground beef",
+            "burger seasoning",
+            "hamburger buns",
+            "lettuce",
+            "tomatoes",
+            "red onion"
+          ]
+        },
+        {
+          "dag": "wednesday",
+          "rett": "Stuffed shells with ground beef",
+          "oppskrift": "https://www.budgetbytes.com/stuffed-shells-with-ground-beef/",
+          "hvorfor": "The sauce is already made, so you only cook the shells, mix the cheese filling and bake.",
+          "rest": {
+            "fra": "monday",
+            "hva": "the bolognese",
+            "iStedetFor": "the browned beef and the jarred marinara"
+          },
+          "varer": [
+            "jumbo pasta shells",
+            "ricotta cheese",
+            "shredded mozzarella cheese",
+            "Parmesan cheese",
+            "fresh parsley",
+            "eggs",
+            "Italian seasoning",
+            "garlic powder"
+          ]
+        },
+        {
+          "dag": "thursday",
+          "rett": "Taco skillet",
+          "oppskrift": "https://www.tasteofhome.com/recipes/easy-beef-taco-skillet/",
+          "hvorfor": "Everything cooks in one skillet, and corn tortilla pieces replace the shells.",
+          "varer": [
+            "ground beef",
+            "red onion",
+            "canned corn",
+            "corn tortillas",
+            "taco sauce",
+            "shredded cheddar cheese"
+          ]
+        },
+        {
+          "dag": "friday",
+          "rett": "Sloppy joes",
+          "oppskrift": "https://www.budgetbytes.com/sloppy-joes/",
+          "hvorfor": "A friendly Friday dinner. The meat sauce is done in one pan while the buns toast.",
+          "varer": [
+            "onion",
+            "green pepper",
+            "garlic",
+            "ground beef",
+            "tomato sauce",
+            "tomato paste",
+            "apple cider vinegar",
+            "brown sugar",
+            "Dijon mustard",
+            "chili powder",
+            "Worcestershire sauce",
+            "hamburger buns"
+          ]
+        },
+        {
+          "dag": "saturday",
+          "rett": "Korean beef and rice",
+          "oppskrift": "https://www.tasteofhome.com/recipes/korean-beef-and-rice/",
+          "hvorfor": "A sweet and savory skillet bowl that needs little more than a pan and a pot of rice.",
+          "varer": [
+            "lean ground beef",
+            "garlic",
+            "brown sugar",
+            "soy sauce",
+            "sesame oil",
+            "ground ginger",
+            "crushed red pepper flakes",
+            "instant brown rice",
+            "green onions"
+          ]
+        },
+        {
+          "dag": "sunday",
+          "rett": "Classic homemade meatloaf",
+          "oppskrift": "https://www.budgetbytes.com/classic-homemade-meatloaf/",
+          "hvorfor": "Sunday has time for the oven. Meatloaf is a slow, steady dinner and slices well the next day.",
+          "varer": [
+            "onion",
+            "eggs",
+            "Worcestershire sauce",
+            "Italian seasoning",
+            "garlic powder",
+            "ground beef",
+            "plain bread crumbs",
+            "milk",
+            "ketchup",
+            "brown sugar",
+            "yellow mustard"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Where do the recipes come from?",
+          "The recipes are from Budget Bytes and Taste of Home. We link to each one and don’t reproduce it, so the amounts and steps are always the ones on their pages."
+        ],
+        [
+          "Can I freeze the bolognese?",
+          "Yes. Cool it quickly and freeze it in portions. USDA says leftovers can be frozen for {fryser}, and cooked ground beef dishes are no exception."
+        ],
+        [
+          "Can I use ground turkey instead of ground beef?",
+          "In most of these recipes you can, but turkey is leaner and can dry out. Watch the cooking time, and add a little extra oil or sauce if the pan looks dry."
+        ]
+      ]
+    },
+    "fisk": {
+      "tittel": "Salmon and fish meal plan: seven dinners with a list",
+      "h1": "Salmon and fish dinners: a meal plan for the week",
+      "beskrivelse": "Seven dinners with salmon, cod, tilapia, tuna and shrimp. A recipe link for every day, leftover salmon planned in, and one grocery list by aisle.",
+      "ingress": "Seven fish dinners from Monday to Sunday, with a link to the recipe for each day and one grocery list. The recipes come from Budget Bytes and Taste of Home.",
+      "vinkel": "Monday’s teriyaki salmon is cooked as a full pound, and whatever you don’t eat is flaked into Wednesday’s salmon salad sandwiches. Fresh fillets come early in the week, and the nights near the weekend use fish you can buy frozen or canned.",
+      "dager": [
+        {
+          "dag": "monday",
+          "rett": "Teriyaki salmon",
+          "oppskrift": "https://www.budgetbytes.com/teriyaki-salmon-recipe/",
+          "hvorfor": "A glazed fillet in the oven, with the sauce made while it cooks. It is a good first dinner of the week.",
+          "lagMer": "Cook the whole pound of salmon, and refrigerate about half of it for Wednesday.",
+          "varer": [
+            "salmon fillets",
+            "soy sauce",
+            "sesame oil",
+            "fresh ginger",
+            "garlic",
+            "brown sugar",
+            "mirin",
+            "cornstarch",
+            "mayonnaise",
+            "sriracha"
+          ]
+        },
+        {
+          "dag": "tuesday",
+          "rett": "Garlic butter baked cod",
+          "oppskrift": "https://www.budgetbytes.com/garlic-butter-baked-cod/",
+          "hvorfor": "Cod bakes in a few minutes under garlic butter, so Tuesday stays easy.",
+          "varer": [
+            "cod or haddock",
+            "garlic",
+            "paprika",
+            "fresh parsley",
+            "lemons"
+          ]
+        },
+        {
+          "dag": "wednesday",
+          "rett": "Salmon salad sandwiches",
+          "oppskrift": "https://www.tasteofhome.com/recipes/salmon-salad-sandwiches/",
+          "hvorfor": "Monday’s salmon is already cooked, so this is a cold sandwich night with no stove.",
+          "rest": {
+            "fra": "monday",
+            "hva": "the teriyaki salmon",
+            "iStedetFor": "the canned salmon"
+          },
+          "varer": [
+            "cream cheese",
+            "mayonnaise",
+            "lemons",
+            "dried dill weed",
+            "carrots",
+            "celery",
+            "lettuce",
+            "whole wheat buns",
+            "tomatoes"
+          ]
+        },
+        {
+          "dag": "thursday",
+          "rett": "Parmesan-crusted tilapia",
+          "oppskrift": "https://www.tasteofhome.com/recipes/parmesan-crusted-tilapia/",
+          "hvorfor": "A crisp cracker and cheese coating, pan-fried in a few minutes. Tilapia is a mild fish that most people eat.",
+          "varer": [
+            "eggs",
+            "buttery round crackers",
+            "Parmesan cheese",
+            "tilapia fillets",
+            "lemons"
+          ]
+        },
+        {
+          "dag": "friday",
+          "rett": "Tuna patties",
+          "oppskrift": "https://www.budgetbytes.com/tuna-patties/",
+          "hvorfor": "Canned tuna keeps in the pantry, so Friday does not depend on a trip to the fish counter.",
+          "varer": [
+            "green onions",
+            "fresh parsley",
+            "canned tuna",
+            "plain bread crumbs",
+            "eggs",
+            "mayonnaise",
+            "lemons",
+            "seasoning salt"
+          ]
+        },
+        {
+          "dag": "saturday",
+          "rett": "Tuscan salmon skillet",
+          "oppskrift": "https://www.budgetbytes.com/tuscan-salmon-skillet/",
+          "hvorfor": "A creamy tomato and spinach sauce around seared salmon, for a slower Saturday dinner.",
+          "varer": [
+            "salmon fillets",
+            "onion",
+            "Italian seasoning",
+            "dried basil",
+            "garlic",
+            "plum tomatoes",
+            "vegetable broth",
+            "frozen spinach",
+            "heavy cream",
+            "Parmesan cheese",
+            "fresh parsley"
+          ]
+        },
+        {
+          "dag": "sunday",
+          "rett": "Garlic shrimp and orzo skillet",
+          "oppskrift": "https://www.budgetbytes.com/garlic-shrimp-and-orzo-skillet/",
+          "hvorfor": "The orzo cooks right in the pan with the shrimp, so Sunday ends with one skillet to wash.",
+          "varer": [
+            "onion",
+            "large shrimp",
+            "crushed red pepper flakes",
+            "paprika",
+            "orzo",
+            "garlic",
+            "sun-dried tomatoes",
+            "chicken broth",
+            "lemons",
+            "frozen spinach"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Where do the recipes come from?",
+          "The recipes are from Budget Bytes and Taste of Home. We link to each one and don’t reproduce it, so the amounts and steps are always the ones on their pages."
+        ],
+        [
+          "Can I swap one fish for another?",
+          "Cod, haddock and tilapia trade places in most of these recipes. Check the cooking time on the recipe page if your fillets are thicker or thinner than the recipe calls for."
+        ],
+        [
+          "Can I freeze the fish for the week?",
+          "Yes, if you won’t cook it within a day or two. Freeze fillets right away and thaw them in the refrigerator. USDA says leftovers can be frozen for {fryser}."
+        ]
+      ]
+    },
+    "kylling": {
+      "tittel": "Chicken meal plan: seven dinners and a grocery list",
+      "h1": "Chicken dinners: a meal plan for the whole week",
+      "beskrivelse": "Seven chicken dinners, from baked breasts and creamy garlic chicken to dumplings. A recipe link for every day, leftovers planned in, and one list.",
+      "ingress": "Seven chicken dinners from Monday to Sunday, with a link to the recipe for each day and one grocery list. The recipes come from Budget Bytes and Taste of Home.",
+      "vinkel": "Monday’s baked chicken breasts are cooked as a full batch. Half is dinner that night, and the other half is diced for Wednesday’s chicken broccoli shells, so Wednesday starts with the chicken already cooked. The rest of the week mixes skillet, stir-fry and oven dinners so the chicken tastes different each night.",
+      "dager": [
+        {
+          "dag": "monday",
+          "rett": "Baked chicken breast",
+          "oppskrift": "https://www.budgetbytes.com/baked-chicken-breast/",
+          "hvorfor": "A brined, seasoned breast comes out juicy, and four breasts take no more work than two.",
+          "lagMer": "Bake all the breasts, and refrigerate the extra ones for Wednesday.",
+          "varer": [
+            "boneless skinless chicken breasts",
+            "smoked paprika",
+            "garlic powder",
+            "onion powder",
+            "brown sugar"
+          ]
+        },
+        {
+          "dag": "tuesday",
+          "rett": "Creamy garlic chicken",
+          "oppskrift": "https://www.budgetbytes.com/creamy-garlic-chicken/",
+          "hvorfor": "A pan sauce with roasted garlic and cream. Dinner is ready in one skillet.",
+          "varer": [
+            "boneless skinless chicken breasts",
+            "Italian seasoning",
+            "garlic",
+            "chicken broth",
+            "heavy cream",
+            "garlic powder"
+          ]
+        },
+        {
+          "dag": "wednesday",
+          "rett": "Chicken broccoli shells",
+          "oppskrift": "https://www.tasteofhome.com/recipes/chicken-broccoli-shells/",
+          "hvorfor": "The recipe calls for cooked chicken, and Monday’s breasts are already done. Dice them and fold them into the shells.",
+          "rest": {
+            "fra": "monday",
+            "hva": "the baked chicken breast"
+          },
+          "varer": [
+            "Alfredo sauce",
+            "frozen broccoli",
+            "shredded cheddar cheese",
+            "shredded Parmesan cheese",
+            "jumbo pasta shells"
+          ]
+        },
+        {
+          "dag": "thursday",
+          "rett": "Chicken stir-fry",
+          "oppskrift": "https://www.budgetbytes.com/chicken-stir-fry/",
+          "hvorfor": "Midweek calls for something fast and full of vegetables, and the sauce comes together from the pantry.",
+          "varer": [
+            "soy sauce",
+            "brown sugar",
+            "sesame oil",
+            "garlic",
+            "fresh ginger",
+            "cornstarch",
+            "sriracha",
+            "broccoli",
+            "carrots",
+            "sweet red pepper",
+            "onion",
+            "green onions",
+            "boneless skinless chicken breasts"
+          ]
+        },
+        {
+          "dag": "friday",
+          "rett": "Chicken piccata",
+          "oppskrift": "https://www.tasteofhome.com/recipes/easy-chicken-piccata/",
+          "hvorfor": "A lemon and caper pan sauce makes Friday feel like a restaurant night without a lot of work.",
+          "varer": [
+            "boneless skinless chicken breasts",
+            "chicken broth",
+            "capers",
+            "lemons"
+          ]
+        },
+        {
+          "dag": "saturday",
+          "rett": "Chicken and dumplings",
+          "oppskrift": "https://www.budgetbytes.com/chicken-and-dumplings/",
+          "hvorfor": "Saturday has time for a pot of stew with dumplings on top, and it holds well for the next day.",
+          "varer": [
+            "boneless skinless chicken thighs",
+            "onion",
+            "garlic",
+            "carrots",
+            "celery",
+            "chicken broth",
+            "whole milk",
+            "dried parsley flakes",
+            "dried thyme",
+            "dried rosemary",
+            "dried sage",
+            "baking powder"
+          ]
+        },
+        {
+          "dag": "sunday",
+          "rett": "Lemon roasted chicken",
+          "oppskrift": "https://www.tasteofhome.com/recipes/skillet-roasted-lemon-chicken-with-potatoes/",
+          "hvorfor": "Thighs, potatoes and tomatoes roast together, so Sunday finishes with a simple oven dinner.",
+          "varer": [
+            "lemons",
+            "garlic",
+            "boneless skinless chicken thighs",
+            "dried rosemary",
+            "fingerling potatoes",
+            "cherry tomatoes",
+            "fresh parsley"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Where do the recipes come from?",
+          "The recipes are from Budget Bytes and Taste of Home. We link to each one and don’t reproduce it, so the amounts and steps are always the ones on their pages."
+        ],
+        [
+          "Can I use thighs instead of breasts?",
+          "In many of these recipes you can. Thighs stay juicier, but the cooking time changes, so follow the time on the recipe page. Monday’s baked breasts are the ones to keep as breasts, since Wednesday uses them cooked."
+        ],
+        [
+          "Can I freeze the extra cooked chicken?",
+          "Yes. Dice it, cool it quickly and freeze it in a sealed container. USDA says leftovers can be frozen for {fryser}."
+        ]
+      ]
+    },
+    "raske-middager": {
+      "tittel": "Quick weeknight dinners: seven fast dinners and a list",
+      "h1": "Quick weeknight dinners: a meal plan for the week",
+      "beskrivelse": "Seven fast dinners for busy weeknights, from BBQ chicken pizza to sheet pan tacos. A recipe link for every day, a planned leftover and one list.",
+      "ingress": "Seven quick dinners from Monday to Sunday, with a link to the recipe for each day and one grocery list. The recipes come from Taste of Home and Budget Bytes.",
+      "vinkel": "Monday’s BBQ chicken takes only a few minutes in the pan, so you cook extra and use it on Wednesday’s pizza. Every recipe in the week is a skillet, a sheet pan or a quick bake, so none of them keeps you at the stove for long.",
+      "dager": [
+        {
+          "dag": "monday",
+          "rett": "Quick BBQ chicken",
+          "oppskrift": "https://www.budgetbytes.com/quick-bbq-chicken/",
+          "hvorfor": "Seared chicken with a quick glaze is fast enough for the first night back at work.",
+          "lagMer": "Cook double the chicken, and refrigerate the extra for Wednesday.",
+          "varer": [
+            "smoked paprika",
+            "garlic powder",
+            "boneless skinless chicken breasts",
+            "barbecue sauce"
+          ]
+        },
+        {
+          "dag": "tuesday",
+          "rett": "Easy pad thai",
+          "oppskrift": "https://www.tasteofhome.com/recipes/easy-pad-thai/",
+          "hvorfor": "Rice noodles and a stir-fry sauce come together in one pan in a short time.",
+          "varer": [
+            "thick rice noodles",
+            "pork tenderloin",
+            "shallots",
+            "garlic",
+            "eggs",
+            "coleslaw mix",
+            "green onions",
+            "rice vinegar",
+            "soy sauce",
+            "fish sauce",
+            "chili garlic sauce",
+            "limes",
+            "salted peanuts",
+            "fresh cilantro"
+          ]
+        },
+        {
+          "dag": "wednesday",
+          "rett": "BBQ chicken pizza",
+          "oppskrift": "https://www.budgetbytes.com/bbq-chicken-pizza/",
+          "hvorfor": "With the chicken already cooked, this is store-bought dough, sauce, cheese and a hot oven.",
+          "rest": {
+            "fra": "monday",
+            "hva": "the BBQ chicken",
+            "iStedetFor": "the chicken breast the recipe cooks"
+          },
+          "varer": [
+            "pizza dough",
+            "barbecue sauce",
+            "shredded Monterey Jack cheese",
+            "jalapeños",
+            "red onion"
+          ]
+        },
+        {
+          "dag": "thursday",
+          "rett": "Pasta with sausage and spinach",
+          "oppskrift": "https://www.tasteofhome.com/recipes/angel-hair-pasta-with-sausage-spinach/",
+          "hvorfor": "Angel hair cooks quickly, and the sausage, spinach and cream sauce is made in the same pan.",
+          "varer": [
+            "Italian sausage links",
+            "onion",
+            "garlic",
+            "chicken broth",
+            "angel hair pasta",
+            "baby spinach",
+            "heavy cream"
+          ]
+        },
+        {
+          "dag": "friday",
+          "rett": "Sheet pan tacos",
+          "oppskrift": "https://www.budgetbytes.com/sheet-pan-tacos/",
+          "hvorfor": "Everything bakes on one pan, so Friday asks for almost no cleanup.",
+          "varer": [
+            "ground turkey",
+            "diced tomatoes and green chiles",
+            "chili powder",
+            "ground cumin",
+            "garlic powder",
+            "smoked paprika",
+            "corn tortillas",
+            "shredded Monterey Jack cheese",
+            "refried beans",
+            "sour cream",
+            "limes",
+            "honey"
+          ]
+        },
+        {
+          "dag": "saturday",
+          "rett": "Lemon shrimp with Parmesan rice",
+          "oppskrift": "https://www.tasteofhome.com/recipes/lemon-shrimp-with-parmesan-rice/",
+          "hvorfor": "Shrimp and instant rice are both quick, so Saturday needs very little time.",
+          "varer": [
+            "chicken broth",
+            "instant rice",
+            "large shrimp",
+            "green onions",
+            "garlic",
+            "lemons",
+            "Parmesan cheese",
+            "fresh parsley"
+          ]
+        },
+        {
+          "dag": "sunday",
+          "rett": "Easy beef and noodles",
+          "oppskrift": "https://www.tasteofhome.com/recipes/quick-beef-and-noodles/",
+          "hvorfor": "Deli roast beef stands in for a long braise, which makes a cozy Sunday dinner in one skillet.",
+          "varer": [
+            "egg noodles",
+            "mushrooms",
+            "onion",
+            "beef broth",
+            "deli roast beef",
+            "sour cream",
+            "fresh parsley"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Where do the recipes come from?",
+          "The recipes are from Taste of Home and Budget Bytes. We link to each one and don’t reproduce it, so the amounts and steps are always the ones on their pages."
+        ],
+        [
+          "Can I use frozen shrimp?",
+          "Yes. Thaw it in the refrigerator the night before, or follow the thawing steps on the recipe page."
+        ],
+        [
+          "Can I freeze the extra BBQ chicken?",
+          "Yes, but it is meant for Wednesday. If your week changes, freeze it in a sealed container. USDA says leftovers can be frozen for {fryser}."
+        ]
       ]
     }
   }

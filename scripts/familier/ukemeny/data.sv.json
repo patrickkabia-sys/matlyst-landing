@@ -164,6 +164,146 @@
         "sinnen": "kylvaror|Om du låter maten svalna snabbt efter tillagning och sedan förvarar den i kylskåp i tillsluten förpackning kan du äta maten så länge den luktar och smakar som den ska, samt ser ok ut.",
         "frys": "matlada|Frys in det du inte hinner äta."
       }
+    },
+    {
+      "id": "middag-for-to",
+      "slug": "middag-for-tva",
+      "navn": "Middag för två",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "kjol": {
+          "verdi": 4,
+          "enhet": "°C",
+          "kilde": "kylvaror",
+          "merknad": "En lämplig kylskåpstemperatur är 4 °C."
+        },
+        "vecka": {
+          "verdi": 1,
+          "enhet": "veckor",
+          "kilde": "matlada",
+          "merknad": "Rätt förvarad, vid en kylskåpstemperatur på 4 grader, håller tillagad mat upp till en vecka i kylskåpet."
+        }
+      },
+      "tekst": {
+        "svalna": "avsvalning|Men om du har mer än en halvliter varm mat som du inte ska äta direkt bör den först svalna så fort som möjligt.",
+        "delaupp": "avsvalning|Mindre behållare: Dela upp större volymer mat i mindre behållare så att den svalnar snabbt i rumstemperatur.",
+        "sinnen": "kylvaror|Om du låter maten svalna snabbt efter tillagning och sedan förvarar den i kylskåp i tillsluten förpackning kan du äta maten så länge den luktar och smakar som den ska, samt ser ok ut.",
+        "frys": "matlada|Frys in det du inte hinner äta."
+      }
+    },
+    {
+      "id": "kjottdeig",
+      "slug": "kottfars",
+      "navn": "Köttfärs",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "kjol": {
+          "verdi": 4,
+          "enhet": "°C",
+          "kilde": "kylvaror",
+          "merknad": "En lämplig kylskåpstemperatur är 4 °C."
+        },
+        "vecka": {
+          "verdi": 1,
+          "enhet": "veckor",
+          "kilde": "matlada",
+          "merknad": "Rätt förvarad, vid en kylskåpstemperatur på 4 grader, håller tillagad mat upp till en vecka i kylskåpet."
+        }
+      },
+      "tekst": {
+        "svalna": "avsvalning|Men om du har mer än en halvliter varm mat som du inte ska äta direkt bör den först svalna så fort som möjligt.",
+        "delaupp": "avsvalning|Mindre behållare: Dela upp större volymer mat i mindre behållare så att den svalnar snabbt i rumstemperatur.",
+        "sinnen": "kylvaror|Om du låter maten svalna snabbt efter tillagning och sedan förvarar den i kylskåp i tillsluten förpackning kan du äta maten så länge den luktar och smakar som den ska, samt ser ok ut.",
+        "frys": "matlada|Frys in det du inte hinner äta."
+      }
+    },
+    {
+      "id": "fisk",
+      "slug": "fisk-och-lax",
+      "navn": "Fisk och lax",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "kjol": {
+          "verdi": 4,
+          "enhet": "°C",
+          "kilde": "kylvaror",
+          "merknad": "En lämplig kylskåpstemperatur är 4 °C."
+        },
+        "vecka": {
+          "verdi": 1,
+          "enhet": "veckor",
+          "kilde": "matlada",
+          "merknad": "Rätt förvarad, vid en kylskåpstemperatur på 4 grader, håller tillagad mat upp till en vecka i kylskåpet."
+        }
+      },
+      "tekst": {
+        "svalna": "avsvalning|Men om du har mer än en halvliter varm mat som du inte ska äta direkt bör den först svalna så fort som möjligt.",
+        "delaupp": "avsvalning|Mindre behållare: Dela upp större volymer mat i mindre behållare så att den svalnar snabbt i rumstemperatur.",
+        "sinnen": "kylvaror|Om du låter maten svalna snabbt efter tillagning och sedan förvarar den i kylskåp i tillsluten förpackning kan du äta maten så länge den luktar och smakar som den ska, samt ser ok ut.",
+        "frys": "matlada|Frys in det du inte hinner äta."
+      }
+    },
+    {
+      "id": "kylling",
+      "slug": "kyckling",
+      "navn": "Kyckling",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "kjol": {
+          "verdi": 4,
+          "enhet": "°C",
+          "kilde": "kylvaror",
+          "merknad": "En lämplig kylskåpstemperatur är 4 °C."
+        },
+        "vecka": {
+          "verdi": 1,
+          "enhet": "veckor",
+          "kilde": "matlada",
+          "merknad": "Rätt förvarad, vid en kylskåpstemperatur på 4 grader, håller tillagad mat upp till en vecka i kylskåpet."
+        }
+      },
+      "tekst": {
+        "svalna": "avsvalning|Men om du har mer än en halvliter varm mat som du inte ska äta direkt bör den först svalna så fort som möjligt.",
+        "delaupp": "avsvalning|Mindre behållare: Dela upp större volymer mat i mindre behållare så att den svalnar snabbt i rumstemperatur.",
+        "sinnen": "kylvaror|Om du låter maten svalna snabbt efter tillagning och sedan förvarar den i kylskåp i tillsluten förpackning kan du äta maten så länge den luktar och smakar som den ska, samt ser ok ut.",
+        "frys": "matlada|Frys in det du inte hinner äta."
+      }
+    },
+    {
+      "id": "raske-middager",
+      "slug": "snabba-middagar",
+      "navn": "Snabba middagar",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "kjol": {
+          "verdi": 4,
+          "enhet": "°C",
+          "kilde": "kylvaror",
+          "merknad": "En lämplig kylskåpstemperatur är 4 °C."
+        },
+        "vecka": {
+          "verdi": 1,
+          "enhet": "veckor",
+          "kilde": "matlada",
+          "merknad": "Rätt förvarad, vid en kylskåpstemperatur på 4 grader, håller tillagad mat upp till en vecka i kylskåpet."
+        }
+      },
+      "tekst": {
+        "svalna": "avsvalning|Men om du har mer än en halvliter varm mat som du inte ska äta direkt bör den först svalna så fort som möjligt.",
+        "delaupp": "avsvalning|Mindre behållare: Dela upp större volymer mat i mindre behållare så att den svalnar snabbt i rumstemperatur.",
+        "sinnen": "kylvaror|Om du låter maten svalna snabbt efter tillagning och sedan förvarar den i kylskåp i tillsluten förpackning kan du äta maten så länge den luktar och smakar som den ska, samt ser ok ut.",
+        "frys": "matlada|Frys in det du inte hinner äta."
+      }
     }
   ]
 }

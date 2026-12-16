@@ -11,23 +11,24 @@ import { fileURLToPath } from 'node:url';
 import { avvik } from '../scripts/familier/holdbarhet/kildekontroll.mjs';
 import { lesData, publiserbare } from '../scripts/familier/felles.mjs';
 import { FAMILIER, familieForSti, familieGrupper, familieSider } from '../scripts/familier/register.mjs';
-import { DAGER_MARKED, handleliste, lesMenyerMarked, validerMenyer } from '../scripts/familier/ukemeny/meny.mjs';
+import { DAGER_MARKED, KILDEVERTER_MARKED, handleliste, kilderIMenyer, lesMenyerMarked, validerMenyer, vertFor } from '../scripts/familier/ukemeny/meny.mjs';
 import { NORSKE_RESTORD } from './hjelp/restord.mjs';
 import { synligTekst, tallUtenforData } from './hjelp/familievakt.mjs';
 
 const ROT = fileURLToPath(new URL('..', import.meta.url));
 const FAMILIE = FAMILIER.find((f) => f.id === 'ukemeny');
 const OPPSETT = {
-  sv: { rot: 'veckomenyer/', sprak: '/sv/', vert: 'www.arla.se', myndighet: /^https:\/\/www\.livsmedelsverket\.se\//u, utgiver: 'Livsmedelsverket', appside: 'sv/veckomeny-app/', lest: /Läst \d{1,2} [a-z]+ \d{4}\./u },
-  da: { rot: 'madplaner/', sprak: '/da/', vert: 'www.arla.dk', myndighet: /^https:\/\/www\.foedevarestyrelsen\.dk\//u, utgiver: 'Fødevarestyrelsen', appside: 'da/madplan-app/', lest: /Læst \d{1,2}\. [a-z]+ \d{4}\./u },
-  en: { rot: 'weekly-meal-plans/', sprak: '/en/', vert: 'www.tasteofhome.com', myndighet: /^https:\/\/www\.fsis\.usda\.gov\//u, utgiver: 'USDA Food Safety and Inspection Service', appside: 'en/meal-plan-app/', lest: /Accessed [A-Z][a-z]+ \d{1,2}, \d{4}\./u },
+  sv: { rot: 'veckomenyer/', sprak: '/sv/', verter: ['www.arla.se', 'www.ica.se', 'www.coop.se', 'www.koket.se'], myndighet: /^https:\/\/www\.livsmedelsverket\.se\//u, utgiver: 'Livsmedelsverket', appside: 'sv/veckomeny-app/', lest: /Läst \d{1,2} [a-z]+ \d{4}\./u },
+  da: { rot: 'madplaner/', sprak: '/da/', verter: ['www.arla.dk', 'www.valdemarsro.dk', 'www.dr.dk', 'madensverden.dk', 'www.madensverden.dk'], myndighet: /^https:\/\/www\.foedevarestyrelsen\.dk\//u, utgiver: 'Fødevarestyrelsen', appside: 'da/madplan-app/', lest: /Læst \d{1,2}\. [a-z]+ \d{4}\./u },
+  en: { rot: 'weekly-meal-plans/', sprak: '/en/', verter: ['www.tasteofhome.com', 'www.allrecipes.com', 'www.simplyrecipes.com', 'www.budgetbytes.com', 'www.seriouseats.com'], myndighet: /^https:\/\/www\.fsis\.usda\.gov\//u, utgiver: 'USDA Food Safety and Inspection Service', appside: 'en/meal-plan-app/', lest: /Accessed [A-Z][a-z]+ \d{1,2}, \d{4}\./u },
 };
 const SLUGS = {
-  sv: ['barnfamilj', 'billig', 'vegetarisk', 'for-en-person', 'husmanskost'],
-  da: ['boernefamilie', 'billig', 'vegetarisk', 'til-en', 'klassiske-retter'],
-  en: ['family', 'budget', 'vegetarian', 'for-one', 'comfort-food'],
+  sv: ['barnfamilj', 'billig', 'vegetarisk', 'for-en-person', 'husmanskost', 'middag-for-tva', 'kottfars', 'fisk-och-lax', 'kyckling', 'snabba-middagar'],
+  da: ['boernefamilie', 'billig', 'vegetarisk', 'til-en', 'klassiske-retter', 'aftensmad-til-to', 'hakket-oksekod', 'fisk-og-laks', 'kylling', 'hurtig-aftensmad'],
+  en: ['family', 'budget', 'vegetarian', 'for-one', 'comfort-food', 'dinner-for-two', 'ground-beef', 'salmon-and-fish', 'chicken', 'quick-weeknight-dinners'],
 };
-const IDER = ['familie', 'billig', 'vegetar', 'for-en', 'husmannskost'];
+const IDER = ['familie', 'billig', 'vegetar', 'for-en', 'husmannskost', 'middag-for-to', 'kjottdeig', 'fisk', 'kylling', 'raske-middager'];
+const KLYNGE = IDER.slice(5);
 const MARKEDER = Object.keys(OPPSETT);
 const html = (sti) => readFileSync(join(ROT, sti, 'index.html'), 'utf8');
 const hoved = (sti) => html(sti).match(/<main[\s\S]*?<\/main>/u)?.[0] ?? '';
@@ -35,7 +36,7 @@ const data = (mk) => lesData(fileURLToPath(FAMILIE.mappe), mk);
 const sider = async (mk) => Object.entries(await familieSider(mk, [FAMILIE]));
 const adresser = (mk) => ['', ...SLUGS[mk]].map((s) => `${OPPSETT[mk].sprak}${OPPSETT[mk].rot}${s ? `${s}/` : ''}`);
 
-test('adresselås: samleside og fem menyer per marked, i sitemap, med canonical, og samlesiden i llms.txt', () => {
+test('adresselås: samleside og ti menyer per marked, i sitemap, med canonical, og samlesiden i llms.txt', () => {
   const llms = readFileSync(join(ROT, 'llms.txt'), 'utf8');
   for (const mk of MARKEDER) {
     assert.deepEqual(FAMILIE.markeder[mk], { rot: OPPSETT[mk].rot }, mk);
@@ -90,7 +91,7 @@ test('hver dag lenker til en oppskrift i landet eller har egen framgangsmåte, o
       const side = hoved(`${mk}/${OPPSETT[mk].rot}${r.slug}`);
       for (const x of M.menyer[r.id].dager) {
         if (x.oppskrift) {
-          assert.equal(new URL(x.oppskrift).hostname, OPPSETT[mk].vert, `${mk}/${r.id}/${x.dag}`);
+          assert.ok(OPPSETT[mk].verter.includes(new URL(x.oppskrift).hostname), `${mk}/${r.id}/${x.dag}: verten er ikke en kilde i landet`);
           assert.ok(side.includes(`href="${x.oppskrift}"`), `${mk}/${r.id}/${x.dag}`);
         } else assert.ok(x.framgang.every((s) => side.includes(s)), `${mk}/${r.id}/${x.dag}`);
       }
@@ -237,4 +238,71 @@ test('en rest som erstatter noe i oppskriften, sier det ved retten på siden', (
   // Boller i karry lages med kokte kjøttboller; stekte frikadeller fra mandag ble byttet med kalde frikadeller og kartoffelsalat.
   const ons = lesMenyerMarked('da').menyer.familie.dager.find((d) => d.dag === 'onsdag');
   assert.equal(ons.oppskrift, 'https://www.arla.dk/opskrifter/kartoffelsalat/');
+});
+
+test('klyngen på sv, da og en: sju dager, https-lenker til godkjente verter, varer i katalogen, unike lenker, tittel under 60 og appbilder', () => {
+  for (const mk of MARKEDER) {
+    const M = lesMenyerMarked(mk);
+    for (const id of KLYNGE) {
+      const meny = M.menyer[id];
+      const hvor = `${mk}/${id}`;
+      assert.ok(meny, hvor);
+      assert.deepEqual(meny.dager.map((x) => x.dag), DAGER_MARKED[mk], hvor);
+      assert.ok(meny.dager.filter((x) => x.oppskrift).length >= 6, `${hvor}: minst seks av sju dager lenker til en oppskrift`);
+      assert.ok(meny.dager.some((x) => x.rest), `${hvor}: uka har en rest planlagt inn`);
+      for (const x of meny.dager) {
+        if (x.oppskrift) {
+          const u = new URL(x.oppskrift);
+          assert.equal(u.protocol, 'https:', `${hvor}/${x.dag}`);
+          assert.ok(Object.hasOwn(KILDEVERTER_MARKED[mk], u.hostname), `${hvor}/${x.dag}`);
+        }
+        for (const v of x.varer) assert.ok(Object.hasOwn(M.varer, v), `${hvor}/${x.dag}: ${v} mangler i varekatalogen`);
+      }
+      const lenker = meny.dager.map((x) => x.oppskrift).filter(Boolean);
+      assert.equal(new Set(lenker).size, lenker.length, hvor);
+      assert.ok(meny.tittel.length < 60, hvor);
+      assert.ok(meny.beskrivelse.length >= 100 && meny.beskrivelse.length <= 160, hvor);
+      const slug = SLUGS[mk][IDER.indexOf(id)];
+      const side = html(`${mk}/${OPPSETT[mk].rot}${slug}`);
+      // Samme appbilder som søstersiden (barnefamilie-menyen).
+      const bilder = (h) => [...h.matchAll(/<img class="tel"[^>]*src="([^"]+)"/gu)].map((x) => x[1]);
+      assert.ok(bilder(side).length >= 2, hvor);
+      assert.deepEqual(bilder(side), bilder(html(`${mk}/${OPPSETT[mk].rot}${SLUGS[mk][0]}`)), `${hvor}: samme appbilder som søstersiden`);
+      assert.ok(hoved(`${mk}/${OPPSETT[mk].rot}`).includes(`href="${OPPSETT[mk].sprak}${OPPSETT[mk].rot}${slug}/"`), `${hvor}: samlesiden lenker til menyen`);
+    }
+  }
+});
+
+test('krediteringen følger lenken: en meny med flere verter nevner alle og lenketeksten har riktig vert', () => {
+  for (const mk of MARKEDER) {
+    const M = lesMenyerMarked(mk);
+    let blandet = 0;
+    for (const [id, meny] of Object.entries(M.menyer)) {
+      const slug = SLUGS[mk][IDER.indexOf(id)];
+      const side = hoved(`${mk}/${OPPSETT[mk].rot}${slug}`);
+      const kilder = kilderIMenyer([meny], mk);
+      const kildeAvs = side.match(/<h2[^>]*>[^<]*<\/h2>\s*<p>([^<]*)<\/p>\s*<ol class="kilder"/u)?.[1] ?? '';
+      for (const k of kilder) assert.ok(kildeAvs.includes(k.navn), `${mk}/${id}: kildeavsnittet nevner ${k.navn}`);
+      if (kilder.length > 1) blandet += 1;
+      for (const x of meny.dager.filter((d) => d.oppskrift)) {
+        const navn = vertFor(x.oppskrift, mk).navn;
+        const lenke = new RegExp(`<a href="${x.oppskrift.replace(/[.*+?^${}()|[\]\\]/gu, '\\$&')}" rel="noopener">[^<]*${navn.replace(/[.*+?^${}()|[\]\\]/gu, '\\$&')}</a>`, 'u');
+        assert.match(side, lenke, `${mk}/${id}/${x.dag}: lenketeksten nevner ${navn}`);
+      }
+    }
+    assert.ok(blandet >= 3, `${mk}: minst tre menyer blander kilder (fant ${blandet})`);
+    // Samlesiden nevner alle vertene i bruk, ikke bare én.
+    const samle = hoved(`${mk}/${OPPSETT[mk].rot}`);
+    for (const k of kilderIMenyer(Object.values(M.menyer), mk)) assert.ok(samle.includes(k.navn), `${mk}: samlesiden nevner ${k.navn}`);
+  }
+});
+
+test('hver ny meny navngir kildene sine i FAQ-en', () => {
+  for (const mk of MARKEDER) {
+    const M = lesMenyerMarked(mk);
+    for (const id of KLYNGE) {
+      const faq = M.menyer[id].faq.map(([q, a]) => `${q} ${a}`).join(' ');
+      for (const k of kilderIMenyer([M.menyer[id]], mk)) assert.ok(faq.includes(k.navn), `${mk}/${id}: FAQ-en nevner ${k.navn}`);
+    }
+  }
 });

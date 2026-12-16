@@ -6,15 +6,15 @@ Dokumentet ligger i `docs/`, som ikke publiseres (se `exclude` i `_config.yml`),
 
 ## Totaler
 
-Sider i sitemap: **1493**. Sider utenfor sitemap (noindex og tjenestesider): 44.
+Sider i sitemap: **1508**. Sider utenfor sitemap (noindex og tjenestesider): 44.
 
 | Språk | Sider |
 |---|---:|
 | nb | 411 |
-| sv | 371 |
-| da | 345 |
-| en | 366 |
-| Sum | 1493 |
+| sv | 376 |
+| da | 350 |
+| en | 371 |
+| Sum | 1508 |
 
 | Sidetype | nb | sv | da | en | Sum |
 |---|---:|---:|---:|---:|---:|
@@ -22,7 +22,7 @@ Sider i sitemap: **1493**. Sider utenfor sitemap (noindex og tjenestesider): 44.
 | forside | 1 | 1 | 1 | 1 | 4 |
 | guide-gammel | 3 |  |  |  | 3 |
 | guide-kort | 11 | 14 | 14 | 14 | 53 |
-| guide-lang | 155 | 117 | 118 | 170 | 560 |
+| guide-lang | 155 | 122 | 123 | 175 | 575 |
 | juss | 3 | 3 | 3 | 3 | 12 |
 | omregner | 233 | 232 | 206 | 174 | 845 |
 
@@ -75,7 +75,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | familie:mengde-per-person | Hvor mye mat per person? Kalkulator og tabell | guide-lang | `/mengde-per-person/` (24) | `/sv/hur-mycket-per-person/` (18) | `/da/hvor-meget-pr-person/` (18) | `/en/how-much-per-person/` (16) | scripts/familier/mengde-per-person/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/mengde-per-person/data.da.json, scripts/familier/mengde-per-person/data.en.json, scripts/familier/mengde-per-person/data.nb.json, scripts/familier/mengde-per-person/data.sv.json | 2026-12-16 |
 | familie:rester | Hva kan jeg lage med det jeg har? | guide-lang | `/hva-kan-jeg-lage/` (16) | `/sv/recept-pa-ingredienser/` (14) | `/da/opskrifter-ud-fra-ingredienser/` (15) | `/en/recipes-by-ingredients/` (13) | scripts/familier/rester/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/rester/data.da.json, scripts/familier/rester/data.en.json, scripts/familier/rester/data.nb.json, scripts/familier/rester/data.sv.json | 2026-12-08 |
 | familie:steketid | Steketid: hvor lenge skal maten stekes? | guide-lang | `/steketid/` (13) | `/sv/tillagningstid/` (12) | `/da/stegetid/` (12) | `/en/cooking-times/` (16) | scripts/familier/steketid/ (mal-da.mjs, mal-en.mjs, mal-felles-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/steketid/data.da.json, scripts/familier/steketid/data.en.json, scripts/familier/steketid/data.nb.json, scripts/familier/steketid/data.sv.json | 2026-12-08 |
-| familie:ukemeny | Ukemenyer: sju middager med handleliste | guide-lang | `/ukemenyer/` (11) | `/sv/veckomenyer/` (6) | `/da/madplaner/` (6) | `/en/weekly-meal-plans/` (6) | scripts/familier/ukemeny/ (mal-da.mjs, mal-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/ukemeny/data.da.json, scripts/familier/ukemeny/data.en.json, scripts/familier/ukemeny/data.nb.json, scripts/familier/ukemeny/data.sv.json | 2026-12-16 |
+| familie:ukemeny | Ukemenyer: sju middager med handleliste | guide-lang | `/ukemenyer/` (11) | `/sv/veckomenyer/` (11) | `/da/madplaner/` (11) | `/en/weekly-meal-plans/` (11) | scripts/familier/ukemeny/ (mal-da.mjs, mal-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/ukemeny/data.da.json, scripts/familier/ukemeny/data.en.json, scripts/familier/ukemeny/data.nb.json, scripts/familier/ukemeny/data.sv.json | 2026-12-16 |
 | omregner:lengde | Enhetsomregnere for lengde | omregner | `/verktoy/` (6) | `/sv/verktyg/` (6) | `/da/vaerktoejer/` (6) | `/en/tools/` (6) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
 | omregner:nav | Omregnernes samlesider og enhetsomregneren | omregner | `/verktoy/enhetsomregner/` (1) | `/sv/verktyg/enhetsomvandlare/` (1) | `/da/vaerktoejer/enhedsomregner/` (1) | `/en/tools/unit-converter/` (1) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
 | omregner:temperatur | Enhetsomregnere for temperatur | omregner | `/verktoy/` (2) | `/sv/verktyg/` (2) | `/da/vaerktoejer/` (2) | `/en/tools/` (2) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-11-21 |
@@ -103,7 +103,6 @@ Ingen.
 | familie:mengde-per-person | 40 | nb: 20 (and, buffe, burgers, flaeskesteg, groensager, ham, ...); sv: 26 (and, burgers, fisk, flaeskesteg, grillmat, groensager, ...); da: 26 (biff, buffe, burgers, grillmat, ham, kalv, ...); en: 27 (and, biff, buffe, fisk, grillmat, groensager, ...) |
 | familie:rester | 10 | nb: 4 (and, flaeskesteg, rotisserie-chicken, turkey-leftovers); sv: 6 (and, epler, flaeskesteg, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); da: 5 (epler, kokt-skinke, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); en: 7 (and, bananer, brod, epler, flaeskesteg, poteter, ...) |
 | familie:steketid | 19 | nb: 13 (and, biff-i-panna, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); sv: 14 (and, bakt-potet, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); da: 14 (biff-i-panna, brisket, corned-beef, kalkunbryst, kalkunlar, kalkunmetoder, ...); en: 8 (and, bakt-potet, biff-i-panna, laks-i-ovn, potatis, poteter-og-ris, ...) |
-| familie:ukemeny | 5 | sv: 5 (fisk, kjottdeig, kylling, middag-for-to, raske-middager); da: 5 (fisk, kjottdeig, kylling, middag-for-to, raske-middager); en: 5 (fisk, kjottdeig, kylling, middag-for-to, raske-middager) |
 | omregner:volum | 146 | nb: 74 (enhet-cl-msk, enhet-cl-spsk, enhet-cl-tsk, enhet-cups-msk, enhet-cups-spsk, enhet-cups-tsk, ...); sv: 74 (enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cups-spsk, enhet-cups-ss, enhet-cups-ts, ...); da: 100 (enhet-cl-krm, enhet-cl-msk, enhet-cl-ss, enhet-cl-ts, enhet-cups-krm, enhet-cups-msk, ...); en: 146 (enhet-cl-krm, enhet-cl-msk, enhet-cl-spsk, enhet-cl-ss, enhet-cl-ts, enhet-cl-tsk, ...) |
 | blogg | 3 | nb: 1 (blogg-egg); sv: 1 (blogg-koketid); da: 2 (blogg-egg, blogg-koketid); en: 1 (blogg-egg) |
 
@@ -184,7 +183,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 ## Alle adresser
 
-1493 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
+1508 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
 
 ### forside
 
@@ -1477,32 +1476,47 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/ukemenyer/raske-middager/ (2026-12-16)
 - https://matlyst-app.no/ukemenyer/vegetar/ (2026-12-16)
 
-**sv** (6)
+**sv** (11)
 
-- https://matlyst-app.no/sv/veckomenyer/ (2026-11-21)
-- https://matlyst-app.no/sv/veckomenyer/barnfamilj/ (2026-11-21)
-- https://matlyst-app.no/sv/veckomenyer/billig/ (2026-11-21)
-- https://matlyst-app.no/sv/veckomenyer/for-en-person/ (2026-11-21)
-- https://matlyst-app.no/sv/veckomenyer/husmanskost/ (2026-11-21)
-- https://matlyst-app.no/sv/veckomenyer/vegetarisk/ (2026-11-21)
+- https://matlyst-app.no/sv/veckomenyer/ (2026-12-16)
+- https://matlyst-app.no/sv/veckomenyer/barnfamilj/ (2026-12-16)
+- https://matlyst-app.no/sv/veckomenyer/billig/ (2026-12-16)
+- https://matlyst-app.no/sv/veckomenyer/fisk-och-lax/ (2026-12-16)
+- https://matlyst-app.no/sv/veckomenyer/for-en-person/ (2026-12-16)
+- https://matlyst-app.no/sv/veckomenyer/husmanskost/ (2026-12-16)
+- https://matlyst-app.no/sv/veckomenyer/kottfars/ (2026-12-16)
+- https://matlyst-app.no/sv/veckomenyer/kyckling/ (2026-12-16)
+- https://matlyst-app.no/sv/veckomenyer/middag-for-tva/ (2026-12-16)
+- https://matlyst-app.no/sv/veckomenyer/snabba-middagar/ (2026-12-16)
+- https://matlyst-app.no/sv/veckomenyer/vegetarisk/ (2026-12-16)
 
-**da** (6)
+**da** (11)
 
-- https://matlyst-app.no/da/madplaner/ (2026-11-21)
-- https://matlyst-app.no/da/madplaner/billig/ (2026-11-21)
-- https://matlyst-app.no/da/madplaner/boernefamilie/ (2026-11-21)
-- https://matlyst-app.no/da/madplaner/klassiske-retter/ (2026-11-21)
-- https://matlyst-app.no/da/madplaner/til-en/ (2026-11-21)
-- https://matlyst-app.no/da/madplaner/vegetarisk/ (2026-11-21)
+- https://matlyst-app.no/da/madplaner/ (2026-12-16)
+- https://matlyst-app.no/da/madplaner/aftensmad-til-to/ (2026-12-16)
+- https://matlyst-app.no/da/madplaner/billig/ (2026-12-16)
+- https://matlyst-app.no/da/madplaner/boernefamilie/ (2026-12-16)
+- https://matlyst-app.no/da/madplaner/fisk-og-laks/ (2026-12-16)
+- https://matlyst-app.no/da/madplaner/hakket-oksekod/ (2026-12-16)
+- https://matlyst-app.no/da/madplaner/hurtig-aftensmad/ (2026-12-16)
+- https://matlyst-app.no/da/madplaner/klassiske-retter/ (2026-12-16)
+- https://matlyst-app.no/da/madplaner/kylling/ (2026-12-16)
+- https://matlyst-app.no/da/madplaner/til-en/ (2026-12-16)
+- https://matlyst-app.no/da/madplaner/vegetarisk/ (2026-12-16)
 
-**en** (6)
+**en** (11)
 
-- https://matlyst-app.no/en/weekly-meal-plans/ (2026-11-21)
-- https://matlyst-app.no/en/weekly-meal-plans/budget/ (2026-11-21)
-- https://matlyst-app.no/en/weekly-meal-plans/comfort-food/ (2026-11-21)
-- https://matlyst-app.no/en/weekly-meal-plans/family/ (2026-11-21)
-- https://matlyst-app.no/en/weekly-meal-plans/for-one/ (2026-11-21)
-- https://matlyst-app.no/en/weekly-meal-plans/vegetarian/ (2026-11-21)
+- https://matlyst-app.no/en/weekly-meal-plans/ (2026-12-16)
+- https://matlyst-app.no/en/weekly-meal-plans/budget/ (2026-12-16)
+- https://matlyst-app.no/en/weekly-meal-plans/chicken/ (2026-12-16)
+- https://matlyst-app.no/en/weekly-meal-plans/comfort-food/ (2026-12-16)
+- https://matlyst-app.no/en/weekly-meal-plans/dinner-for-two/ (2026-12-16)
+- https://matlyst-app.no/en/weekly-meal-plans/family/ (2026-12-16)
+- https://matlyst-app.no/en/weekly-meal-plans/for-one/ (2026-12-16)
+- https://matlyst-app.no/en/weekly-meal-plans/ground-beef/ (2026-12-16)
+- https://matlyst-app.no/en/weekly-meal-plans/quick-weeknight-dinners/ (2026-12-16)
+- https://matlyst-app.no/en/weekly-meal-plans/salmon-and-fish/ (2026-12-16)
+- https://matlyst-app.no/en/weekly-meal-plans/vegetarian/ (2026-12-16)
 
 ### omregner:lengde
 

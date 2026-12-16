@@ -2,12 +2,12 @@
 // Rettene, restene og varene står i menyer.nb.json (kontrollert av meny.mjs). Tallene står i data.nb.json med kilde.
 // Siden skriver ingen tall selv: alt med sifre kommer fra datafila (tillatteTall), og priser, kalorier og
 // porsjonsstørrelser står ikke på sidene fordi vi ikke har en åpen kilde for dem per rett.
-// Oppskriftene er MatPrats. Vi lenker til dem og gjengir dem ikke; handlelista har varene uten mengder.
+// Oppskriftene er MatPrats eller Odas, krediteringen følger lenken (se meny.mjs). Vi lenker til dem og gjengir dem ikke; handlelista har varene uten mengder.
 import { kilderFor } from '../felles.mjs';
 import { artikkel, brodsmuler, elementliste } from '../skjema.mjs';
 import { byggRik } from '../../rik-sider.mjs';
 import { esc, tallI } from '../../kalk-kort.mjs';
-import { handleliste, lesMenyer, resteKjeder } from './meny.mjs';
+import { handleliste, kilderIMenyer, lesMenyer, resteKjeder, vertFor } from './meny.mjs';
 
 const ROT = '/ukemenyer/';
 const MENYER = lesMenyer();
@@ -21,6 +21,12 @@ const og = (xs) => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} og ${xs.at(-1
 const p = (...xs) => xs.map((x) => `<p>${x}</p>`).join('');
 const ul = (xs) => `<ul>${xs.map((x) => `<li>${x}</li>`).join('')}</ul>`;
 const sti = (rad) => `${ROT}${rad.slug}/`;
+const genitiv = (n) => (/s$/u.test(n) ? n : `${n}s`);
+/** «MatPrats» for én kilde, «fra MatPrat og Oda» for flere. medUtgiver tar med forklaringen i parentes (kilde-avsnittet, ikke listepunktet). */
+const kildeEier = (kilder, medUtgiver) => {
+  const m = (k) => `${k.navn}${medUtgiver && k.utgiver ? ` (${k.utgiver})` : ''}`;
+  return kilder.length === 1 ? `${genitiv(kilder[0].navn)}${medUtgiver && kilder[0].utgiver ? ` (${kilder[0].utgiver})` : ''}` : `fra ${og(kilder.map(m))}`;
+};
 const ORD = ['ingen', 'én', 'to', 'tre', 'fire', 'fem', 'seks', 'sju'];
 const KORT = { mandag: 'man', tirsdag: 'tir', onsdag: 'ons', torsdag: 'tor', fredag: 'fre', lørdag: 'lør', søndag: 'søn' };
 
@@ -55,7 +61,7 @@ function dagKort(x) {
   if (x.lagMer) rader.push(['Lag mer', esc(x.lagMer)]);
   if (x.rest) rader.push(['Bruker rester', `${stor(esc(x.rest.hva))} fra ${x.rest.fra}${x.rest.via === 'fryser' ? ', via fryseren' : ''}.`]);
   if (x.framgang) rader.push(['Slik gjør du', `<ol>${x.framgang.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>`]);
-  else rader.push(['Oppskrift', `<a href="${esc(x.oppskrift)}" rel="noopener">Oppskriften hos MatPrat</a>`]);
+  else rader.push(['Oppskrift', `<a href="${esc(x.oppskrift)}" rel="noopener">Oppskriften hos ${esc(vertFor(x.oppskrift, 'nb').navn)}</a>`]);
   return `<div class="scenario" id="dag-${x.dag.replace('ø', 'o')}"><h3>${stor(x.dag)}: ${esc(x.rett)}</h3><dl>${rader.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>`;
 }
 
@@ -80,7 +86,7 @@ function appAvsnitt(meny) {
   const lenker = meny.dager.filter((x) => x.oppskrift).length;
   return p('Matlyst lager ikke ukemenyen for deg, og den vet ikke hvilke rester du har. Det du får, er en ukemeny med oppskriftene dine og én handleliste som lages fra dem. Slik legger du inn denne uka:')
     + `<ol>
-<li><strong>Lagre oppskriftene.</strong> Åpne hver lenke over og del den til Matlyst, eller lim inn lenken i appen. Se <a href="/importer-fra-matprat/">slik lagrer du MatPrat-oppskrifter</a>.${egne.length ? ` For ${og(egne)} har uka ingen lenke. Skriv framgangsmåten over inn som en egen oppskrift.` : ''}</li>
+<li><strong>Lagre oppskriftene.</strong> Åpne hver lenke over og del den til Matlyst, eller lim inn lenken i appen. ${kilderIMenyer([meny], 'nb').some((k) => k.navn === 'MatPrat') ? 'Se <a href="/importer-fra-matprat/">slik lagrer du MatPrat-oppskrifter</a>.' : ''}${egne.length ? ` For ${og(egne)} har uka ingen lenke. Skriv framgangsmåten over inn som en egen oppskrift.` : ''}</li>
 <li><strong>Legg dem på dagene.</strong> Åpne <a href="/ukemeny/">Ukemeny</a> og legg hver oppskrift på dagen den står på her.</li>
 <li><strong>Juster porsjonene.</strong> Der uka sier «lag mer», øker du antall porsjoner på den oppskriften før du handler.</li>
 <li><strong>Legg uka på handlelista.</strong> Matlyst samler like varer på én linje og sorterer lista etter hylle. Før varene legges inn, ser du lista og kan fjerne haken ved det du får fra restene, for eksempel kjøttsausen i en rett som bruker sausen fra en tidligere dag.</li>
@@ -91,7 +97,7 @@ function appAvsnitt(meny) {
 
 function kildeAvsnitt(data, rader, meny) {
   const kilder = kilderFor(data, rader);
-  return p(`${meny ? `Oppskriftene er MatPrats (Opplysningskontoret for egg og kjøtt). Vi lenker til dem og gjengir dem ikke, og lenkene ble åpnet ${norskDato(MENYER.hentet)}. Framgangsmåtene uten lenke er våre egne. ` : ''}Rådene om rester, kjøling og oppvarming er fra Mattilsynet, den norske myndigheten for mattrygghet.`)
+  return p(`${meny ? `Oppskriftene er ${kildeEier(kilderIMenyer([meny], 'nb'), true)}. Vi lenker til dem og gjengir dem ikke, og lenkene ble åpnet ${norskDato(MENYER.hentet)}. Framgangsmåtene uten lenke er våre egne. ` : ''}Rådene om rester, kjøling og oppvarming er fra Mattilsynet, den norske myndigheten for mattrygghet.`)
     + `<ol class="kilder" id="kilder">${kilder.map((k) => `<li>${esc(k.utgiver)}: ${esc(k.navn)} (${k.aar}). <a href="${esc(k.adresse)}" rel="noopener">${esc(new URL(k.adresse).hostname)}</a>. Hentet ${norskDato(k.hentet)}.</li>`).join('')}</ol>`
     + p('Vi oppgir ingen priser, kalorier eller porsjonsstørrelser, fordi vi ikke har en åpen kilde for dem per rett. Fant du en feil, eller har en lenke sluttet å virke? Skriv til <a href="mailto:hei@matlyst-app.no">hei@matlyst-app.no</a>.');
 }
@@ -179,7 +185,7 @@ export function navSide(data, rader) {
       ['Slik er ukemenyene satt opp', ul([
         '<strong>Rester er planlagt inn.</strong> Hver uke har dager som lager mer, og dager som bruker det. Ingen rest står lenger enn to dager i kjøleskapet, og ingen ris eller pasta går videre som rest.',
         '<strong>Én handleliste for hele uka.</strong> Varene står én gang, gruppert etter de samme hyllene som i Matlyst, med dagene som trenger dem.',
-        '<strong>Oppskriftene er MatPrats.</strong> Vi lenker til dem og gjengir dem ikke. Der en rett ikke trenger oppskrift, står en kort framgangsmåte vi har skrevet selv.',
+        `<strong>Oppskriftene er ${kildeEier(kilderIMenyer(rader.map(menyFor), 'nb'), false)}.</strong> Vi lenker til dem og gjengir dem ikke. Der en rett ikke trenger oppskrift, står en kort framgangsmåte vi har skrevet selv.`,
         '<strong>Ingen tall uten kilde.</strong> Vi oppgir ingen priser, kalorier eller porsjonsstørrelser. Rådene om rester og kjøling er fra Mattilsynet.',
       ])],
       ['Regler for restene', mattrygghet(rad0, 'i ukemenyene våre')],

@@ -8,7 +8,7 @@
 import { artikkel, brodsmuler, elementliste } from '../skjema.mjs';
 import { byggRik } from '../../rik-sider.mjs';
 import { esc, tallI } from '../../kalk-kort.mjs';
-import { DAGER_MARKED, handleliste, lesMenyerMarked, resteKjeder } from './meny.mjs';
+import { DAGER_MARKED, handleliste, kilderIMenyer, lesMenyerMarked, resteKjeder, vertFor } from './meny.mjs';
 
 // Appens gratisgrense for import fra lenker, slik de andre sidene oppgir den («5 importer per kalendermånad»).
 export const GRATIS_IMPORTER = 5;
@@ -88,7 +88,7 @@ export function lagMal(T) {
     if (x.lagMer) rader.push([L.lagMer, esc(x.lagMer)]);
     if (x.rest) rader.push([L.rest, T.restLinje(x)]);
     if (x.framgang) rader.push([L.framgang, `<ol>${x.framgang.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>`]);
-    else rader.push([L.oppskrift, `<a href="${esc(x.oppskrift)}" rel="noopener">${T.oppskriftLenke}</a>`]);
+    else rader.push([L.oppskrift, `<a href="${esc(x.oppskrift)}" rel="noopener">${T.oppskriftLenke(esc(vertFor(x.oppskrift, T.marked).navn))}</a>`]);
     return `<div class="scenario" id="dag-${ankerDag(x.dag)}"><h3>${dagNavn(x.dag)}: ${esc(x.rett)}</h3><dl>${rader.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>`;
   }
 
@@ -112,8 +112,8 @@ export function lagMal(T) {
     return T.app({ egne: T.og(egne), harEgne: egne.length > 0, lenker, over: lenker > GRATIS_IMPORTER, gratis: GRATIS_IMPORTER });
   }
 
-  function kildeAvsnitt(data, list, meny) {
-    return p(T.kildeIntro(meny ? { hentet: T.dato(MENYER.hentet) } : null)) + kildeliste(list) + p(T.ingenTall);
+  function kildeAvsnitt(data, list, meny, vertene) {
+    return p(T.kildeIntro(meny ? { hentet: T.dato(MENYER.hentet) } : null, vertene)) + kildeliste(list) + p(T.ingenTall);
   }
 
   function felleSpm(h) { return T.felleSpm(h); }
@@ -154,7 +154,7 @@ export function lagMal(T) {
         [T.sek.rester, resterAvsnitt(h, meny)],
         [T.sek.liste, handlelisteAvsnitt(meny)],
         [T.sek.app, appAvsnitt(meny)],
-        [T.sek.kilder, kildeAvsnitt(data, kilder(data, h.brukt), meny)],
+        [T.sek.kilder, kildeAvsnitt(data, kilder(data, h.brukt), meny, kilderIMenyer([meny], T.marked))],
       ],
     }).html;
     const andre = (rader ?? data.rader.filter((r) => r.status === 'kontrollert')).filter((r) => r.id !== rad.id);
@@ -192,16 +192,17 @@ export function lagMal(T) {
     const brukt = new Set();
     const hn = hjelpere(rad0, data, brukt);
     const regler = T.regler(hn, T.hvorNav);
+    const vertene = kilderIMenyer(rader.map(menyFor), T.marked);
     const faq = T.navFaq(hn);
     const rik = byggRik({
       lang: T.marked,
       svarTekst: T.navSvar(T.og(navn)),
       seksjoner: [
         [T.nav.velg, p(T.nav.velgIntro) + kort],
-        [T.nav.oppsett, ul(T.nav.punkter)],
+        [T.nav.oppsett, ul(T.nav.punkter(vertene))],
         [T.sek.restRegler, regler],
         [T.nav.egne, p(T.nav.egneTekst)],
-        [T.sek.kilder, kildeAvsnitt(data, kilder(data, brukt), null)],
+        [T.sek.kilder, kildeAvsnitt(data, kilder(data, brukt), null, vertene)],
       ],
     }).html;
     void h0;

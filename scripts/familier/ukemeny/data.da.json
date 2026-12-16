@@ -139,6 +139,121 @@
         "varm": "fvst-varm|Sørg for at varme den varme mad helt igennem, så den er rygende og gennemvarm.",
         "optoen": "fvst-optoening|Hvis du vil tø frosne madvarer op, bør det være i køleskabet."
       }
+    },
+    {
+      "id": "middag-for-to",
+      "slug": "aftensmad-til-to",
+      "navn": "Aftensmad til to",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "kjol": {
+          "verdi": 5,
+          "enhet": "°C",
+          "kilde": "fvst-koel",
+          "merknad": "Temperaturen i køleskabet bør være højst +5°C"
+        }
+      },
+      "tekst": {
+        "koel": "fvst-koel|Kød, pålæg, mælkeprodukter, ost og rester fra middagen skal opbevares i køleskab ved højst +5°C.",
+        "dampe": "fvst-koel|Varm mad, som du vil gemme, skal kun lige dampe af, før du sætter den i køleskab.",
+        "del": "fvst-koel|Del store portioner af f.eks. saucer og kødretter op i mindre portioner, så bliver maden kølet hurtigere ned.",
+        "varm": "fvst-varm|Sørg for at varme den varme mad helt igennem, så den er rygende og gennemvarm.",
+        "optoen": "fvst-optoening|Hvis du vil tø frosne madvarer op, bør det være i køleskabet."
+      }
+    },
+    {
+      "id": "kjottdeig",
+      "slug": "hakket-oksekod",
+      "navn": "Hakket oksekød",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "kjol": {
+          "verdi": 5,
+          "enhet": "°C",
+          "kilde": "fvst-koel",
+          "merknad": "Temperaturen i køleskabet bør være højst +5°C"
+        }
+      },
+      "tekst": {
+        "koel": "fvst-koel|Kød, pålæg, mælkeprodukter, ost og rester fra middagen skal opbevares i køleskab ved højst +5°C.",
+        "dampe": "fvst-koel|Varm mad, som du vil gemme, skal kun lige dampe af, før du sætter den i køleskab.",
+        "del": "fvst-koel|Del store portioner af f.eks. saucer og kødretter op i mindre portioner, så bliver maden kølet hurtigere ned.",
+        "varm": "fvst-varm|Sørg for at varme den varme mad helt igennem, så den er rygende og gennemvarm.",
+        "optoen": "fvst-optoening|Hvis du vil tø frosne madvarer op, bør det være i køleskabet."
+      }
+    },
+    {
+      "id": "fisk",
+      "slug": "fisk-og-laks",
+      "navn": "Fisk og laks",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "kjol": {
+          "verdi": 5,
+          "enhet": "°C",
+          "kilde": "fvst-koel",
+          "merknad": "Temperaturen i køleskabet bør være højst +5°C"
+        }
+      },
+      "tekst": {
+        "koel": "fvst-koel|Kød, pålæg, mælkeprodukter, ost og rester fra middagen skal opbevares i køleskab ved højst +5°C.",
+        "dampe": "fvst-koel|Varm mad, som du vil gemme, skal kun lige dampe af, før du sætter den i køleskab.",
+        "del": "fvst-koel|Del store portioner af f.eks. saucer og kødretter op i mindre portioner, så bliver maden kølet hurtigere ned.",
+        "varm": "fvst-varm|Sørg for at varme den varme mad helt igennem, så den er rygende og gennemvarm.",
+        "optoen": "fvst-optoening|Hvis du vil tø frosne madvarer op, bør det være i køleskabet."
+      }
+    },
+    {
+      "id": "kylling",
+      "slug": "kylling",
+      "navn": "Kylling",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "kjol": {
+          "verdi": 5,
+          "enhet": "°C",
+          "kilde": "fvst-koel",
+          "merknad": "Temperaturen i køleskabet bør være højst +5°C"
+        }
+      },
+      "tekst": {
+        "koel": "fvst-koel|Kød, pålæg, mælkeprodukter, ost og rester fra middagen skal opbevares i køleskab ved højst +5°C.",
+        "dampe": "fvst-koel|Varm mad, som du vil gemme, skal kun lige dampe af, før du sætter den i køleskab.",
+        "del": "fvst-koel|Del store portioner af f.eks. saucer og kødretter op i mindre portioner, så bliver maden kølet hurtigere ned.",
+        "varm": "fvst-varm|Sørg for at varme den varme mad helt igennem, så den er rygende og gennemvarm.",
+        "optoen": "fvst-optoening|Hvis du vil tø frosne madvarer op, bør det være i køleskabet."
+      }
+    },
+    {
+      "id": "raske-middager",
+      "slug": "hurtig-aftensmad",
+      "navn": "Hurtig aftensmad",
+      "status": "kontrollert",
+      "kontrollert": "2026-11-21",
+      "oppdatert": "2026-12-16",
+      "tall": {
+        "kjol": {
+          "verdi": 5,
+          "enhet": "°C",
+          "kilde": "fvst-koel",
+          "merknad": "Temperaturen i køleskabet bør være højst +5°C"
+        }
+      },
+      "tekst": {
+        "koel": "fvst-koel|Kød, pålæg, mælkeprodukter, ost og rester fra middagen skal opbevares i køleskab ved højst +5°C.",
+        "dampe": "fvst-koel|Varm mad, som du vil gemme, skal kun lige dampe af, før du sætter den i køleskab.",
+        "del": "fvst-koel|Del store portioner af f.eks. saucer og kødretter op i mindre portioner, så bliver maden kølet hurtigere ned.",
+        "varm": "fvst-varm|Sørg for at varme den varme mad helt igennem, så den er rygende og gennemvarm.",
+        "optoen": "fvst-optoening|Hvis du vil tø frosne madvarer op, bør det være i køleskabet."
+      }
     }
   ]
 }
