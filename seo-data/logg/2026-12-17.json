@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-17",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 23,
+    "bestillinger": 24
+  },
+  "sprak": "nb",
+  "slug": "oppbevaring-av-mat",
+  "bestilling_id": "2026-12-17-nb-oppbevaring-av-mat"
+}

@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-17",
+  "sprak": "nb",
+  "emne_id": "e-74142e6522b25e3b",
+  "slug": "oppbevaring-av-mat",
+  "emne": "En praktisk veiledning om ryddig oppbevaring av vanlige matvarer.",
+  "vinkel": "Vis hvordan leseren kan samle kildebaserte oppbevaringsråd i en oversiktlig hverdagssjekk.",
+  "appkoblinger": [
+    "import"
+  ],
+  "kilde_ider": [
+    "mattilsynet"
+  ],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/nb.json"
+  }
+}
