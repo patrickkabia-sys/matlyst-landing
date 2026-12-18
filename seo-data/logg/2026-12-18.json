@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-18",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 164,
+    "ko": 23,
+    "bestillinger": 25
+  },
+  "sprak": "en",
+  "slug": "cooking-times-for-common-ingredients",
+  "bestilling_id": "2026-12-18-en-cooking-times-for-common-ingredients"
+}

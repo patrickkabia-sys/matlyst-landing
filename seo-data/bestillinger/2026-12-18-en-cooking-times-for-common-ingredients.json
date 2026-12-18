@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-18",
+  "sprak": "en",
+  "emne_id": "e-678d2e0fade5adc6",
+  "slug": "cooking-times-for-common-ingredients",
+  "emne": "A practical guide to cooking times for common ingredients.",
+  "vinkel": "Show the reader how to explain what changes the timing and how to check the result.",
+  "appkoblinger": [
+    "kokemodus"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/en.json"
+  }
+}
