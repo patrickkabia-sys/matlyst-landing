@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-19",
+  "sprak": "sv",
+  "emne_id": "e-5cb59edfb5ed4720",
+  "slug": "enkel-flexibel-veckomeny",
+  "emne": "En praktisk guide om en enkel och flexibel veckomeny.",
+  "vinkel": "Visa hur läsaren kan planera några middagar utan att låsa hela veckan.",
+  "appkoblinger": [
+    "ukemeny"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/sv.json"
+  }
+}
