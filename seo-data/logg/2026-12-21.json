@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-21",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 168,
+    "ko": 8,
+    "bestillinger": 28
+  },
+  "sprak": "nb",
+  "slug": "samle-og-organisere-oppskrifter",
+  "bestilling_id": "2026-12-21-nb-samle-og-organisere-oppskrifter"
+}

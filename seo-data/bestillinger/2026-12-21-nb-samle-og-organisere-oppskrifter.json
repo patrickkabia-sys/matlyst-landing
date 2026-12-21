@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-21",
+  "sprak": "nb",
+  "emne_id": "e-449a685ffd3e5d0e",
+  "slug": "samle-og-organisere-oppskrifter",
+  "emne": "En praktisk veiledning om å samle og organisere oppskrifter fra ulike steder.",
+  "vinkel": "Vis hvordan leseren kan lage et system som gjør oppskriftene enkle å finne igjen.",
+  "appkoblinger": [
+    "import"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/nb.json"
+  }
+}
