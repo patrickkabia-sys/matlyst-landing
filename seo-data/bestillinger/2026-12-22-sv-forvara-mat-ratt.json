@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-22",
+  "sprak": "sv",
+  "emne_id": "e-abe2c9e4b59a3a2b",
+  "slug": "forvara-mat-ratt",
+  "emne": "En praktisk guide om tydlig förvaring av vanliga livsmedel.",
+  "vinkel": "Visa hur läsaren kan samla källbaserade förvaringsråd i en enkel vardagskontroll.",
+  "appkoblinger": [
+    "import"
+  ],
+  "kilde_ider": [
+    "livsmedelsverket"
+  ],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/sv.json"
+  }
+}

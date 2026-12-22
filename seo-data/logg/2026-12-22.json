@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-22",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 168,
+    "ko": 8,
+    "bestillinger": 29
+  },
+  "sprak": "sv",
+  "slug": "forvara-mat-ratt",
+  "bestilling_id": "2026-12-22-sv-forvara-mat-ratt"
+}
