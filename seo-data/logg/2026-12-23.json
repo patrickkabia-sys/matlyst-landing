@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-23",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 168,
+    "ko": 8,
+    "bestillinger": 30
+  },
+  "sprak": "nb",
+  "slug": "enkel-fleksibel-ukemeny",
+  "bestilling_id": "2026-12-23-nb-enkel-fleksibel-ukemeny"
+}
