@@ -1,0 +1,21 @@
+{
+  "dato": "2026-12-24",
+  "sprak": "sv",
+  "emne_id": "e-d6a382cf06061cb7",
+  "slug": "inkopslista-fran-middagar",
+  "emne": "En praktisk guide om inköpslistor byggda från planerade middagar.",
+  "vinkel": "Visa hur läsaren kan samla det som behövs utan att köpa det som redan finns hemma.",
+  "appkoblinger": [
+    "handleliste"
+  ],
+  "kilde_ider": [],
+  "krav": {
+    "ord_min": 600,
+    "ord_maks": 1200,
+    "seksjoner_min": 3,
+    "seksjoner_maks": 6,
+    "faq_min": 3,
+    "faq_maks": 5,
+    "sprakregler_ref": "seo-data/sprak/sv.json"
+  }
+}

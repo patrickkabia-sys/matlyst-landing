@@ -1,0 +1,16 @@
+{
+  "dato": "2026-12-24",
+  "modus": "utkast",
+  "resultat": "bestilling",
+  "statuskode": "bestilling-opprettet",
+  "grunnkoder": [],
+  "antall": {
+    "gsc": 25000,
+    "forslag": 168,
+    "ko": 8,
+    "bestillinger": 31
+  },
+  "sprak": "sv",
+  "slug": "inkopslista-fran-middagar",
+  "bestilling_id": "2026-12-24-sv-inkopslista-fran-middagar"
+}
