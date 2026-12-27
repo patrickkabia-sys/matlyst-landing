@@ -503,14 +503,6 @@
       "kilde": "mp-hel-kalkun",
       "sitat": "Skal du ha flere gjester enn det er mat til på én kalkun, kan du supplere med kalkunfilet eller marinerte kalkunbryst."
     },
-    "kalkun-tine-fullt": {
-      "kilde": "mp-hel-kalkun",
-      "sitat": "Hvis kjøleskapet er helt fullt må kalkunen settes i det kaldeste rommet man har. Da er den antakelig tint over natten."
-    },
-    "kalkun-tine-vann": {
-      "kilde": "mp-hel-kalkun",
-      "sitat": "Har du glemt å tine kalkunen? Da kan du tine kalkunen raskt i kaldt vann."
-    },
     "kalkun-innmat": {
       "kilde": "mp-hel-kalkun",
       "sitat": "Når kalkunen er tint må innmatsposen, som ligger inne i hulrommet, tas ut og kokes til kraft."
@@ -542,6 +534,10 @@
     "mt-tine": {
       "kilde": "mt-oppbevaring",
       "sitat": "Tin i kjøleskap, det går saktare, men er tryggare"
+    },
+    "mt-tine-vann": {
+      "kilde": "mt-oppbevaring",
+      "sitat": "Tin i kjøleskap, det går saktare, men er tryggare, eller tin maten i kaldt rennande vatn i tett emballasje."
     },
     "mt-varm-kald": {
       "kilde": "mt-sommer",
