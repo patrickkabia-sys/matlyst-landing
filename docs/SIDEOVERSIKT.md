@@ -42,7 +42,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | julebord | Julebord hjemme: plan, mengder og handleliste | guide-lang | `/julebord/` (1) | `/sv/julbord/` (1) | `/da/julefrokost/` (1) |  | da-rike-sider.mjs, forfatter.mjs, nb-jul/julebord.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
 | julemiddag | Julemiddag: plan, mengder og handleliste | guide-lang | `/julemiddag/` (1) |  |  |  | forfatter.mjs, nb-jul/julemiddag.mjs, nb-rike-sider.mjs |  | 2026-11-21 |
 | mealime-alternative | Mealime-alternativ: slik tar du oppskriftene med deg | guide-lang | `/mealime-alternativ/` (1) | `/sv/mealime-alternativ/` (1) | `/da/mealime-alternativ/` (1) | `/en/mealime-alternative/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
-| nyttarsmiddag | Nyttårsmiddag: kalkun, tider og mengder | guide-lang | `/nyttarsmiddag/` (1) | `/sv/nyarsmiddag/` (1) |  |  | forfatter.mjs, nb-jul/nyttarsmiddag.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
+| nyttarsmiddag | Nyttårsmiddag: kalkun, tider og mengder | guide-lang | `/nyttarsmiddag/` (1) | `/sv/nyarsmiddag/` (1) |  |  | forfatter.mjs, nb-jul/nyttarsmiddag.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-12-27 |
 | oda | Handleliste til Oda: fra oppskrift til handlekurv | guide-lang | `/oda/` (1) |  |  |  | nb-rike-sider.mjs |  | 2026-12-15 |
 | om | Om Matlyst: hvem som lager appen | guide-lang | `/om/` (1) | `/sv/om/` (1) | `/da/om/` (1) | `/en/about/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
 | bytt-fra-paprika | Flytt oppskrifter fra Paprika til Matlyst | guide-kort | `/bytt-fra-paprika/` (1) | `/sv/byt-fran-paprika/` (1) | `/da/skift-fra-paprika/` (1) | `/en/import-recipes-from-paprika/` (1) | import-guider-lokale.mjs |  | 2026-11-21 |
@@ -82,7 +82,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | omregner:vekt | Enhetsomregnere for vekt | omregner | `/verktoy/` (12) | `/sv/verktyg/` (12) | `/da/vaerktoejer/` (12) | `/en/tools/` (12) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-16 |
 | omregner:volum | Enhetsomregnere for volum | omregner | `/verktoy/` (182) | `/sv/verktyg/` (182) | `/da/vaerktoejer/` (156) | `/en/tools/` (110) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-16 |
 | blogg | Bloggen (indeks og artikler) | blogg, guide-lang | `/blogg/` (6) | `/sv/blogg/` (4) | `/da/blog/` (4) | `/en/blog/` (5) | blogg.mjs, blogg-kilde/ (artikler) | blogg-kilde/, scripts/blogg.mjs | 2026-12-16 |
-| hoytider | Høytidssider (USA) | guide-lang |  |  |  | `/en/holidays/` (7) | en-hoytider/ |  | 2026-11-21 |
+| hoytider | Høytidssider (USA) | guide-lang |  |  |  | `/en/holidays/` (7) | en-hoytider/ |  | 2026-12-27 |
 
 ## Hull
 
@@ -324,7 +324,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **nb** (1)
 
-- https://matlyst-app.no/nyttarsmiddag/ (2026-11-21)
+- https://matlyst-app.no/nyttarsmiddag/ (2026-12-27)
 
 **sv** (1)
 
@@ -2349,6 +2349,6 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/en/holidays/christmas-dinner/ (2026-11-21)
 - https://matlyst-app.no/en/holidays/friendsgiving/ (2026-11-21)
 - https://matlyst-app.no/en/holidays/hanukkah/ (2026-11-21)
-- https://matlyst-app.no/en/holidays/new-years-eve/ (2026-11-21)
+- https://matlyst-app.no/en/holidays/new-years-eve/ (2026-12-27)
 - https://matlyst-app.no/en/holidays/thanksgiving-leftovers/ (2026-11-21)
 - https://matlyst-app.no/en/holidays/thanksgiving/ (2026-11-21)

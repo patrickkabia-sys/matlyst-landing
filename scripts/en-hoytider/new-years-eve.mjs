@@ -46,7 +46,7 @@ const html = byggRik({
       '<strong>As guests arrive:</strong> put out the cold dishes and the first hot dishes. Keep the rest in the kitchen.',
       '<strong>During the party:</strong> refill small amounts rather than putting everything out at once. Check the clock: perishable food should not sit out for more than 2 hours.',
       '<strong>Before midnight:</strong> put out the sweet things and sparkling drinks. Start tidying what you can so the morning is easier.',
-      '<strong>After the countdown:</strong> put leftovers in shallow containers and into the refrigerator. Do it before bed, not in the morning.'
+      '<strong>Leftovers:</strong> Don’t wait until midnight. Refrigerate perishable leftovers within 2 hours of serving, or within 1 hour if the temperature is above 90 °F (32 °C). Put them in shallow containers so they cool quickly.'
     )],
 
     ['Make-ahead: the thing that makes you a guest at your own party', p(

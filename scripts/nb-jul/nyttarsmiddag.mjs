@@ -39,7 +39,7 @@ const tidsrader = [
     'Handle første liste: det som holder seg, som tørrvarer, drikke og hermetikk.')],
   ['Tre dager før, mandag 28. desember', ul(
     `Ta kalkunen ut av fryseren. ${mp('mp-julefaq')} sier at den skal ut ${t('kalkun-tine')} før serveringsdagen, og at det tar ${t('kalkun-tine-dogn')} å tine i kjøleskap. ${mt('mt-oppbevaring')} sier at tining i kjøleskap går saktere, men er tryggere.${tekst('mt-tine')}`,
-    `Er kjøleskapet helt fullt, sier ${mp('mp-hel-kalkun')} at kalkunen kan stå i det kaldeste rommet du har.${tekst('kalkun-tine-fullt')} Har du glemt å tine den, kan den tines raskt i kaldt vann.${tekst('kalkun-tine-vann')}`)],
+    `Tin kalkunen i kjøleskapet. Hvis du trenger å tine den raskere, anbefaler <a href="https://www.mattilsynet.no/mat-og-drikke/forbrukere/rad-for-oppbevaring-av-mat" rel="noopener">Mattilsynet</a> (2026) kaldt, rennende vann og tett emballasje.${tekst('mt-tine-vann')}`)],
   ['Dagen før, onsdag 30. desember', ul(
     `Ta ut innmatsposen så snart den løsner, og kok kraft av den i ${t('kalkun-kraft')}, ifølge ${mp('mp-hel-kalkun')}.${tekst('kalkun-innmat')} Kraften bruker du i sausen.`,
     `${mp('mp-hel-kalkun')} sier at sausen gjerne kan lages ferdig dagen før.${tekst('kalkun-saus')} Lag desserten og dekk bordet.`,

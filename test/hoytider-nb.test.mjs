@@ -57,7 +57,7 @@ for (const { sti, mod, sv, da } of SIDER) {
     assert.deepEqual(gruppe.sider, forventet);
     assert.deepEqual(alternativerFor(sti), [['nb-NO', sti], ['sv-SE', sv], ...(da ? [['da-DK', da]] : []), ['x-default', sti]]);
     for (const mappe of da ? ['en'] : ['da', 'en']) assert.doesNotMatch(readFileSync(join(ROOT, `sitemap-${mappe}.xml`), 'utf8'), new RegExp(sti.replaceAll('/', '')));
-    assert.match(readFileSync(join(ROOT, 'sitemap.xml'), 'utf8'), new RegExp(`<loc>https://matlyst-app\\.no${sti}</loc>\\s*<lastmod>2026-11-2\\d</lastmod>`, 'u'));
+    assert.match(readFileSync(join(ROOT, 'sitemap.xml'), 'utf8'), new RegExp(`<loc>https://matlyst-app\\.no${sti}</loc>\\s*<lastmod>2026-1[12]-2\\d</lastmod>`, 'u'));
     assert.ok(readFileSync(join(ROOT, 'llms.txt'), 'utf8').includes(`(https://matlyst-app.no${sti})`));
   });
 
