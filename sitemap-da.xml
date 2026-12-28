@@ -387,7 +387,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/da/hvor-meget-pr-person/fisk/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/fisk/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/hvor-meget-pr-person/fisk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/mengde-per-person/fisk/"/>
@@ -525,13 +525,13 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/da/juleaften/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/juleaften/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/da/juleaften/"/>
   </url>
   <url>
     <loc>https://matlyst-app.no/da/julefrokost/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/julebord/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/julbord/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/julefrokost/"/>
@@ -687,7 +687,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/da/kernetemperatur/oksefilet/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/kjernetemperatur/oksefilet/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/kernetemperatur/oksefilet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/kjernetemperatur/oksefilet/"/>
@@ -727,7 +727,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/da/madplan-app/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/ukemeny/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/veckomeny-app/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/madplan-app/"/>
@@ -868,6 +868,12 @@
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/nem-mad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/easy-dinner/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/easy-dinner/"/>
+  </url>
+  <url>
+    <loc>https://matlyst-app.no/da/nytaarsmiddag/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/nytaarsmiddag/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/da/nytaarsmiddag/"/>
   </url>
   <url>
     <loc>https://matlyst-app.no/da/om/</loc>

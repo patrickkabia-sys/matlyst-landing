@@ -1,0 +1,328 @@
+{
+  "hentet": "2026-12-28",
+  "hentetTekst": "28. december 2026",
+  "kilder": {
+    "fvst-koel": {
+      "navn": "Fødevarestyrelsen: Køl mad hurtigt ned i hjemmet",
+      "url": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/god-koekkenhygiejne/fem-raad-til-god-koekkenhygiejne/koel-mad-hurtigt-ned",
+      "dato": "ingen dato på siden, læst 28. december 2026"
+    },
+    "fvst-varm": {
+      "navn": "Fødevarestyrelsen: Varm mad ordentligt op i private hjem",
+      "url": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/god-koekkenhygiejne/fem-raad-til-god-koekkenhygiejne/varm-mad-ordentligt-op",
+      "dato": "ingen dato på siden, læst 28. december 2026"
+    },
+    "fvst-opto": {
+      "navn": "Fødevarestyrelsen: Optøning af mad",
+      "url": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/god-koekkenhygiejne/saadan-goer-du/optoening",
+      "dato": "ingen dato på siden, læst 28. december 2026"
+    },
+    "taenk-hold": {
+      "navn": "Forbrugerrådet Tænk: Stop madspild, få styr på holdbarhed og opbevaring af mad",
+      "url": "https://taenk.dk/forbrugerliv/mad-og-indkoeb/holdbarhed-opbevar-din-mad-saa-den-holder-laengere",
+      "dato": "30. september 2025"
+    },
+    "mv-aften": {
+      "navn": "Madens Verden: Nytårsaften, mad og opskrifter til nytår",
+      "url": "https://madensverden.dk/opskrifter-til-nytaarsaften/",
+      "dato": "opdateret 18. december 2026"
+    },
+    "mv-torsk": {
+      "navn": "Madens Verden: Kogt torsk, nytårstorsk",
+      "url": "https://madensverden.dk/kogt-torsk-nytaarstorsk/",
+      "dato": "opdateret 26. december 2023"
+    },
+    "mv-okse": {
+      "navn": "Madens Verden: Helstegt oksemørbrad",
+      "url": "https://madensverden.dk/helstegt-oksemoerbrad/",
+      "dato": "opdateret 15. april 2026"
+    },
+    "mv-sovs": {
+      "navn": "Madens Verden: Sennepssovs",
+      "url": "https://madensverden.dk/sennepssovs/",
+      "dato": "opdateret 26. december 2023"
+    },
+    "mv-krans": {
+      "navn": "Madens Verden: Kransekage med marcipan og glasur",
+      "url": "https://madensverden.dk/kransekage-opskrift/",
+      "dato": "opdateret 26. december 2017"
+    },
+    "mv-gaester": {
+      "navn": "Madens Verden: Mad til gæster, mængder pr. person og beregner",
+      "url": "https://madensverden.dk/mad-til-gaester/",
+      "dato": "opdateret 15. juli 2025"
+    },
+    "mv-person": {
+      "navn": "Madens Verden: Mad pr. person, hvor meget skal du beregne?",
+      "url": "https://madensverden.dk/mad-per-person-til-aftensmad/",
+      "dato": "opdateret 17. oktober 2025"
+    }
+  },
+  "tall": {
+    "fvst-kjol": {
+      "vis": "5 °C",
+      "kilde": "fvst-koel",
+      "hva": "køleskabets højeste temperatur: kød, pålæg, mejeriprodukter, ost og rester",
+      "sitat": "Kød, pålæg, mælkeprodukter, ost og rester fra middagen skal opbevares i køleskab ved højst +5°C."
+    },
+    "taenk-rester": {
+      "vis": "5 til 6 dage",
+      "kilde": "taenk-hold",
+      "hva": "tilberedt kød i køleskabet, varmet grundigt igennem og kølet hurtigt ned",
+      "sitat": "Kødet kan holde sig cirka 5-6 dage i køleskab, hvis det er varmet grundigt igennem, kølet hurtigt ned."
+    },
+    "g-kartofler": {
+      "vis": "150 g",
+      "kilde": "mv-gaester",
+      "hva": "kartofler pr. voksen, før skrælning",
+      "g": 150,
+      "sitat": "Kartofler | Ca. 150 g før skrælning"
+    },
+    "g-sovs": {
+      "vis": "1 dl",
+      "kilde": "mv-gaester",
+      "hva": "sovs pr. voksen",
+      "dl": 1,
+      "sitat": "Sovs | Ca. 1 dl"
+    },
+    "g-barn": {
+      "vis": "4 til 10 år",
+      "kilde": "mv-gaester",
+      "hva": "børn i denne alder regnes som en halv voksenportion",
+      "sitat": "Børn mellem cirka 4 og 10 år regnes som en halv voksenportion."
+    },
+    "hakket": {
+      "vis": "75 °C",
+      "kilde": "fvst-varm",
+      "hva": "laveste kernetemperatur i en hakkebøf",
+      "sitat": "Hakkebøffen er helt gennemstegt, når den er gennemvarm med en kernetemperatur på minimum 75 grader C."
+    },
+    "to-vaegt": {
+      "vis": "1 kg",
+      "kilde": "mv-torsk",
+      "hva": "vægten på torsken i opskriften, cirka",
+      "g": 1000,
+      "sitat": "▢ 1 torsk (på ca. 1 kilo)"
+    },
+    "to-pers": {
+      "vis": "4 personer",
+      "kilde": "mv-torsk",
+      "hva": "antal personer i opskriften",
+      "n": 4,
+      "sitat": "Antal: 4 personer"
+    },
+    "to-kog": {
+      "vis": "3 minutter",
+      "kilde": "mv-torsk",
+      "hva": "kogetid for torsken",
+      "min": 3,
+      "sitat": "I denne opskrift koges en torsk på omkring et kilo i 3 minutter og trækker derefter ca. 12 minutter i det varme vand under låg."
+    },
+    "to-traek": {
+      "vis": "12 minutter",
+      "kilde": "mv-torsk",
+      "hva": "trækketid under låg uden varme, cirka",
+      "min": 12,
+      "sitat": "I denne opskrift koges en torsk på omkring et kilo i 3 minutter og trækker derefter ca. 12 minutter i det varme vand under låg."
+    },
+    "to-vand": {
+      "vis": "4 liter",
+      "kilde": "mv-torsk",
+      "hva": "vand til en torsk på cirka et kilo",
+      "sitat": "Kom 4 l vand, 4 spsk. salt, 10 sorte peberkorn, 2 laurbærblade og 2 spsk. æbleeddike i en gryde"
+    },
+    "to-filet": {
+      "vis": "200 til 250 g",
+      "kilde": "mv-person",
+      "hva": "mager fisk som torsk pr. person, når fisken er hoveddelen af måltidet",
+      "sitat": "Til en mager fisk som torsk kan du eventuelt beregne 200-250 gram, hvis fisken er hoveddelen af måltidet, og der ikke er meget andet tilbehør."
+    },
+    "ok-vaegt": {
+      "vis": "800 g",
+      "kilde": "mv-okse",
+      "hva": "afpudset oksemørbrad i opskriften",
+      "g": 800,
+      "sitat": "▢ 800 g oksemørbrad (afpudset )"
+    },
+    "ok-pers": {
+      "vis": "4 personer",
+      "kilde": "mv-okse",
+      "hva": "antal personer i opskriften",
+      "n": 4,
+      "sitat": "Antal: 4 personer"
+    },
+    "ok-pp": {
+      "vis": "200 g",
+      "kilde": "mv-okse",
+      "hva": "afpudset oksemørbrad pr. voksen, det høje tal",
+      "g": 200,
+      "sitat": "Jeg beregner cirka 180-200 g afpudset oksemørbrad pr. voksen"
+    },
+    "ok-salt": {
+      "vis": "30 minutter",
+      "kilde": "mv-okse",
+      "hva": "hvile med salt inden bruning",
+      "sitat": "Jeg salter kødet og lader det hvile i cirka 30 minutter inden bruningen."
+    },
+    "ok-tid": {
+      "vis": "20 minutter",
+      "kilde": "mv-okse",
+      "hva": "tid i ovnen for cirka 800 g, omkring",
+      "min": 20,
+      "sitat": "En oksemørbrad på cirka 800 g skal som udgangspunkt have omkring 20 minutter ved 200 grader almindelig over- og undervarme."
+    },
+    "ok-ovn": {
+      "vis": "200 °C",
+      "kilde": "mv-okse",
+      "hva": "ovntemperatur, over- og undervarme",
+      "sitat": "En oksemørbrad på cirka 800 g skal som udgangspunkt have omkring 20 minutter ved 200 grader almindelig over- og undervarme."
+    },
+    "ok-kerne": {
+      "vis": "57 °C",
+      "kilde": "mv-okse",
+      "hva": "kernetemperatur, når oksemørbraden tages ud",
+      "sitat": "Jeg tager kødet ud ved en kernetemperatur på 57 grader, som angivet i opskriften."
+    },
+    "ok-hvile": {
+      "vis": "15 minutter",
+      "kilde": "mv-okse",
+      "hva": "hviletid efter ovnen, cirka",
+      "min": 15,
+      "sitat": "Når oksemørbraden er færdigstegt, skal den hvile i cirka 15 minutter."
+    },
+    "kr-stk": {
+      "vis": "12 stykker",
+      "kilde": "mv-krans",
+      "hva": "antal stykker i opskriften",
+      "sitat": "Antal: 12 stykker"
+    },
+    "kr-marcipan": {
+      "vis": "250 g",
+      "kilde": "mv-krans",
+      "hva": "ren rå marcipan til opskriften",
+      "sitat": "▢ 250 g marcipan (ren rå marcipan)"
+    },
+    "kr-ringe": {
+      "vis": "10 ringe",
+      "kilde": "mv-krans",
+      "hva": "størrelsen på kransekagetårnet",
+      "sitat": "Til et tårn med 10 ringe skal du bruge: 750 g ren rå marcipan"
+    },
+    "kr-taarn": {
+      "vis": "750 g",
+      "kilde": "mv-krans",
+      "hva": "ren rå marcipan til tårnet",
+      "sitat": "Til et tårn med 10 ringe skal du bruge: 750 g ren rå marcipan"
+    }
+  },
+  "tekst": {
+    "fvst-overfyld": {
+      "kilde": "fvst-koel",
+      "sitat": "Sørg for ikke at overfylde køleskabet, så den kolde luft kan cirkulere omkring madvarerne."
+    },
+    "fvst-tjek": {
+      "kilde": "fvst-koel",
+      "sitat": "Tjek jævnligt, at temperaturen i køleskabet er højst +5°C."
+    },
+    "fvst-fjerkrae": {
+      "kilde": "fvst-varm",
+      "sitat": "Fisk og fjerkræ bør også være helt gennemstegt."
+    },
+    "fvst-opto": {
+      "kilde": "fvst-opto",
+      "sitat": "Hvis du vil tø frosne madvarer op, bør det være i køleskabet."
+    },
+    "fvst-hele": {
+      "kilde": "fvst-varm",
+      "sitat": "Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet. Derfor behøver stege som f.eks. roastbeef og svinekam ikke at blive gennemstegt."
+    },
+    "af-menu": {
+      "kilde": "mv-aften",
+      "sitat": "I modsætning til juleaften er der ikke én bestemt menu, som de fleste danskere spiser nytårsaften."
+    },
+    "af-torsk": {
+      "kilde": "mv-aften",
+      "sitat": "Kogt torsk med sennepssovs er en gammel dansk nytårstradition."
+    },
+    "af-okse": {
+      "kilde": "mv-aften",
+      "sitat": "Oksemørbrad med festligt tilbehør."
+    },
+    "af-soender": {
+      "kilde": "mv-aften",
+      "sitat": "I Sønderjylland serveres ofte hamburgerryg, kålpølser, grønlangkål og brunede kartofler."
+    },
+    "af-midnat": {
+      "kilde": "mv-aften",
+      "sitat": "Når klokken slår 12, er der tradition for at skåle det nye år ind med bobler og et stykke kransekage."
+    },
+    "af-dessert": {
+      "kilde": "mv-aften",
+      "sitat": "Fordelen ved mange af disse desserter er, at de kan laves dagen før og blot skal anrettes inden servering."
+    },
+    "af-tale": {
+      "kilde": "mv-aften",
+      "sitat": "For mange begynder nytårsaften klokken 18, hvor vi samles omkring fjernsynet"
+    },
+    "af-alkoholfri": {
+      "kilde": "mv-aften",
+      "sitat": "Du kan også servere alkoholfrie bobler eller en god æblemost."
+    },
+    "to-fileter": {
+      "kilde": "mv-torsk",
+      "sitat": "Bruger du små fileter eller torskeloins, skal du være opmærksom på, at de bliver færdige hurtigere."
+    },
+    "to-tilbehoer": {
+      "kilde": "mv-torsk",
+      "sitat": "Kogte kartofler og sennepssovs er klassisk. Hakket æg, peberrod, rødbeder, citron og persille kan også serveres til."
+    },
+    "to-rester": {
+      "kilde": "mv-torsk",
+      "sitat": "Resterne kan bruges kolde i eksempelvis en fiskesalat eller varmes forsigtigt op"
+    },
+    "to-dagen": {
+      "kilde": "mv-torsk",
+      "sitat": "Jeg foretrækker at servere den direkte fra gryden. Torsk kan gemmes på køl, men konsistensen er bedst umiddelbart efter tilberedningen."
+    },
+    "ok-smoer": {
+      "kilde": "mv-okse",
+      "sitat": "Jeg bruner mørbraden grundigt i smør på en varm pande og steger den derefter færdig i ovnen."
+    },
+    "ok-tykkelse": {
+      "kilde": "mv-okse",
+      "sitat": "men tykkelsen betyder mere end vægten."
+    },
+    "ok-termo": {
+      "kilde": "mv-okse",
+      "sitat": "Mit vigtigste råd er at bruge et stegetermometer."
+    },
+    "ok-pakke": {
+      "kilde": "mv-okse",
+      "sitat": "Læg den på et skærebræt, og lad den hvile uden at pakke den tæt ind i alufolie."
+    },
+    "ok-foer": {
+      "kilde": "mv-okse",
+      "sitat": "Du kan afpudse mørbraden tidligere på dagen og forberede alt tilbehøret."
+    },
+    "ok-rester": {
+      "kilde": "mv-okse",
+      "sitat": "Rester kan opbevares tildækket i køleskabet og eksempelvis bruges kolde i en salat eller sandwich dagen efter."
+    },
+    "ok-krydderi": {
+      "kilde": "mv-okse",
+      "sitat": "Krydr med friskkværnet peber og frisk timian eller rosmarin."
+    },
+    "so-ingredienser": {
+      "kilde": "mv-sovs",
+      "sitat": "Du skal blot bruge smør, hvedemel, mælk og sennep samt lidt salt og peber."
+    },
+    "kr-frys": {
+      "kilde": "mv-krans",
+      "sitat": "Du kan med fordel bage kransekagen flere dage inden nytår og fryse den ned. Jeg anbefaler dog at vente med den hvide glasur, til kransekagen er tøet helt op."
+    },
+    "kr-ingredienser": {
+      "kilde": "mv-krans",
+      "sitat": "Jeg ælter 250 g ren rå marcipan sammen med 100 g flormelis og 30 g pasteuriseret æggehvide."
+    }
+  }
+}

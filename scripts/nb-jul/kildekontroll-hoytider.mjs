@@ -1,5 +1,5 @@
 // Kontroll mot kilden for høytidssidene (nb, sv, da): hvert sitat i markedets datafil skal stå ordrett på kildesiden.
-// Bruk: node scripts/nb-jul/kildekontroll-hoytider.mjs [nb|sv|da]   (nett kreves; avvik skrives og koden blir 1)
+// Bruk: node scripts/nb-jul/kildekontroll-hoytider.mjs [nb|sv|da|da-nytaar]   (nett kreves; avvik skrives og koden blir 1)
 // Svensk og dansk: sidene i scripts/sv-jul/ og scripts/da-jul/ bruker samme kontroll mot sin egen datafil. Svenske og danske kilder hentes med curl-fallback (Arla svarer 404 på Node sin fetch).
 import { fileURLToPath } from 'node:url';
 import { hent, kildetekst } from '../familier/holdbarhet/kildekontroll.mjs';
@@ -21,7 +21,8 @@ export function avvik(data, tekster) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const DATA = lagMarked(process.argv[2] ?? 'nb').DATA;
+  const valg = process.argv[2] ?? 'nb';
+  const DATA = valg === 'da-nytaar' ? (await import('../da-jul/felles-da.mjs')).NYTAAR.DATA : lagMarked(valg).DATA;
   const tekster = {};
   for (const [id, k] of Object.entries(DATA.kilder)) tekster[id] = kildetekst((await hent(k.url, id)).toString('utf8'));
   const liste = avvik(DATA, tekster);

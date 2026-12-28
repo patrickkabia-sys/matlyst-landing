@@ -58,7 +58,7 @@ test('villede hull står i egen del og er tatt ut av «Hull»; ingen hull står 
   assert.ok(VILLEDE_HULL.length >= 5);
   const v = villet(doc);
   const h = hull(doc);
-  for (const [gruppe, sprak] of [['hoytider', 'nb, sv, da'], ['juleaften', 'nb, sv, en'], ['julemiddag', 'sv, da, en'], ['nyttarsmiddag', 'da'], ['nyttarsmiddag', 'en'], ['julebord', 'en']]) {
+  for (const [gruppe, sprak] of [['hoytider', 'nb, sv, da'], ['juleaften', 'nb, sv, en'], ['julemiddag', 'sv, da, en'], ['nyttarsmiddag', 'da'], ['nyttarsmiddag', 'en'], ['nytaarsmiddag', 'nb, sv, en'], ['julebord', 'en']]) {
     assert.match(v, new RegExp(`^\\| ${gruppe} \\| ${sprak} \\| hele gruppa \\| \\S`, 'mu'), `${gruppe} ${sprak} mangler i Villet`);
     assert.doesNotMatch(h, new RegExp(`^\\| ${gruppe} \\|`, 'mu'), `${gruppe} står fortsatt i Hull`);
   }

@@ -25,9 +25,10 @@ export const tabell = (hode, rader) => `<table><thead><tr>${hode.map((h) => `<th
 export const kg = (g) => (g >= 1000 ? `${String(Math.round(g) / 1000).replace('.', ',')} kg` : `${Math.round(g)} g`);
 export const dl = (x) => `${String(x).replace('.', ',')} dl`;
 
-/** Alt som er felles for en høytidsside, for ett marked: datafil, kildekort, skjema, tellere. `lagSide()` gir tellerne for én sidevariant. */
-export function lagMarked(sprak = 'nb') {
-  const T = TEKST[sprak];
+/** Alt som er felles for en høytidsside, for ett marked: datafil, kildekort, skjema, tellere. `lagSide()` gir tellerne for én sidevariant.
+ *  `egen` kan bytte datafil og kildeintro for en side som har egne kilder med egen lesedato (scripts/da-jul/felles-da.mjs, NYTAAR). */
+export function lagMarked(sprak = 'nb', egen = {}) {
+  const T = { ...TEKST[sprak], ...egen };
   const DATA = JSON.parse(readFileSync(new URL(T.fil, import.meta.url), 'utf8'));
   const HENTET = DATA.hentet;
   const HENTET_TEKST = DATA.hentetTekst;
