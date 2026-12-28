@@ -190,6 +190,13 @@
       "aar": 2024,
       "adresse": "https://www.matprat.no/artikler/tema/wagyu---verdens-beste-biff/",
       "hentet": "2026-12-28"
+    },
+    "mt-parasitt": {
+      "navn": "Krav som gjelder parasitter for fiskerivarer som skal spises rå eller nesten rå",
+      "utgiver": "Mattilsynet",
+      "aar": 2025,
+      "adresse": "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/fisk-og-sjomat/krav-som-gjelder-parasitter-for-fiskerivarer-som-skal-spises-ra-eller-nesten-ra",
+      "hentet": "2026-12-28"
     }
   },
   "rader": [
@@ -510,7 +517,7 @@
       "navn": "Svinestek",
       "status": "kontrollert",
       "kontrollert": "2026-11-21",
-      "oppdatert": "2026-11-21",
+      "oppdatert": "2026-12-28",
       "tall": {
         "mt-gjennom": {
           "verdi": 75,
@@ -586,7 +593,8 @@
         }
       },
       "tekst": {
-        "svin-ferdig": "mp-svinestek|Stikk et steketermometer inn i den tykkeste delen av steken."
+        "svin-ferdig": "mp-svinestek|Stikk et steketermometer inn i den tykkeste delen av steken.",
+        "mt-grill": "mt-sommer|Ved steiking av heile kjøttstykke som biff og kotelettar er det nok at overflatene blir godt steikte, fordi det er her bakteriane finst på kjøttet."
       }
     },
     {
@@ -1241,7 +1249,7 @@
       "navn": "Laks",
       "status": "kontrollert",
       "kontrollert": "2026-11-21",
-      "oppdatert": "2026-11-21",
+      "oppdatert": "2026-12-28",
       "tall": {
         "fisk": {
           "verdi": 60,
@@ -1290,11 +1298,19 @@
           "enhet": "°C",
           "kilde": "mp-fisk-kjokken",
           "merknad": "Kjernetemperaturen er ca. 60 °C og noe lavere for enkelte fiskeslag, og om du vil at fisken ikke skal være helt gjennomstekt."
+        },
+        "parasitt": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mt-parasitt",
+          "merknad": "Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter."
         }
       },
       "tekst": {
         "laks-rosa": "mp-fisk-kjokken|Laksekjøttet skal være blekrosa, eventuelt med en liten rå kjerne hvis du ønsker det.",
-        "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press."
+        "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press.",
+        "parasitt": "mt-parasitt|Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter.",
+        "frys": "mt-parasitt|For å drepe parasittene, skal temperaturen senkes i alle deler av fisken: -20 °C i minst 24 timer, eller -35 °C i minst 15 timer."
       }
     },
     {
@@ -1303,7 +1319,7 @@
       "navn": "Torsk",
       "status": "kontrollert",
       "kontrollert": "2026-11-21",
-      "oppdatert": "2026-11-21",
+      "oppdatert": "2026-12-28",
       "tall": {
         "fisk": {
           "verdi": 60,
@@ -1352,10 +1368,18 @@
           "enhet": "°C",
           "kilde": "mp-torsk",
           "merknad": "Sett fisken midt i ovnen på 180 °C og stek i 8-12 minutter, avhengig av tykkelsen på fiskestykkene."
+        },
+        "parasitt": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mt-parasitt",
+          "merknad": "Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter."
         }
       },
       "tekst": {
-        "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press."
+        "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press.",
+        "parasitt": "mt-parasitt|Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter.",
+        "frys": "mt-parasitt|For å drepe parasittene, skal temperaturen senkes i alle deler av fisken: -20 °C i minst 24 timer, eller -35 °C i minst 15 timer."
       }
     },
     {
@@ -1652,6 +1676,18 @@
           "enhet": "°C",
           "kilde": "mp-flank",
           "merknad": "for medium rosa bør det ligge mellom 55 og 60 °C."
+        },
+        "side-min": {
+          "verdi": 2,
+          "enhet": "minutter",
+          "kilde": "mp-flank",
+          "merknad": "Stek det i en varm panne med litt olje og smør på middels høy varme i 2–3 minutter på hver side."
+        },
+        "side-maks": {
+          "verdi": 3,
+          "enhet": "minutter",
+          "kilde": "mp-flank",
+          "merknad": "Stek det i en varm panne med litt olje og smør på middels høy varme i 2–3 minutter på hver side."
         }
       },
       "tekst": {
@@ -1683,6 +1719,7 @@
       },
       "tekst": {
         "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
+        "tykk": "mp-wagyu|Tykkelsen på stykkene som skal tilberedes bør være 1 ½ - 2 cm",
         "hva": "mp-wagyu|Dette er storfekjøtt særklasse, med en fettmarmorering så pen at det nesten er hvitt",
         "tid": "mp-wagyu|Steketiden er kort, 1 ½ - 2 minutter på hver side holder.",
         "panne": "mp-wagyu|På grunn av fettinnholdet i kjøttet er det ikke nødvendig med fett i pannen."

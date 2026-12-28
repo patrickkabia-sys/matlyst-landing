@@ -2,7 +2,8 @@
 // Gäller källan nötkött i allmänhet och inte just detaljen, står det i texten. Stekgraderna är kvalitetsråd, inte säkerhetsråd.
 const INNER = '/sv/innertemperatur/';
 const I = (slug, text) => [`${INNER}${slug}/`, text];
-const YTA = (h) => [h.s('omalet'), h.s('yta')];
+const YTA = (h) => [h.s('lmv'), h.s('gravid'), h.s('omalet'), h.s('yta')];
+const YTAN = (h) => `För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, skriver ${h.k('lmv-grilla')}.`;
 const SMAK = 'Stekgraden handlar om hur du vill ha köttet. Säkerheten gäller ytan, se ovan.';
 const MAT = (h) => [`Om termometern: ${h.s('tjockaste')}`, h.s('digital')];
 const GRAD = [['Rare', 'rare'], ['Medium', 'medium'], ['Well done', 'well']];
@@ -16,7 +17,7 @@ const egen = ({ ord, h1, spm, kilde, rader = GRAD, ledd, ekstra, faq, lenker, gr
   title: h1,
   h1,
   description: `Svenskt Kött anger för ${ord}: ${gradTekst(h)}.`,
-  lead: `För ${ord} anger ${h.k(kilde)} ${gradTekst(h)}.${ledd ? ` ${ledd(h)}` : ''}`,
+  lead: `För ${ord} anger ${h.k(kilde)} ${gradTekst(h)}.${ledd ? ` ${ledd(h)}` : ''} ${YTAN(h)}`,
   kilder: [...YTA(h), ...ekstra(h), ...MAT(h)],
   tabell: { tittel: spm, kilde, intro: `${h.k(kilde)} anger de här innertemperaturerna för ${ord}. ${SMAK}`, kolonner: ['Stekgrad', 'Innertemperatur'], rader },
   faq: faq(h),
@@ -29,7 +30,7 @@ const allmen = ({ ord, h1, spm, description, lead, ekstra, faq, lenker }) => (h)
   title: h1,
   h1,
   description: description(h),
-  lead: lead(h),
+  lead: `${lead(h)} ${YTAN(h)}`,
   kilder: [...YTA(h), ...ekstra(h), ...MAT(h)],
   tabell: {
     tittel: spm, kilde: 'sktemp', kolonner: ['Stekgrad', 'Innertemperatur'],
@@ -71,8 +72,8 @@ export const STYKKER = {
   }),
   roastbiff: egen({
     ord: 'rostbiff', h1: 'Innertemperatur rostbiff', spm: 'Hur varm ska en rostbiff vara?', kilde: 'sk-rostbiff',
-    ekstra: (h) => [`För riktigt rött kött anger ${h.k('sk-rostbiff')} även ${h.t('rott')}.`, `Om mängd: samma sida räknar ${h.t('port')} per person, oavsett om köttet är helt, skivat eller i strimlor.`],
-    faq: (h) => [['Vilken temperatur ger rosa rostbiff?', `${h.k('sk-rostbiff')} anger ${h.t('medium')} för medium.`], ['Hur mycket rostbiff per person?', `${h.k('sk-rostbiff')} anger ${h.t('port')}.`]],
+    ekstra: (h) => [`För riktigt rött kött anger ${h.k('sk-rostbiff')} även ${h.t('rott')}, och ${h.t('rosa')} för mediumstekt, rosa kött.`, `Om mängd: samma sida räknar ${h.t('port')} per person, oavsett om köttet är helt, skivat eller i strimlor.`],
+    faq: (h) => [['Vilken temperatur ger rosa rostbiff?', `${h.t('rosa')} ger mediumstekt, rosa kött, skriver ${h.k('sk-rostbiff')}. Tabellen på samma sida anger medium ${h.t('medium')}.`], ['Hur mycket rostbiff per person?', `${h.k('sk-rostbiff')} anger ${h.t('port')}.`]],
     lenker: [['oxfile', 'Innertemperatur oxfilé'], ['picanha', 'Innertemperatur picanha']],
   }),
   culotte: egen({
@@ -88,12 +89,11 @@ export const STYKKER = {
     faq: (h) => [['Vilken innertemperatur har medium flankstek?', `${h.k('sk-flankstek')} anger ${h.t('medium')}.`], ['Hur ska flankstek tillagas?', h.s('snabb')]],
     lenker: [['picanha', 'Innertemperatur picanha'], ['entrecote', 'Innertemperatur entrecôte']],
   }),
-  't-bone': allmen({
-    ord: 'T-bone', h1: 'Innertemperatur T-bone', spm: 'Hur varm ska en T-bone vara?',
-    description: (h) => `T-bone är en biff med ben. För nötkött anger Svenskt Kött medium ${h.t('medium')} och genomstekt ${h.t('genomstekt')}.`,
-    lead: (h) => `T-bensstek räknas till biff med ben, och för omalet nötkött anger ${h.k('sktemp')} medium ${h.t('medium')} och genomstekt ${h.t('genomstekt')}.`,
+  't-bone': egen({
+    ord: 'T-bone', h1: 'Innertemperatur T-bone', spm: 'Hur varm ska en T-bone vara?', kilde: 'sk-ryggbiff',
+    ledd: (h) => `Sidan gäller biff och listar T-bensstek som biff med ben.`,
     ekstra: (h) => [`${h.k('sk-ryggbiff')} listar T-bensstek under rubriken för biff med ben.`, `För biff med ben räknar samma sida med ${h.t('ben')} per person.`],
-    faq: (h) => [['Vilken temperatur har en medium T-bone?', `${h.k('sktemp')} anger ${h.t('medium')} för medium nötkött.`], ['Hur mycket biff med ben per person?', `${h.k('sk-ryggbiff')} anger ${h.t('ben')} för biff med ben.`]],
+    faq: (h) => [['Vilken temperatur har en medium T-bone?', `${h.t('medium')} är medium för biff, enligt ${h.k('sk-ryggbiff')}.`], ['Hur mycket biff med ben per person?', `${h.t('ben')} per person, enligt ${h.k('sk-ryggbiff')}.`]],
     lenker: [['tomahawk', 'Innertemperatur tomahawk'], ['ryggbiff', 'Innertemperatur ryggbiff']],
   }),
   wagyu: allmen({

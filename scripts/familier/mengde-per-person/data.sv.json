@@ -40,35 +40,35 @@
     "skinkop": {
       "navn": "Inköpsmängd per portion",
       "utgiver": "Svenskt Kött",
-      "aar": 2026,
+      "aar": 2020,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/kopa-kott/inkopsmangd-per-portion/",
       "hentet": "2026-12-16"
     },
     "sknot": {
       "navn": "Köpa nötkött",
       "utgiver": "Svenskt Kött",
-      "aar": 2026,
+      "aar": 2020,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/kopa-kott/att-kopa-notkott/",
       "hentet": "2026-12-16"
     },
     "skgris": {
       "navn": "Köpa griskött",
       "utgiver": "Svenskt Kött",
-      "aar": 2026,
+      "aar": 2020,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/kopa-kott/att-kopa-griskott/",
       "hentet": "2026-12-16"
     },
     "sklamm": {
       "navn": "Köpa lammkött",
       "utgiver": "Svenskt Kött",
-      "aar": 2026,
+      "aar": 2020,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/kopa-kott/kopa-lammkott/",
       "hentet": "2026-12-16"
     },
     "skjul": {
       "navn": "Allt du vill veta om julskinka",
       "utgiver": "Svenskt Kött",
-      "aar": 2026,
+      "aar": 2025,
       "adresse": "https://svensktkott.se/aktuellt/allt-du-vill-veta-om-julskinka/",
       "hentet": "2026-12-16"
     },
@@ -110,7 +110,7 @@
     "skkalv": {
       "navn": "Köpa kalvkött",
       "utgiver": "Svenskt Kött",
-      "aar": 2026,
+      "aar": 2021,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/kopa-kott/att-kopa-kalvkott/",
       "hentet": "2026-12-16"
     }

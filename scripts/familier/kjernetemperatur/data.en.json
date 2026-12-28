@@ -1126,13 +1126,42 @@
           "enhet": "inches",
           "kilde": "bw-grill",
           "merknad": "1-1/2 inches ** 16 to 20 15 to 19"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "notemr": {
+          "verdi": 140,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "temperature(s) reaches 140°F for"
+        },
+        "notemed": {
+          "verdi": 155,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "medium rare; 155°F for medium"
+        },
+        "stand": {
+          "verdi": 5,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "doneness. Let stand 5 minutes."
         }
       },
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "usda": "cab-done|The USDA recommends steaks and roasts be cooked to 145° F (medium) and then rested for at least 3 minutes.",
-        "pull": "cab-done|Remove steaks and burgers from heat when thermometer registers 5° F lower than desired doneness."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
       }
     },
     {
@@ -1274,13 +1303,42 @@
           "enhet": "inches",
           "kilde": "bw-grill",
           "merknad": "1-1/2 inches ** 19 to 24 20 to 25"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "notemr": {
+          "verdi": 140,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "temperature(s) reaches 140°F for"
+        },
+        "notemed": {
+          "verdi": 155,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "medium rare; 155°F for medium"
+        },
+        "stand": {
+          "verdi": 5,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "doneness. Let stand 5 minutes."
         }
       },
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "usda": "cab-done|The USDA recommends steaks and roasts be cooked to 145° F (medium) and then rested for at least 3 minutes.",
-        "pull": "cab-done|Remove steaks and burgers from heat when thermometer registers 5° F lower than desired doneness."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
       }
     },
     {
@@ -1337,8 +1395,7 @@
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "pink": "fsis-done|A consumer would not be able to determine if a roast that was pink in the center had reached the safe temperature of 145 °F without a food thermometer.",
-        "usda": "cab-done|The USDA recommends steaks and roasts be cooked to 145° F (medium) and then rested for at least 3 minutes.",
-        "pull": "cab-done|Remove steaks and burgers from heat when thermometer registers 5° F lower than desired doneness."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
       }
     },
     {
@@ -1480,13 +1537,42 @@
           "enhet": "inches",
           "kilde": "bw-grill",
           "merknad": "1-1/2 inches ** 14 to 18 16 to 20"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "notemr": {
+          "verdi": 140,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "temperature(s) reaches 140°F for"
+        },
+        "notemed": {
+          "verdi": 155,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "medium rare; 155°F for medium"
+        },
+        "stand": {
+          "verdi": 5,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "doneness. Let stand 5 minutes."
         }
       },
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "usda": "cab-done|The USDA recommends steaks and roasts be cooked to 145° F (medium) and then rested for at least 3 minutes.",
-        "pull": "cab-done|Remove steaks and burgers from heat when thermometer registers 5° F lower than desired doneness."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
       }
     },
     {
@@ -1598,13 +1684,24 @@
           "enhet": "inches",
           "kilde": "bw-grill",
           "merknad": "1 inch 11 to 14 11 to 15"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
         }
       },
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "usda": "cab-done|The USDA recommends steaks and roasts be cooked to 145° F (medium) and then rested for at least 3 minutes.",
-        "pull": "cab-done|Remove steaks and burgers from heat when thermometer registers 5° F lower than desired doneness."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
       }
     },
     {
@@ -1686,13 +1783,24 @@
           "enhet": "ounces",
           "kilde": "bw-grill",
           "merknad": "Flat Iron Steak 8 oz each 10 to 14 12 to 16"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
         }
       },
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "usda": "cab-done|The USDA recommends steaks and roasts be cooked to 145° F (medium) and then rested for at least 3 minutes.",
-        "pull": "cab-done|Remove steaks and burgers from heat when thermometer registers 5° F lower than desired doneness."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
       }
     },
     {
@@ -1780,13 +1888,24 @@
           "enhet": "pounds",
           "kilde": "bw-grill",
           "merknad": "Flank Steak (marinate) 1-1/2 to 2 pounds 11 to 16 16 to 21"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
         }
       },
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "usda": "cab-done|The USDA recommends steaks and roasts be cooked to 145° F (medium) and then rested for at least 3 minutes.",
-        "pull": "cab-done|Remove steaks and burgers from heat when thermometer registers 5° F lower than desired doneness."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
       }
     },
     {
@@ -1844,8 +1963,7 @@
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
         "varies": "fsis-beef|Remember that appliances and outdoor grills can vary in heat.",
-        "usda": "cab-done|The USDA recommends steaks and roasts be cooked to 145° F (medium) and then rested for at least 3 minutes.",
-        "pull": "cab-done|Remove steaks and burgers from heat when thermometer registers 5° F lower than desired doneness."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
       }
     }
   ]

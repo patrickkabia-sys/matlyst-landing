@@ -11,7 +11,7 @@ import { NORSKE_RESTORD } from './hjelp/restord.mjs';
 import { synligTekst, tallUtenforData } from './hjelp/familievakt.mjs';
 
 const ROT = { holdbarhet: 'holdbarhed/', frysing: 'kan-man-fryse/', kjernetemperatur: 'kernetemperatur/' };
-const ANTALL = { holdbarhet: 11, frysing: 9, kjernetemperatur: 21 };
+const ANTALL = { holdbarhet: 11, frysing: 9, kjernetemperatur: 20 };
 const FAM = Object.keys(ROT);
 const familie = (id) => FAMILIER.find((f) => f.id === id);
 const data = (id) => lesData(fileURLToPath(familie(id).mappe), 'da');

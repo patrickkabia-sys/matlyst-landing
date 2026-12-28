@@ -170,7 +170,7 @@ export const TEKST = {
       ['Hvilken kernetemperatur har en medium bøf?', `${h.k('mv-kerne')} skriver ${h.t('medium')} for medium.`],
       ['Hvilken kernetemperatur har en gennemstegt bøf?', `${h.k('mv-kerne')} skriver ${h.t('gennem')} for gennemstegt.`],
     ],
-    andre: [K('t-bone', 'Kernetemperatur t-bone'), K('tomahawk', 'Kernetemperatur tomahawk'), K('cote-de-boeuf', 'Kernetemperatur côte de boeuf'), K('wagyu', 'Kernetemperatur wagyu'), K('oksefilet', 'Kernetemperatur oksefilet'), K('roastbeef', 'Kernetemperatur roastbeef')],
+    andre: [K('t-bone', 'Kernetemperatur t-bone'), K('tomahawk', 'Kernetemperatur tomahawk'), K('cote-de-boeuf', 'Kernetemperatur côte de boeuf'), K('oksefilet', 'Kernetemperatur oksefilet'), K('roastbeef', 'Kernetemperatur roastbeef')],
   }),
 
   roastbiff: (h) => ({

@@ -44,7 +44,7 @@ export const TEKST = {
     ord: 'julskinka',
     title: 'Julskinka: hur länge och till vilken innertemperatur?',
     h1: 'Julskinka: hur länge och till vilken innertemperatur?',
-    description: `Svenskt Kött (2026) räknar med ${h.t('tid')} skinka. Termometern visar ${h.t('saftig')} för saftig, ${h.t('perfekt')} för perfekt och ${h.t('valtillagad')} för väl tillagad.`,
+    description: `${h.k((h.rad.tall['tid'] ?? h.rad.tall['tid-min']).kilde)} räknar med ${h.t('tid')} skinka. Termometern visar ${h.t('saftig')} för saftig, ${h.t('perfekt')} för perfekt och ${h.t('valtillagad')} för väl tillagad.`,
     lead: `${h.k('skjul')} räknar med ${h.t('tid')} skinka, beroende på form och storlek. För innertemperaturen anger källan ${h.t('perfekt')} som perfekt.`,
     kilder: [
       `Om temperaturen: ${h.k('skjul')} anger ${h.t('saftig')} för riktigt saftig skinka, ${h.t('perfekt')} för perfekt och ${h.t('valtillagad')} för väl tillagad.`,
@@ -60,7 +60,7 @@ export const TEKST = {
     faq: [
       ['Hur länge ska julskinkan vara i ugnen?', `${h.k('skjul')} räknar med ${h.t('tid')}, beroende på form och storlek.`],
       ['Vilken innertemperatur ska julskinkan ha?', `${h.k('skjul')} anger ${h.t('saftig')} för riktigt saftig, ${h.t('perfekt')} för perfekt och ${h.t('valtillagad')} för väl tillagad.`],
-      ['Hur länge ska julskinkan sjuda?', `${h.k('skkokt')} anger ${h.t('sjud')} per kilo.`],
+      ['Hur länge ska julskinkan sjuda?', `${h.k('skkokt')} anger ${h.t('sjud')}.`],
     ],
     soster: [`${INNER}`, 'Innertemperatur för kött och fågel'],
     andre: [L('kalkon', 'Hur länge ska kalkonen vara i ugnen?'), L('flaskstek', 'Fläskstek: tid och temperatur'), ['/sv/julbord/', 'Julbord hemma: planering, mängder och inköpslista']],

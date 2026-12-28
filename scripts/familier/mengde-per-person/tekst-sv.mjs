@@ -78,7 +78,7 @@ export const TEKST = {
     tekst: (h) => ({
       title: 'Hur mycket kött per person? Kalkylator och tabell',
       h1: 'Hur mycket kött per person?',
-      description: `Svenskt Kött (2026): ${h.r('benfritt-min', 'benfritt-maks')} benfritt kött per portion, ${h.r('ben-min', 'ben-maks')} med ben. Kalkylator, tabell för 2 till 12 personer och källa.`,
+      description: `Svenskt Kött (2020): ${h.r('benfritt-min', 'benfritt-maks')} benfritt kött per portion, ${h.r('ben-min', 'ben-maks')} med ben. Kalkylator, tabell för 2 till 12 personer och källa.`,
       lead: `Svenskt Kött anger ${h.r('benfritt-min', 'benfritt-maks')} benfritt kött per portion, och mer när köttet har ben. Skriv in hur många som ska äta, så får du hela mängden.`,
       svar: `<b>${h.r('benfritt-min', 'benfritt-maks')} benfritt kött per person</b>, ${h.r('ben-min', 'ben-maks')} med ben och ${h.r('mben-min', 'mben-maks')} med mycket ben. Till 4 personer blir det ${h.sumR('benfritt-min', 'benfritt-maks', 4)} benfritt.`,
       avsnitt: [
@@ -98,7 +98,7 @@ export const TEKST = {
     tekst: (h) => ({
       title: 'Hur mycket biff och nötkött per person? Kalkylator och tabell',
       h1: 'Hur mycket biff och nötkött per person?',
-      description: `Svenskt Kött (2026): ${h.t('biff-utan')} biff utan kappa och ${h.t('file')} oxfilé per person. Kalkylator, tabell för 2 till 12 personer och källa.`,
+      description: `Svenskt Kött (2020): ${h.t('biff-utan')} biff utan kappa och ${h.t('file')} oxfilé per person. Kalkylator, tabell för 2 till 12 personer och källa.`,
       lead: `Svenskt Kött anger ${h.t('biff-utan')} biff utan kappa, ${h.t('entre')} entrecôte och ${h.t('file')} oxfilé per person. Skriv in hur många som ska äta, så får du hela mängden.`,
       svar: `<b>${h.t('biff-utan')} biff utan kappa per person</b>, och ${h.t('biff-med')} med kappa. Oxfilé är ${h.t('file')}. Till 4 personer blir det ${h.sum('biff-utan', 4)} biff.`,
       avsnitt: [
@@ -118,7 +118,7 @@ export const TEKST = {
     tekst: (h) => ({
       title: 'Hur mycket griskött och fläsk per person? Kalkylator och tabell',
       h1: 'Hur mycket griskött per person?',
-      description: `Svenskt Kött (2026): ${h.t('file')} för fläskfilé och ${h.t('karre-ben')} för karré med ben. Kalkylator, tabell för 2 till 12 personer och källa.`,
+      description: `Svenskt Kött (2020): ${h.t('file')} för fläskfilé och ${h.t('karre-ben')} för karré med ben. Kalkylator, tabell för 2 till 12 personer och källa.`,
       lead: `Svenskt Kött anger för fläskfilé ${h.t('file')}, för karré med ben ${h.t('karre-ben')} och för bog utan ben ${h.t('bog')}. Skriv in hur många som ska äta, så får du hela mängden.`,
       svar: `<b>Fläskfilé: ${h.t('file')}</b>, alltså ${h.pp('file')} per person. Karré med ben: ${h.t('karre-ben')}. Skinkstek är ${h.t('stek')} per person.`,
       avsnitt: [
@@ -138,7 +138,7 @@ export const TEKST = {
     tekst: (h) => ({
       title: 'Hur mycket lammkött per person? Kalkylator och tabell',
       h1: 'Hur mycket lammkött per person?',
-      description: `Svenskt Kött (2026): ${h.t('entre')} lammstek eller lammentrecôte per person, och ${h.r('kokkott-min', 'kokkott-maks')} kokkött med ben. Kalkylator, tabell för 2 till 12 personer och källa.`,
+      description: `Svenskt Kött (2020): ${h.t('entre')} lammstek eller lammentrecôte per person, och ${h.r('kokkott-min', 'kokkott-maks')} kokkött med ben. Kalkylator, tabell för 2 till 12 personer och källa.`,
       lead: `Svenskt Kött anger ${h.t('entre')} kött per person för lammentrecôte och lammstek, och ${h.r('kokkott-min', 'kokkott-maks')} för kokkött, eftersom det går bort fett och ben. Skriv in hur många som ska äta, så får du hela mängden.`,
       svar: `<b>${h.t('entre')} lammstek per person</b>. Kokkött är ${h.r('kokkott-min', 'kokkott-maks')}, och grytbitar ${h.r('gryt-min', 'gryt-maks')}. Till 4 personer blir det ${h.sum('entre', 4)} lammstek.`,
       avsnitt: [
@@ -157,7 +157,7 @@ export const TEKST = {
     tekst: (h) => ({
       title: 'Hur mycket köttfärs per person? Kalkylator och tabell',
       h1: 'Hur mycket köttfärs per person?',
-      description: `Svenskt Kött (2026): ${h.r('fars-min', 'fars-maks')} köttfärs per portion, och ${h.t('sas')} färdig köttfärssås. Kalkylator, tabell för 2 till 12 personer och källa.`,
+      description: `Svenskt Kött (2020): ${h.r('fars-min', 'fars-maks')} köttfärs per portion, och ${h.t('sas')} färdig köttfärssås. Kalkylator, tabell för 2 till 12 personer och källa.`,
       lead: `Svenskt Kött anger ${h.r('fars-min', 'fars-maks')} köttfärs per portion. Färdig köttfärssås är ${h.t('sas')} per portion. Skriv in hur många som ska äta, så får du hela mängden.`,
       svar: `<b>${h.r('fars-min', 'fars-maks')} köttfärs per person</b>. Till 4 personer blir det ${h.sumR('fars-min', 'fars-maks', 4)}.`,
       avsnitt: [
@@ -177,7 +177,7 @@ export const TEKST = {
     tekst: (h) => ({
       title: 'Hur mycket julskinka per person? Kalkylator och tabell',
       h1: 'Hur mycket julskinka per person?',
-      description: `Svenskt Kött (2026): ${h.r('jul-min', 'jul-maks')} per person på ett julbord med många rätter, och ${h.t('sjalv-utan')} när du lagar skinkan själv. Kalkylator, tabell för 2 till 12 personer och källor.`,
+      description: `Svenskt Kött (2025): ${h.r('jul-min', 'jul-maks')} per person på ett julbord med många rätter, och ${h.t('sjalv-utan')} när du lagar skinkan själv. Kalkylator, tabell för 2 till 12 personer och källor.`,
       lead: `På ett julbord med många rätter räcker ${h.r('jul-min', 'jul-maks')} julskinka per person, enligt Svenskt Kött. Lagar du skinkan själv är det ${h.t('sjalv-utan')} utan ben och ${h.t('sjalv-med')} med ben.`,
       svar: `<b>${h.r('jul-min', 'jul-maks')} julskinka per person</b> på ett julbord med många rätter. Egen skinka: ${h.t('sjalv-utan')} utan ben, ${h.t('sjalv-med')} med ben. Till 8 personer blir det ${h.sumR('jul-min', 'jul-maks', 8)} på ett julbord.`,
       avsnitt: [
@@ -197,7 +197,7 @@ export const TEKST = {
     tekst: (h) => ({
       title: 'Hur mycket korv per person? Kalkylator och tabell',
       h1: 'Hur mycket korv och charkuterier per person?',
-      description: `Svenskt Kött (2026): ${h.t('korv')} korv, till exempel falukorv, per portion. Isterband ${h.t('isterband')}, pålägg ${h.t('palagg')}. Kalkylator, tabell för 2 till 12 personer och källa.`,
+      description: `Svenskt Kött (2020): ${h.t('korv')} korv, till exempel falukorv, per portion. Isterband ${h.t('isterband')}, pålägg ${h.t('palagg')}. Kalkylator, tabell för 2 till 12 personer och källa.`,
       lead: `Svenskt Kött anger ${h.t('korv')} korv, till exempel falukorv, per portion. Skriv in hur många som ska äta, så får du hela mängden.`,
       svar: `<b>${h.t('korv')} korv per person</b>, till exempel falukorv. Till 4 personer blir det ${h.sum('korv', 4)}.`,
       avsnitt: [['Det som ändrar mängden', p(`Isterband är ${h.t('isterband')} per portion, pölsa ${h.r('polsa-min', 'polsa-maks')}, blodpudding ${h.t('blod')} och sylta ${h.r('sylta-min', 'sylta-maks')}. Som pålägg till en smörgås anger Svenskt Kött ${h.t('palagg')}.`, BARN)]],
@@ -277,7 +277,7 @@ export const TEKST = {
       ord: 'kalvkött',
       title: 'Hur mycket kalvkött per person? Kalkylator och tabell',
       h1: 'Hur mycket kalvkött per person?',
-      description: `Svenskt Kött (2026): ${h.t('file')} kalvfilé, ${h.t('stek')} kalvstek och ${h.t('gryt')} grytbitar per person. Kalkylator, tabell för 2 till 12 personer och källa.`,
+      description: `Svenskt Kött (2021): ${h.t('file')} kalvfilé, ${h.t('stek')} kalvstek och ${h.t('gryt')} grytbitar per person. Kalkylator, tabell för 2 till 12 personer och källa.`,
       lead: `Svenskt Kött anger mängd per person för varje styckningsdel av kalv, från ${h.t('gryt')} grytbitar till ${h.t('stek')} stek. Välj delen i kalkylatorn och skriv in hur många ni är.`,
       svar: `<b>${h.t('file')} kalvfilé, ${h.t('stek')} kalvstek och ${h.t('gryt')} grytbitar per person</b> (${h.kp('skkalv')}). Till 4 personer blir det ${h.sum('stek', 4)} kalvstek.`,
       avsnitt: [

@@ -46,13 +46,16 @@ test('alle sidene står i sitemap-sv.xml og bare der, og samlesidene står i llm
   assert.doesNotMatch(readFileSync(join(ROOT, 'sitemap.xml'), 'utf8'), /<loc>[^<]*\/sv\/(?:tillagningstid|ersatta|hur-mycket-per-person)\//u);
 });
 
+// Svenskt Kött-sider som sist ble endret før 2024 (lest i sidens metadata 28.12.2026). Årstallet skal være sidens, ikke lesedatoens.
+const ELDRE = { skinkop: 2020, sknot: 2020, skgris: 2020, sklamm: 2020, skkalv: 2021, skskink: 2020 };
+
 test('hvert tall har kilde hos en svensk utgiver, sitat, lenke og årstall', () => {
   for (const id of FAM) {
     const d = data(id);
     for (const [k, kilde] of Object.entries(d.kilder)) {
       assert.match(kilde.adresse, DOMENER, `${id}: ${k}`);
       assert.ok(UTGIVERE.has(kilde.utgiver), `${id}: ${k}: ${kilde.utgiver}`);
-      assert.ok(kilde.aar >= 2024, `${id}: ${k} mangler årstall`);
+      assert.ok(kilde.aar >= 2024 || ELDRE[k] === kilde.aar, `${id}: ${k} mangler årstall`);
     }
     for (const r of d.rader) {
       assert.equal(r.status, 'kontrollert', `${id}/${r.id}`);

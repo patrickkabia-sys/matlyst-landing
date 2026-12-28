@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/da/airfryer/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/airfryer/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/airfryer/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/airfryer/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/da/erstatning/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/erstatning/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/erstatning/"/>
@@ -209,7 +209,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/da/erstatning/bagepulver/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/erstatning/bakepulver/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/erstatning/bagepulver/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/substitutes/baking-powder/"/>
@@ -766,15 +766,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/tomahawk/"/>
   </url>
   <url>
-    <loc>https://matlyst-app.no/da/kernetemperatur/wagyu/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/kjernetemperatur/wagyu/"/>
-    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/innertemperatur/wagyu/"/>
-    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/kernetemperatur/wagyu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/wagyu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/wagyu/"/>
-  </url>
-  <url>
     <loc>https://matlyst-app.no/da/koket/</loc>
     <lastmod>2026-11-20</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/importer-fra-koket/"/>
@@ -1009,7 +1000,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-hakket-oksekoed/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/hva-kan-jeg-lage/med-kjottdeig/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/recept-pa-ingredienser/med-kottfars/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/opskrifter-ud-fra-ingredienser/med-hakket-oksekoed/"/>

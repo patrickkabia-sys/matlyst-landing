@@ -117,6 +117,7 @@ export const TEKST = {
     blokker: [
       ['Dette sier Mattilsynet', h.p([
         `${h.k('mt-sommer')} definerer «gjennomstekt» som en kjernetemperatur på minimum ${h.t('mt-gjennom')}. ${h.k('mt-rykende')} skriver at ved ${h.t('mt-dor')} dør de aller fleste bakterier.`,
+        h.s('mt-grill'),
         'Vi fant ingen egen kjernetemperatur for svinestek hos Mattilsynet.',
       ])],
       ['Svinestekene i tabellen', h.tabell({
@@ -312,12 +313,12 @@ export const TEKST = {
     lead: `Kjøttdeig bør gjennomstekes, og det betyr minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}. På sidene for serveringssteder skriver ${h.k('mt-hamburger')} at hamburgere av innkjøpt kjøttdeig gjennomstekes til en kjernetemperatur over ${h.t('over')}. Tallene er ikke like, og her står begge med kilde.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([
-        `${h.k('mt-hamburger')} skriver at hamburgere tradisjonelt gjennomstekes til en kjernetemperatur over ${h.t('over')}, og at varmebehandling til ${h.t('ok')} vil være godt nok.`,
+        `${h.k('mt-sommer')} definerer «gjennomstekt» som en kjernetemperatur på minimum ${h.t('mt-gjennom')}.`,
+        h.s('mt-grill'),
+        `For serveringssteder skriver ${h.k('mt-hamburger')} at hamburgere tradisjonelt gjennomstekes til en kjernetemperatur over ${h.t('over')}, og at varmebehandling til ${h.t('ok')} vil være godt nok.`,
         h.s('mt-ham-kvern'),
         h.s('mt-ham-gjennom'),
         h.s('mt-ham-utsatte'),
-        `${h.k('mt-sommer')} definerer «gjennomstekt» som en kjernetemperatur på minimum ${h.t('mt-gjennom')}.`,
-        h.s('mt-grill'),
       ])],
       ['Hamburger er ikke biff', h.p([h.s('mt-ham-biff'), 'Se <a href="/kjernetemperatur/biff/">kjernetemperatur for biff</a>.'])],
       ['Hamburger på grillen', h.p([`${h.k('mp-grill')} skriver at rå hamburgere og sliders grilles ${h.t('grill')} på hver side på sterk varme. Tabellen oppgir ingen kjernetemperatur for hamburger, så tallene over er fra Mattilsynet.`])],
@@ -328,7 +329,7 @@ export const TEKST = {
       })],
     ],
     faq: [
-      ['Hvilken temperatur skal kjøttdeig ha?', `Mattilsynet oppgir to tall: en kjernetemperatur over ${h.t('over')} for hamburgere (2022) og minimum ${h.t('mt-gjennom')} for gjennomstekt ved grilling (2023).`],
+      ['Hvilken temperatur skal kjøttdeig ha?', `Kjøttdeig bør gjennomstekes, det vil si minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}. For serveringssteder som lager hamburgere av innkjøpt kjøttdeig, skriver ${h.k('mt-hamburger')} over ${h.t('over')}.`],
       ['Kan man spise medium stekt hamburger?', h.s('mt-ham-utsatte')],
       ['Hvorfor må kjøttdeig gjennomstekes?', `${h.k('mt-hamburger')} skriver at bakteriene fordeles i hele produktet når kjøttet kvernes.`],
     ],
@@ -339,10 +340,10 @@ export const TEKST = {
     ord: 'laks',
     title: 'Kjernetemperatur laks',
     h1: 'Kjernetemperatur laks',
-    description: `${h.k('mp-fisk')} oppgir ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha rå kjerne. I en laksoppskrift står ${h.t('glaze')}.`,
-    lead: `I tabellen for fisk og skalldyr oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} som kjernetemperatur, eller lavere om du vil ha en rå kjerne. ${h.k('mp-ingefarglaze')} oppgir ${h.t('glaze')} i en laksoppskrift. Tallene er ikke like, og her står begge.`,
+    description: `Over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')}. Smaksråd for fisk i ovn: ca. ${h.t('fisk')}.`,
+    lead: `Varmebehandling til en kjernetemperatur over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, og fisk som skal spises rå, skal fryses først, ifølge ${h.k('mt-parasitt')}. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. ${h.k('mp-ingefarglaze')} oppgir ${h.t('glaze')} i en laksoppskrift.`,
     blokker: [
-      ['Dette sier Mattilsynet', h.p([IKKE_MT(h, 'mp-fisk')])],
+      ['Dette sier Mattilsynet', h.p([h.s('parasitt'), `Fisk som skal spises rå eller nesten rå, skal i utgangspunktet fryses først. ${h.s('frys')}`, `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
       ['Tabellen for fisk', h.tabell({
         tittel: 'Kjernetemperatur for fisk i ovn, MatPrat',
         kolonner: ['Rett', 'Ovn', 'Tid', 'Kjernetemperatur'],
@@ -352,9 +353,9 @@ export const TEKST = {
       ['Slik ser du at laksen er ferdig', h.p([h.s('laks-rosa'), h.s('fisk-ferdig'), `${h.k('mp-fisk-kjokken')} skriver også at kjernetemperaturen er ca. ${h.t('kjokken')} for fisk, og noe lavere for enkelte fiskeslag.`])],
     ],
     faq: [
-      ['Hvilken temperatur skal laks ha?', `${h.k('mp-fisk')} oppgir ca. ${h.t('fisk')} eller lavere for rå kjerne. ${h.k('mp-ingefarglaze')} oppgir ${h.t('glaze')} i en laksoppskrift.`],
+      ['Hvilken temperatur skal laks ha?', `Over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Smaksrådet fra ${h.k('mp-fisk')} er ca. ${h.t('fisk')}.`],
       ['Hvor lenge skal laks stekes i ovn?', 'Se <a href="/steketid/laks-i-ovn/">hvor lenge laks skal stå i ovnen</a>.'],
-      ['Hva sier Mattilsynet om laks?', 'Vi fant ingen kjernetemperatur for laks hos Mattilsynet.'],
+      ['Må rå laks fryses?', `${h.k('mt-parasitt')} skriver: ${h.s('frys')}`],
     ],
     soster: [['/steketid/laks-i-ovn/', 'Hvor lenge skal laks stå i ovnen?']],
     andre: [['/kjernetemperatur/torsk/', 'Kjernetemperatur torsk']],
@@ -364,10 +365,10 @@ export const TEKST = {
     ord: 'torsk',
     title: 'Kjernetemperatur torsk',
     h1: 'Kjernetemperatur torsk',
-    description: `${h.k('mp-fisk')} oppgir ca. ${h.t('fisk')} for fisk i ovn, og ${h.t('kokt')} trekketid for kokt fisk i skiver. Torskefilet i ovn tar ${h.t('opp-tid')} ved ${h.t('opp-ovn')} i en oppskrift.`,
-    lead: `Vi fant ingen egen kjernetemperatur for torsk. I tabellen for fisk og skalldyr oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. Den kokte fisken har tid i stedet for temperatur: trekketid ${h.t('kokt')}.`,
+    description: `Over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')}. Kokt torsk i skiver trekker ${h.t('kokt')}.`,
+    lead: `Varmebehandling til en kjernetemperatur over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, og fisk som skal spises rå, skal fryses først, ifølge ${h.k('mt-parasitt')}. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. Kokt fisk i skiver trekker ${h.t('kokt')}.`,
     blokker: [
-      ['Dette sier Mattilsynet', h.p([IKKE_MT(h, 'mp-fisk')])],
+      ['Dette sier Mattilsynet', h.p([h.s('parasitt'), `Fisk som skal spises rå eller nesten rå, skal i utgangspunktet fryses først. ${h.s('frys')}`, `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
       ['Fisk og kokt fisk i tabellen', h.tabell({
         tittel: 'Kjernetemperatur og tid for fisk, MatPrat',
         kolonner: ['Rett', 'Tall'],
@@ -376,7 +377,7 @@ export const TEKST = {
       ['Torskefilet i fatet', h.p([`Oppskriften ${h.k('mp-torsk')} setter fisken midt i ovnen på ${h.t('opp-ovn')} i ${h.t('opp-tid')}, avhengig av tykkelsen på stykkene.`, h.s('fisk-ferdig')])],
     ],
     faq: [
-      ['Hvilken kjernetemperatur har torsk?', `Vi fant ingen egen temperatur for torsk. For fisk i ovn oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')}, eller lavere om du vil ha en rå kjerne.`],
+      ['Hvilken kjernetemperatur har torsk?', `Over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Smaksrådet fra ${h.k('mp-fisk')} for fisk i ovn er ca. ${h.t('fisk')}.`],
       ['Hvor lenge trekker kokt torsk?', `Ifølge ${h.k('mp-fisk')} trekker fisk i skiver ${h.t('kokt')}. Stykker tykkere enn ${h.t('kokt-tykk')} trekker ${h.t('kokt-lenge')}.`],
     ],
     andre: [['/kjernetemperatur/laks/', 'Kjernetemperatur laks']],

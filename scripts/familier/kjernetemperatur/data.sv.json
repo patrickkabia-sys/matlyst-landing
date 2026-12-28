@@ -89,7 +89,7 @@
     "sk-ryggbiff": {
       "navn": "Biff av nöt",
       "utgiver": "Svenskt Kött",
-      "aar": 2023,
+      "aar": 2024,
       "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/biff/",
       "hentet": "2026-12-28"
     },
@@ -103,7 +103,7 @@
     "sk-rostbiff": {
       "navn": "Rostbiff",
       "utgiver": "Svenskt Kött",
-      "aar": 2023,
+      "aar": 2024,
       "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/rostbiff/",
       "hentet": "2026-12-28"
     },
@@ -117,8 +117,15 @@
     "sk-flankstek": {
       "navn": "Flankstek",
       "utgiver": "Svenskt Kött",
-      "aar": 2023,
+      "aar": 2024,
       "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/flankstek/",
+      "hentet": "2026-12-28"
+    },
+    "lmv-grilla": {
+      "navn": "Grilla säkert",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/tillagning-forvaring-hallbarhet/tillagning/grilla-sakert/",
       "hentet": "2026-12-28"
     }
   },
@@ -344,6 +351,8 @@
         }
       },
       "tekst": {
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
+        "gravid": "lmv-grilla|På grund av risken för parasiten toxoplasma bör gravida dock inte äta köttet blodigt (rare) om det inte varit fryst i minst 3 dygn innan.",
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "ehec": "skhygien|Ehec är en bakterie som kan finnas på kött från idisslare som nötkött och lammkött.",
@@ -470,6 +479,8 @@
         }
       },
       "tekst": {
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
+        "gravid": "lmv-grilla|På grund av risken för parasiten toxoplasma bör gravida dock inte äta köttet blodigt (rare) om det inte varit fryst i minst 3 dygn innan.",
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
@@ -524,6 +535,8 @@
         }
       },
       "tekst": {
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
+        "gravid": "lmv-grilla|På grund av risken för parasiten toxoplasma bör gravida dock inte äta köttet blodigt (rare) om det inte varit fryst i minst 3 dygn innan.",
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
@@ -540,29 +553,41 @@
       "kontrollert": "2026-12-28",
       "oppdatert": "2026-12-28",
       "tall": {
-        "rare": {
-          "verdi": 55,
+        "rare-min": {
+          "verdi": 48,
           "enhet": "°C",
-          "kilde": "sktemp",
-          "merknad": "Rare (blodigt) : 55˚C nöt, lamm (omalet kött)"
+          "kilde": "sk-ryggbiff",
+          "merknad": "Rare 48–50°C"
+        },
+        "rare-maks": {
+          "verdi": 50,
+          "enhet": "°C",
+          "kilde": "sk-ryggbiff",
+          "merknad": "Rare 48–50°C"
         },
         "medium-min": {
-          "verdi": 60,
+          "verdi": 54,
           "enhet": "°C",
-          "kilde": "sktemp",
-          "merknad": "Medium: 60–65˚C nöt, lamm (omalet kött)"
+          "kilde": "sk-ryggbiff",
+          "merknad": "Medium 54–60°C"
         },
         "medium-maks": {
-          "verdi": 65,
+          "verdi": 60,
           "enhet": "°C",
-          "kilde": "sktemp",
-          "merknad": "Medium: 60–65˚C nöt, lamm (omalet kött)"
+          "kilde": "sk-ryggbiff",
+          "merknad": "Medium 54–60°C"
         },
-        "genomstekt": {
+        "well-min": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "sk-ryggbiff",
+          "merknad": "Well Done 60–70°C"
+        },
+        "well-maks": {
           "verdi": 70,
           "enhet": "°C",
-          "kilde": "sktemp",
-          "merknad": "Well done (genomstekt): 70˚C nöt, lamm, gris, färs"
+          "kilde": "sk-ryggbiff",
+          "merknad": "Well Done 60–70°C"
         },
         "ben-min": {
           "verdi": 175,
@@ -578,6 +603,8 @@
         }
       },
       "tekst": {
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
+        "gravid": "lmv-grilla|På grund av risken för parasiten toxoplasma bör gravida dock inte äta köttet blodigt (rare) om det inte varit fryst i minst 3 dygn innan.",
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
@@ -643,6 +670,8 @@
         }
       },
       "tekst": {
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
+        "gravid": "lmv-grilla|På grund av risken för parasiten toxoplasma bör gravida dock inte äta köttet blodigt (rare) om det inte varit fryst i minst 3 dygn innan.",
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
@@ -709,6 +738,8 @@
         }
       },
       "tekst": {
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
+        "gravid": "lmv-grilla|På grund av risken för parasiten toxoplasma bör gravida dock inte äta köttet blodigt (rare) om det inte varit fryst i minst 3 dygn innan.",
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
@@ -772,6 +803,12 @@
           "kilde": "sk-rostbiff",
           "merknad": "Beräkna 100–125 gram per person oavsett om köttet är helt, skivat eller i strimlor."
         },
+        "rosa": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "sk-rostbiff",
+          "merknad": "Innertemperaturen bör vara 50–55 grader om man vill ha köttet riktigt rött eller 60° för mediumstekt, rosa kött."
+        },
         "rott-min": {
           "verdi": 50,
           "enhet": "°C",
@@ -786,6 +823,8 @@
         }
       },
       "tekst": {
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
+        "gravid": "lmv-grilla|På grund av risken för parasiten toxoplasma bör gravida dock inte äta köttet blodigt (rare) om det inte varit fryst i minst 3 dygn innan.",
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
@@ -832,6 +871,8 @@
         }
       },
       "tekst": {
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
+        "gravid": "lmv-grilla|På grund av risken för parasiten toxoplasma bör gravida dock inte äta köttet blodigt (rare) om det inte varit fryst i minst 3 dygn innan.",
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
@@ -884,6 +925,8 @@
         }
       },
       "tekst": {
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
+        "gravid": "lmv-grilla|På grund av risken för parasiten toxoplasma bör gravida dock inte äta köttet blodigt (rare) om det inte varit fryst i minst 3 dygn innan.",
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
@@ -938,6 +981,8 @@
         }
       },
       "tekst": {
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
+        "gravid": "lmv-grilla|På grund av risken för parasiten toxoplasma bör gravida dock inte äta köttet blodigt (rare) om det inte varit fryst i minst 3 dygn innan.",
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",

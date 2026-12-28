@@ -247,7 +247,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/ersatta/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/erstatning/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/erstatning/"/>
@@ -265,7 +265,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/ersatta/brun-farin/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/erstatning/brun-farin/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/brun-farin/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/substitutes/brown-sugar/"/>
@@ -300,7 +300,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/ersatta/vaniljsocker/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/ersatta/vaniljsocker/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/sv/ersatta/vaniljsocker/"/>
   </url>
@@ -490,7 +490,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/hur-mycket-per-person/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/mengde-per-person/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/hur-mycket-per-person/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/hvor-meget-pr-person/"/>
@@ -768,7 +768,6 @@
     <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/kjernetemperatur/wagyu/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/innertemperatur/wagyu/"/>
-    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/kernetemperatur/wagyu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/wagyu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/wagyu/"/>
   </url>
@@ -1019,7 +1018,7 @@
   </url>
   <url>
     <loc>https://matlyst-app.no/sv/tillagningstid/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/steketid/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/tillagningstid/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/stegetid/"/>

@@ -28,5 +28,5 @@ const EKSTRA = { kalkun: ['10', '16'], tining: ['14'], kalkunbryst: ['6'], skink
 export const { sideForRad, navSide, tillatteTall, tillatteTallNav, maskeNavn } = lagMal({
   rot: ROT, eyebrowNavn: 'Cooking times', alleTekst: 'Cooking times for every dish', cta: 'Cook it step by step with Matlyst', TEKST, nav,
   kalk: (rad, h) => KALK[rad.id](rad, h), ekstraTall: (rad) => EKSTRA[rad.id] ?? [],
-  app: [['Follow the steps in cook mode', 'Cook mode shows one step at a time and suggests a timer when a step mentions a time.'], ['Put dinner on your meal plan', 'See the whole week of dinners in one place, and send it all to one grocery list.']],
+  app: [['Follow the steps in cook mode', 'Cook mode turns the steps into a checklist and suggests a timer when a step mentions a time.'], ['Put dinner on your meal plan', 'See the whole week of dinners in one place, and send it all to one grocery list.']],
 });

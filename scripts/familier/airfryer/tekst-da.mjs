@@ -291,7 +291,7 @@ export function nav({ rader, sti, h, p, esc }) {
   return {
     title: 'Airfryer: tid og temperatur for kylling, laks, bacon og mere',
     h1: 'Airfryer: tid og temperatur',
-    description: 'Tid og temperatur i airfryer for kyllingebryst, kyllingelår, hel kylling, laks, pommes frites, bacon, frikadeller, æg, andebryst og flæskesteg, plus omregning fra ovn. Tal fra Madens Verden, Arla og Danish Crown.',
+    description: 'Tid og temperatur i airfryer for kylling, laks, pommes frites, bacon, frikadeller, æg, andebryst og flæskesteg. Tal fra Madens Verden, Arla og Danish Crown.',
     lead: `Tiderne i airfryer er vejledende, og alle kilderne skriver, at airfryere varierer. Hvert tal står hos en navngiven kilde med årstal. Skal du omregne fra ovn, sænker Madens Verden temperaturen ${forste.t('m-ovn', { ca: true })} og forkorter tiden med omkring ${forste.t('m-tid')}.`,
     rik: [
       `<h2>Det siger kilderne</h2>${p([

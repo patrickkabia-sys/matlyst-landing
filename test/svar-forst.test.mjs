@@ -3,6 +3,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { setninger, SPORSMAL, SVAR } from '../scripts/familier/svar-forst.mjs';
+import { OMSKREVET } from '../scripts/familier/svar-omskrevet.mjs';
+import { FLYTT } from '../scripts/familier/svar-flytt.mjs';
 
 const les = (s) => s.replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&nbsp;|\u00a0/g, ' ');
 const side = (sti) => {
@@ -31,6 +33,16 @@ const omregnere = ['verktoy/', 'sv/verktyg/', 'da/vaerktoejer/', 'en/tools/'].fl
   .filter((sti) => /\/[a-z-]+-(til|till|to)-[a-z-]+\/$/.test(sti) && /<h1[^>]*>/.test(readFileSync(`${sti}index.html`, 'utf8')))
   .filter((sti) => /name="description" content="1 /.test(readFileSync(`${sti}index.html`, 'utf8')));
 
+test('oppføringer uten eget svar har ingress og beskrivelse som åpner med et tall', () => {
+  const feil = [];
+  for (const [sti, [, svar]] of Object.entries(SVAR)) {
+    if (svar) continue;
+    const { lead, desc } = side(sti);
+    for (const [hva, t] of [['ingress', lead], ['beskrivelse', desc]]) if (!/\d/.test(setninger(t)[0])) feil.push(`${sti} ${hva}: ${setninger(t)[0]}`);
+  }
+  assert.deepEqual(feil, []);
+});
+
 test('omregnerne åpner med regnestykket i beskrivelsen', () => {
   assert.ok(omregnere.length >= 700, `fant ${omregnere.length}`);
   for (const sti of omregnere) {
@@ -38,6 +50,11 @@ test('omregnerne åpner med regnestykket i beskrivelsen', () => {
     assert.match(desc, /^[^.]*\d[^=]*=/, `${sti}: ${desc}`);
     assert.ok(desc.length <= 165, `${sti} er ${desc.length} tegn`);
   }
+});
+
+test('alle innholdssider har beskrivelse på høyst 165 tegn', () => {
+  const lange = innholdssider.map((sti) => [sti, side(sti).desc.length]).filter(([, n]) => n > 165);
+  assert.deepEqual(lange, []);
 });
 
 // Mattilsynet og søsknene skriver «gjennomstekt» og «trygg», ikke «ferdig».
@@ -63,7 +80,23 @@ test('svar som viser til en myndighet, lover ikke «ferdig»', () => {
 test('spørsmålene står synlig som underoverskrift med svaret rett under, etter appkort og tabeller', () => {
   for (const [sti, sporsmal] of Object.entries(SPORSMAL)) {
     const html = les(readFileSync(`${sti}index.html`, 'utf8'));
-    for (const [q, a] of sporsmal) assert.ok(html.includes(`<h2 data-sporsmal>${q}</h2>\n<p>${a}</p>`), `${sti}: ${q}`);
+    const { lead } = side(sti);
+    for (const [q, ra] of sporsmal) {
+      const a = Object.entries(FLYTT).reduce((t, [fra, til]) => t.replace(fra, til), ra);
+      // Et svar som gjentar ingressen ordrett, får egen ordlyd eller tas bort.
+      const svar = lead.includes(a) ? OMSKREVET[sti] : a;
+      if (svar) assert.ok(html.includes(`<h2 data-sporsmal>${q}</h2>\n<p>${svar}</p>`), `${sti}: ${q}`);
+    }
+  }
+});
+
+test('ingen spørsmålssvar gjentar ingressen ordrett, og ingen side har samme svar to ganger', () => {
+  for (const sti of innholdssider) {
+    const svar = [...readFileSync(`${sti}index.html`, 'utf8').matchAll(/<h2 data-sporsmal>[^<]*<\/h2>\n<p>([^<]*)<\/p>/g)].map((m) => les(m[1]));
+    if (!svar.length) continue;
+    const { lead } = side(sti);
+    assert.equal(new Set(svar).size, svar.length, sti);
+    for (const a of svar) assert.ok(!lead.includes(a), `${sti}: ${a}`);
   }
 });
 

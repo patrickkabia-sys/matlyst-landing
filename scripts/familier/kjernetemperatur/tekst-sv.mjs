@@ -116,6 +116,8 @@ export const TEKST = {
     description: `Svenskt Kött (2024) anger för nöt och lamm: rare ${h.t('rare')}, medium rare ${h.t('mrare')}, medium ${h.t('medium')} och genomstekt ${h.t('genomstekt')}.`,
     lead: `För omalet nötkött och lamm anger ${h.k('sktemp')} fyra grader: rare ${h.t('rare')}, medium rare ${h.t('mrare')}, medium ${h.t('medium')} och genomstekt ${h.t('genomstekt')}.`,
     kilder: [
+      h.s('lmv'),
+      h.s('gravid'),
       h.s('omalet'),
       h.s('yta'),
       `Om ehec: ${h.s('ehec')}`,

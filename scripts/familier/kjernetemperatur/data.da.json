@@ -30,13 +30,6 @@
       "adresse": "https://madensverden.dk/cote-de-boeuf/",
       "hentet": "2026-12-28"
     },
-    "mv-wagyu": {
-      "navn": "Wagyu ribeye",
-      "utgiver": "Madens Verden",
-      "aar": 2023,
-      "adresse": "https://madensverden.dk/wagyu-ribeye/",
-      "hentet": "2026-12-28"
-    },
     "mv-bavette": {
       "navn": "Bavette",
       "utgiver": "Madens Verden",
@@ -960,19 +953,12 @@
           "enhet": "°C",
           "kilde": "mv-kerne",
           "merknad": "Bøf, entrecote og ribeye | Gennemstegt | 68-70 °C"
-        },
-        "wagyu": {
-          "verdi": 50,
-          "enhet": "°C",
-          "kilde": "mv-wagyu",
-          "merknad": "Grilles indtil den har en kernetemperatur på ca. 50 grader, hvorefter den hviler 10 minutter inden udskæring."
         }
       },
       "tekst": {
         "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
         "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
-        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
-        "wagyu": "mv-wagyu|Sådan en wagyu ribeye tomahawk kan med fordel også grilles"
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet."
       }
     },
     {
@@ -1002,29 +988,6 @@
         "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
         "ovnen": "mv-cote|Derefter stilles panden ind i ovnen ved 125 grader varmluft, og her skal den have omkring 20 minutter.",
         "vaegt": "mv-cote|mens jeg her har tilberedt en cotes de boeuf på 600 gram, så kan de sagtens også være helt op til 900 gram."
-      }
-    },
-    {
-      "id": "wagyu",
-      "slug": "wagyu",
-      "navn": "Wagyu",
-      "status": "kontrollert",
-      "kontrollert": "2026-12-28",
-      "oppdatert": "2026-12-28",
-      "tall": {
-        "medium": {
-          "verdi": 56,
-          "enhet": "°C",
-          "kilde": "mv-wagyu",
-          "merknad": "Her skal du gå efter en kernetemperatur på ca. 56 grader"
-        }
-      },
-      "tekst": {
-        "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
-        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
-        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
-        "af": "mv-wagyu|Tag gerne kødet af 2-3 grader før, da temperaturen altid stiger lidt.",
-        "smag": "mv-wagyu|Altså hverken for rødt eller for gennemstegt."
       }
     },
     {

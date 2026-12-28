@@ -6,6 +6,24 @@ const BEHOLD = [0, null];
 
 import { SNUDD } from './svar-snudd.mjs';
 import { regelSporsmal } from './sporsmal-regler.mjs';
+import { OMSKREVET } from './svar-omskrevet.mjs';
+import { FLYTT } from './svar-flytt.mjs';
+
+const flytt = (tekst) => Object.entries(FLYTT).reduce((t, [fra, til]) => t.replace(fra, til), tekst);
+/** Kilden sist: samme bytte i ingress, beskrivelse, skjema og spørsmålssvar. */
+function kildenSist(side) {
+  const lang = flytt(side.description);
+  // For lange beskrivelser kortes ved setningsgrense.
+  const [forste, ...resten] = setninger(lang);
+  const description = lang.length > MAKS ? beskrivelse(forste, resten) : lang;
+  return {
+    ...side,
+    lead: flytt(side.lead),
+    description,
+    rik: side.rik.replace(/(<h2 data-sporsmal>[^<]*<\/h2>\n<p>)([^<]*)(<\/p>)/gu, (_, a, svar, b) => `${a}${flytt(svar)}${b}`),
+    schemas: side.schemas.map((s) => (typeof s === 'object' && s.description === side.description ? { ...s, description } : s)),
+  };
+}
 
 const GRUNN = Object.freeze({
   // Steketid
@@ -142,7 +160,7 @@ export const SPORSMAL = Object.freeze({
     ['Hvor varm skal kyllingen være inni?', 'Interntemperaturen, altså kjernetemperaturen, skal være minst 75 °C for gjennomstekt kylling, sier Mattilsynet.'],
   ],
   'kjernetemperatur/svinestek/': [
-    ['Når er svinesteken ferdig?', 'Mattilsynet (2023) skriver at gjennomstekt betyr minst 75 °C i kjernen. MatPrat (2025) oppgir 75 °C for gjennomstekt svinestek.'],
+    ['Når er svinesteken ferdig?', 'På hele stykker holder det at overflaten er godt stekt, og gjennomstekt betyr minst 75 °C, skriver Mattilsynet (2023). MatPrat (2025) oppgir 75 °C for svinestek.'],
     ['Hvor varm skal svinekammen være?', 'MatPrat (2025) oppgir 75 °C i kjernen for gjennomstekt svinekam, det samme som for skinkestek.'],
   ],
   'erstatning/floete/': [
@@ -152,10 +170,10 @@ export const SPORSMAL = Object.freeze({
     ['Hvor lenge kan man spise restemat?', 'Restemat holder seg 2 til 4 dager i kjøleskapet, ifølge Mattilsynet (2026).'],
   ],
   'sv/hur-mycket-per-person/julskinka/': [
-    ['Hur mycket julskinka ska man köpa?', 'Till ett julbord med många rätter räcker 50 till 75 g per person. Lagar du skinkan själv är det 150 g utan ben och 200 g med ben, enligt Svenskt Kött (2026).'],
+    ['Hur mycket julskinka ska man köpa?', 'Till ett julbord med många rätter räcker 50 till 75 g per person, enligt Svenskt Kött (2025). Lagar du skinkan själv är det 150 g utan ben och 200 g med ben, enligt Svenskt Kött (2020).'],
   ],
   'sv/tillagningstid/julskinka/': [
-    ['När är julskinkan klar?', 'Skinkan är klar när innertemperaturen är 70 till 75 °C, beroende på hur saftig du vill ha den. Svenskt Kött (2026) kallar 72 °C perfekt.'],
+    ['När är julskinkan klar?', 'Skinkan är klar när innertemperaturen är 70 till 75 °C, beroende på hur saftig du vill ha den. Svenskt Kött (2025) kallar 72 °C perfekt.'],
   ],
   'da/hvor-meget-pr-person/kalkun/': [
     ['Hvor stor en kalkun skal man købe?', 'Madens Verden (2024) regner med cirka 500 g hel kalkun pr. person, så 4 kg passer til omkring 8 personer.'],
@@ -170,10 +188,10 @@ export const SPORSMAL = Object.freeze({
     ['Hva slags kjøtt kan bli roastbiff, og hvor varm skal den være?', 'Roastbiff av ytrefilet, flatbiff eller mørbrad har kjernetemperatur 56 °C, ifølge MatPrat (2014).'],
   ],
   'kjernetemperatur/kalkun/': [
-    ['Hvor varm skal kalkunfileten være?', 'Mattilsynet (2023) skriver at gjennomstekt betyr minst 75 °C i kjernen. MatPrat (2025) oppgir 65 °C for kalkunfilet.'],
+    ['Hvor varm skal kalkunfileten være?', 'Gjennomstekt er minst 75 °C i kjernen, ifølge Mattilsynet (2023). MatPrat (2025) oppgir 65 °C for kalkunfilet, og det er lavere enn gjennomstekt.'],
   ],
   'kjernetemperatur/laks/': [
-    ['Hvor varm skal laksen være?', 'MatPrat (2026) oppgir ca. 60 °C i kjernen, eller lavere om du vil ha en rå kjerne.'],
+    ['Hvor varm skal laksen være?', 'Over 60 °C i ett minutt dreper de fleste parasitter, skriver Mattilsynet (2025). Smaksrådet fra MatPrat (2026) for fisk i ovn er ca. 60 °C.'],
   ],
   'mengde-per-person/koldtbord/': [
     ['Hvor mye ørret trenger man på koldtbordet?', 'MatPrat (2025) regner 60 g kokt ørret per porsjon.'],
@@ -219,6 +237,10 @@ export function beskrivelse(svar, rest) {
 
 /** Siden med svaret først. `sti` er med språkmappe og uten ledende skråstrek. Sider uten oppføring kommer urørt tilbake. */
 export function svarForst(side, sti, kontekst) {
+  return kildenSist(medSporsmal(side, sti, kontekst));
+}
+
+function medSporsmal(side, sti, kontekst) {
   const ut = medSvar(side, sti, kontekst);
   let sporsmal = SPORSMAL[sti];
   if (!sporsmal && !/<h2[^>]*>[^<]*\?<\/h2>/u.test(`${ut.rik ?? ''}${JSON.stringify(ut.blokker ?? '')}`)) {
@@ -226,6 +248,12 @@ export function svarForst(side, sti, kontekst) {
     if (regel) sporsmal = [regel];
   }
   if (!sporsmal) return ut;
+  // En overskrift som bare gjentar ingressen ordrett, får en egen ordlyd. Uten en slik tas den bort: spørsmålet står alt i lista nederst.
+  sporsmal = sporsmal.flatMap(([q, a]) => {
+    if (!ut.lead.includes(a)) return [[q, a]];
+    return OMSKREVET[sti] ? [[q, OMSKREVET[sti]]] : [];
+  });
+  if (!sporsmal.length) return ut;
   // Spørsmålene står etter kalkulator og tabeller, foran «Les også» og kildene. attributtet holder app-bevis unna dem.
   const her = [ut.rik.indexOf('<div class="related">'), ut.rik.search(/<h2[^>]*>(?:Kilder|Källor|Sources)</u)].filter((i) => i >= 0).sort((a, b) => a - b)[0] ?? ut.rik.length;
   const blokk = sporsmal.map(([q, a]) => `<h2 data-sporsmal>${q}</h2>\n<p>${a}</p>\n`).join('');
