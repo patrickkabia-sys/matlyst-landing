@@ -918,6 +918,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/eggs/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/en/internal-temperature/flank-steak/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/kjernetemperatur/flankstek/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/innertemperatur/flankstek/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/kernetemperatur/flanksteak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/flank-steak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/flank-steak/"/>
+  </url>
+  <url>
+    <loc>https://matlyst-app.no/en/internal-temperature/flat-iron-steak/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/kernetemperatur/flat-iron-steak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/flat-iron-steak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/flat-iron-steak/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/en/internal-temperature/ground-beef/</loc>
     <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/kjernetemperatur/kjottdeig/"/>
@@ -967,9 +983,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/pork/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/en/internal-temperature/ribeye/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/ribeye/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/ribeye/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/en/internal-temperature/roast-beef/</loc>
     <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/kjernetemperatur/roastbiff/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/innertemperatur/rostbiff/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/kernetemperatur/roastbeef/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/roast-beef/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/roast-beef/"/>
@@ -996,10 +1019,45 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/steak/"/>
   </url>
   <url>
+    <loc>https://matlyst-app.no/en/internal-temperature/strip-steak/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/kjernetemperatur/ytrefilet/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/innertemperatur/ryggbiff/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/strip-steak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/strip-steak/"/>
+  </url>
+  <url>
+    <loc>https://matlyst-app.no/en/internal-temperature/t-bone/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/kjernetemperatur/t-bone/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/innertemperatur/t-bone/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/kernetemperatur/t-bone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/t-bone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/t-bone/"/>
+  </url>
+  <url>
+    <loc>https://matlyst-app.no/en/internal-temperature/tenderloin/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/kjernetemperatur/oksefilet/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/innertemperatur/oxfile/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/kernetemperatur/oksefilet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/tenderloin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/tenderloin/"/>
+  </url>
+  <url>
     <loc>https://matlyst-app.no/en/internal-temperature/thermometer/</loc>
     <lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/thermometer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/thermometer/"/>
+  </url>
+  <url>
+    <loc>https://matlyst-app.no/en/internal-temperature/tomahawk/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/kjernetemperatur/tomahawk/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/innertemperatur/tomahawk/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/kernetemperatur/tomahawk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/tomahawk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/tomahawk/"/>
   </url>
   <url>
     <loc>https://matlyst-app.no/en/internal-temperature/turkey/</loc>
@@ -1009,6 +1067,15 @@
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/kernetemperatur/kalkun/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/turkey/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/turkey/"/>
+  </url>
+  <url>
+    <loc>https://matlyst-app.no/en/internal-temperature/wagyu/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://matlyst-app.no/kjernetemperatur/wagyu/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no/sv/innertemperatur/wagyu/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://matlyst-app.no/da/kernetemperatur/wagyu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matlyst-app.no/en/internal-temperature/wagyu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matlyst-app.no/en/internal-temperature/wagyu/"/>
   </url>
   <url>
     <loc>https://matlyst-app.no/en/koket/</loc>

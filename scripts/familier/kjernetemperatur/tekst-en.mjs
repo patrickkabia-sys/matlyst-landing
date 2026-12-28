@@ -2,7 +2,7 @@
 // Every sentence restates what a named source says. Numbers are never written here: h.t(field) reads them from data.en.json,
 // where each one carries a quote from the source, and h.s(id) quotes a sentence word for word. scripts/familier/steketid/kildekontroll.mjs
 // checks that every quote still stands on the source page. Sources: FoodSafety.gov (fs-chart), USDA FSIS (fsis-*). No advice of our own.
-// Doneness names like rare and medium are not here: no federal source we read names them. The FSIS minimum always comes first.
+// Doneness names like rare and medium come from industry sources on the single cut pages (stykker-en.mjs). The FSIS minimum always comes first.
 // Avoid cook/heat/store/list/week/plan words in h2 headings that should not get an app card: scripts/app-bevis.mjs matches them.
 
 const K = '/en/internal-temperature/';
@@ -16,7 +16,10 @@ const ff = (slug, text) => [`${FREEZE}${slug}/`, text];
 const MEASURE = ['thermometer', 'How to use a food thermometer'];
 const TERMO = kk(...MEASURE);
 
+import { OVERSIKT_STYKKER, STYKKER } from './stykker-en.mjs';
+
 export const TEKST = {
+  ...STYKKER,
   kylling: (h, { tabell, p }) => ({
     ord: 'chicken',
     title: 'Chicken internal temperature: when is chicken done?',
@@ -186,14 +189,14 @@ export const TEKST = {
     title: 'Steak internal temperature: the safe minimum',
     h1: 'What internal temperature is steak done?',
     description: `A beef steak is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov.`,
-    lead: `A beef steak is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov. ${h.k('fsis-chart')} gives the same number. Names like rare and medium are not in these sources.`,
+    lead: `A beef steak is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov. ${h.k('fsis-chart')} gives the same number. The federal sources do not give temperatures for rare or medium rare.`,
     blokker: [
       ['The minimum', p([
         `${h.k('fs-chart')} lists ${h.t('min')} for steaks, roasts, and chops of beef, bison, veal, goat, and lamb, with a rest time of ${h.t('hvile')}.`,
         `${h.k('fsis-chart')} lists ${h.t('fsis')} and a rest of at least ${h.t('hvile')} for beef, pork, veal, and lamb steaks, chops, and roasts.`,
         `${h.k('fsis-beef')} words it for beef: ${h.s('rest')}`,
       ])],
-      ['Going higher is your call', p([h.s('higher'), `That is the only guidance the federal sources give on doneness beyond the minimum. We do not list temperatures for rare, medium rare, or medium, because we did not find them on a federal or university extension page.`])],
+      ['Going higher is your call', p([h.s('higher'), `That is the only guidance the federal sources give on doneness beyond the minimum. Industry doneness numbers are on the pages for single cuts, such as <a href="${K}ribeye/">ribeye</a>.`])],
       ['A pink center', p([h.s('pink')])],
       ['Grills and ovens vary', p([h.s('varies')])],
       ['Steak and ground beef are different', tabell({
@@ -204,11 +207,11 @@ export const TEKST = {
     ],
     faq: [
       ['What temperature is a steak safe at?', `${h.t('min')} with a rest of ${h.t('hvile')}, per ${h.k('fs-chart')}.`],
-      ['Is a medium rare steak safe?', `The federal sources give one minimum, ${h.t('min')}, and say consumers may choose to cook meat to higher temperatures for reasons of personal preference. They do not name doneness levels, so we cannot give a number for medium rare.`],
+      ['Is a medium rare steak safe?', `The federal sources give one minimum, ${h.t('min')}, and say consumers may choose to cook meat to higher temperatures for reasons of personal preference. They give no temperature for medium rare.`],
       ['Do I have to let a steak rest?', `${h.k('fs-chart')} lists a rest time of ${h.t('hvile')} for steaks, roasts, and chops.`],
     ],
     soster: kk('roast-beef', 'Roast beef internal temperature'),
-    andre: [kk('ground-beef', 'Ground beef and burger temperature'), ss('roast-beef', 'How long to cook roast beef'), rr('steak', 'How long does steak last in the fridge?'), TERMO],
+    andre: [kk('ribeye', 'Ribeye internal temperature'), kk('t-bone', 'T-bone and porterhouse internal temperature'), kk('tomahawk', 'Tomahawk internal temperature'), kk('wagyu', 'Wagyu steak internal temperature'), kk('ground-beef', 'Ground beef and burger temperature'), ss('roast-beef', 'How long to cook roast beef'), rr('steak', 'How long does steak last in the fridge?'), TERMO],
   }),
 
   roastbiff: (h, { tabell, p }) => ({
@@ -481,6 +484,7 @@ export const TEKST = {
 
 // What each page adds to the overview table: [label, field].
 const OVERSIKT = {
+  ...OVERSIKT_STYKKER,
   kylling: [['Chicken', 'min']],
   kalkun: [['Turkey, whole bird', 'min']],
   kjottdeig: [['Ground beef and burgers', 'min']],
@@ -515,7 +519,7 @@ export function nav({ data, rader, sti, h, p, esc }) {
         `We list the federal minimum first on every page. Higher numbers for taste are your choice, and the sources say so.`,
       ])}`,
       `<h2>Minimum temperatures for every food</h2><p>Pick a food for the full page. The source is in the last column.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Safe internal temperatures"><table class="sprik"><thead><tr><th scope="col">Food</th><th scope="col">Minimum temperature</th><th scope="col">Source</th></tr></thead><tbody>${radene}</tbody></table></div>`,
-      `<h2>Foods and names that are not here</h2><p>We list a number only when we found it on a federal or university page. Steak doneness names such as rare and medium have no page of their own for that reason. ${termo ? `The <a href="${sti(termo)}">food thermometer page</a> covers where the probe goes.` : ''}</p>`,
+      `<h2>Foods and names that are not here</h2><p>We list a number only when we found it on a source page. Temperatures for rare and medium rare come from industry sources and are on the pages for single cuts. ${termo ? `The <a href="${sti(termo)}">food thermometer page</a> covers where the probe goes.` : ''}</p>`,
       '<div class="related"><h2>Related pages</h2><ul><li><a href="/en/air-fryer/">Air fryer times and temperatures for common foods</a></li><li><a href="/en/cooking-times/">How long to cook it: times for turkey, ham, chicken, and more</a></li><li><a href="/en/how-long-does-it-last/">How long does food last in the fridge?</a></li></ul></div>',
     ].join('\n'),
     faqTittel: 'Questions about internal temperatures',

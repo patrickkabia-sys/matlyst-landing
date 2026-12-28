@@ -15,7 +15,7 @@ const kort = (k) => (k.utgiver.startsWith('MatPrat') ? 'MatPrat' : k.utgiver);
 const erMattilsynet = (k) => k.utgiver === 'Mattilsynet';
 export const tallTekst = (n) => String(Math.abs(n)).replace('.', ',');
 const enhetTekst = (enhet) => (enhet === '°C' ? ' °C' : ` ${enhet}`);
-export const tallI = (tekst) => String(tekst ?? '').match(/\d+(?:[.,]\d+)?/gu) ?? [];
+export const tallI = (tekst) => String(tekst ?? '').match(/\d+(?:[.,]\d+)?|[½¼¾]/gu) ?? [];
 
 /** Hjelperne en side skrives med. `brukt` samler kildene siden faktisk bruker. */
 export function hjelpere(rad, data, brukt = new Set()) {

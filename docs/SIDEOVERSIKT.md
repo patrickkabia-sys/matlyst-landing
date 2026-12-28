@@ -6,15 +6,15 @@ Dokumentet ligger i `docs/`, som ikke publiseres (se `exclude` i `_config.yml`),
 
 ## Totaler
 
-Sider i sitemap: **1513**. Sider utenfor sitemap (noindex og tjenestesider): 45.
+Sider i sitemap: **1545**. Sider utenfor sitemap (noindex og tjenestesider): 45.
 
 | Språk | Sider |
 |---|---:|
-| nb | 412 |
-| sv | 377 |
-| da | 352 |
-| en | 372 |
-| Sum | 1513 |
+| nb | 419 |
+| sv | 386 |
+| da | 360 |
+| en | 380 |
+| Sum | 1545 |
 
 | Sidetype | nb | sv | da | en | Sum |
 |---|---:|---:|---:|---:|---:|
@@ -22,7 +22,7 @@ Sider i sitemap: **1513**. Sider utenfor sitemap (noindex og tjenestesider): 45.
 | forside | 1 | 1 | 1 | 1 | 4 |
 | guide-gammel | 3 |  |  |  | 3 |
 | guide-kort | 11 | 14 | 14 | 14 | 53 |
-| guide-lang | 155 | 123 | 124 | 175 | 577 |
+| guide-lang | 162 | 132 | 132 | 183 | 609 |
 | juss | 3 | 3 | 3 | 3 | 12 |
 | omregner | 234 | 233 | 207 | 175 | 849 |
 
@@ -72,7 +72,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | familie:erstatning | Erstatning: hva kan jeg bruke i stedet? | guide-lang | `/erstatning/` (19) | `/sv/ersatta/` (8) | `/da/erstatning/` (9) | `/en/substitutes/` (23) | scripts/familier/erstatning/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/erstatning/data.da.json, scripts/familier/erstatning/data.en.json, scripts/familier/erstatning/data.nb.json, scripts/familier/erstatning/data.sv.json | 2026-12-28 |
 | familie:frysing | Hvor lenge kan mat ligge i fryseren? Tabell med kilder | guide-lang | `/frysing/` (14) | `/sv/frysa/` (12) | `/da/kan-man-fryse/` (9) | `/en/can-you-freeze/` (22) | scripts/familier/frysing/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/frysing/data.da.json, scripts/familier/frysing/data.en.json, scripts/familier/frysing/data.nb.json, scripts/familier/frysing/data.sv.json | 2026-12-28 |
 | familie:holdbarhet | Holdbarhet: hvor lenge holder maten i kjøleskapet? | guide-lang | `/holdbarhet/` (8) | `/sv/hallbarhet/` (11) | `/da/holdbarhed/` (11) | `/en/how-long-does-it-last/` (22) | scripts/familier/holdbarhet/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/holdbarhet/data.da.json, scripts/familier/holdbarhet/data.en.json, scripts/familier/holdbarhet/data.nb.json, scripts/familier/holdbarhet/data.sv.json | 2026-12-28 |
-| familie:kjernetemperatur | Kjernetemperatur: tabell for kjøtt og fisk | guide-lang | `/kjernetemperatur/` (15) | `/sv/innertemperatur/` (7) | `/da/kernetemperatur/` (13) | `/en/internal-temperature/` (16) | scripts/familier/kjernetemperatur/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/kjernetemperatur/data.da.json, scripts/familier/kjernetemperatur/data.en.json, scripts/familier/kjernetemperatur/data.nb.json, scripts/familier/kjernetemperatur/data.sv.json | 2026-12-28 |
+| familie:kjernetemperatur | Kjernetemperatur: tabell for kjøtt og fisk | guide-lang | `/kjernetemperatur/` (22) | `/sv/innertemperatur/` (16) | `/da/kernetemperatur/` (21) | `/en/internal-temperature/` (24) | scripts/familier/kjernetemperatur/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/kjernetemperatur/data.da.json, scripts/familier/kjernetemperatur/data.en.json, scripts/familier/kjernetemperatur/data.nb.json, scripts/familier/kjernetemperatur/data.sv.json | 2026-12-28 |
 | familie:mengde-per-person | Hvor mye mat per person? Kalkulator og tabell | guide-lang | `/mengde-per-person/` (24) | `/sv/hur-mycket-per-person/` (18) | `/da/hvor-meget-pr-person/` (18) | `/en/how-much-per-person/` (16) | scripts/familier/mengde-per-person/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/mengde-per-person/data.da.json, scripts/familier/mengde-per-person/data.en.json, scripts/familier/mengde-per-person/data.nb.json, scripts/familier/mengde-per-person/data.sv.json | 2026-12-28 |
 | familie:rester | Hva kan jeg lage med det jeg har? | guide-lang | `/hva-kan-jeg-lage/` (16) | `/sv/recept-pa-ingredienser/` (14) | `/da/opskrifter-ud-fra-ingredienser/` (15) | `/en/recipes-by-ingredients/` (13) | scripts/familier/rester/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/rester/data.da.json, scripts/familier/rester/data.en.json, scripts/familier/rester/data.nb.json, scripts/familier/rester/data.sv.json | 2026-12-08 |
 | familie:steketid | Steketid: hvor lenge skal maten stekes? | guide-lang | `/steketid/` (13) | `/sv/tillagningstid/` (12) | `/da/stegetid/` (12) | `/en/cooking-times/` (16) | scripts/familier/steketid/ (mal-da.mjs, mal-en.mjs, mal-felles-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/steketid/data.da.json, scripts/familier/steketid/data.en.json, scripts/familier/steketid/data.nb.json, scripts/familier/steketid/data.sv.json | 2026-12-28 |
@@ -100,7 +100,7 @@ Ingen.
 | familie:erstatning | 31 | nb: 14 (broth, buttermilk, cake-flour, florsocker, half-and-half, honey, ...); sv: 25 (bakepulver, broth, buttermilk, cake-flour, creme-fraiche, floete, ...); da: 24 (broth, brun-farin, buttermilk, cake-flour, florsocker, friske-og-torkede-urter, ...); en: 10 (creme-fraiche, florsocker, hvetemel, kulturmelk-og-kefir, natron, romme, ...) |
 | familie:frysing | 38 | nb: 25 (bacon, casseroles, cooked-chicken, cooked-pasta, cooked-rice, deli-meat, ...); sv: 27 (bacon, baer, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); da: 30 (bacon, baer, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); en: 17 (baer, brod, fisk, frukt-og-gronnsaker, frysa-om, gurka-og-salat, ...) |
 | familie:holdbarhet | 36 | nb: 31 (bacon, baer, brod, casseroles, cooked-chicken, cooked-pasta, ...); sv: 28 (bacon, baer, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); da: 28 (bacon, brod, casseroles, cooked-chicken, cooked-pasta, cooked-rice, ...); en: 17 (baer, brod, elavbrott, fisk, framme, frukt-og-gronnsaker, ...) |
-| familie:kjernetemperatur | 23 | nb: 12 (and, egg, gris, kalkundeig, kalv, kjottkake, ...); sv: 20 (and, biff, egg, entrecote, kalkundeig, kalv, ...); da: 14 (egg, entrecote, gris, kalkundeig, kjottkake, laks, ...); en: 11 (and, entrecote, gris, kalv, lammefilet, not-og-lamm, ...) |
+| familie:kjernetemperatur | 27 | nb: 15 (and, bavette, egg, flat-iron, gris, kalkundeig, ...); sv: 21 (and, bavette, biff, cote-de-boeuf, egg, flat-iron, ...); da: 16 (egg, entrecote, gris, kalkundeig, kjottkake, laks, ...); en: 13 (and, bavette, cote-de-boeuf, culotte, entrecote, gris, ...) |
 | familie:mengde-per-person | 40 | nb: 20 (and, buffe, burgers, flaeskesteg, groensager, ham, ...); sv: 26 (and, burgers, fisk, flaeskesteg, grillmat, groensager, ...); da: 26 (biff, buffe, burgers, grillmat, ham, kalv, ...); en: 27 (and, biff, buffe, fisk, grillmat, groensager, ...) |
 | familie:rester | 10 | nb: 4 (and, flaeskesteg, rotisserie-chicken, turkey-leftovers); sv: 6 (and, epler, flaeskesteg, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); da: 5 (epler, kokt-skinke, ribbe-og-pinnekjott, rotisserie-chicken, turkey-leftovers); en: 7 (and, bananer, brod, epler, flaeskesteg, poteter, ...) |
 | familie:steketid | 19 | nb: 13 (and, biff-i-panna, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); sv: 14 (and, bakt-potet, brisket, corned-beef, flaeskesteg, kalkunbryst, ...); da: 14 (biff-i-panna, brisket, corned-beef, kalkunbryst, kalkunlar, kalkunmetoder, ...); en: 8 (and, bakt-potet, biff-i-panna, laks-i-ovn, potatis, poteter-og-ris, ...) |
@@ -186,7 +186,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 ## Alle adresser
 
-1513 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
+1545 adresser fra sitemapene, gruppert per rad og språk. Hver linje er én adresse med lastmod.
 
 ### forside
 
@@ -1178,11 +1178,14 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 ### familie:kjernetemperatur
 
-**nb** (15)
+**nb** (22)
 
 - https://matlyst-app.no/kjernetemperatur/ (2026-12-28)
 - https://matlyst-app.no/kjernetemperatur/biff/ (2026-12-28)
+- https://matlyst-app.no/kjernetemperatur/cote-de-boeuf/ (2026-12-28)
+- https://matlyst-app.no/kjernetemperatur/culotte/ (2026-12-28)
 - https://matlyst-app.no/kjernetemperatur/entrecote/ (2026-12-28)
+- https://matlyst-app.no/kjernetemperatur/flankstek/ (2026-12-28)
 - https://matlyst-app.no/kjernetemperatur/kalkun/ (2026-12-28)
 - https://matlyst-app.no/kjernetemperatur/kjottdeig/ (2026-12-28)
 - https://matlyst-app.no/kjernetemperatur/kylling/ (2026-12-28)
@@ -1194,24 +1197,42 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/kjernetemperatur/svinefilet/ (2026-12-28)
 - https://matlyst-app.no/kjernetemperatur/svinenakke/ (2026-12-28)
 - https://matlyst-app.no/kjernetemperatur/svinestek/ (2026-12-28)
+- https://matlyst-app.no/kjernetemperatur/t-bone/ (2026-12-28)
+- https://matlyst-app.no/kjernetemperatur/tomahawk/ (2026-12-28)
 - https://matlyst-app.no/kjernetemperatur/torsk/ (2026-12-28)
+- https://matlyst-app.no/kjernetemperatur/wagyu/ (2026-12-28)
+- https://matlyst-app.no/kjernetemperatur/ytrefilet/ (2026-12-28)
 
-**sv** (7)
+**sv** (16)
 
-- https://matlyst-app.no/sv/innertemperatur/ (2026-11-21)
+- https://matlyst-app.no/sv/innertemperatur/ (2026-12-28)
+- https://matlyst-app.no/sv/innertemperatur/entrecote/ (2026-12-28)
+- https://matlyst-app.no/sv/innertemperatur/flankstek/ (2026-12-28)
 - https://matlyst-app.no/sv/innertemperatur/griskott/ (2026-12-28)
 - https://matlyst-app.no/sv/innertemperatur/kalkon/ (2026-12-28)
 - https://matlyst-app.no/sv/innertemperatur/kottfars/ (2026-12-28)
 - https://matlyst-app.no/sv/innertemperatur/kyckling/ (2026-12-28)
 - https://matlyst-app.no/sv/innertemperatur/notkott-och-lamm/ (2026-12-28)
+- https://matlyst-app.no/sv/innertemperatur/oxfile/ (2026-12-28)
+- https://matlyst-app.no/sv/innertemperatur/picanha/ (2026-12-28)
+- https://matlyst-app.no/sv/innertemperatur/rostbiff/ (2026-12-28)
+- https://matlyst-app.no/sv/innertemperatur/ryggbiff/ (2026-12-28)
+- https://matlyst-app.no/sv/innertemperatur/t-bone/ (2026-12-28)
+- https://matlyst-app.no/sv/innertemperatur/tomahawk/ (2026-12-28)
 - https://matlyst-app.no/sv/innertemperatur/vila/ (2026-12-28)
+- https://matlyst-app.no/sv/innertemperatur/wagyu/ (2026-12-28)
 
-**da** (13)
+**da** (21)
 
-- https://matlyst-app.no/da/kernetemperatur/ (2026-11-21)
+- https://matlyst-app.no/da/kernetemperatur/ (2026-12-28)
 - https://matlyst-app.no/da/kernetemperatur/and/ (2026-12-28)
+- https://matlyst-app.no/da/kernetemperatur/bavette/ (2026-12-28)
 - https://matlyst-app.no/da/kernetemperatur/boef/ (2026-12-28)
+- https://matlyst-app.no/da/kernetemperatur/cote-de-boeuf/ (2026-12-28)
+- https://matlyst-app.no/da/kernetemperatur/culotte/ (2026-12-28)
 - https://matlyst-app.no/da/kernetemperatur/flaeskesteg/ (2026-12-28)
+- https://matlyst-app.no/da/kernetemperatur/flanksteak/ (2026-12-28)
+- https://matlyst-app.no/da/kernetemperatur/flat-iron-steak/ (2026-12-28)
 - https://matlyst-app.no/da/kernetemperatur/hakket-koed/ (2026-12-28)
 - https://matlyst-app.no/da/kernetemperatur/kalkun/ (2026-12-28)
 - https://matlyst-app.no/da/kernetemperatur/kalv/ (2026-12-28)
@@ -1221,12 +1242,17 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/da/kernetemperatur/oksefilet/ (2026-12-28)
 - https://matlyst-app.no/da/kernetemperatur/roastbeef/ (2026-12-28)
 - https://matlyst-app.no/da/kernetemperatur/svinemoerbrad/ (2026-12-28)
+- https://matlyst-app.no/da/kernetemperatur/t-bone/ (2026-12-28)
+- https://matlyst-app.no/da/kernetemperatur/tomahawk/ (2026-12-28)
+- https://matlyst-app.no/da/kernetemperatur/wagyu/ (2026-12-28)
 
-**en** (16)
+**en** (24)
 
 - https://matlyst-app.no/en/internal-temperature/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/chicken/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/eggs/ (2026-12-28)
+- https://matlyst-app.no/en/internal-temperature/flank-steak/ (2026-12-28)
+- https://matlyst-app.no/en/internal-temperature/flat-iron-steak/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/ground-beef/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/ground-turkey/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/ham/ (2026-12-28)
@@ -1234,12 +1260,18 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/en/internal-temperature/leftovers/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/meatloaf/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/pork/ (2026-12-28)
+- https://matlyst-app.no/en/internal-temperature/ribeye/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/roast-beef/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/salmon/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/sausage/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/steak/ (2026-12-28)
+- https://matlyst-app.no/en/internal-temperature/strip-steak/ (2026-12-28)
+- https://matlyst-app.no/en/internal-temperature/t-bone/ (2026-12-28)
+- https://matlyst-app.no/en/internal-temperature/tenderloin/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/thermometer/ (2026-11-21)
+- https://matlyst-app.no/en/internal-temperature/tomahawk/ (2026-12-28)
 - https://matlyst-app.no/en/internal-temperature/turkey/ (2026-12-28)
+- https://matlyst-app.no/en/internal-temperature/wagyu/ (2026-12-28)
 
 ### familie:mengde-per-person
 

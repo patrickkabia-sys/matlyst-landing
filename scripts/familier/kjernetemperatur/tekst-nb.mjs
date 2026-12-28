@@ -3,11 +3,14 @@
 // Sitatet bak hvert tall og hver setning står i datafila, og scripts/familier/steketid/kildekontroll.mjs sjekker det mot kilden.
 // Der to kilder oppgir ulike tall, står begge. Vi velger ikke for leseren.
 
+import { NAV_ETT, NAV_GRADER, STYKKER } from './stykker-nb.mjs';
+
 const TERMO = 'Et steketermometer måler kjernetemperaturen, altså temperaturen midt i kjøttet.';
 const IKKE_MT = (h, id) => `Vi fant ingen egen kjernetemperatur for dette hos Mattilsynet. Tallene under er fra ${h.k(id)}.`;
 const KILDE = (h, id, navn) => `<small>Kilde: ${h.k(id)}, «${navn}».</small>`;
 
 export const TEKST = {
+  ...STYKKER,
   kylling: (h) => ({
     ord: 'kylling',
     title: 'Kjernetemperatur kylling: hel kylling og filet',
@@ -181,7 +184,7 @@ export const TEKST = {
       ['Hva er forskjellen på biff og kjøttdeig?', `${h.k('mt-hamburger')} skriver at bakteriene sitter på overflaten av et helt kjøttstykke, og at kvernet kjøtt fordeler dem i hele produktet. Se <a href="/kjernetemperatur/kjottdeig/">kjernetemperatur for kjøttdeig</a>.`],
       ['Hva med oksefilet, entrecôte og roastbiff?', 'De har egne sider: <a href="/kjernetemperatur/oksefilet/">oksefilet</a>, <a href="/kjernetemperatur/entrecote/">entrecôte</a> og <a href="/kjernetemperatur/roastbiff/">roastbiff</a>.'],
     ],
-    andre: [['/kjernetemperatur/oksefilet/', 'Kjernetemperatur oksefilet'], ['/kjernetemperatur/entrecote/', 'Kjernetemperatur entrecôte']],
+    andre: [['/kjernetemperatur/t-bone/', 'Kjernetemperatur t-bone'], ['/kjernetemperatur/tomahawk/', 'Kjernetemperatur tomahawk'], ['/kjernetemperatur/ytrefilet/', 'Kjernetemperatur ytrefilet'], ['/kjernetemperatur/wagyu/', 'Kjernetemperatur wagyu'], ['/kjernetemperatur/oksefilet/', 'Kjernetemperatur oksefilet'], ['/kjernetemperatur/entrecote/', 'Kjernetemperatur entrecôte']],
   }),
 
   roastbiff: (h) => ({
@@ -399,6 +402,7 @@ export function nav({ data, rader, sti, h, tabell, p, esc, k }) {
     ['entrecote', 'hel-lite', 'hel-medium', 'hel-pluss', 'hel-gj', 'mp-storfe'],
     ['lammelar', 'surret-lite', 'surret-medium', 'surret-pluss', 'surret-gj', 'mp-lam'],
     ['lammefilet', 'ytre-lite', 'ytre-medium', 'ytre-pluss', 'ytre-gj', 'mp-lam'],
+    ...NAV_GRADER,
   ].map(([id, ...c]) => t1(id, ...c));
   const ett = (id, felt, hva, kilde, ca = false) => [lenke(id), { html: hH(id).t(felt, { ca }) }, { tekst: hva }, { html: hH(id).k(kilde) }];
   const rader2 = [
@@ -407,6 +411,7 @@ export function nav({ data, rader, sti, h, tabell, p, esc, k }) {
     ett('kjottdeig', 'over', 'Hamburger gjennomstekes til, over', 'mt-hamburger'),
     ett('laks', 'fisk', 'Fisk i ovn, tabellen for fisk', 'mp-fisk', true),
     ett('torsk', 'fisk', 'Fisk i ovn, tabellen for fisk', 'mp-fisk', true),
+    ...NAV_ETT.map((x) => ett(...x)),
   ];
   const mtH = hH('kjottdeig');
   return {

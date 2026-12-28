@@ -4,12 +4,15 @@
 // de skiljer sig från de norska, till exempel för kyckling. Fisk saknar en svensk källa med siffra och finns därför inte med. Inga egna råd.
 // Undvik ord som laga, steg, ugn, timer, plan, vecka, meny, köp, spara, recept, hitta i h2: scripts/app-bevis.mjs kopplar dem till appkort.
 
+import { OVERSIKT_STYKKER, STYKKER } from './stykker-sv.mjs';
+
 const HOLD = '/sv/hallbarhet/';
 const FRYS = '/sv/frysa/';
 const INNER = '/sv/innertemperatur/';
 const I = (slug, text) => [`${INNER}${slug}/`, text];
 
 export const TEKST = {
+  ...STYKKER,
   kylling: (h) => ({
     ord: 'kyckling',
     title: 'Innertemperatur kyckling: hel kyckling och filé',
@@ -129,7 +132,7 @@ export const TEKST = {
       ['Kan man äta rosastekt kött?', `${h.s('rosa')}`],
     ],
     soster: I('gris', 'Innertemperatur griskött'),
-    andre: [I('vila', 'Vila och eftervärme'), I('kottfars', 'Innertemperatur köttfärs')],
+    andre: [I('entrecote', 'Innertemperatur entrecôte'), I('t-bone', 'Innertemperatur T-bone'), I('tomahawk', 'Innertemperatur tomahawk'), I('wagyu', 'Innertemperatur wagyu'), I('vila', 'Vila och eftervärme'), I('kottfars', 'Innertemperatur köttfärs')],
   }),
 
   vila: (h) => ({
@@ -155,6 +158,7 @@ export const TEKST = {
 };
 
 const OVERSIKT = {
+  ...OVERSIKT_STYKKER,
   kylling: ['Hel kyckling, intill benet', 'hel'],
   kalkun: ['Kalkonen är klar', 'klar'],
   kjottdeig: ['Genomstekt köttfärs', 'fars'],

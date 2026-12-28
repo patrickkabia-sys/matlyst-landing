@@ -71,6 +71,55 @@
       "aar": 2024,
       "adresse": "https://svenskfagel.se/recept/christian-hellbergs-helstekta-kalkon-med-vitloksrubb/",
       "hentet": "2026-11-21"
+    },
+    "sk-entrecote": {
+      "navn": "Entrecôte av nöt",
+      "utgiver": "Svenskt Kött",
+      "aar": 2023,
+      "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/entrecote/",
+      "hentet": "2026-12-28"
+    },
+    "sk-tomahawk": {
+      "navn": "Tomahawk",
+      "utgiver": "Svenskt Kött",
+      "aar": 2023,
+      "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/tomahawk/",
+      "hentet": "2026-12-28"
+    },
+    "sk-ryggbiff": {
+      "navn": "Biff av nöt",
+      "utgiver": "Svenskt Kött",
+      "aar": 2023,
+      "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/biff/",
+      "hentet": "2026-12-28"
+    },
+    "sk-oxfile": {
+      "navn": "Oxfilé",
+      "utgiver": "Svenskt Kött",
+      "aar": 2023,
+      "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/oxfile/",
+      "hentet": "2026-12-28"
+    },
+    "sk-rostbiff": {
+      "navn": "Rostbiff",
+      "utgiver": "Svenskt Kött",
+      "aar": 2023,
+      "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/rostbiff/",
+      "hentet": "2026-12-28"
+    },
+    "sk-picanha": {
+      "navn": "Rostlock med kappa (picanha)",
+      "utgiver": "Svenskt Kött",
+      "aar": 2023,
+      "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/rostlock-med-kappa/",
+      "hentet": "2026-12-28"
+    },
+    "sk-flankstek": {
+      "navn": "Flankstek",
+      "utgiver": "Svenskt Kött",
+      "aar": 2023,
+      "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/flankstek/",
+      "hentet": "2026-12-28"
     }
   },
   "rader": [
@@ -373,6 +422,526 @@
         "stiger": "skhantera|Under tiden köttet vilar stiger innertemperaturen någon eller några grader.",
         "folie": "skhantera|Är man utomhus och grillar kan man täcka köttet med en bit aluminiumfolie när man tagit det från grillen för att bevara mer av värmen, men det behövs egentligen inte inne i köket.",
         "kalkon": "sfjul|Ta gärna ut den vid en innertemperatur på 65-67 grader, eftersom köttet fortsätter att tillagas under vilotiden."
+      }
+    },
+    {
+      "id": "entrecote",
+      "slug": "entrecote",
+      "navn": "Entrecôte",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rare-min": {
+          "verdi": 54,
+          "enhet": "°C",
+          "kilde": "sk-entrecote",
+          "merknad": "Rare 54–56°C"
+        },
+        "rare-maks": {
+          "verdi": 56,
+          "enhet": "°C",
+          "kilde": "sk-entrecote",
+          "merknad": "Rare 54–56°C"
+        },
+        "medium-min": {
+          "verdi": 58,
+          "enhet": "°C",
+          "kilde": "sk-entrecote",
+          "merknad": "Medium 58–60°C"
+        },
+        "medium-maks": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "sk-entrecote",
+          "merknad": "Medium 58–60°C"
+        },
+        "well-min": {
+          "verdi": 65,
+          "enhet": "°C",
+          "kilde": "sk-entrecote",
+          "merknad": "Well Done 65–70°C"
+        },
+        "well-maks": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "sk-entrecote",
+          "merknad": "Well Done 65–70°C"
+        }
+      },
+      "tekst": {
+        "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
+        "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
+        "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
+        "port": "sk-entrecote|Beräkna 125 gram per person för klassiska kötträtter med rikligt med tillbehör",
+        "ben": "sk-entrecote|Entrecôte med ben är en saftig detalj som tillagas hel i ugnen eller på låg värme på grillen."
+      }
+    },
+    {
+      "id": "tomahawk",
+      "slug": "tomahawk",
+      "navn": "Tomahawk",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rare-min": {
+          "verdi": 52,
+          "enhet": "°C",
+          "kilde": "sk-tomahawk",
+          "merknad": "Vill du att ditt kött ska vara rare/blodigt tar du köttet från värmen vid en innertemperatur 52–55 grader. För medium med rosa kärna, vid 58–60 grader och för en genomstekt köttbit vid 63–65 grader."
+        },
+        "rare-maks": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "sk-tomahawk",
+          "merknad": "Vill du att ditt kött ska vara rare/blodigt tar du köttet från värmen vid en innertemperatur 52–55 grader. För medium med rosa kärna, vid 58–60 grader och för en genomstekt köttbit vid 63–65 grader."
+        },
+        "medium-min": {
+          "verdi": 58,
+          "enhet": "°C",
+          "kilde": "sk-tomahawk",
+          "merknad": "Vill du att ditt kött ska vara rare/blodigt tar du köttet från värmen vid en innertemperatur 52–55 grader. För medium med rosa kärna, vid 58–60 grader och för en genomstekt köttbit vid 63–65 grader."
+        },
+        "medium-maks": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "sk-tomahawk",
+          "merknad": "Vill du att ditt kött ska vara rare/blodigt tar du köttet från värmen vid en innertemperatur 52–55 grader. För medium med rosa kärna, vid 58–60 grader och för en genomstekt köttbit vid 63–65 grader."
+        },
+        "well-min": {
+          "verdi": 63,
+          "enhet": "°C",
+          "kilde": "sk-tomahawk",
+          "merknad": "Vill du att ditt kött ska vara rare/blodigt tar du köttet från värmen vid en innertemperatur 52–55 grader. För medium med rosa kärna, vid 58–60 grader och för en genomstekt köttbit vid 63–65 grader."
+        },
+        "well-maks": {
+          "verdi": 65,
+          "enhet": "°C",
+          "kilde": "sk-tomahawk",
+          "merknad": "Vill du att ditt kött ska vara rare/blodigt tar du köttet från värmen vid en innertemperatur 52–55 grader. För medium med rosa kärna, vid 58–60 grader och för en genomstekt köttbit vid 63–65 grader."
+        }
+      },
+      "tekst": {
+        "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
+        "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
+        "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
+        "butik": "sk-tomahawk|I butik hittar man tomahawk i hel bit eller som skiva med ben.",
+        "grill": "sk-tomahawk|Grilla gör man på indirekt värme till önskad innertemperatur."
+      }
+    },
+    {
+      "id": "t-bone",
+      "slug": "t-bone",
+      "navn": "T-bone",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rare": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "sktemp",
+          "merknad": "Rare (blodigt) : 55˚C nöt, lamm (omalet kött)"
+        },
+        "medium-min": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "sktemp",
+          "merknad": "Medium: 60–65˚C nöt, lamm (omalet kött)"
+        },
+        "medium-maks": {
+          "verdi": 65,
+          "enhet": "°C",
+          "kilde": "sktemp",
+          "merknad": "Medium: 60–65˚C nöt, lamm (omalet kött)"
+        },
+        "genomstekt": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "sktemp",
+          "merknad": "Well done (genomstekt): 70˚C nöt, lamm, gris, färs"
+        },
+        "ben-min": {
+          "verdi": 175,
+          "enhet": "gram",
+          "kilde": "sk-ryggbiff",
+          "merknad": "för biff med ben räkna med 175–225 gram"
+        },
+        "ben-maks": {
+          "verdi": 225,
+          "enhet": "gram",
+          "kilde": "sk-ryggbiff",
+          "merknad": "för biff med ben räkna med 175–225 gram"
+        }
+      },
+      "tekst": {
+        "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
+        "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
+        "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
+        "lista": "sk-ryggbiff|Biff med ben av nöt Biffrad med kappa Prime Rib/Biffstek med ben T-bensstek"
+      }
+    },
+    {
+      "id": "ytrefilet",
+      "slug": "ryggbiff",
+      "navn": "Ryggbiff",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rare-min": {
+          "verdi": 48,
+          "enhet": "°C",
+          "kilde": "sk-ryggbiff",
+          "merknad": "Rare 48–50°C"
+        },
+        "rare-maks": {
+          "verdi": 50,
+          "enhet": "°C",
+          "kilde": "sk-ryggbiff",
+          "merknad": "Rare 48–50°C"
+        },
+        "medium-min": {
+          "verdi": 54,
+          "enhet": "°C",
+          "kilde": "sk-ryggbiff",
+          "merknad": "Medium 54–60°C"
+        },
+        "medium-maks": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "sk-ryggbiff",
+          "merknad": "Medium 54–60°C"
+        },
+        "well-min": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "sk-ryggbiff",
+          "merknad": "Well Done 60–70°C"
+        },
+        "well-maks": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "sk-ryggbiff",
+          "merknad": "Well Done 60–70°C"
+        },
+        "hel-min": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "sk-ryggbiff",
+          "merknad": "Hel biff steks i ugn till en innertemperatur på 55–65°C."
+        },
+        "hel-maks": {
+          "verdi": 65,
+          "enhet": "°C",
+          "kilde": "sk-ryggbiff",
+          "merknad": "Hel biff steks i ugn till en innertemperatur på 55–65°C."
+        }
+      },
+      "tekst": {
+        "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
+        "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
+        "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
+        "hel": "sk-ryggbiff|Tänk på att innertemperaturen stiger cirka 5° efter tillagningen. Så vill du ha ett rosa kött bör tillagningen avbrytas vid ca 60°C.",
+        "port": "sk-ryggbiff|En normalportion biff som serveras med rikliga tillbehör bör vara på cirka 125 gram per person"
+      }
+    },
+    {
+      "id": "oksefilet",
+      "slug": "oxfile",
+      "navn": "Oxfilé",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rare-min": {
+          "verdi": 48,
+          "enhet": "°C",
+          "kilde": "sk-oxfile",
+          "merknad": "Rare 48–50°C"
+        },
+        "rare-maks": {
+          "verdi": 50,
+          "enhet": "°C",
+          "kilde": "sk-oxfile",
+          "merknad": "Rare 48–50°C"
+        },
+        "medium-min": {
+          "verdi": 56,
+          "enhet": "°C",
+          "kilde": "sk-oxfile",
+          "merknad": "Medium 56–58°C"
+        },
+        "medium-maks": {
+          "verdi": 58,
+          "enhet": "°C",
+          "kilde": "sk-oxfile",
+          "merknad": "Medium 56–58°C"
+        },
+        "well-min": {
+          "verdi": 68,
+          "enhet": "°C",
+          "kilde": "sk-oxfile",
+          "merknad": "Well Done 68–70°C"
+        },
+        "well-maks": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "sk-oxfile",
+          "merknad": "Well Done 68–70°C"
+        },
+        "port-min": {
+          "verdi": 100,
+          "enhet": "gram",
+          "kilde": "sk-oxfile",
+          "merknad": "Beräkna 100–125 gram oxfilé per person."
+        },
+        "port-maks": {
+          "verdi": 125,
+          "enhet": "gram",
+          "kilde": "sk-oxfile",
+          "merknad": "Beräkna 100–125 gram oxfilé per person."
+        }
+      },
+      "tekst": {
+        "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
+        "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
+        "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
+        "smak": "sk-oxfile|Hur en perfekt bit oxfilé ska vara stekt är i hög grad en smaksak."
+      }
+    },
+    {
+      "id": "roastbiff",
+      "slug": "rostbiff",
+      "navn": "Rostbiff",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rare-min": {
+          "verdi": 48,
+          "enhet": "°C",
+          "kilde": "sk-rostbiff",
+          "merknad": "Rare 48–50°C"
+        },
+        "rare-maks": {
+          "verdi": 50,
+          "enhet": "°C",
+          "kilde": "sk-rostbiff",
+          "merknad": "Rare 48–50°C"
+        },
+        "medium-min": {
+          "verdi": 56,
+          "enhet": "°C",
+          "kilde": "sk-rostbiff",
+          "merknad": "Medium 56–58°C"
+        },
+        "medium-maks": {
+          "verdi": 58,
+          "enhet": "°C",
+          "kilde": "sk-rostbiff",
+          "merknad": "Medium 56–58°C"
+        },
+        "well-min": {
+          "verdi": 68,
+          "enhet": "°C",
+          "kilde": "sk-rostbiff",
+          "merknad": "Well Done 68–70°C"
+        },
+        "well-maks": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "sk-rostbiff",
+          "merknad": "Well Done 68–70°C"
+        },
+        "port-min": {
+          "verdi": 100,
+          "enhet": "gram",
+          "kilde": "sk-rostbiff",
+          "merknad": "Beräkna 100–125 gram per person oavsett om köttet är helt, skivat eller i strimlor."
+        },
+        "port-maks": {
+          "verdi": 125,
+          "enhet": "gram",
+          "kilde": "sk-rostbiff",
+          "merknad": "Beräkna 100–125 gram per person oavsett om köttet är helt, skivat eller i strimlor."
+        },
+        "rott-min": {
+          "verdi": 50,
+          "enhet": "°C",
+          "kilde": "sk-rostbiff",
+          "merknad": "Innertemperaturen bör vara 50–55 grader om man vill ha köttet riktigt rött eller 60° för mediumstekt, rosa kött."
+        },
+        "rott-maks": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "sk-rostbiff",
+          "merknad": "Innertemperaturen bör vara 50–55 grader om man vill ha köttet riktigt rött eller 60° för mediumstekt, rosa kött."
+        }
+      },
+      "tekst": {
+        "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
+        "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
+        "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben."
+      }
+    },
+    {
+      "id": "culotte",
+      "slug": "picanha",
+      "navn": "Picanha",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rosa-min": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "sk-picanha",
+          "merknad": "Tillaga till en innertemperatur på 55–58 grader så får du ett kött med röd/rosa kärna som är saftigt och smakrikt."
+        },
+        "rosa-maks": {
+          "verdi": 58,
+          "enhet": "°C",
+          "kilde": "sk-picanha",
+          "merknad": "Tillaga till en innertemperatur på 55–58 grader så får du ett kött med röd/rosa kärna som är saftigt och smakrikt."
+        },
+        "rare": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "sk-picanha",
+          "merknad": "Innertemperaturer Rare 55°C"
+        },
+        "medium": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "sk-picanha",
+          "merknad": "Medium 60°C"
+        },
+        "well": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "sk-picanha",
+          "merknad": "Well Done 70°C"
+        }
+      },
+      "tekst": {
+        "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
+        "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
+        "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben."
+      }
+    },
+    {
+      "id": "flankstek",
+      "slug": "flankstek",
+      "navn": "Flankstek",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rare-min": {
+          "verdi": 48,
+          "enhet": "°C",
+          "kilde": "sk-flankstek",
+          "merknad": "Rare 48–52°C"
+        },
+        "rare-maks": {
+          "verdi": 52,
+          "enhet": "°C",
+          "kilde": "sk-flankstek",
+          "merknad": "Rare 48–52°C"
+        },
+        "medium-min": {
+          "verdi": 56,
+          "enhet": "°C",
+          "kilde": "sk-flankstek",
+          "merknad": "Medium 56–58°C"
+        },
+        "medium-maks": {
+          "verdi": 58,
+          "enhet": "°C",
+          "kilde": "sk-flankstek",
+          "merknad": "Medium 56–58°C"
+        },
+        "well-min": {
+          "verdi": 68,
+          "enhet": "°C",
+          "kilde": "sk-flankstek",
+          "merknad": "Well Done 68–70°C"
+        },
+        "well-maks": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "sk-flankstek",
+          "merknad": "Well Done 68–70°C"
+        }
+      },
+      "tekst": {
+        "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
+        "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
+        "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
+        "snabb": "sk-flankstek|Eftersom flanksteken är platt och mör passar snabb tillagning allra bäst.",
+        "marinad": "sk-flankstek|Marinera gärna flanksteken i någon syrligt så som citrusfrukter eller yoghurt."
+      }
+    },
+    {
+      "id": "wagyu",
+      "slug": "wagyu",
+      "navn": "Wagyu",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rare": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "sktemp",
+          "merknad": "Rare (blodigt) : 55˚C nöt, lamm (omalet kött)"
+        },
+        "mrare-min": {
+          "verdi": 58,
+          "enhet": "°C",
+          "kilde": "sktemp",
+          "merknad": "Medium rare: 58–60˚C nöt, lamm (omalet kött)"
+        },
+        "mrare-maks": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "sktemp",
+          "merknad": "Medium rare: 58–60˚C nöt, lamm (omalet kött)"
+        },
+        "medium-min": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "sktemp",
+          "merknad": "Medium: 60–65˚C nöt, lamm (omalet kött)"
+        },
+        "medium-maks": {
+          "verdi": 65,
+          "enhet": "°C",
+          "kilde": "sktemp",
+          "merknad": "Medium: 60–65˚C nöt, lamm (omalet kött)"
+        },
+        "genomstekt": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "sktemp",
+          "merknad": "Well done (genomstekt): 70˚C nöt, lamm, gris, färs"
+        }
+      },
+      "tekst": {
+        "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
+        "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
+        "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben."
       }
     }
   ]
