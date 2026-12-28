@@ -42,3 +42,18 @@ for (const { rot, grense, enhet, utsagn } of SPRAK) {
     }
   });
 }
+
+test('spørsmålssvar med en stekegrad under grensen er merket som smaksråd', () => {
+  const feil = [];
+  for (const { rot, grense } of SPRAK.filter((s) => s.enhet === 'C')) {
+    for (const sti of sider(rot).filter((s) => !IKKE_HELT_STYKKE.test(s))) {
+      const h = readFileSync(`${sti}index.html`, 'utf8');
+      const svar = [...h.matchAll(/<h2 data-sporsmal>[^<]*<\/h2>\n<p>([\s\S]*?)<\/p>|<summary>[\s\S]*?<\/summary><p>([\s\S]*?)<\/p>/g)].map((m) => les(m[1] ?? m[2]));
+      for (const a of svar) {
+        const under = [...a.matchAll(/(\d+)(?:\s*(?:-|–|til|till)\s*\d+)?\s*°C/gu)].some((m) => Number(m[1]) >= 30 && Number(m[1]) < grense);
+        if (under && !/smaksråd|smakråd|smagsråd|trygghetsgrense|säkerhetsgräns|sikkerhedsgrænse/iu.test(a)) feil.push(`${sti}: ${a}`);
+      }
+    }
+  }
+  assert.deepEqual(feil, []);
+});

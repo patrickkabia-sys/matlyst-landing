@@ -246,21 +246,33 @@ export function svarForst(side, sti, kontekst) {
 export const HELE_STYKKER = Object.freeze({
   nb: { grense: 75, kilde: 'mt-sommer', finnes: /overflate/iu,
     tekst: (aar) => `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver Mattilsynet (${aar}).`,
-    smak: 'Stekegradene er smaksråd.' },
+    smak: 'Stekegradene er smaksråd.', merke: 'Det er et smaksråd, ikke en trygghetsgrense.' },
   sv: { grense: 70, kilde: 'lmv-grilla', finnes: /ytan blir|Gravida bör/u,
     tekst: (aar) => `För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, skriver Livsmedelsverket (${aar}).`,
     gravid: 'Gravida bör inte äta det blodigt (rare) om det inte varit fryst i minst 3 dygn, på grund av toxoplasma.',
-    smak: 'Stekgraderna är smakråd.' },
+    smak: 'Stekgraderna är smakråd.', merke: 'Det är ett smakråd, inte en säkerhetsgräns.' },
   da: { grense: 75, kilde: 'fvst-varm', finnes: /bakterier på overfladen/u,
     tekst: (aar) => `Hele kødstykker har normalt kun bakterier på overfladen, skriver Fødevarestyrelsen (${aar}).`,
-    smak: 'Stegegraderne er smagsråd.' },
+    smak: 'Stegegraderne er smagsråd.', merke: 'Det er et smagsråd, ikke en sikkerhedsgrænse.' },
 });
 export const IKKE_HELT_STYKKE = /\/(laks|torsk|kylling|kyckling|kalkun|kalkon|and|kjottdeig|hakket-koed|kottfars)\/$/u;
-const lavesteGrad = (t) => Math.min(...[...t.matchAll(/(\d+)(?:\s*(?:-|–|til|till)\s*\d+)?\s*°C/gu)].map((m) => Number(m[1])));
+const ALT_MERKET = /smaksråd|smakråd|smagsråd|trygghetsgrense|säkerhetsgräns|sikkerhedsgrænse/iu;
+// Tall under 30 °C er ikke stekegrader (temperaturen stiger 1 til 3 °C under hvile).
+const lavesteGrad = (t) => Math.min(...[...t.matchAll(/(\d+)(?:\s*(?:-|–|til|till)\s*\d+)?\s*°C/gu)].map((m) => Number(m[1])).filter((n) => n >= 30));
 
 function myndighetForst(side, sti, { marked, familie, kilder }) {
   const m = HELE_STYKKER[marked];
   if (familie !== 'kjernetemperatur' || !m || IKKE_HELT_STYKKE.test(sti) || !/(^|\/)(kjernetemperatur|innertemperatur|kernetemperatur)\/[^/]+\/$/u.test(sti)) return side;
+  // Spørsmålssvarene med en stekegrad under grensen merkes som smaksråd, slik kortsvaret er.
+  const merk = (svar) => (lavesteGrad(svar) < m.grense && !ALT_MERKET.test(svar) ? `${svar} ${m.merke}` : svar);
+  side = {
+    ...side,
+    faq: side.faq?.map(([q, a]) => [q, merk(a)]),
+    schemas: side.schemas.map((s) => (s?.['@type'] === 'FAQPage'
+      ? { ...s, mainEntity: s.mainEntity.map((e) => ({ ...e, acceptedAnswer: { ...e.acceptedAnswer, text: merk(e.acceptedAnswer.text) } })) }
+      : s)),
+    rik: side.rik.replace(/(<h2 data-sporsmal>[^<]*<\/h2>\n<p>)([^<]*)(<\/p>)/gu, (_, a, svar, b) => `${a}${merk(svar)}${b}`),
+  };
   const grader = setninger(side.lead).filter((s) => !m.finnes.test(s)).join(' ');
   if (!(lavesteGrad(grader) < m.grense)) return side;
   const gravid = m.gravid && /(?<!medium )\brare\b/u.test(grader) ? [m.gravid] : [];

@@ -87,7 +87,9 @@ test('spørsmålene står synlig som underoverskrift med svaret rett under, ette
       const a = Object.entries(FLYTT).reduce((t, [fra, til]) => t.replace(fra, til), ra);
       // Et svar som gjentar ingressen ordrett, får egen ordlyd eller tas bort.
       const svar = lead.includes(a) ? OMSKREVET[sti] : a;
-      if (svar) assert.ok(html.includes(`<h2 data-sporsmal>${q}</h2>\n<p>${svar}</p>`), `${sti}: ${q}`);
+      // Stekegrader under grensen får et merke etter seg (test/kortsvar-trygghet.test.mjs).
+      const merker = ['', ...Object.values(HELE_STYKKER).map((m) => ` ${m.merke}`)];
+      if (svar) assert.ok(merker.some((x) => html.includes(`<h2 data-sporsmal>${q}</h2>\n<p>${svar}${x}</p>`)), `${sti}: ${q}`);
     }
   }
 });

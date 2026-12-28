@@ -480,11 +480,11 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/bavette/": {
-  "hash": "bda428bf42cba71b",
+  "hash": "ffe3eacb499039b6",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/boef/": {
-  "hash": "ed87f423808e0c1e",
+  "hash": "df96ef4b416f28e9",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/cote-de-boeuf/": {
@@ -492,11 +492,11 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/culotte/": {
-  "hash": "8ce759f8de66894a",
+  "hash": "72f60b8cbbfbe87f",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/flaeskesteg/": {
-  "hash": "574427b5fddeb7ac",
+  "hash": "3a49909afe41cb96",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/flanksteak/": {
@@ -516,7 +516,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/kalv/": {
-  "hash": "0cb8c2365b63e224",
+  "hash": "8198a4a9155d63ff",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/kylling/": {
@@ -524,7 +524,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/lammekoelle/": {
-  "hash": "5fd0eba37f1595d3",
+  "hash": "340175f43f89834d",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/nakkesteg/": {
@@ -532,23 +532,23 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/oksefilet/": {
-  "hash": "8072d89c48c88291",
+  "hash": "7839e18c913894c3",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/roastbeef/": {
-  "hash": "ad340f544e74f76b",
+  "hash": "3dcbb87c6d36398a",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/svinemoerbrad/": {
-  "hash": "bcf759e3a57e87c0",
+  "hash": "0c45bb521ec7b258",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/t-bone/": {
-  "hash": "7e7c96e40b5fb44b",
+  "hash": "4459c7808e4d80ef",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/tomahawk/": {
-  "hash": "60ede44bec40131e",
+  "hash": "c6b43084d2c0cd9d",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/koket/": {
@@ -3432,7 +3432,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/biff/": {
-  "hash": "b001b8d32209381d",
+  "hash": "abdf559a9edd3d50",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/cote-de-boeuf/": {
@@ -3444,11 +3444,11 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/entrecote/": {
-  "hash": "cd52c5d975472680",
+  "hash": "ae63949857370db4",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/flankstek/": {
-  "hash": "b862299130d67310",
+  "hash": "f8921624478e8336",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/kalkun/": {
@@ -3468,23 +3468,23 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/lammefilet/": {
-  "hash": "01c7096e50c2a633",
+  "hash": "b930f78b34ff0555",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/lammelar/": {
-  "hash": "e7888647f2fd0450",
+  "hash": "001440abb9ab5bb6",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/oksefilet/": {
-  "hash": "1be5abd7b7edc4a8",
+  "hash": "2add90dc5c4d0ea6",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/roastbiff/": {
-  "hash": "a9995ff135dda0de",
+  "hash": "d7e934f6a2103381",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/svinefilet/": {
-  "hash": "6a608c9bcc61b40c",
+  "hash": "0e2417507f4c2915",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/svinenakke/": {
@@ -3492,15 +3492,15 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/svinestek/": {
-  "hash": "7203821390fc5ae3",
+  "hash": "9b791e80e62d3c03",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/t-bone/": {
-  "hash": "6929bf30c6a04a2e",
+  "hash": "b7627989fd00d468",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/tomahawk/": {
-  "hash": "b2a779fd1e2b41ab",
+  "hash": "714733797570a1d3",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/torsk/": {
@@ -3512,7 +3512,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/ytrefilet/": {
-  "hash": "f9a4fe1855e7f90e",
+  "hash": "9b846f1972278a68",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/lagre-oppskrifter-fra-instagram/": {
@@ -4068,11 +4068,11 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/entrecote/": {
-  "hash": "1d27eaab33417757",
+  "hash": "d2a48e46296a1c85",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/flankstek/": {
-  "hash": "cfd92d1c1630f93e",
+  "hash": "49eddcab3cc1d2bf",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/griskott/": {
@@ -4092,31 +4092,31 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/notkott-och-lamm/": {
-  "hash": "98f391e490c7c44b",
+  "hash": "7c04d7e4e7355940",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/oxfile/": {
-  "hash": "a7d110870206b917",
+  "hash": "8f2f19788cb007c2",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/picanha/": {
-  "hash": "fdd3b03bad3dc709",
+  "hash": "e94cc8cd055e7d16",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/rostbiff/": {
-  "hash": "f9dedabd950991db",
+  "hash": "83734a6aa687955f",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/ryggbiff/": {
-  "hash": "8faff63ec13364fb",
+  "hash": "0f87598dc2e6d9a3",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/t-bone/": {
-  "hash": "761809489adb2e60",
+  "hash": "60e6cbdbaa946dc9",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/tomahawk/": {
-  "hash": "f53cf1717b0a3664",
+  "hash": "8dad20b0280fd57f",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/vila/": {
@@ -4124,7 +4124,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/innertemperatur/wagyu/": {
-  "hash": "b7232d79c7a00117",
+  "hash": "747d79fe1233f766",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/integritet/": {
