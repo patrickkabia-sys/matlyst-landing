@@ -197,6 +197,13 @@
       "aar": 2025,
       "adresse": "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/fisk-og-sjomat/krav-som-gjelder-parasitter-for-fiskerivarer-som-skal-spises-ra-eller-nesten-ra",
       "hentet": "2026-12-28"
+    },
+    "mt-sushi": {
+      "navn": "Slik lagar du sushi som er trygg å ete",
+      "utgiver": "Mattilsynet",
+      "aar": 2023,
+      "adresse": "https://www.mattilsynet.no/mat-og-drikke/forbrukere/slik-lager-du-sushi-som-er-trygg-a-spise",
+      "hentet": "2026-12-28"
     }
   },
   "rader": [
@@ -1310,7 +1317,8 @@
         "laks-rosa": "mp-fisk-kjokken|Laksekjøttet skal være blekrosa, eventuelt med en liten rå kjerne hvis du ønsker det.",
         "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press.",
         "parasitt": "mt-parasitt|Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter.",
-        "frys": "mt-parasitt|For å drepe parasittene, skal temperaturen senkes i alle deler av fisken: -20 °C i minst 24 timer, eller -35 °C i minst 15 timer."
+        "frys": "mt-parasitt|For å drepe parasittene, skal temperaturen senkes i alle deler av fisken: -20 °C i minst 24 timer, eller -35 °C i minst 15 timer.",
+        "oppdrett": "mt-sushi|Norsk oppdrettslaks og aure som blir brukt til sushi, treng ikkje frysast først"
       }
     },
     {

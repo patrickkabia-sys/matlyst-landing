@@ -76,7 +76,7 @@ export const OMSKREVET = {
   "kjernetemperatur/lammelar/": "Sikt på 65 °C for medium stekt, 70 °C for medium pluss eller 75 °C for gjennomstekt lammestek, går det fram hos MatPrat (2014).",
   "kjernetemperatur/oksefilet/": "Velg etter stekegrad: 55 °C for lite stekt, 60 °C for medium, 65 °C for medium pluss og 70 °C for gjennomstekt oksefilet, står det hos MatPrat (2014).",
   "kjernetemperatur/svinenakke/": "Minst 75 °C i kjernen for gjennomstekt svinenakke, etter definisjonen til Mattilsynet (2023).",
-  "kjernetemperatur/torsk/": "Over 60 °C i ett minutt dreper de fleste parasitter, og torsk som skal spises rå, fryses først, skriver Mattilsynet (2025).",
+  "kjernetemperatur/torsk/": "Over 60 °C i ett minutt dreper de fleste parasitter, og torsk som skal spises rå, i utgangspunktet fryses først, skriver Mattilsynet (2025).",
   "steketid/bakt-potet/": "Regn 1 til 1,5 timer i folie midt i ovnen ved 220 °C, mer for store poteter, står det hos MatPrat (2014).",
   "steketid/svinestek/": "Regn ca. 2 timer ved 125 °C for en surret stek uten svor på 1,5 kg, går det fram hos MatPrat (2025).",
   "sv/airfryer/bacon/": "Ställ in 180 °C och ge baconet 8 till 10 minuter, lyder rådet från Arla.",

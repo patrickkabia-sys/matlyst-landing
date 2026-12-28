@@ -341,9 +341,9 @@ export const TEKST = {
     title: 'Kjernetemperatur laks',
     h1: 'Kjernetemperatur laks',
     description: `Over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')}. Smaksråd for fisk i ovn: ca. ${h.t('fisk')}.`,
-    lead: `Varmebehandling til en kjernetemperatur over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, og fisk som skal spises rå, skal fryses først, ifølge ${h.k('mt-parasitt')}. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. ${h.k('mp-ingefarglaze')} oppgir ${h.t('glaze')} i en laksoppskrift.`,
+    lead: `Varmebehandling til en kjernetemperatur over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, og fisk som skal spises rå, skal i utgangspunktet fryses først, ifølge ${h.k('mt-parasitt')}. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. ${h.k('mp-ingefarglaze')} oppgir ${h.t('glaze')} i en laksoppskrift.`,
     blokker: [
-      ['Dette sier Mattilsynet', h.p([h.s('parasitt'), `Fisk som skal spises rå eller nesten rå, skal i utgangspunktet fryses først. ${h.s('frys')}`, `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
+      ['Dette sier Mattilsynet', h.p([h.s('parasitt'), `Fisk som skal spises rå eller nesten rå, skal i utgangspunktet fryses først. ${h.s('frys')}`, `Norsk oppdrettslaks og ørret til sushi trenger ikke fryses først, ifølge ${h.k('mt-sushi')}.`, `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
       ['Tabellen for fisk', h.tabell({
         tittel: 'Kjernetemperatur for fisk i ovn, MatPrat',
         kolonner: ['Rett', 'Ovn', 'Tid', 'Kjernetemperatur'],
@@ -366,7 +366,7 @@ export const TEKST = {
     title: 'Kjernetemperatur torsk',
     h1: 'Kjernetemperatur torsk',
     description: `Over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')}. Kokt torsk i skiver trekker ${h.t('kokt')}.`,
-    lead: `Varmebehandling til en kjernetemperatur over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, og fisk som skal spises rå, skal fryses først, ifølge ${h.k('mt-parasitt')}. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. Kokt fisk i skiver trekker ${h.t('kokt')}.`,
+    lead: `Varmebehandling til en kjernetemperatur over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, og fisk som skal spises rå, skal i utgangspunktet fryses først, ifølge ${h.k('mt-parasitt')}. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. Kokt fisk i skiver trekker ${h.t('kokt')}.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([h.s('parasitt'), `Fisk som skal spises rå eller nesten rå, skal i utgangspunktet fryses først. ${h.s('frys')}`, `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
       ['Fisk og kokt fisk i tabellen', h.tabell({
