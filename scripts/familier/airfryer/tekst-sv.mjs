@@ -141,7 +141,7 @@ export const TEKST = {
     ord: 'lax',
     title: 'Lax i airfryer: tid och temperatur',
     h1: 'Lax i airfryer: tid och temperatur',
-    description: `Arla (2026): lax i airfryer ${h.t('temp')} i cirka ${h.t('tid')}, innertemperatur ${h.t('klar')}. Torsk ${h.t('t-tid')} vid samma temperatur.`,
+    description: `Arla (2026): lax i airfryer ${h.t('temp')} i cirka ${h.t('tid')}. Torsk ${h.t('t-tid')} vid samma temperatur.`,
     lead: `Parasiten anisakis dör om fisken hettas upp till ${h.t('lmv')} i en minut, skriver ${h.k('lmv-anisakis')}. Vildfångad fisk som ska ätas rå ska frysas i minst tre dygn. Arla anger ${h.t('temp')} i cirka ${h.t('tid')} för lax i airfryer. Torsk tillagas på samma temperatur, men tar ${h.t('t-tid')}. ${VEILEDENDE}`,
     kilder: [
       `Om när den är klar: ${h.s('flagor')}`,
