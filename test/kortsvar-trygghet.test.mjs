@@ -38,6 +38,7 @@ for (const { rot, grense, enhet, utsagn } of SPRAK) {
       const t = kortsvar(`${sti}index.html`);
       assert.ok(t.length <= 500, `${sti}: ${t.length} tegn`);
       assert.doesNotMatch(t, /[º˚]/u, sti);
+      assert.doesNotMatch(t, /lenger ned|nedenfor|längre ned|längere nede|længere nede|further down|tabellen (under|nedan)/iu, `${sti} peker på siden`);
     }
   });
 }

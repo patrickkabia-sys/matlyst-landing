@@ -268,7 +268,7 @@ export const TEKST = {
     title: 'Kernetemperatur hakket kød og hakkebøf',
     h1: 'Kernetemperatur hakket kød og hakkebøf',
     description: `En hakkebøf er gennemstegt ved en kernetemperatur på mindst ${h.t('fvst')}, ifølge Fødevarestyrelsen. Her er også de andre danske tal for hakket kød.`,
-    lead: `En hakkebøf er gennemstegt ved en kernetemperatur på mindst ${h.t('fvst')}, ifølge Fødevarestyrelsen. Andre danske kilder har deres egne tal for hakket kød. Dem finder du længere nede.`,
+    lead: `En hakkebøf er gennemstegt ved en kernetemperatur på mindst ${h.t('fvst')}, ifølge Fødevarestyrelsen. Andre danske kilder har deres egne tal for hakket kød.`,
     kilder: [
       `Fødevarestyrelsen skriver om hakket kød: ${h.s('bakterier', { med: false })}`,
       `Styrelsen skriver også: ${h.s('frikadeller', { med: false })}`,

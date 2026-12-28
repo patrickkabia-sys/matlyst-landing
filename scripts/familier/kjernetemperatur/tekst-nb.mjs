@@ -15,8 +15,8 @@ export const TEKST = {
     ord: 'kylling',
     title: 'Kjernetemperatur kylling: hel kylling og filet',
     h1: 'Kjernetemperatur kylling',
-    description: `Gjennomstekt kylling har minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}. Lenger ned står tallene fra ${h.k('mp-kylling')} og ${h.k('mp-kyllingfilet')}.`,
-    lead: `Gjennomstekt kylling har minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}. Lenger ned står tallene fra ${h.k('mp-kylling')} for hel kylling og fra ${h.k('mp-kyllingfilet')} for kyllingfilet.`,
+    description: `Gjennomstekt kylling har minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}.`,
+    lead: `Gjennomstekt kylling har minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([
         h.s('mt-fjorfe'),
@@ -52,7 +52,7 @@ export const TEKST = {
     title: 'Kjernetemperatur kalkun: hel kalkun og filet',
     h1: 'Kjernetemperatur kalkun',
     description: `Fjørfekjøtt som kalkun bør gjennomstekes, og det betyr minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}. ${h.k('mp-kalkun')} oppgir ${h.t('hel')} for hel kalkun.`,
-    lead: `Fjørfekjøtt som kalkun bør gjennomstekes, og det betyr minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}. Lenger ned står tallene fra ${h.k('mp-kalkun')} for hel kalkun og kalkunfilet.`,
+    lead: `Fjørfekjøtt som kalkun bør gjennomstekes, og det betyr minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([
         h.s('mt-fjorfe'),
