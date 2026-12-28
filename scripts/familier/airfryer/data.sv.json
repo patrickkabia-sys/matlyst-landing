@@ -586,7 +586,7 @@
           "verdi": 82,
           "enhet": "°C",
           "kilde": "ahel",
-          "merknad": "Innertemperaturen ska vara 82° vid lårbenet då kycklingen är klar."
+          "merknad": "Innertemperaturen ska vara 82° vid lårbenet, då kycklingen är klar."
         },
         "vila": {
           "verdi": 10,

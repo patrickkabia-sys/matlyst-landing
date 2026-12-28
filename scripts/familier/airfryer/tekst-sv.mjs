@@ -142,7 +142,7 @@ export const TEKST = {
     title: 'Lax i airfryer: tid och temperatur',
     h1: 'Lax i airfryer: tid och temperatur',
     description: `Arla (2026): lax i airfryer ${h.t('temp')} i cirka ${h.t('tid')}, innertemperatur ${h.t('klar')}. Torsk ${h.t('t-tid')} vid samma temperatur.`,
-    lead: `Parasiten anisakis dör om fisken hettas upp till ${h.t('lmv')} i en minut, skriver ${h.k('lmv-anisakis')}. Vildfångad fisk som ska ätas rå ska frysas i minst tre dygn. Arla anger ${h.t('temp')} i cirka ${h.t('tid')} för lax i airfryer, och som smakråd ${h.t('klar')} på termometern. Torsk tillagas på samma temperatur, men tar ${h.t('t-tid')}. ${VEILEDENDE}`,
+    lead: `Parasiten anisakis dör om fisken hettas upp till ${h.t('lmv')} i en minut, skriver ${h.k('lmv-anisakis')}. Vildfångad fisk som ska ätas rå ska frysas i minst tre dygn. Arla anger ${h.t('temp')} i cirka ${h.t('tid')} för lax i airfryer. Torsk tillagas på samma temperatur, men tar ${h.t('t-tid')}. ${VEILEDENDE}`,
     kilder: [
       `Om när den är klar: ${h.s('flagor')}`,
       `Om frusen lax: ${h.s('fryst')}`,
@@ -150,13 +150,13 @@ export const TEKST = {
       `Om saftig lax: ${h.k('alax')} anger att laxen blir saftig när den tillagas på ${h.t('saftig')} och inte högre.`,
     ],
     tabell: {
-      tittel: 'Lax och torsk enligt Arla', kilde: 'alax', intro: 'Båda är Arlas receptsidor.',
+      tittel: 'Lax och torsk enligt Arla', kilde: 'alax', intro: 'Båda är Arlas receptsidor. Innertemperaturerna är Arlas smakråd, ingen säkerhetsgräns.',
       kolonner: ['Fisk', 'Temperatur', 'Tid', 'Innertemperatur'],
       rader: [['Lax', 'temp', { tekst: `cirka ${h.t('tid')}` }, 'klar'], ['Torsk', 't-temp', 't-tid', 't-klar']],
     },
     faq: [
       ['Hur länge ska lax vara i airfryer?', `${h.k('alax')} anger cirka ${h.t('tid')} vid ${h.t('temp')}.`],
-      ['Vilken innertemperatur ska lax ha?', `${h.k('alax')} anger att termometern ska visa mellan ${h.t('klar')}.`],
+      ['Vilken innertemperatur ska lax ha?', `${h.k('alax')} anger att termometern ska visa mellan ${h.t('klar')}. Det är ett smakråd, ingen säkerhetsgräns.`],
       ['Kan man tillaga fryst lax i airfryer?', `${h.s('fryst')}`],
     ],
     soster: [`${T}lax-i-ugn/`, 'Lax i ugn: tid och temperatur'],
