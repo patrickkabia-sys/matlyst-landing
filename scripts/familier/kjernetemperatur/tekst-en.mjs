@@ -21,8 +21,8 @@ export const TEKST = {
     ord: 'chicken',
     title: 'Chicken internal temperature: when is chicken done?',
     h1: 'What internal temperature is chicken done?',
-    description: `${h.k('fs-chart')} and ${h.k('fsis-chart')} both give ${h.t('min')} for chicken: whole bird, breasts, legs, thighs, and wings. Where to put the thermometer, and why color is not a test.`,
-    lead: `Chicken is safe at ${h.t('min')}, measured with a food thermometer. That is the minimum from ${h.k('fs-chart')} for a whole bird, breasts, legs, thighs, and wings. ${h.k('fsis-chart')} gives the same number.`,
+    description: `Chicken is done at ${h.t('min')}, according to FoodSafety.gov. That covers a whole bird, breasts, legs, thighs, and wings. Why color is not a test.`,
+    lead: `Chicken is done at ${h.t('min')}, according to FoodSafety.gov. Measure it with a food thermometer. That is the minimum from ${h.k('fs-chart')} for a whole bird, breasts, legs, thighs, and wings. ${h.k('fsis-chart')} gives the same number.`,
     blokker: [
       ['The number to reach', p([
         `${h.k('fs-chart')} lists ${h.t('min')} for chicken, turkey, and other poultry. The row covers a whole bird, breasts, legs, thighs, wings, ground poultry, giblets, sausage, and stuffing inside poultry.`,
@@ -55,8 +55,8 @@ export const TEKST = {
     ord: 'turkey',
     title: 'Turkey internal temperature: when is it done?',
     h1: 'What internal temperature should a turkey reach?',
-    description: `A whole turkey is done at ${h.t('min')}, says ${h.k('fs-chart')}. Where to put the thermometer, what to do about stuffing, how long to let it rest, and why turkey can stay pink.`,
-    lead: `A turkey is done when the thickest part reads ${h.t('min')}. ${h.k('fs-chart')} and ${h.k('fsis-chart')} agree, and the FSIS Thanksgiving guide repeats it (${h.kp('fsis-thanks')}). Stuffing that cooks inside the bird has to reach the same number.`,
+    description: `A turkey is done when the thickest part reads ${h.t('min')}, according to FoodSafety.gov. Stuffing, resting time, and why turkey can stay pink.`,
+    lead: `A turkey is done when the thickest part reads ${h.t('min')}, according to FoodSafety.gov. ${h.k('fsis-chart')} gives the same number, and the FSIS Thanksgiving guide repeats it (${h.kp('fsis-thanks')}). Stuffing that cooks inside the bird has to reach the same number.`,
     blokker: [
       ['The number, from three federal pages', p([
         `${h.k('fs-chart')} lists ${h.t('min')} for a whole bird, breasts, legs, thighs, wings, ground poultry, and stuffing inside poultry.`,
@@ -90,8 +90,8 @@ export const TEKST = {
     ord: 'ground beef',
     title: 'Ground beef and burger temperature: when is it done?',
     h1: 'What internal temperature is a hamburger done?',
-    description: `Ground beef is safe at ${h.t('min')}, says ${h.k('fs-chart')}. Why a brown burger is not proof, and why FSIS says to measure through the patty.`,
-    lead: `Cook ground beef and hamburgers to ${h.t('min')}. ${h.k('fs-chart')} gives that number for ground meat and sausage, and ${h.k('fsis-ground')} repeats it for ground beef.`,
+    description: `Hamburgers and ground beef are done at ${h.t('min')}, according to FoodSafety.gov. Why a brown burger is not proof.`,
+    lead: `Hamburgers and ground beef are done at ${h.t('min')}, according to FoodSafety.gov. That is the ${h.k('fs-chart')} number for ground meat and sausage, and ${h.k('fsis-ground')} repeats it for ground beef.`,
     blokker: [
       ['The number to reach', p([
         `${h.k('fs-chart')} lists ${h.t('min')} for ground meat and sausage.`,
@@ -124,8 +124,8 @@ export const TEKST = {
     ord: 'ground turkey',
     title: 'Ground turkey internal temperature',
     h1: 'What temperature is ground turkey done?',
-    description: `Ground turkey is safe at ${h.t('min')}, not the ${h.t('beef')} that ground beef gets. The numbers from ${h.k('fs-chart')}, ${h.k('fsis-chart')}, and ${h.k('fsis-done')}.`,
-    lead: `Ground turkey needs ${h.t('min')}. Ground beef needs a lower number, ${h.t('beef')}. ${h.k('fs-chart')} puts ground poultry in the poultry row, not the ground meat row.`,
+    description: `Ground turkey is done at ${h.t('min')}, according to FoodSafety.gov. That is higher than the ${h.t('beef')} for ground beef.`,
+    lead: `Ground turkey is done at ${h.t('min')}, according to FoodSafety.gov. Ground beef needs a lower number, ${h.t('beef')}. ${h.k('fs-chart')} puts ground poultry in the poultry row, not the ground meat row.`,
     blokker: [
       ['Poultry rules apply', p([
         `${h.k('fs-chart')} lists ${h.t('min')} for chicken, turkey, and other poultry, and the row includes ground poultry.`,
@@ -153,8 +153,8 @@ export const TEKST = {
     ord: 'meatloaf',
     title: 'Meatloaf internal temperature: when is it done?',
     h1: 'What internal temperature is meatloaf done?',
-    description: `Meatloaf made with beef, pork, or lamb is done at ${h.t('beef')}. A turkey or chicken meatloaf needs ${h.t('poultry')}. The sources are ${h.k('fsis-beef')}, ${h.k('fsis-pork')}, and ${h.k('fsis-lamb')}.`,
-    lead: `Meatloaf made with ground beef, pork, or lamb is done at ${h.t('beef')}. If it is made with ground turkey or chicken, the number is ${h.t('poultry')}.`,
+    description: `Meatloaf is done at ${h.t('beef')} with beef, pork, or lamb and ${h.t('poultry')} with turkey or chicken, according to USDA FSIS and FoodSafety.gov.`,
+    lead: `Meatloaf is done at ${h.t('beef')} with beef, pork, or lamb and ${h.t('poultry')} with turkey or chicken, according to USDA FSIS and FoodSafety.gov.`,
     blokker: [
       ['What each federal page says', p([
         `${h.k('fsis-beef')} recommends cooking hamburgers and ground beef mixtures such as meat loaf to ${h.t('beef')}.`,
@@ -185,8 +185,8 @@ export const TEKST = {
     ord: 'steak',
     title: 'Steak internal temperature: the safe minimum',
     h1: 'What internal temperature is steak done?',
-    description: `${h.k('fs-chart')} and ${h.k('fsis-chart')} list ${h.t('min')} plus a rest of ${h.t('hvile')} for beef steaks, roasts, and chops. What each source says about going higher.`,
-    lead: `The federal minimum for a beef steak is ${h.t('min')}, followed by a rest of at least ${h.t('hvile')}. ${h.k('fs-chart')} and ${h.k('fsis-chart')} agree. Names like rare and medium are not in these sources.`,
+    description: `A beef steak is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov.`,
+    lead: `A beef steak is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov. ${h.k('fsis-chart')} gives the same number. Names like rare and medium are not in these sources.`,
     blokker: [
       ['The minimum', p([
         `${h.k('fs-chart')} lists ${h.t('min')} for steaks, roasts, and chops of beef, bison, veal, goat, and lamb, with a rest time of ${h.t('hvile')}.`,
@@ -215,8 +215,8 @@ export const TEKST = {
     ord: 'roast beef',
     title: 'Roast beef internal temperature: the safe minimum',
     h1: 'What internal temperature is a beef roast done?',
-    description: `A raw beef roast is safe at ${h.t('min')} followed by a rest of ${h.t('hvile')}, says ${h.k('fs-chart')}. What FSIS adds about oven temperature and leaner beef.`,
-    lead: `Cook a raw beef roast to ${h.t('min')} and rest it at least ${h.t('hvile')}. ${h.k('fsis-holiday')} words it for holiday roasts and says to have a thermometer on hand.`,
+    description: `A raw beef roast is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov. Plus oven temperature and leaner beef.`,
+    lead: `A raw beef roast is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov. ${h.k('fsis-holiday')} words it for holiday roasts and says to have a thermometer on hand.`,
     blokker: [
       ['The minimum for roasts', p([
         `${h.k('fs-chart')} lists ${h.t('min')} for beef steaks, roasts, and chops, with a rest time of ${h.t('hvile')}.`,
@@ -244,8 +244,8 @@ export const TEKST = {
     ord: 'pork',
     title: 'Pork internal temperature: chops, roasts, and ground',
     h1: 'What internal temperature is pork done?',
-    description: `Pork chops, steaks, and roasts are safe at ${h.t('min')} plus a rest of ${h.t('hvile')}. Ground pork needs ${h.t('deig')}. Numbers from ${h.k('fs-chart')} and ${h.k('fsis-pork')}.`,
-    lead: `Fresh pork chops, steaks, and roasts are done at ${h.t('min')}, then a rest of at least ${h.t('hvile')}. Ground pork is done at ${h.t('deig')}. Pork can still be pink at the safe number.`,
+    description: `Fresh pork chops, steaks, and roasts are done at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov.`,
+    lead: `Fresh pork chops, steaks, and roasts are done at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov. Ground pork is done at ${h.t('deig')}. Pork can still be pink at the safe number.`,
     blokker: [
       ['Chops, steaks, and roasts', p([
         `${h.k('fs-chart')} lists ${h.t('min')} for pork steaks, roasts, and chops, with a rest time of ${h.t('hvile')}.`,
@@ -275,8 +275,8 @@ export const TEKST = {
     ord: 'ham',
     title: 'Ham internal temperature: raw, cooked, and reheated',
     h1: 'What internal temperature should a ham reach?',
-    description: `A raw ham needs ${h.t('rå')} and a rest of ${h.t('hvile')}. A fully cooked ham from a USDA-inspected plant is reheated to ${h.t('anlegg')}. Numbers from ${h.k('fs-chart')} and ${h.k('fsis-hams')}.`,
-    lead: `It depends on the ham. A raw or cook-before-eating ham needs ${h.t('rå')}. A fully cooked ham packaged in a USDA-inspected plant is reheated to ${h.t('anlegg')}. Other cooked hams are reheated to ${h.t('opp')}.`,
+    description: `A raw ham needs ${h.t('rå')} and a rest of ${h.t('hvile')}, while a fully cooked ham from a USDA-inspected plant is reheated to ${h.t('anlegg')}, according to FoodSafety.gov.`,
+    lead: `A raw ham needs ${h.t('rå')} and a rest of ${h.t('hvile')}, while a fully cooked ham from a USDA-inspected plant is reheated to ${h.t('anlegg')}, according to FoodSafety.gov. Cook-before-eating hams count as raw. Other cooked hams are reheated to ${h.t('opp')}.`,
     blokker: [
       ['Two kinds of ham', p([h.s('two'), `${h.k('fsis-hams')} says cook-before-eating hams and fresh hams must reach ${h.t('rå')}, with a rest of ${h.t('hvile')}, before serving.`])],
       ['Reheating a cooked ham', p([
@@ -304,8 +304,8 @@ export const TEKST = {
     ord: 'lamb',
     title: 'Lamb internal temperature: chops, roasts, and ground',
     h1: 'What internal temperature is lamb done?',
-    description: `Lamb steaks, chops, and roasts are done at ${h.t('lam')}, then a rest of ${h.t('hvile')}. Ground lamb needs ${h.t('deig')}. Numbers from ${h.k('fsis-lamb')} and ${h.k('fs-chart')}.`,
-    lead: `Cook raw lamb steaks, chops, and roasts to ${h.t('lam')} and rest them at least ${h.t('hvile')}. Ground lamb is cooked to ${h.t('deig')}.`,
+    description: `Lamb steaks, chops, and roasts are done at ${h.t('lam')} after a rest of at least ${h.t('hvile')}, according to USDA FSIS.`,
+    lead: `Lamb steaks, chops, and roasts are done at ${h.t('lam')} after a rest of at least ${h.t('hvile')}, according to USDA FSIS. Ground lamb is cooked to ${h.t('deig')}.`,
     blokker: [
       ['Steaks, chops, and roasts', p([
         `${h.k('fsis-lamb')} says: ${h.s('rest')}`,
@@ -334,8 +334,8 @@ export const TEKST = {
     ord: 'salmon',
     title: 'What temperature is salmon done? Fish internal temperature',
     h1: 'What temperature is salmon done?',
-    description: `Salmon and other fish are done at ${h.t('min')}, or when the flesh is no longer translucent and separates easily with a fork. Shrimp, scallops, and clams, from ${h.k('fs-chart')}.`,
-    lead: `Salmon is done at ${h.t('min')}. ${h.k('fs-chart')} also gives a visual option: cook until the flesh is no longer translucent and separates easily with a fork.`,
+    description: `Salmon is done at ${h.t('min')}, according to FoodSafety.gov. The fork test, plus shrimp, scallops, and clams.`,
+    lead: `Salmon is done at ${h.t('min')}, according to FoodSafety.gov. The same ${h.k('fs-chart')} chart also gives a visual option: cook until the flesh is no longer translucent and separates easily with a fork.`,
     blokker: [
       ['Fish', p([
         `${h.k('fs-chart')} lists whole fish and filets, such as salmon, tuna, tilapia, pollock, bass, cod, catfish, and trout, at ${h.t('min')}. It adds: ${h.s('fork')}`,
@@ -362,8 +362,8 @@ export const TEKST = {
     ord: 'egg dishes',
     title: 'Egg dish internal temperature: quiche, frittata, casseroles',
     h1: 'What internal temperature are egg dishes done?',
-    description: `Egg dishes such as frittata and quiche are done at ${h.t('rett')}. Raw eggs cooked on their own should be firm. What ${h.k('fs-chart')} and ${h.k('fsis-eggs')} say.`,
-    lead: `Cook egg dishes, such as a frittata or a quiche, to ${h.t('rett')}. For eggs cooked on their own, ${h.k('fs-chart')} says to cook until the yolk and the white are firm.`,
+    description: `Egg dishes such as frittata and quiche are done at ${h.t('rett')}, according to FoodSafety.gov. Raw eggs cooked on their own should be firm.`,
+    lead: `Egg dishes such as frittata and quiche are done at ${h.t('rett')}, according to FoodSafety.gov. For eggs cooked on their own, ${h.k('fs-chart')} says to cook until the yolk and the white are firm.`,
     blokker: [
       ['Egg dishes', p([
         `${h.k('fs-chart')} lists ${h.t('rett')} for egg dishes, such as frittata and quiche.`,
@@ -393,8 +393,8 @@ export const TEKST = {
     ord: 'leftovers',
     title: 'Reheating temperature for leftovers and casseroles',
     h1: 'What temperature should leftovers and casseroles reach?',
-    description: `Leftovers and casseroles are reheated to ${h.t('rester')}, says ${h.k('fs-chart')}. Reheated ham and other cases, from ${h.k('fsis-chart')} and ${h.k('fsis-thanks')}.`,
-    lead: `Reheat leftovers to ${h.t('rester')}. A casserole, with or without meat, also reaches ${h.t('gryte')}. ${h.k('fs-chart')} lists both numbers.`,
+    description: `Leftovers should be reheated to ${h.t('rester')}, according to FoodSafety.gov. Casseroles, ham, and other cases.`,
+    lead: `Leftovers should be reheated to ${h.t('rester')}, according to FoodSafety.gov. A casserole, with or without meat, also reaches ${h.t('gryte')}. ${h.k('fs-chart')} lists both numbers.`,
     blokker: [
       ['Two charts, one number', p([
         `${h.k('fs-chart')} lists ${h.t('rester')} for leftovers of any type, and ${h.t('gryte')} for casseroles, meat and meatless.`,
@@ -425,8 +425,8 @@ export const TEKST = {
     ord: 'sausage',
     title: 'Sausage internal temperature: pork, beef, and chicken',
     h1: 'What internal temperature is sausage done?',
-    description: `Uncooked sausage made with beef, pork, lamb, or veal is done at ${h.t('kjott')}. Chicken and turkey sausage is done at ${h.t('fjar')}. From ${h.k('fsis-sausage')} and ${h.k('fs-chart')}.`,
-    lead: `Sausage depends on the meat. Beef, pork, lamb, or veal sausage is cooked to ${h.t('kjott')}. Chicken or turkey sausage is cooked to ${h.t('fjar')}.`,
+    description: `Sausage is done at ${h.t('kjott')} if made with beef, pork, lamb, or veal and ${h.t('fjar')} if made with chicken or turkey, according to USDA FSIS.`,
+    lead: `Sausage is done at ${h.t('kjott')} if made with beef, pork, lamb, or veal and ${h.t('fjar')} if made with chicken or turkey, according to USDA FSIS.`,
     blokker: [
       ['What FSIS says about sausage', p([
         `${h.k('fsis-sausage')} says that to prevent foodborne illness, uncooked sausages that contain ground beef, pork, lamb, or veal should be cooked to ${h.t('kjott')}. Uncooked sausages that contain ground turkey and chicken should be cooked to ${h.t('fjar')}.`,
@@ -507,8 +507,8 @@ export function nav({ data, rader, sti, h, p, esc }) {
   return {
     title: 'Safe internal temperatures for meat, poultry, and fish',
     h1: 'Safe internal temperatures: chicken, turkey, beef, pork, and more',
-    description: 'What internal temperature is chicken, turkey, steak, pork, ham, lamb, fish, and leftovers done? The federal minimums from FoodSafety.gov and USDA FSIS, with the source on every number.',
-    lead: `The safe minimum for poultry is ${forste.t('min')}. Beef, pork, and lamb steaks, roasts, and chops are lower, with a rest. Pick a food for the full numbers, the rules behind them, and the sources.`,
+    description: `Chicken, turkey, and other poultry are done at ${forste.t('min')}, according to FoodSafety.gov. Federal minimums for other foods, with sources.`,
+    lead: `Chicken, turkey, and other poultry are done at ${forste.t('min')}, according to FoodSafety.gov. Beef, pork, and lamb steaks, roasts, and chops are lower, with a rest. Pick a food for the full numbers, the rules behind them, and the sources.`,
     rik: [
       `<h2>What the federal sources say</h2>${p([
         `${forste.k('fs-chart')} says to always use a food thermometer to check whether meat has reached a safe minimum internal temperature, and that some meats also need rest time after cooking.`,
