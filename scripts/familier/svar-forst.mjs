@@ -96,6 +96,60 @@ export const SVAR = Object.freeze({
   'en/substitutes/sour-cream/': [0, 'Use 1 cup of plain yogurt for 1 cup of sour cream, according to Utah State Extension.'],
 });
 
+// Spørsmål slik folk stiller dem, som synlige underoverskrifter med kort svar. Samme tall og kilde som siden alt har, ingen FAQ-merking.
+export const SPORSMAL = Object.freeze({
+  'steketid/svinestek/': [
+    ['Hvor lenge skal surret svinestek stå i ovnen?', 'En surret svinestek uten svor på 1,5 kg er vanligvis ferdig etter ca. 2 timer ved 125 °C, ifølge MatPrat (2025).'],
+    ['Hvor lang steketid har skinkestek med svor?', 'Damp den først i 45 minutter ved 230 °C, og stek den så ca. 1,5 til 2 timer ved 175 °C, sier MatPrat (2025).'],
+  ],
+  'mengde-per-person/kalkun/': [
+    ['Hvor stor kalkun trenger vi?', 'Regn 500 g hel kalkun til hver, sier MatPrat (2025). Til 8 personer blir det 4 kg, og til 10 personer 5 kg.'],
+  ],
+  'mengde-per-person/pinnekjott/': [
+    ['Hvor mye pinnekjøtt skal man kjøpe per person?', 'Kjøper du det tørket, regner du 400 g til hver. Er det ferdig utvannet, regner du 530 g, ifølge MatPrat (2025).'],
+  ],
+  'steketid/ribbe/': [
+    ['Når er ribba ferdig i ovnen?', 'Etter ca. 45 minutter damping ved 230 °C stekes ribba ca. 1 til 1,5 timer ved 200 °C, ifølge MatPrat (2025).'],
+  ],
+  'steketid/kalkun/': [
+    ['Hvor lenge skal kalkunen stå i ovnen?', 'Regn 30 minutter per kilo ved 180 °C, sier MatPrat (2025). En kalkun på 6 kg trenger da 3 timer.'],
+  ],
+  'mengde-per-person/poteter/': [
+    ['Hvor mange poteter skal man beregne per person?', 'MatPrat (2023) regner 200 g poteter til hver. Til 4 voksne blir det 800 g.'],
+  ],
+  'mengde-per-person/ribbe/': [
+    ['Hvor mye ribbe skal man kjøpe?', 'Kjøp 300 g ribbe til hver, ifølge MatPrat (2025). Skal det bli nok til frokost også, kan du regne 450 g.'],
+  ],
+  'mengde-per-person/julemat/': [
+    ['Hvor mye julemat skal man beregne?', 'Det kommer an på retten: 300 g ribbe, 400 g tørket pinnekjøtt eller 500 g hel kalkun til hver, ifølge MatPrat (2025).'],
+  ],
+  'kjernetemperatur/kylling/': [
+    ['Når er kyllingen ferdig?', 'Kyllingen er ferdig når den er gjennomstekt, det vil si minst 75 °C i kjernen, ifølge Mattilsynet.'],
+    ['Hvor varm skal kyllingen være inni?', 'Interntemperaturen, altså kjernetemperaturen, skal være minst 75 °C for gjennomstekt kylling, sier Mattilsynet.'],
+  ],
+  'kjernetemperatur/svinestek/': [
+    ['Når er svinesteken ferdig?', 'Mattilsynet (2023) skriver at gjennomstekt betyr minst 75 °C i kjernen. MatPrat (2025) oppgir 75 °C for gjennomstekt svinestek.'],
+  ],
+  'erstatning/floete/': [
+    ['Kan jeg bruke matfløte i stedet for kremfløte?', 'Ja, i mat, men ikke til pisking: bare kremfløte kan piskes til krem, ifølge Melk.no.'],
+  ],
+  'holdbarhet/': [
+    ['Hvor lenge kan man spise restemat?', 'Restemat holder seg 2 til 4 dager i kjøleskapet, ifølge Mattilsynet (2026).'],
+  ],
+  'sv/hur-mycket-per-person/julskinka/': [
+    ['Hur mycket julskinka ska man köpa?', 'Till ett julbord med många rätter räcker 50 till 75 g per person, enligt Svenskt Kött (2026).'],
+  ],
+  'sv/tillagningstid/julskinka/': [
+    ['När är julskinkan klar?', 'Skinkan är klar när innertemperaturen är 70 till 75 °C, beroende på hur saftig du vill ha den. Svenskt Kött (2026) kallar 72 °C perfekt.'],
+  ],
+  'da/hvor-meget-pr-person/kalkun/': [
+    ['Hvor stor en kalkun skal man købe?', 'Madens Verden (2024) regner med cirka 500 g hel kalkun pr. person, så 4 kg passer til omkring 8 personer.'],
+  ],
+  'da/hvor-meget-pr-person/and/': [
+    ['Hvor stor en and skal man købe til 4 personer?', 'Madens Verden (2025) anbefaler en and på 3 til 3,5 kg til 4 personer.'],
+  ],
+});
+
 const DL_KILDE = { nb: ', ifølge Matvaretabellen.', sv: ', enligt norska Matvaretabellen.', da: ', ifølge den norske Matvaretabellen.' };
 // Deler ved punktum foran stor forbokstav, tall eller anførselstegn. Forkortelsene har punktum uten å avslutte setningen.
 export const setninger = (tekst) => tekst.split(/(?<=[.!?»”«])(?<!\b(?:ca|pr)\.)\s+(?=[A-ZÆØÅÄÖ0-9«»”“])/u);
@@ -111,7 +165,19 @@ export function beskrivelse(svar, rest) {
 }
 
 /** Siden med svaret først. `sti` er med språkmappe og uten ledende skråstrek. Sider uten oppføring kommer urørt tilbake. */
-export function svarForst(side, sti, { marked, familie, rad }) {
+export function svarForst(side, sti, kontekst) {
+  const ut = medSvar(side, sti, kontekst);
+  const sporsmal = SPORSMAL[sti];
+  if (!sporsmal) return ut;
+  // Står Mattilsynets avsnitt på siden, kommer spørsmålene etter det (Mattilsynet først).
+  const mt = ut.rik.indexOf('sier Mattilsynet</h2>');
+  const neste = mt < 0 ? 0 : ut.rik.indexOf('<h2', mt);
+  const her = neste < 0 ? ut.rik.length : neste;
+  const blokk = sporsmal.map(([q, a]) => `<h2>${q}</h2>\n<p>${a}</p>\n`).join('');
+  return { ...ut, rik: `${ut.rik.slice(0, her)}${blokk}${ut.rik.slice(her)}` };
+}
+
+function medSvar(side, sti, { marked, familie, rad }) {
   let oppforing = SVAR[sti];
   const gamle = setninger(side.lead);
   if (!oppforing && familie === 'dl-til-gram' && rad && DL_KILDE[marked]) oppforing = [1, gamle[0].replace(/\.$/u, DL_KILDE[marked])];

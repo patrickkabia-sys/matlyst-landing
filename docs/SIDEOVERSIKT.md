@@ -1193,7 +1193,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/kjernetemperatur/roastbiff/ (2026-11-21)
 - https://matlyst-app.no/kjernetemperatur/svinefilet/ (2026-11-21)
 - https://matlyst-app.no/kjernetemperatur/svinenakke/ (2026-11-21)
-- https://matlyst-app.no/kjernetemperatur/svinestek/ (2026-12-08)
+- https://matlyst-app.no/kjernetemperatur/svinestek/ (2026-12-28)
 - https://matlyst-app.no/kjernetemperatur/torsk/ (2026-11-21)
 
 **sv** (7)

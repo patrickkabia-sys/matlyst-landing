@@ -352,7 +352,7 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/and/": {
-  "hash": "332914abea64b421",
+  "hash": "737164daa36ea082",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/fisk/": {
@@ -384,7 +384,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/kalkun/": {
-  "hash": "411cc82c7444a033",
+  "hash": "6e5175657568e5fb",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/kartofler/": {
@@ -3116,7 +3116,7 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/erstatning/floete/": {
-  "hash": "6390c2efd68dbcc7",
+  "hash": "511dfe059943b9f4",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/erstatning/friske-og-torkede-urter/": {
@@ -3240,7 +3240,7 @@
   "dato": "2026-11-20"
  },
  "https://matlyst-app.no/holdbarhet/": {
-  "hash": "10e7011165f141d5",
+  "hash": "2855722d76bd1285",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/holdbarhet/egg/": {
@@ -3388,7 +3388,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/kylling/": {
-  "hash": "05ebc0d1b9ce5454",
+  "hash": "c5d8f11a036d7319",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/laks/": {
@@ -3420,8 +3420,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/kjernetemperatur/svinestek/": {
-  "hash": "c1b51e7744998ce8",
-  "dato": "2026-12-08"
+  "hash": "e222f1203579c759",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/torsk/": {
   "hash": "ff80fc04e1ce2729",
@@ -3456,11 +3456,11 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/julemat/": {
-  "hash": "1c6ea89797b01d0f",
+  "hash": "a356e4ebde633053",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/kalkun/": {
-  "hash": "5bc4d78ade201108",
+  "hash": "d3137e826c1acd85",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/kjott/": {
@@ -3500,11 +3500,11 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/pinnekjott/": {
-  "hash": "3d023afd96c2752b",
+  "hash": "c1739a617d53ef80",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/poteter/": {
-  "hash": "daeb6f792b768476",
+  "hash": "053b5b6d8a62954f",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/reker-og-skalldyr/": {
@@ -3512,7 +3512,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/ribbe/": {
-  "hash": "571d87cfe5652450",
+  "hash": "a8b3b6659404d6e8",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/ris/": {
@@ -3588,7 +3588,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/steketid/kalkun/": {
-  "hash": "9548eba7a62b667e",
+  "hash": "d2f31ac4b7346cb1",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/steketid/kyllingfilet/": {
@@ -3612,7 +3612,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/steketid/ribbe/": {
-  "hash": "c6cc1c027ffc596f",
+  "hash": "e889916d610383d3",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/steketid/roastbiff/": {
@@ -3620,7 +3620,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/steketid/svinestek/": {
-  "hash": "59b12e34fe767265",
+  "hash": "4b40c8feea855e35",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/": {
@@ -3908,7 +3908,7 @@
   "dato": "2026-12-15"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/julskinka/": {
-  "hash": "16d215f75e9712b9",
+  "hash": "6029f7b08c562b27",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/hur-mycket-per-person/kalv/": {
@@ -4132,7 +4132,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/tillagningstid/julskinka/": {
-  "hash": "a7ca60fa36b3fac2",
+  "hash": "ade5c1cc918c97ab",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/tillagningstid/kalkon/": {
