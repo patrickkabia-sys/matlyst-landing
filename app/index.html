@@ -27,8 +27,9 @@
   (Play: utm_source=nettside, utm_content=<s>). Apple får pt, ct og mt (pt trengs for at ct telles).
 
   Med vilje UTEN locale.js (den videresender etter språk og ville stoppet
-  hoppet), uten site.js og uten sporing: siden skal være borte før noe rekker å
-  lastes, og en ren videresending trenger ikke samtykke.
+  hoppet), uten site.js og uten sporing av personer: siden skal være borte før noe
+  rekker å lastes, og en ren videresending trenger ikke samtykke. QR-kodene på
+  plakatene telles som et antall per dag, uten noe om hvem.
 -->
 <script>
 (function () {
@@ -56,6 +57,12 @@
   // iPad med iPadOS 13+ later som den er en Mac; berøring avslører den.
   var erIos = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
   var erAndroid = /Android/.test(ua);
+
+  // QR-kodene på plakatene telles: bare koden sendes, og bare antall per dag lagres. Ingenting lagres på telefonen.
+  // sendBeacon overlever hoppet til butikken og kan aldri stoppe det.
+  if ((erIos || erAndroid) && /^eckers-(fro|ull|lok)-[12]$/.test(kilde)) {
+    try { navigator.sendBeacon('https://uaryzmqvoqljjwqvgzoi.supabase.co/functions/v1/lenke-telling', kilde); } catch (e) {}
+  }
 
   if (erIos) { location.replace(ios); return; }
   if (erAndroid) { location.replace(android); return; }

@@ -54,3 +54,41 @@ test('QR-koden går til /app?s=qr', async ({ page }) => {
   await page.goto('/app/?s=qr')
   await expect(page.locator('#btn-ios')).toHaveAttribute('href', 'https://apps.apple.com/app/matlyst/id6762563515?pt=2154151&ct=qr&mt=8')
 })
+
+// QR-kodene på plakatene telles med sendBeacon før hoppet. Tellingen stoppes i nettverket her.
+async function tellinger(browser, ua, sti, svar = 200) {
+  const ctx = await browser.newContext({ userAgent: ua })
+  const side = await ctx.newPage()
+  const talt = []
+  let mål = null
+  await ctx.route(/functions\/v1\/lenke-telling/, (rute) => {
+    talt.push({ metode: rute.request().method(), kropp: rute.request().postData() })
+    return svar ? rute.fulfill({ status: svar, body: '{}' }) : rute.abort()
+  })
+  await side.route(/apps\.apple\.com|play\.google\.com/, (rute) => { mål = rute.request().url(); return rute.fulfill({ status: 200, body: 'butikk' }) })
+  await side.goto(sti)
+  await expect.poll(() => mål).not.toBeNull()
+  await side.waitForTimeout(300)
+  await ctx.close()
+  return { talt, mål }
+}
+
+test('plakatkoden telles én gang, bare med koden, og brukeren sendes videre som før', async ({ browser }) => {
+  for (const ua of [IPHONE, ANDROID]) {
+    const { talt, mål } = await tellinger(browser, ua, '/app/?k=eckers-fro-1')
+    expect(talt).toEqual([{ metode: 'POST', kropp: 'eckers-fro-1' }])
+    expect(mål).toContain('eckers-fro-1')
+  }
+})
+
+test('andre kilder telles ikke', async ({ browser }) => {
+  for (const sti of ['/app/?k=ig-en', '/app/?k=eckers-app', '/app/?k=eckers-fro-3']) {
+    expect((await tellinger(browser, IPHONE, sti)).talt).toEqual([])
+  }
+})
+
+test('svikter tellingen, kommer brukeren likevel til butikken', async ({ browser }) => {
+  for (const svar of [503, 0]) {
+    expect((await tellinger(browser, IPHONE, '/app/?k=eckers-fro-1', svar)).mål).toContain('ppid=')
+  }
+})
