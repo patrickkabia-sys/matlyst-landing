@@ -4,7 +4,9 @@
 // Et tredje ledd er en fast fortsettelse av beskrivelsen. Tallene må stå på siden fra før (familievakten). Oppføringene voktes i test/svar-forst.test.mjs. Ingen egne tall eller råd.
 const BEHOLD = [0, null];
 
-export const SVAR = Object.freeze({
+import { SNUDD } from './svar-snudd.mjs';
+
+const GRUNN = Object.freeze({
   // Steketid
   'steketid/svinestek/': [1, 'En surret svinestek uten svor på 1,5 kg stekes i ca. 2 timer ved 125 °C, ifølge MatPrat (2025).'],
   'steketid/ribbe/': [1, 'Ribbe dampes ca. 45 minutter ved 230 °C og stekes deretter ca. 1 til 1,5 timer ved 200 °C, ifølge MatPrat (2025).'],
@@ -97,9 +99,18 @@ export const SVAR = Object.freeze({
 });
 
 // Spørsmål slik folk stiller dem, som synlige underoverskrifter med kort svar. Samme tall og kilde som siden alt har, ingen FAQ-merking.
+// Samme plassering som før; bare teksten byttes. Uten egen oppføring erstatter den ingressens første setning.
+export const SVAR = { ...GRUNN };
+for (const [sti, tekst] of Object.entries(SNUDD)) {
+  const [hva, svar, ...hale] = GRUNN[sti] ?? [0, null];
+  SVAR[sti] = [svar ? hva : hva === 'flytt' ? ['ta', 1] : (hva || 1), tekst, ...hale];
+}
+// Disse sa det samme to ganger i beskrivelsen.
+for (const sti of ['erstatning/floete/', 'erstatning/kulturmelk-og-kefir/']) SVAR[sti] = [SVAR[sti][0], SVAR[sti][1], ''];
+
 export const SPORSMAL = Object.freeze({
   'steketid/svinestek/': [
-    ['Hvor lenge skal surret svinestek stå i ovnen?', 'En surret svinestek uten svor på 1,5 kg er vanligvis ferdig etter ca. 2 timer ved 125 °C, ifølge MatPrat (2025).'],
+    ['Hvor lenge skal surret svinestek stå i ovnen?', 'En surret svinestek uten svor på 1,5 kg stekes i ca. 2 timer ved 125 °C, ifølge MatPrat (2025).'],
     ['Hvor lang steketid har skinkestek med svor?', 'Damp den først i 45 minutter ved 230 °C, og stek den så ca. 1,5 til 2 timer ved 175 °C, sier MatPrat (2025).'],
     ['Hvor lenge skal svinekam stekes?', 'Svinekam med svor dampes 45 minutter ved 230 °C og stekes så ca. 1 til 1,5 timer ved 175 °C, ifølge MatPrat (2025).'],
   ],
@@ -126,7 +137,7 @@ export const SPORSMAL = Object.freeze({
     ['Hvor mye reinsdyrstek skal man beregne?', 'Regn 200 g reinsdyrstek til hver, ifølge MatPrat (2025).'],
   ],
   'kjernetemperatur/kylling/': [
-    ['Når er kyllingen ferdig?', 'Kyllingen er ferdig når den er gjennomstekt, det vil si minst 75 °C i kjernen, ifølge Mattilsynet.'],
+    ['Når er kyllingen ferdig?', 'Mattilsynet (2023) skriver at alt fjørfekjøtt bør gjennomstekes, det vil si minst 75 °C i kjernen.'],
     ['Hvor varm skal kyllingen være inni?', 'Interntemperaturen, altså kjernetemperaturen, skal være minst 75 °C for gjennomstekt kylling, sier Mattilsynet.'],
   ],
   'kjernetemperatur/svinestek/': [
@@ -140,16 +151,13 @@ export const SPORSMAL = Object.freeze({
     ['Hvor lenge kan man spise restemat?', 'Restemat holder seg 2 til 4 dager i kjøleskapet, ifølge Mattilsynet (2026).'],
   ],
   'sv/hur-mycket-per-person/julskinka/': [
-    ['Hur mycket julskinka ska man köpa?', 'Till ett julbord med många rätter räcker 50 till 75 g per person, enligt Svenskt Kött (2026).'],
+    ['Hur mycket julskinka ska man köpa?', 'Till ett julbord med många rätter räcker 50 till 75 g per person. Lagar du skinkan själv är det 150 g utan ben och 200 g med ben, enligt Svenskt Kött (2026).'],
   ],
   'sv/tillagningstid/julskinka/': [
     ['När är julskinkan klar?', 'Skinkan är klar när innertemperaturen är 70 till 75 °C, beroende på hur saftig du vill ha den. Svenskt Kött (2026) kallar 72 °C perfekt.'],
   ],
   'da/hvor-meget-pr-person/kalkun/': [
     ['Hvor stor en kalkun skal man købe?', 'Madens Verden (2024) regner med cirka 500 g hel kalkun pr. person, så 4 kg passer til omkring 8 personer.'],
-  ],
-  'da/hvor-meget-pr-person/and/': [
-    ['Hvor stor en and skal man købe til 4 personer?', 'Madens Verden (2025) anbefaler en and på 3 til 3,5 kg til 4 personer.'],
   ],
   'kjernetemperatur/svinefilet/': [
     ['Hvor varm skal indrefileten av svin være?', 'For gjennomstekt indrefilet og ytrefilet av svin oppgir MatPrat (2025) 75 °C. Medium pluss er 70 °C og medium 65 °C.'],
@@ -184,7 +192,7 @@ export const SPORSMAL = Object.freeze({
     ['What about filet mignon?', 'Mississippi State Extension (2024) lists an eight-ounce filet mignon at 400°F (204°C) for 18 minutes.'],
   ],
   'en/internal-temperature/salmon/': [
-    ['What temperature should cod and trout be?', 'Cod and trout are done at 145°F (63°C), the same as other fish on the FoodSafety.gov (2024) chart.'],
+    ['What temperature should cod and trout be?', 'Cod and trout are safe at 145°F (63°C), the same as other fish on the FoodSafety.gov (2024) chart.'],
   ],
   'en/cooking-times/roast-beef/': [
     ['How long does it take to roast a beef tenderloin?', 'A whole tenderloin of 4 to 6 pounds takes 45 to 60 minutes at 425°F (218°C), says USDA FSIS (2024).'],
@@ -213,11 +221,9 @@ export function svarForst(side, sti, kontekst) {
   const ut = medSvar(side, sti, kontekst);
   const sporsmal = SPORSMAL[sti];
   if (!sporsmal) return ut;
-  // Står Mattilsynets avsnitt på siden, kommer spørsmålene etter det (Mattilsynet først).
-  const mt = ut.rik.indexOf('sier Mattilsynet</h2>');
-  const neste = mt < 0 ? 0 : ut.rik.indexOf('<h2', mt);
-  const her = neste < 0 ? ut.rik.length : neste;
-  const blokk = sporsmal.map(([q, a]) => `<h2>${q}</h2>\n<p>${a}</p>\n`).join('');
+  // Spørsmålene står etter kalkulator og tabeller, foran «Les også» og kildene. attributtet holder app-bevis unna dem.
+  const her = [ut.rik.indexOf('<div class="related">'), ut.rik.search(/<h2[^>]*>(?:Kilder|Källor|Sources)</u)].filter((i) => i >= 0).sort((a, b) => a - b)[0] ?? ut.rik.length;
+  const blokk = sporsmal.map(([q, a]) => `<h2 data-sporsmal>${q}</h2>\n<p>${a}</p>\n`).join('');
   return { ...ut, rik: `${ut.rik.slice(0, her)}${blokk}${ut.rik.slice(her)}` };
 }
 
@@ -227,11 +233,14 @@ function medSvar(side, sti, { marked, familie, rad }) {
   if (!oppforing && familie === 'dl-til-gram' && rad && DL_KILDE[marked]) oppforing = [1, gamle[0].replace(/\.$/u, DL_KILDE[marked])];
   if (!oppforing) return side;
   const [hva, svar, tillegg] = oppforing;
-  const setn = Array.isArray(hva) ? [svar ?? gamle[hva[1]], ...gamle.filter((_, i) => i !== hva[1])]
-    : hva === 'flytt' ? [gamle[1], gamle[0], ...gamle.slice(2)] : svar ? [svar, ...gamle.slice(hva)] : gamle;
+  const deler = svar ? setninger(svar) : [];
+  const setn = Array.isArray(hva) ? [...(svar ? deler : [gamle[hva[1]]]), ...gamle.filter((_, i) => i !== hva[1])]
+    : hva === 'flytt' ? [gamle[1], gamle[0], ...gamle.slice(2)] : svar ? [...deler, ...gamle.slice(hva)] : gamle;
   // Fortsettelsen er helst den gamle beskrivelsens setninger uten tall («Med tider for skinkestek …»), ellers resten av ingressen.
-  const hale = setninger(side.description).filter((s) => !/\d/u.test(s) && s !== setn[0]);
-  const description = !tillegg && side.description.startsWith(setn[0]) ? side.description : beskrivelse(setn[0], tillegg ? [tillegg] : hale.length ? hale : setn.slice(1));
+  const hale = setninger(side.description).filter((s) => !/\d|\?$/u.test(s) && s !== setn[0]);
+  const description = tillegg === undefined && side.description.startsWith(setn[0]) && side.description.length <= MAKS
+    ? side.description
+    : beskrivelse(setn[0], tillegg !== undefined ? [...deler.slice(1), tillegg].filter(Boolean) : deler.length > 1 ? deler.slice(1) : hale.length ? hale : setn.slice(1));
   return {
     ...side,
     lead: setn.join(' '),

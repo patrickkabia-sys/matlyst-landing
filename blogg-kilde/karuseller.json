@@ -88,7 +88,7 @@
     },
     "kjernetemp": {
       "etikett": "Steketermometer",
-      "ingress": "Kylling er ferdig på 75 grader, sier Mattilsynet (2023). Lam er medium på 60 til 65 grader, sier MatPrat (2020), og fisk i ovn er ferdig på ca. 60 (2026). Her er kjernetemperaturene for storfe, lam, svin, kylling og fisk, så du slipper å skjære i kjøttet for å sjekke.",
+      "ingress": "Kylling er gjennomstekt ved minst 75 grader, sier Mattilsynet (2023). Lam er medium på 60 til 65 grader, sier MatPrat (2020), og fisk i ovn er ferdig på ca. 60 (2026). Her er kjernetemperaturene for storfe, lam, svin, kylling og fisk, så du slipper å skjære i kjøttet for å sjekke.",
       "sider": [
         {
           "type": "forside",
@@ -1062,7 +1062,7 @@
               "<b>325</b>°F, <b>36</b> min"
             ]
           ],
-          "notis": "Cooking chicken? It's done at 165°F inside. A thermometer is the only way to be sure."
+          "notis": "Cooking chicken? It's safe at 165°F inside. A thermometer is the only way to be sure."
         },
         {
           "type": "logo",
@@ -1236,7 +1236,7 @@
   "sv": {
     "kjernetemp": {
       "etikett": "Stektermometer",
-      "ingress": "Kyckling är klar vid 75 grader, enligt Mattilsynet (2023). Lamm är medium vid 60 till 65 grader, enligt MatPrat (2020), och fisk i ugn är klar vid ca 60 (2026). Här är innertemperaturerna för nöt, lamm, fläsk, kyckling och fisk, så slipper du skära i köttet för att kolla.",
+      "ingress": "Kyckling är genomstekt vid minst 75 grader, enligt Mattilsynet (2023). Lamm är medium vid 60 till 65 grader, enligt MatPrat (2020), och fisk i ugn är klar vid ca 60 (2026). Här är innertemperaturerna för nöt, lamm, fläsk, kyckling och fisk, så slipper du skära i köttet för att kolla.",
       "sider": [
         {
           "type": "forside",
@@ -1813,7 +1813,7 @@
   "da": {
     "kjernetemp": {
       "etikett": "Stegetermometer",
-      "ingress": "Kylling er færdig ved 75 grader, siger Mattilsynet (2023). Lam er medium ved 60 til 65 grader, siger MatPrat (2020), og fisk i ovn er færdig ved ca. 60 (2026). Her er kernetemperaturerne for okse, lam, svin, kylling og fisk, så du slipper for at skære i kødet for at tjekke.",
+      "ingress": "Kylling er gennemstegt ved mindst 75 grader, siger Mattilsynet (2023). Lam er medium ved 60 til 65 grader, siger MatPrat (2020), og fisk i ovn er færdig ved ca. 60 (2026). Her er kernetemperaturerne for okse, lam, svin, kylling og fisk, så du slipper for at skære i kødet for at tjekke.",
       "sider": [
         {
           "type": "forside",

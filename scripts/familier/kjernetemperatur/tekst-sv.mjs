@@ -63,8 +63,8 @@ export const TEKST = {
     ord: 'köttfärs',
     title: 'Innertemperatur köttfärs och hamburgare',
     h1: 'Innertemperatur köttfärs och hamburgare',
-    description: `Köttfärs är genomstekt vid ${h.t('lv')} innertemperatur, enligt Livsmedelsverket. Färgen räcker inte som tecken.`,
-    lead: `Köttfärs är genomstekt vid ${h.t('lv')} innertemperatur, enligt Livsmedelsverket. Köttfärs ska genomstekas till ${h.t('fars')} innertemperatur, enligt ${h.k('sktemp')}. ${h.k('kottfars')} skriver samma sak och varnar för att färgen kan lura.`,
+    description: `Köttfärs är genomstekt när den har nått ${h.t('lv')}, enligt Livsmedelsverket. Färgen räcker inte som tecken.`,
+    lead: `Köttfärs är genomstekt när den har nått ${h.t('lv')}, enligt Livsmedelsverket. ${h.k('sktemp')} anger ${h.t('fars')}, och ${h.k('kottfars')} varnar för att färgen kan lura.`,
     kilder: [
       h.s('farg'),
       `Om färs i skyddande atmosfär: Livsmedelsverket (2026) anger att färgen kan se färdig ut redan vid ${h.t('map')}. ${h.s('mapkontroll')}`,
