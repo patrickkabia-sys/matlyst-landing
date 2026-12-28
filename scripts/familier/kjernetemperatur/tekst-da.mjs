@@ -223,7 +223,7 @@ export const TEKST = {
     title: 'Kernetemperatur lammekølle',
     h1: 'Kernetemperatur lammekølle',
     description: `Lammekølle er rosa ved ${h.t('rosa')} og medium ved ${h.t('medium')}, skriver ${h.k('mv-kerne')}. Lammeskank og lammebov står med ${h.t('skank')}.`,
-    lead: `${h.k('mv-kerne')} skriver ${h.t('rosa')} for rosa lammekølle og ${h.t('medium')} for medium. Lammekrone og lammeculotte står med ${h.t('krone')}, og lammeskank og lammebov med ${h.t('skank')}.`,
+    lead: `${h.k('mv-kerne')} skriver ${h.t('rosa')} for rosa lammekølle og ${h.t('medium')} for medium. Lammekrone og lammeculotte står med ${h.t('krone')}, og lammeskank og lammebov med ${h.t('skank')} hos ${h.k('mv-kerne')}.`,
     kilder: [
       INGEN_FVST(h, 'lam', 'mv-kerne'),
       `Madens Verden skriver: ${h.s('hele', { med: false })}`,
@@ -268,7 +268,7 @@ export const TEKST = {
     title: 'Kernetemperatur hakket kød og hakkebøf',
     h1: 'Kernetemperatur hakket kød og hakkebøf',
     description: `En hakkebøf er gennemstegt ved en kernetemperatur på mindst ${h.t('fvst')}, ifølge Fødevarestyrelsen. Her er også de andre danske tal for hakket kød.`,
-    lead: `En hakkebøf er gennemstegt ved en kernetemperatur på mindst ${h.t('fvst')}, ifølge Fødevarestyrelsen. Andre danske kilder har deres egne tal for hakket kød.`,
+    lead: `En hakkebøf er gennemstegt ved en kernetemperatur på mindst ${h.t('fvst')}, ifølge Fødevarestyrelsen.`,
     kilder: [
       `Fødevarestyrelsen skriver om hakket kød: ${h.s('bakterier', { med: false })}`,
       `Styrelsen skriver også: ${h.s('frikadeller', { med: false })}`,

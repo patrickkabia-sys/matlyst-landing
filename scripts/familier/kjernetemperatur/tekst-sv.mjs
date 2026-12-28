@@ -91,7 +91,7 @@ export const TEKST = {
     title: 'Innertemperatur griskött',
     h1: 'Innertemperatur griskött',
     description: `Svenskt Kött (2024) anger ${h.t('genomstekt')} för genomstekt griskött. Vid ${h.t('torrt')} blir köttet torrt och grått. Det här säger källorna.`,
-    lead: `Svenskt Kött anger ${h.t('genomstekt')} för genomstekt kött, och det gäller gris, nöt, lamm och färs. Vid ${h.t('torrt')} blir köttet torrt och grått.`,
+    lead: `För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, skriver ${h.k('lmv-grilla')}. Svenskt Kött anger ${h.t('genomstekt')} för genomstekt kött, och det gäller gris, nöt, lamm och färs. Vid ${h.t('torrt')} blir köttet torrt och grått.`,
     kilder: [
       `Om bakterier: ${h.s('yta')}`,
       h.s('helt'),

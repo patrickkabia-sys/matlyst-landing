@@ -78,6 +78,13 @@
       "aar": 2024,
       "adresse": "https://madensverden.dk/smilende-aeg/",
       "hentet": "2026-11-21"
+    },
+    "fvst-varm": {
+      "navn": "Varm mad ordentligt op i private hjem",
+      "utgiver": "Fødevarestyrelsen",
+      "aar": 2026,
+      "adresse": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/god-koekkenhygiejne/fem-raad-til-god-koekkenhygiejne/varm-mad-ordentligt-op",
+      "hentet": "2026-11-21"
     }
   },
   "rader": [
@@ -643,7 +650,8 @@
       "tekst": {
         "eftervarme": "mv-kerne|En større steg stiger typisk 2-4 grader under hviletiden.",
         "ingen": "mv-kerne|Pak ikke kødet tæt ind i sølvpapir.",
-        "vejl": "mv-kerne|Stegetiden er kun vejledende."
+        "vejl": "mv-kerne|Stegetiden er kun vejledende.",
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet."
       }
     },
     {

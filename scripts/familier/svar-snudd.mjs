@@ -53,7 +53,6 @@ export const SNUDD = {
   'da/stegetid/kalkun/': 'Kalkun får cirka 45 min. pr. kg ved 160 °C, og der er tabel for forskellige vægte, ifølge Madens Verden (2024).',
   'da/stegetid/laks-i-ovn/': 'En lakseside på cirka 800 g får cirka 20 minutter ved 200 °C varmluft, ifølge Madens Verden (2025).',
   'da/stegetid/lammekoelle/': 'Lammekølle får ved 150-175 °C cirka 45-60 min. pr. kg til rosa og cirka 55-70 min. pr. kg til medium, ifølge Madens Verden (2026).',
-  'da/stegetid/roastbeef/': 'Roastbeef har ingen fast tid i ovnen: den får 125 °C, til kernetemperaturen er nået, ifølge Madens Verden.',
   'da/stegetid/svinemoerbrad/': 'Svinemørbrad brunes på panden og får derefter cirka 15-25 minutter ved 175 °C til rosa, skriver Madens Verden (2026).',
 
   'en/air-fryer/burgers/': 'Burgers get three very different air fryer settings in the three sources, from very hot to fairly low.',
@@ -110,7 +109,6 @@ export const SNUDD = {
   'sv/airfryer/kottbullar/': 'Köttbullar i airfryer tar 12 till 15 minuter på 180 °C tills de är genomstekta, enligt Arla.',
   'sv/airfryer/kycklingben/': 'Kycklingklubbor tar 25 till 30 minuter vid 200 °C och kycklingben cirka 25 minuter vid 180 °C, enligt Arla.',
   'sv/airfryer/kycklingvingar/': 'Kycklingvingar tar 20 till 25 minuter på 200 °C, och korgen skakas 1 gång under tiden, enligt Arla.',
-  'sv/airfryer/lax/': 'Lax i airfryer tar cirka 15 minuter på 160 °C, enligt Arla.',
   'sv/airfryer/pommes-frites/': 'Pommes frites av potatis i stavar på 1 cm tar cirka 25 minuter på 180 °C, enligt Arla (2026).',
   'sv/airfryer/ugn-till-airfryer/': 'Från ugn till airfryer kan du sänka temperaturen med 15 °C, enligt Arla.',
   'sv/ersatta/agg/': '1 ägg kan ersättas med 1 msk chiafrön och 3 msk vatten, 3 msk kikärtsspad eller en halv mosad banan, enligt Allergimat.',
@@ -138,7 +136,6 @@ export const SNUDD = {
   'sv/hur-mycket-per-person/pasta/': 'Räkna 75 g okokt pasta per person som i Arlas recept, eller 85 g tagliatelle per portion som Kungsörnen.',
   'sv/hur-mycket-per-person/sallad/': 'Räkna 125 till 200 g potatissallad per person, enligt Arla.',
   'sv/hur-mycket-per-person/svin/': 'Till 4 personer räknas 600 g fläskfilé, 800 g karré med ben eller 600 g bog utan ben, enligt Svenskt Kött.',
-  'sv/innertemperatur/griskott/': 'Griskött är genomstekt vid 70 °C, och det gäller även nöt, lamm och färs, enligt Svenskt Kött.',
   'sv/innertemperatur/kalkon/': 'Kalkonen är klar när saften från lårköttet är genomskinlig och innertemperaturen har nått 70 °C, enligt Svensk Fågel (2024).',
   'sv/innertemperatur/kyckling/': 'Hel kyckling ska ha 80 °C intill benet och kycklingfilé och kycklinglårfilé 70 °C, enligt Svensk Fågel.',
   'sv/innertemperatur/vila/': 'Innertemperaturen stiger några grader medan köttet vilar, enligt Svenskt Kött (2023).',

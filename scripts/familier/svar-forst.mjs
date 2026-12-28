@@ -38,7 +38,7 @@ const GRUNN = Object.freeze({
   'sv/tillagningstid/koka-potatis/': BEHOLD, 'sv/tillagningstid/kycklingfile/': BEHOLD, 'sv/tillagningstid/lammstek/': BEHOLD, 'sv/tillagningstid/lax-i-ugn/': BEHOLD, 'sv/tillagningstid/rostbiff/': BEHOLD,
   'da/stegetid/aeg/': ['flytt', null], 'da/stegetid/bagt-kartoffel/': ['flytt', null],
   'da/stegetid/and/': BEHOLD, 'da/stegetid/flaeskesteg/': BEHOLD, 'da/stegetid/hel-kylling/': BEHOLD, 'da/stegetid/kalkun/': BEHOLD, 'da/stegetid/kyllingebryst/': BEHOLD,
-  'da/stegetid/laks-i-ovn/': BEHOLD, 'da/stegetid/lammekoelle/': BEHOLD, 'da/stegetid/roastbeef/': BEHOLD, 'da/stegetid/svinemoerbrad/': BEHOLD,
+  'da/stegetid/laks-i-ovn/': BEHOLD, 'da/stegetid/lammekoelle/': BEHOLD, 'da/stegetid/svinemoerbrad/': BEHOLD,
   'en/cooking-times/corned-beef/': [1, 'In the oven or on the stove, corned beef takes about 1 hour per pound, according to USDA FSIS (2024).'],
   'en/cooking-times/ham/': [3, 'A whole, bone-in smoked ham that needs cooking takes 18 to 20 minutes per pound at 325°F (163°C), and a fully cooked whole ham takes 15 to 18 minutes per pound, according to USDA FSIS (2025).'],
   'en/cooking-times/turkey/': [['ta', 1], 'A 16-pound unstuffed turkey takes 3 3/4 to 4 1/4 hours at 325°F (163°C), according to USDA FSIS (2024).'],

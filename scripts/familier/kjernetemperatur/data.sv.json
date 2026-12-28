@@ -302,7 +302,8 @@
         "torrt": "sktemp|När innertemperaturen kommer upp till 75 grader blir köttet torrt och grått.",
         "helt": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "trikin": "skhygien|Samtliga grisar som slaktas i Sverige kontrolleras avseende förekomst av trikiner.",
-        "vila": "sktemp|Tänk på att alltid låta köttet vila i cirka 10 minuter innan du serverar eller skär upp det."
+        "vila": "sktemp|Tänk på att alltid låta köttet vila i cirka 10 minuter innan du serverar eller skär upp det.",
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet."
       }
     },
     {

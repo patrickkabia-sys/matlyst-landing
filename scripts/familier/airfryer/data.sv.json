@@ -169,6 +169,13 @@
       "aar": 2024,
       "adresse": "https://svenskfagel.se/halsa-och-recept/sakra-kycklingstips/",
       "hentet": "2026-11-21"
+    },
+    "lmv-anisakis": {
+      "navn": "Anisakis (spiralmask)",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/parasiter/anisakis/",
+      "hentet": "2026-11-21"
     }
   },
   "rader": [
@@ -665,12 +672,26 @@
           "enhet": "°C",
           "kilde": "atorsk",
           "merknad": "tillaga på 160° i 10–12 min, till en innertemperatur på 52°."
+        },
+        "lmv-min": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "lmv-anisakis",
+          "merknad": "Anisakis dör om fisken hettas upp till en kärntemperatur på 55-60 °C i en minut."
+        },
+        "lmv-maks": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "lmv-anisakis",
+          "merknad": "Anisakis dör om fisken hettas upp till en kärntemperatur på 55-60 °C i en minut."
         }
       },
       "tekst": {
         "flagor": "alax|Laxen är klar när det går lätt att dela den i fina \"flagor\" med en gaffel.",
         "fryst": "alax|Ja, det funkar väldigt bra att tillaga fryst lax i airfryer och du behöver inte tina fisken innan.",
-        "torka": "alax|Torka av laxen med hushållspapper innan tillagning."
+        "torka": "alax|Torka av laxen med hushållspapper innan tillagning.",
+        "odlad": "lmv-anisakis|Odlad lax behöver inte frysas.",
+        "frys": "lmv-anisakis|Frys färsk vildfångad fisk som ska ätas rå, gravas, lättmarineras eller kallrökas i -18 °C i minst tre dygn."
       }
     },
     {

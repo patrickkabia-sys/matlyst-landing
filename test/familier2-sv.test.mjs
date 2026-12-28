@@ -53,8 +53,12 @@ test('hvert tall har kilde hos en svensk utgiver, sitat, lenke og årstall', () 
   for (const id of FAM) {
     const d = data(id);
     for (const [k, kilde] of Object.entries(d.kilder)) {
-      assert.match(kilde.adresse, DOMENER, `${id}: ${k}`);
-      assert.ok(UTGIVERE.has(kilde.utgiver), `${id}: ${k}: ${kilde.utgiver}`);
+      // Livsmedelsverkets parasittregel står foran stekegraden på laxsidan; det eneste stedet en myndighet er kilde her.
+      if (k === 'lmv-anisakis') assert.match(kilde.adresse, /^https:\/\/www\.livsmedelsverket\.se\//u);
+      else {
+        assert.match(kilde.adresse, DOMENER, `${id}: ${k}`);
+        assert.ok(UTGIVERE.has(kilde.utgiver), `${id}: ${k}: ${kilde.utgiver}`);
+      }
       assert.ok(kilde.aar >= 2024 || ELDRE[k] === kilde.aar, `${id}: ${k} mangler årstall`);
     }
     for (const r of d.rader) {

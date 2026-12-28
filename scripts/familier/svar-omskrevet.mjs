@@ -23,7 +23,7 @@ export const OMSKREVET = {
   "da/stegetid/flaeskesteg/": "Regn med cirka 60-75 min. for hvert kilo flæskesteg ved 180-200 °C, lyder det hos Madens Verden (2026).",
   "da/stegetid/kyllingebryst/": "Typisk 15-25 minutter i alt for et kyllingebryst, lyder det hos Madens Verden (2026).",
   "da/stegetid/lammekoelle/": "Regn pr. kg ved 150-175 °C med cirka 45-60 min. til rosa og cirka 55-70 min. til medium, lyder det hos Madens Verden (2026).",
-  "da/stegetid/roastbeef/": "Styr efter kernetemperaturen og ikke uret: stegen får 125 °C, til kernen er 58-62 °C for medium, lyder det hos Madens Verden.",
+  "da/stegetid/roastbeef/": "Som smagsråd: stegen får 125 °C, til kernen er 58-62 °C for medium, lyder det hos Madens Verden (2026).",
   "da/stegetid/svinemoerbrad/": "Efter bruning på panden skal mørbraden have cirka 15-25 minutter ved 175 °C for at blive rosa, skriver Madens Verden (2026).",
   "en/can-you-freeze/bacon/": "Yes, bacon can be frozen, and for best quality the limit is 1 month, according to FoodSafety.gov (2023).",
   "en/can-you-freeze/casseroles/": "Yes, bake a casserole with eggs first and it can then be frozen for 2 to 3 months, according to FoodSafety.gov (2023).",

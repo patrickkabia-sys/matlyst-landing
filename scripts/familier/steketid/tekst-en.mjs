@@ -215,7 +215,7 @@ export const TEKST = {
     title: 'How long to cook roast beef: minutes per pound',
     h1: 'How long does it take to cook roast beef?',
     description: `A bone-in rib roast takes ${h.t('ribt')} at ${h.t('ovn')}. Round or rump roast takes ${h.t('rt')}. FSIS times for rib roast, round roast, and tenderloin.`,
-    lead: `A bone-in rib roast of ${h.t('ribw')} takes ${h.t('ribt')} at ${h.t('ovn')}, says ${h.k('fsis-beef')}. A round or rump roast takes ${h.t('rt')}. Roast beef is safe at ${h.t('min')}.`,
+    lead: `A bone-in rib roast of ${h.t('ribw')} takes ${h.t('ribt')} at ${h.t('ovn')}, says ${h.k('fsis-beef')}. A round or rump roast takes ${h.t('rt')}. Roast beef is safe at ${h.t('min')} with a rest of at least ${h.t('hvile')}.`,
     blokker: [
       ['Times from the beef page', tabell({
         tittel: 'Beef roast times, FSIS beef page',
@@ -360,7 +360,7 @@ export const TEKST = {
     title: 'How long to cook a leg of lamb: minutes per pound',
     h1: 'How long does it take to cook a leg of lamb?',
     description: `A bone-in leg of lamb of ${h.t('aw')} takes ${h.t('at')} at ${h.t('ovn')}. Boneless takes ${h.t('ct')}. FSIS times for leg, shoulder, crown roast, and chops.`,
-    lead: `${h.k('fsis-lamb')} gives ${h.t('at')} for a bone-in leg of lamb of ${h.t('aw')} at ${h.t('ovn')}. A boneless rolled leg takes ${h.t('ct')}. Lamb is safe at ${h.t('min')}.`,
+    lead: `${h.k('fsis-lamb')} gives ${h.t('at')} for a bone-in leg of lamb of ${h.t('aw')} at ${h.t('ovn')}. A boneless rolled leg takes ${h.t('ct')}. Lamb is safe at ${h.t('min')} with a rest of at least ${h.t('hvile')}.`,
     blokker: [
       ['The FSIS roasting times', tabell({
         tittel: 'Lamb roasting times at 325°F',
@@ -416,7 +416,7 @@ export const TEKST = {
     title: 'How long to cook corned beef: oven, stove, slow cooker',
     h1: 'How long does it take to cook corned beef?',
     description: `FSIS gives ${h.t('perlb')} per pound for corned beef in the oven or on the stove, and ${h.t('sakte')} in a slow cooker on low. Oven bag, microwave, and a pink-color note.`,
-    lead: `In the oven or on the stove, allow about ${h.t('perlb')} per pound. In a slow cooker, ${h.k('fsis-corned')} says ${h.t('sakte')} on low or ${h.t('sakteh')} on high. Raw corned beef is safe at ${h.t('min')}.`,
+    lead: `In the oven or on the stove, allow about ${h.t('perlb')} per pound. In a slow cooker, ${h.k('fsis-corned')} says ${h.t('sakte')} on low or ${h.t('sakteh')} on high. Raw corned beef is safe at ${h.t('min')} with a rest of at least ${h.t('hvile3')}.`,
     blokker: [
       ['The methods in one table', tabell({
         tittel: 'Corned beef cooking methods',
@@ -444,7 +444,7 @@ export const TEKST = {
     title: 'How long to cook brisket, chuck roast, and short ribs',
     h1: 'How long does it take to braise a brisket or chuck roast?',
     description: `FSIS gives ${h.t('bt')} for a chuck roast or brisket of ${h.t('bw')}, braised at ${h.t('bov')}, and ${h.t('gryte')} for beef stew meat. Short ribs, and the safe temperature.`,
-    lead: `${h.k('fsis-beef')} gives ${h.t('bt')} for a chuck roast or brisket of ${h.t('bw')}, braised at ${h.t('bov')}. Beef stew meat simmers ${h.t('gryte')}. The roast is safe at ${h.t('min')}.`,
+    lead: `${h.k('fsis-beef')} gives ${h.t('bt')} for a chuck roast or brisket of ${h.t('bw')}, braised at ${h.t('bov')}. Beef stew meat simmers ${h.t('gryte')}. The roast is safe at ${h.t('min')} with a rest of at least ${h.t('hvile')}.`,
     blokker: [
       ['The FSIS times for braised beef', tabell({
         tittel: 'Braised and simmered beef',
