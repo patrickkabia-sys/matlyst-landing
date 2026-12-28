@@ -20,6 +20,7 @@ const TEMAER = {
   profilSynlig: { nb: /synlige for andre innloggede brukere/u, sv: /syns för andra inloggade användare/u, da: /kan ses af andre brugere, der er logget ind/u, en: /visible to other signed-in users/u },
   utklipp: { nb: /utklippstavle/u, sv: /Länkar från urklipp/u, da: /Links fra udklipsholder/u, en: /clipboard/u },
   spiskammer: { nb: /holdbarhetsdato/u, sv: /bäst före-datum/u, da: /holdbarhedsdato/u, en: /best-before date/u },
+  matplan: { nb: /Matplan \(beta\)[\s\S]*uten KI[\s\S]*12 måneder/u, sv: /Middagsplan \(beta\)[\s\S]*utan AI[\s\S]*tolv månader/u, da: /«Lav madplan» \(beta\)[\s\S]*uden AI[\s\S]*12 måneder/u, en: /Dinner plan \(beta\)[\s\S]*without AI[\s\S]*12 months/u },
   enhet: { nb: /Lagring på enheten din/u, sv: /Lagring på telefonen/u, da: /Lagring på telefonen/u, en: /Storage on your device/u },
   sperre: { nb: /reservere deg mot at innholdet ditt/u, sv: /spärra import av ditt innehåll/u, da: /spærre for import af dit indhold/u, en: /block imports of your content/u },
   kopi: { nb: /Last ned personopplysningene mine/u, sv: /Ladda ner mina personuppgifter/u, da: /Download mine personoplysninger/u, en: /download a copy of your data yourself/u },
@@ -61,9 +62,9 @@ test('restopplysninger under sletting har art. 6.1 c som grunnlag på alle språ
 
 // Hvert dokument har samme dato på alle språk. Personvernet kan få ny dato uten at vilkårene
 // endres (alderssignalet 22.10), så dokumentene sammenlignes hver for seg.
-const DATO = /(?:Sist oppdatert|Senast uppdaterad|Senest opdateret|Last updated) (\d{1,2})\.? (oktober|October|november|November|desember|december|December) 2026/u;
+const DATO = /(?:Sist oppdatert|Senast uppdaterad|Senest opdateret|Last updated) (\d{1,2})\.? (?:(?:oktober|October|november|November|desember|december|December) 2026|(?:januar|januari|January) 2027)/u;
 const DOKUMENTER = {
-  personvern: [['personvern.html', 'sv/integritet/index.html', 'da/privatliv/index.html', 'en/privacy/index.html'], '14'],
+  personvern: [['personvern.html', 'sv/integritet/index.html', 'da/privatliv/index.html', 'en/privacy/index.html'], '4'],
   vilkar: [['vilkar.html', 'sv/villkor/index.html', 'da/vilkaar/index.html', 'en/terms/index.html'], '22'],
   slettKonto: [['slett-konto.html', 'sv/radera-konto/index.html', 'da/slet-konto/index.html'], '20'],
 };

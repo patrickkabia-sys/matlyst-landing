@@ -54,8 +54,8 @@ test('Resend og Expo står under Data Privacy Framework på alle språk', () => 
   for (const [sprak, fil] of Object.entries(SIDER)) assert.match(les(fil), dpf[sprak], sprak);
 });
 
-test('sist oppdatert er 14. november 2026 på sv, da og en', () => {
-  assert.match(les(SIDER.sv), /Senast uppdaterad 14 december 2026/u);
-  assert.match(les(SIDER.da), /Senest opdateret 14\. december 2026/u);
-  assert.match(les(SIDER.en), /Last updated 14 December 2026/u);
+test('sist oppdatert er 4. januar 2027 på sv, da og en', () => {
+  assert.match(les(SIDER.sv), /Senast uppdaterad 4 januari 2027/u);
+  assert.match(les(SIDER.da), /Senest opdateret 4\. januar 2027/u);
+  assert.match(les(SIDER.en), /Last updated 4 January 2027/u);
 });
