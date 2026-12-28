@@ -213,7 +213,7 @@ export const TEKST = {
         ['Hvor meget laks pr. person?', h.s('laks')],
         ['Hvor meget fisk skal børn have?', `${h.k('arla-maengder')} skriver ${h.r('arla-boern-min', 'arla-boern-maks')} til børn.`],
       ],
-      soster: [['/da/stegetid/laks-i-ovn/', 'Hvor længe skal laks have i ovnen?'], L('kylling', 'Hvor meget kylling pr. person?')],
+      soster: [['/da/stegetid/laks-i-ovn/', 'Hvor længe skal laks have i ovnen?'], L('kylling', 'Hvor meget kylling pr. person?'), ['/da/nytaarsmiddag/', 'Nytårsmiddag: torsk, oksemørbrad og tidsplan']],
     }),
   },
 

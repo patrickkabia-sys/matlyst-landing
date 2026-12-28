@@ -212,7 +212,7 @@ export const TEKST = {
       ['Hvilken kernetemperatur skal oksemørbrad have?', `${h.k('mv-kerne')} skriver ${h.t('mb-med')} for medium, og ${h.k('lf-stegning')} skriver ${h.t('lf-moerbrad')}.`],
       ['Hvorfor må filet ikke steges for længe?', `${h.k('lf-stegning')} skriver: ${h.s('lf-tor', { med: false })}`],
     ],
-    andre: [K('boef', 'Kernetemperatur bøf'), K('roastbeef', 'Kernetemperatur roastbeef')],
+    andre: [K('boef', 'Kernetemperatur bøf'), K('roastbeef', 'Kernetemperatur roastbeef'), ['/da/nytaarsmiddag/', 'Nytårsmiddag: torsk, oksemørbrad og tidsplan']],
   }),
 
   lammelar: (h) => ({

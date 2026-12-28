@@ -356,8 +356,8 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/fisk/": {
-  "hash": "8970c0e6d1ffd676",
-  "dato": "2026-12-16"
+  "hash": "ff27898112d63c09",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/hvor-meget-pr-person/flaeskesteg/": {
   "hash": "34e84a6edf318a90",
@@ -428,12 +428,12 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/da/juleaften/": {
-  "hash": "cc2b284cc9b45a80",
-  "dato": "2026-11-21"
+  "hash": "6f10a89a2429b0e1",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/julefrokost/": {
-  "hash": "aa21b062ededb0bb",
-  "dato": "2026-11-21"
+  "hash": "8737a0a259778e86",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kan-man-fryse/": {
   "hash": "0458c67d5b1fad6c",
@@ -512,8 +512,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/da/kernetemperatur/oksefilet/": {
-  "hash": "4dbe246f33abcbc1",
-  "dato": "2026-11-21"
+  "hash": "51416f0ef7e6d322",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/roastbeef/": {
   "hash": "4bc1a81c7b809cb0",
@@ -532,8 +532,8 @@
   "dato": "2026-11-20"
  },
  "https://matlyst-app.no/da/madplan-app/": {
-  "hash": "29b8dcb8af530d11",
-  "dato": "2026-11-21"
+  "hash": "1a04004da4dc9cc3",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/madplaner/": {
   "hash": "9395059353198da9",
@@ -594,6 +594,10 @@
  "https://matlyst-app.no/da/nem-mad/": {
   "hash": "91093dd492ca2079",
   "dato": "2026-11-21"
+ },
+ "https://matlyst-app.no/da/nytaarsmiddag/": {
+  "hash": "80e51bcea3409baf",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/om/": {
   "hash": "45117c7785794b35",

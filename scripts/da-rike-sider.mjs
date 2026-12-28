@@ -5,6 +5,7 @@
 import { sider as sammenligning } from './sammenligning/da.mjs';
 import { side as julefrokost } from './da-jul/julefrokost.mjs';
 import { side as juleaften } from './da-jul/juleaften.mjs';
+import { side as nytaarsmiddag } from './da-jul/nytaarsmiddag.mjs';
 import { side as om } from './om/da.mjs';
 import { side as mealime } from './flytting/da.mjs';
 import { byggRik, founder, illustrasjon, scenario, scenarioNotat } from './rik-sider.mjs';
@@ -436,6 +437,7 @@ export const rikeSider = {
   'mealime-alternativ/': mealime,
   'julefrokost/': julefrokost,
   'juleaften/': juleaften,
+  'nytaarsmiddag/': nytaarsmiddag,
   'opskrifts-app/': {
     title: 'Digital kogebog og opskriftsapp',
     description: 'Digital kogebog, der samler opskrifter fra hjemmesider, Instagram, TikTok og billeder. Søg, skalér portioner og planlæg ugen. Gratis at komme i gang.',

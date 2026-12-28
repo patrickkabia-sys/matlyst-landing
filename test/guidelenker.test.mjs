@@ -39,8 +39,8 @@ const VIA_HUB_FORSIDE = {
     ...importHub('/sv/veckomeny-app/', ['/sv/julbord/', '/sv/nyarsmiddag/']),
     // Mealime-sidan nås genom Paprika-sidan (lenkekartet, sv-gruppen flytting).
     '/sv/mealime-alternativ/': '/sv/byt-fran-paprika/' },
-  // Julefrokosten og juleaften står i «Alle guider» i bunnen og nås gjennom relatert-blokken på madplan-appen (lenkekartet, da-gruppen hoytid).
-  '/da/': { ...importHub('/da/importer-opskrifter/', ['/da/koket/', '/da/landleys-kok/', '/da/matprat/']), ...importHub('/da/opskrifts-app/', ['/da/bedste-opskriftsapp/', '/da/bedste-indkoebsliste-app/', '/da/bedste-madplan-app/']), ...importHub('/da/madplan-app/', ['/da/julefrokost/', '/da/juleaften/']),
+  // Julefrokosten, juleaften og nytårsmiddagen står i «Alle guider» i bunnen og nås gjennom relatert-blokken på madplan-appen (lenkekartet, da-gruppen hoytid).
+  '/da/': { ...importHub('/da/importer-opskrifter/', ['/da/koket/', '/da/landleys-kok/', '/da/matprat/']), ...importHub('/da/opskrifts-app/', ['/da/bedste-opskriftsapp/', '/da/bedste-indkoebsliste-app/', '/da/bedste-madplan-app/']), ...importHub('/da/madplan-app/', ['/da/julefrokost/', '/da/juleaften/', '/da/nytaarsmiddag/']),
     // Mealime-siden nås gennem Paprika-siden (lenkekartet, da-gruppen flytting).
     '/da/mealime-alternativ/': '/da/skift-fra-paprika/' },
   // Mealime-siden står i «All guides» i bunnen, men ikke i hovedhyllene: den nås gjennom Paprika-siden (lenkekartet, gruppen flytting).

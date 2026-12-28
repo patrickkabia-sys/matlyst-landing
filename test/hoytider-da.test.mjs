@@ -1,23 +1,29 @@
-// De danske høytidssidene /da/julefrokost/ og /da/juleaften/. Regelen er den samme som for de norske (test/hoytider-nb.test.mjs):
+// De danske høytidssidene /da/julefrokost/, /da/juleaften/ og /da/nytaarsmiddag/. Regelen er den samme som for de norske (test/hoytider-nb.test.mjs):
 // HVERT tall har kilde, adresse, dato og lesedato i en dataliste, og sitatet fra kilden ligger i datafila. Tallene er danske, aldri oversatt fra norsk.
-// Kildene ble åpnet og lest 2026-11-21 (scripts/nb-jul/kildekontroll-hoytider.mjs da kontrollerer sitatene mot nettsidene, og trenger nett).
+// Kildene til julesidene ble åpnet og lest 2026-11-21, kildene til nytårssiden 2026-12-28 (egen datafil, nytaar.data.da.json). (scripts/nb-jul/kildekontroll-hoytider.mjs da kontrollerer sitatene mot nettsidene, og trenger nett).
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import test from 'node:test';
 import { SIDEGRUPPER, alternativerFor } from '../scripts/locale-sider.mjs';
 import { sidetype } from '../scripts/sidetyper.mjs';
-import { DATA_DA as DATA, HENTET, HENTET_TEKST } from '../scripts/da-jul/felles-da.mjs';
+import { DATA_DA, HENTET as HENTET_JUL, HENTET_TEKST as HENTET_TEKST_JUL, NYTAAR } from '../scripts/da-jul/felles-da.mjs';
 import { avvik } from '../scripts/nb-jul/kildekontroll-hoytider.mjs';
 import * as frokost from '../scripts/da-jul/julefrokost.mjs';
 import * as aften from '../scripts/da-jul/juleaften.mjs';
+import * as nytaar from '../scripts/da-jul/nytaarsmiddag.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
+const DATA = DATA_DA;
+const JUL = { DATA: DATA_DA, HENTET: HENTET_JUL, HENTET_TEKST: HENTET_TEKST_JUL };
 const SIDER = [
   // Julefrokosten deler sidegruppe med /julebord/ og /sv/julbord/. Juleaften (and og flæskesteg) er ikke samme innhold som /julemiddag/
   // (ribbe og pinnekjøtt), så den står alene uten hreflang-makker.
   { sti: '/da/julefrokost/', nb: '/julebord/', sv: '/sv/julbord/', mod: frokost },
   { sti: '/da/juleaften/', mod: aften },
+  // Nytårsmiddagen (kogt torsk og oksemørbrad) er ikke samme innhold som /nyttarsmiddag/ og /sv/nyarsmiddag/ (kalkun), så den står også alene.
+  // «middag» er et vanlig dansk ord og brukes på den siden.
+  { sti: '/da/nytaarsmiddag/', mod: nytaar, marked: NYTAAR, middag: true },
 ];
 
 const synlig = (t) => t.replace(/<!--[\s\S]*?-->/gu, ' ').replace(/<script[\s\S]*?<\/script>/gu, ' ').replace(/<style[\s\S]*?<\/style>/gu, ' ')
@@ -41,7 +47,8 @@ const celler = (tab) => [...tab.matchAll(/<tr>([\s\S]*?)<\/tr>/gu)].slice(1).map
 const fmt = (g) => (g >= 1000 ? `${String(Math.round(g) / 1000).replace('.', ',')} kg` : `${Math.round(g)} g`);
 const les = (f) => readFileSync(join(ROOT, f), 'utf8');
 
-for (const { sti, nb, sv, mod } of SIDER) {
+for (const { sti, nb, sv, mod, marked = JUL, middag = false } of SIDER) {
+  const { DATA, HENTET, HENTET_TEKST } = marked;
   const html = les(`${sti.slice(1)}index.html`);
   const hoved = html.match(/<main[\s\S]*?<\/main>/u)?.[0] ?? '';
   const kort = [...hoved.matchAll(/<div class="scenario" id="kilde-([^"]+)">([\s\S]*?)<\/div>/gu)].map(([, id, innhold]) => ({ id, innhold }));
@@ -62,7 +69,7 @@ for (const { sti, nb, sv, mod } of SIDER) {
     assert.deepEqual(alternativerFor(sti), nb ? [['nb-NO', nb], ['sv-SE', sv], ['da-DK', sti], ['x-default', nb]] : [['da-DK', sti], ['x-default', sti]]);
     if (!nb) assert.doesNotMatch(html, /hreflang="nb-NO"/u);
     for (const mappe of ['sv', 'en']) assert.doesNotMatch(les(`sitemap-${mappe}.xml`), new RegExp(`<loc>https://matlyst-app\\.no${sti}</loc>`, 'u'));
-    assert.match(les('sitemap-da.xml'), new RegExp(`<loc>https://matlyst-app\\.no${sti}</loc>\\s*<lastmod>2026-11-2\\d</lastmod>`, 'u'));
+    assert.match(les('sitemap-da.xml'), new RegExp(`<loc>https://matlyst-app\\.no${sti}</loc>\\s*<lastmod>2026-1[12]-2\\d</lastmod>`, 'u'));
     assert.ok(les('llms.txt').includes(`(https://matlyst-app.no${sti})`));
     if (nb) assert.match(html, new RegExp(`hreflang="nb-NO" href="https://matlyst-app\\.no${nb}"`, 'u'));
   });
@@ -120,7 +127,7 @@ for (const { sti, nb, sv, mod } of SIDER) {
       assert.ok(hoved.includes(`<summary>${q}</summary>`), q);
       assert.ok(hoved.includes(`<p>${a}</p>`), q);
       assert.deepEqual(tallUtenKilde(q, tallSomBrukt), [], q);
-      assert.deepEqual(tallUtenKilde(a), [], q);
+      assert.deepEqual(tallUtenKilde(a, tallSomBrukt), [], q);
     }
   });
 
@@ -130,14 +137,16 @@ for (const { sti, nb, sv, mod } of SIDER) {
     assert.doesNotMatch(tekst, /\p{Extended_Pictographic}/u);
     assert.doesNotMatch(tekst, /\bnok\b/iu, 'ordet «nok» ligner valutakoden NOK i locale-vakten');
     assert.doesNotMatch(html, /\b(?:NOK|SEK|DKK)\b|\d+\s*(?:kr(?![a-zåäöæø])|kroner\b)/iu);
-    assert.doesNotMatch(tekst, /\b(?:Mattilsynet|MatPrat|oppskrift\w*|handleliste|kjøleskap\w*|ukemeny|middag\w*|regnemaskine\w*)\b/iu);
+    assert.doesNotMatch(tekst, /\b(?:Mattilsynet|MatPrat|oppskrift\w*|handleliste|kjøleskap\w*|ukemeny|regnemaskine\w*)\b/iu);
+    if (!middag) assert.doesNotMatch(tekst, /\bmiddag\w*\b/iu);
     assert.doesNotMatch(tekst, /\b(?:sund\w*|usund\w*|slank\w*|kalori\w*|diæt\w*|allergi\w*|forebyg\w*|beskytter|madforgiftning)\b/iu);
     assert.doesNotMatch(tekst, /\b(?:Paprika|Mealime|Plan to Eat|Samsung Food|Whisk|Cookpad|Yummly)\b/u);
   });
 
   test(`${sti}: hver henvisning til en kilde har år, og året er kildens eget`, () => {
     const intro = prosa.replace(/Fødevarestyrelsen er den danske myndighed for fødevaresikkerhed(?: og vi viser dens regler først|, og vi viser dens regler først)?\./u, ' ')
-      .replace(/Fødevarestyrelsen er den danske myndighed for fødevaresikkerhed\. Madens Verden er en dansk madside, Forbrugerrådet Tænk er en forbrugerorganisation, og Arla og Danish Crown er danske fødevarevirksomheder\./u, ' ');
+      .replace(/Fødevarestyrelsen er den danske myndighed for fødevaresikkerhed\. Madens Verden er en dansk madside, Forbrugerrådet Tænk er en forbrugerorganisation, og Arla og Danish Crown er danske fødevarevirksomheder\./u, ' ')
+      .replace(/Madens Verden er en dansk madside, og Forbrugerrådet Tænk er en forbrugerorganisation\./u, ' ');
     assert.deepEqual([...intro.matchAll(new RegExp(`\\b(?:${KILDENAVN})\\b(?!s? \\(\\d{4}\\))(?!s )`, 'gu'))].map((m) => intro.slice(m.index, m.index + 40)), []);
     const aar = {};
     for (const id of brukt.kilder) (aar[DATA.kilder[id].navn.split(':')[0]] ??= new Set()).add(DATA.kilder[id].dato.match(/\d{4}/u)[0]);
@@ -145,11 +154,14 @@ for (const { sti, nb, sv, mod } of SIDER) {
   });
 
   test(`${sti}: Matlyst-påstandene er bare det appen gør, og lenkene går til sider som finnes`, () => {
-    assert.match(prosa, /Matlyst giver dig ingen opskrifter og ingen tider/u);
+    if (marked === JUL) {
+      assert.match(prosa, /Matlyst giver dig ingen opskrifter og ingen tider/u);
+      assert.match(prosa, /fotoimport er en Matlyst Pro-funktion/u);
+      assert.ok(hoved.includes('href="/da/spisekammer-app/"'));
+    }
     assert.match(prosa, /Matlyst minder dig ikke om/u);
-    assert.match(prosa, /fotoimport er en Matlyst Pro-funktion/u);
     assert.doesNotMatch(prosa, /Matlyst (?:minder dig om|giver dig besked|laver (?:en )?(?:menu|plan)|foreslår)/u);
-    for (const lenke of ['/da/madplan-app/', '/da/indkoebsliste-app/', '/da/spisekammer-app/']) assert.ok(hoved.includes(`href="${lenke}"`), lenke);
+    for (const lenke of ['/da/madplan-app/', '/da/indkoebsliste-app/']) assert.ok(hoved.includes(`href="${lenke}"`), lenke);
     for (const [, href] of hoved.matchAll(/href="(\/[^"#?]*)"/gu)) assert.ok(existsSync(join(ROOT, href.slice(1), href.endsWith('/') ? 'index.html' : '')) || existsSync(join(ROOT, href.slice(1))), `lenke uten fil: ${href}`);
   });
 }
@@ -163,7 +175,7 @@ test('familiesidene lenker hit, og sidene lenker til familiene og til hinanden',
   assert.ok(les('da/juleaften/index.html').includes('href="/da/julefrokost/"'));
 });
 
-test('datafila: hvert sitat har kilde, og tallene i visningsformen står i sitatet', () => {
+for (const [navn, DATA] of [['jul', DATA_DA], ['nytår', NYTAAR.DATA]]) test(`datafila (${navn}): hvert sitat har kilde, og tallene i visningsformen står i sitatet`, () => {
   for (const [gruppe, rader] of [['tall', DATA.tall], ['tekst', DATA.tekst]]) {
     for (const [id, x] of Object.entries(rader)) {
       assert.ok(DATA.kilder[x.kilde], `${gruppe}/${id}: ukjent kilde`);
@@ -241,4 +253,38 @@ test('Fødevarestyrelsen står før Madens Verden der begge omtaler det samme, o
   assert.match(html, /Danish Crown \(2026\) skriver, at du sagtens kan lave den dagen før/u);
   assert.match(html, /står side om side, og det højeste tal står først\. Danish Crown \(2026\) regner 300 g/u);
   assert.match(html, /Det højeste tal er en time pr\. kilo/u);
+});
+
+test('nytårsmiddag: mængder og klokkeslæt er regnet ut uavhengig, og datoene stemmer med ukedagene', () => {
+  const html = les('da/nytaarsmiddag/index.html');
+  const tab = [...html.matchAll(/<table>[\s\S]*?<\/table>/gu)].map(([t]) => t);
+  assert.equal(tab.length, 1);
+  // Middag kl. 19.00. Torsk: 3 + 12 minutter. Oksemørbrad: 20 minutter i ovnen og 15 minutters hvile.
+  assert.match(html, /<strong>kl\. 18\.45:<\/strong> i det kogende vand\./u);
+  assert.match(html, /<strong>kl\. 18\.25:<\/strong> i ovnen ved 200 °C/u);
+  assert.match(html, /<strong>kl\. 18\.45:<\/strong> ud ved 57 °C/u);
+  assert.equal(nytaar.TORSK_START, 19 * 60 - 15);
+  assert.equal(nytaar.OKSE_START, 19 * 60 - 35);
+  assert.equal(nytaar.OKSE_UD, 19 * 60 - 15);
+  // 1 kg torsk og 800 g mørbrad til fire: 250 g og 200 g per gjest. 150 g kartofler og 1 dl sovs per voksen.
+  const sovs = (n) => (n >= 10 ? `${String(n / 10).replace('.', ',')} l` : `${n} dl`);
+  assert.deepEqual(celler(tab[0]), [4, 6, 8, 10, 12].map((n) => [String(n), fmt(n * 250), fmt(n * 200), fmt(n * 150), sovs(n)]));
+  const dag = ['søndag', 'mandag', 'tirsdag', 'onsdag', 'torsdag', 'fredag', 'lørdag'];
+  for (const [aar, mnd, d, tekst] of [[2026, 11, 28, 'Mandag 28. december'], [2026, 11, 30, 'Onsdag 30. december'], [2026, 11, 31, 'Nytårsaften, torsdag 31. december'], [2027, 0, 1, 'Nytårsdag, fredag 1. januar']]) {
+    assert.ok(tekst.toLowerCase().includes(`${dag[new Date(Date.UTC(aar, mnd, d)).getUTCDay()]} ${d}.`), tekst);
+    assert.ok(html.includes(`<h3>${tekst}</h3>`), tekst);
+  }
+});
+
+test('nytårsmiddag: holdbarheten for gjennomvarmt kød gjelder ikke rosa mørbrad, og fisk skal være gennemstegt', () => {
+  const html = synlig(les('da/nytaarsmiddag/index.html'));
+  assert.match(html, /5 til 6 dage i køleskabet, hvis kødet er varmet grundigt igennem og kølet hurtigt ned/u);
+  assert.match(html, /Rosa oksemørbrad er ikke varmet grundigt igennem, så det tal gælder ikke den\. Spis resterne dagen efter\./u);
+  assert.match(html, /Fødevarestyrelsen \(2026\) skriver, at fisk bør være helt gennemstegt/u);
+  assert.match(html, /hakket kød, som skal have mindst 75 °C/u);
+});
+
+test('nytårsmiddag: madplansiden, kernetemperatur og fisk lenker hit, og siden lenker til familiene', () => {
+  for (const f of ['madplan-app', 'kernetemperatur/oksefilet', 'hvor-meget-pr-person/fisk']) assert.ok(les(`da/${f}/index.html`).includes('href="/da/nytaarsmiddag/"'), f);
+  for (const l of ['/da/kernetemperatur/oksefilet/', '/da/hvor-meget-pr-person/fisk/', '/da/holdbarhed/rester/']) assert.ok(les('da/nytaarsmiddag/index.html').includes(`href="${l}"`), l);
 });
