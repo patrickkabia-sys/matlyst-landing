@@ -144,7 +144,7 @@ export const SNUDD = {
   'sv/innertemperatur/vila/': 'Innertemperaturen stiger några grader medan köttet vilar, enligt Svenskt Kött (2023).',
   'sv/tillagningstid/flaskstek/': 'Alla fyra fläskstekarna tillagas i 150 °C, enligt Svenskt Kött.',
   'sv/tillagningstid/julskinka/': 'Julskinkan tar 45 till 75 minuter per kilo, beroende på form och storlek, enligt Svenskt Kött (2025).',
-  'sv/tillagningstid/kalkon/': 'Kalkon tar 30 minuter per kilo vid 150 °C, efter 20 minuter i ugnen först, enligt Svensk Fågel (2024).',
+  'sv/tillagningstid/kalkon/': 'Kalkon tar 30 minuter per kilo vid 150 °C, efter 20 minuter först på 250 °C, enligt Svensk Fågel (2024).',
   'sv/tillagningstid/koka-agg/': 'Ett medelstort ägg kokar från 3 till 11 minuter, enligt Svenska Ägg.',
   'sv/tillagningstid/koka-potatis/': 'Små färskpotatisar kan koka 10 till 15 minuter och stor fast potatis upp till 25 minuter, enligt Arla.',
   'sv/tillagningstid/kycklingfile/': 'Kycklingfilé får 3 minuter per sida i pannan och sedan ugn på 100 till 125 °C tills innertemperaturen är 70 °C, enligt Kronfågel.',

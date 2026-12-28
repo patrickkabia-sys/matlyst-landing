@@ -13,7 +13,7 @@ const side = ({ ord, h1, spm, description, lead, ekstra, kilde, intro, rader, fa
   title: h1,
   h1,
   description: description(h),
-  lead: `${lead(h)} Hele kødstykker har normalt kun bakterier på overfladen, skriver ${h.k('fvst-varm')}.`,
+  lead: `Hele kødstykker har normalt kun bakterier på overfladen, skriver ${h.k('fvst-varm')}. ${lead(h)}`,
   kilder: [...SIKKER(h), ...ekstra(h), `Om termometeret: ${h.s('tykkeste')}`],
   tabell: { tittel: spm, kilde, intro: `${intro(h)} ${SMAK}`, kolonner: KOL, rader },
   faq: faq(h),
@@ -34,7 +34,7 @@ export const STYKKER = {
   tomahawk: side({
     ord: 'tomahawk', h1: 'Kernetemperatur tomahawk', spm: 'Hvornår er en tomahawk færdig?', kilde: 'mv-kerne', rader: BOF,
     description: (h) => `Tomahawk: medium-rare ${h.t('mr')} og medium ${h.t('medium')} er tallene for bøf hos ${h.k('mv-kerne')}.`,
-    lead: (h) => `Bøf af oksekød er medium-rare ved ${h.t('mr')} og medium ved ${h.t('medium')}, ifølge ${h.k('mv-kerne')}.`,
+    lead: (h) => `Tomahawk er et helt stykke oksekød med ben. Bøf af oksekød er medium-rare ved ${h.t('mr')} og medium ved ${h.t('medium')}, ifølge ${h.k('mv-kerne')}.`,
     ekstra: () => [], intro: (h) => generel(h, 'tomahawk'),
     faq: (h) => [['Hvilken kernetemperatur til medium tomahawk?', `${h.t('medium')} er medium for bøf, ifølge ${h.k('mv-kerne')}.`], ['Hvad er gennemstegt?', `${h.t('gennem')} er gennemstegt bøf, ifølge ${h.k('mv-kerne')}.`]],
     lenker: [['cote-de-boeuf', 'Kernetemperatur côte de boeuf'], ['t-bone', 'Kernetemperatur t-bone']],
@@ -50,7 +50,7 @@ export const STYKKER = {
   bavette: side({
     ord: 'bavette', h1: 'Kernetemperatur bavette', spm: 'Hvad er kernetemperaturen for bavette?', kilde: 'mv-bavette', rader: [['Rød', 'rod'], ['Rosa (medium rare)', 'mr'], ['Medium', 'medium']],
     description: (h) => `Bavette: rød ${h.t('rod')}, rosa ${h.t('mr')} og medium ${h.t('medium')}, ifølge Madens Verden.`,
-    lead: (h) => `Bavette er rød ved ${h.t('rod')}, rosa ved ${h.t('mr')} og medium ved ${h.t('medium')}, ifølge ${h.k('mv-bavette')}.`,
+    lead: (h) => `Bavette er rød ved ${h.t('rod')}, rosa ved ${h.t('mr')} og medium ved ${h.t('medium')}, ifølge ${h.k('mv-bavette')}. Tallene er fra én opskrift hos ${h.k('mv-bavette')}.`,
     ekstra: (h) => [h.s('hele'), h.s('hvile')], intro: (h) => `${h.k('mv-bavette')} giver disse tal for bavette.`,
     faq: (h) => [['Hvad er rosa bavette?', `${h.k('mv-bavette')} angiver ${h.t('mr')}.`], ['Hvor længe skal bavette hvile?', `${h.k('mv-bavette')} skriver: ${h.s('hvile')}`]],
     lenker: [['flanksteak', 'Kernetemperatur flanksteak'], ['flat-iron-steak', 'Kernetemperatur flat iron steak']],
@@ -66,7 +66,7 @@ export const STYKKER = {
   flankstek: side({
     ord: 'flanksteak', h1: 'Kernetemperatur flanksteak', spm: 'Hvornår er flanksteak medium-rare?', kilde: 'dc-flank', rader: [['Medium-rare', 'mr']],
     description: (h) => `Sigt efter ${h.t('mr')} i kernen i flanksteak, skriver Danish Crown.`,
-    lead: (h) => `Sigt efter en kernetemperatur på ${h.t('mr')} i flanksteak, skriver ${h.k('dc-flank')}.`,
+    lead: (h) => `Sigt efter en kernetemperatur på ${h.t('mr')} i flanksteak, skriver ${h.k('dc-flank')}. Tallet er fra én opskrift hos ${h.k('dc-flank')}.`,
     ekstra: (h) => [`Om hvile: ${h.s('hvile')}`], intro: (h) => `${h.k('dc-flank')} giver dette tal i sin vejledning til flanksteak på panden.`,
     faq: (h) => [['Skal flanksteak hvile?', `${h.k('dc-flank')} skriver: ${h.s('hvile')}`]],
     lenker: [['bavette', 'Kernetemperatur bavette'], ['culotte', 'Kernetemperatur culotte']],
@@ -74,7 +74,7 @@ export const STYKKER = {
   'flat-iron': side({
     ord: 'flat iron steak', h1: 'Kernetemperatur flat iron steak', spm: 'Hvor varm skal en flat iron være?', kilde: 'mv-flatiron', rader: [['Rosa', 'rosa']],
     description: (h) => `Flat iron skal have cirka ${h.t('rosa')} i kernen for at være rosa, skriver Madens Verden.`,
-    lead: (h) => `En flat iron skal have en kernetemperatur på cirka ${h.t('rosa')}, hvor den er rosa uden at være rå, skriver ${h.k('mv-flatiron')}.`,
+    lead: (h) => `En flat iron skal have en kernetemperatur på cirka ${h.t('rosa')}, hvor den er rosa uden at være rå, skriver ${h.k('mv-flatiron')}. Tallet er fra én opskrift hos ${h.k('mv-flatiron')}.`,
     ekstra: (h) => [h.s('pande'), h.s('hvile')], intro: (h) => `${h.k('mv-flatiron')} giver dette tal for flat iron steak.`,
     faq: (h) => [['Hvor længe på panden?', `${h.k('mv-flatiron')} skriver: ${h.s('pande')}`], ['Hvor længe skal den hvile?', `${h.k('mv-flatiron')} skriver: ${h.s('hvile')}`]],
     lenker: [['bavette', 'Kernetemperatur bavette'], ['flanksteak', 'Kernetemperatur flanksteak']],

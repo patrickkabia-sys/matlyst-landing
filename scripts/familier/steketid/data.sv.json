@@ -124,6 +124,12 @@
       "kontrollert": "2026-11-21",
       "oppdatert": "2026-11-21",
       "tall": {
+        "sf-start-temp": {
+          "verdi": 250,
+          "enhet": "°C",
+          "kilde": "sfjul",
+          "merknad": "Sätt ugnen på 250 grader med varmluft."
+        },
         "sf-start": {
           "verdi": 20,
           "enhet": "minuter",

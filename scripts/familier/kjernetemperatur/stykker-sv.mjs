@@ -59,7 +59,7 @@ export const STYKKER = {
   }),
   ytrefilet: egen({
     ord: 'ryggbiff', h1: 'Innertemperatur ryggbiff', spm: 'Hur varm ska en ryggbiff vara?', kilde: 'sk-ryggbiff',
-    ledd: (h) => `För hel biff i ugn anger samma sida ${h.t('hel')}.`,
+    ledd: (h) => `Samma sida anger ${h.t('hel')} för hel biff i ugn.`,
     ekstra: (h) => [`Om hel biff: ${h.s('hel')}`, `Om mängd: ${h.s('port')}`],
     faq: (h) => [['Vilken temperatur ska en hel biff ha i ugnen?', `${h.k('sk-ryggbiff')} anger ${h.t('hel')}.`], ['Hur mycket biff per person?', h.s('port')]],
     lenker: [['entrecote', 'Innertemperatur entrecôte'], ['oxfile', 'Innertemperatur oxfilé']],
@@ -78,7 +78,7 @@ export const STYKKER = {
   }),
   culotte: egen({
     ord: 'picanha', h1: 'Innertemperatur picanha (rostlock med kappa)', spm: 'Hur varm ska picanha vara?', kilde: 'sk-picanha',
-    ledd: (h) => `För röd eller rosa kärna anger samma sida ${h.t('rosa')}.`,
+    ledd: (h) => `Samma sida anger ${h.t('rosa')} för röd eller rosa kärna.`,
     ekstra: (h) => [`För ett saftigt kött med röd eller rosa kärna anger ${h.k('sk-picanha')} ${h.t('rosa')}.`],
     faq: (h) => [['Vilken temperatur ger rosa picanha?', `${h.k('sk-picanha')} anger ${h.t('rosa')}.`], ['Är picanha och rostlock med kappa samma sak?', `${h.k('sk-picanha')} skriver om rostlock med kappa och picanha på samma sida.`]],
     lenker: [['rostbiff', 'Innertemperatur rostbiff'], ['flankstek', 'Innertemperatur flankstek']],

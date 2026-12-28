@@ -139,10 +139,10 @@ export async function familieSider(marked, familier = FAMILIER, basis = {}) {
     if (!m) continue;
     const { data, rader } = lesFamilie(familie, marked);
     const mal = await import(new URL(`mal-${marked}.mjs`, familie.mappe));
-    ut[m.rot] = svarForst(kontroller(familie, marked, 'nav', mal.navSide(data, rader)), `${SPRAKMAPPE[marked]}${m.rot}`, { marked, familie: familie.id });
+    ut[m.rot] = svarForst(kontroller(familie, marked, 'nav', mal.navSide(data, rader)), `${SPRAKMAPPE[marked]}${m.rot}`, { marked, familie: familie.id, kilder: data.kilder });
     for (const rad of rader) {
       const side = kontroller(familie, marked, rad.id, mal.sideForRad(rad, data, rader));
-      ut[`${m.rot}${rad.slug}/`] = svarForst(side, `${SPRAKMAPPE[marked]}${m.rot}${rad.slug}/`, { marked, familie: familie.id, rad });
+      ut[`${m.rot}${rad.slug}/`] = svarForst(side, `${SPRAKMAPPE[marked]}${m.rot}${rad.slug}/`, { marked, familie: familie.id, rad, kilder: data.kilder });
     }
   }
   return rettFamilieLenker(ut, marked, familier);

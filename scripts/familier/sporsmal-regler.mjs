@@ -45,7 +45,7 @@ const UNNTAK = {
   'sv/hur-mycket-per-person/buffe/': 'Hur mycket mat per person till buffé?',
   'da/hvor-meget-pr-person/gaester/': 'Hvor meget mad pr. person til gæster?',
   'da/hvor-meget-pr-person/julefrokost/': 'Hvor meget mad pr. person til julefrokost?',
-  'en/how-much-per-person/tacos/': 'How many tacos per person?', 'en/how-much-per-person/burgers/': 'How many burgers per person?',
+  'en/how-much-per-person/tacos/': 'How many tacos per person?', 'en/how-much-per-person/burgers/': 'How much burger meat per person?',
   'en/how-much-per-person/thanksgiving-dinner/': 'How much turkey per person for Thanksgiving dinner?',
   'en/how-much-per-person/meat-for-a-party/': 'How much meat per person for a party?',
   'en/internal-temperature/thermometer/': null, 'sv/innertemperatur/vila/': null, 'sv/frysa/frysa-om/': null,

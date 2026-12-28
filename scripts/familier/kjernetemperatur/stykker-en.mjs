@@ -10,10 +10,10 @@ const side = ({ noun: ord, name, spm, extra = [], faqExtra = [], grill, lenker, 
   title: `${name} internal temperature`,
   h1: `What internal temperature should a ${ord} reach?`,
   description: description ? description(h) : `${h.t('min')} and a rest of at least ${h.t('hvile')} is the federal minimum for a ${ord}. Medium rare, a taste level, is ${h.t('mr')} on the Certified Angus Beef chart.`,
-  lead: `${lead ?? `${name} is a beef steak, and`} the federal minimum for beef steaks is ${h.t('min')} with a rest of at least ${h.t('hvile')}, according to ${h.k('fs-chart')}.`,
+  lead: `${lead ?? `${name} is a beef steak, and`} the federal minimum for beef steaks is ${h.t('min')} with a rest of at least ${h.t('hvile')}, according to ${h.k('fs-chart')}. Taste levels from ${h.k('cab-done')}, not safety limits: ${GRADES.map(([n, x]) => `${n.toLowerCase()} ${h.t(x)}`).join(', ')}.`,
   blokker: [
     ['The safe minimum', p([`For a ${ord}, the instruction from FSIS reads:`, h.s('fsis'), h.s('rest')])],
-    [spm, p([`These are ${ord} taste levels from ${h.k('cab-done')}, not safety limits. For a ${ord} the safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}, so a ${ord} below that is under the USDA recommendation.`])
+    [spm, p([`These are general beef taste levels from ${h.k('cab-done')}, not safety limits. The chart does not list ${ord} separately. For a ${ord} the safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}, so a ${ord} below that is under the USDA recommendation.`])
       + tabell({ tittel: `${name} doneness, Certified Angus Beef`, kolonner: ['Doneness', 'Temperature'], rader: GRADES })
       + h.note('cab-done')],
     ...(grill ? [[`How long to grill ${ord}?`, p([grill.intro(h)]) + (grill.rader ? tabell({ tittel: `Total grill time for ${name.toLowerCase()}`, kolonner: ['Cut and thickness', 'Charcoal', 'Gas'], rader: grill.rader.map(([what, x]) => [`${what}, ${h.t(`${x}tykk`)}`, `${x}kull`, `${x}gass`]) }) : '') + p([`Total ${ord} time from medium rare, which this chart puts at ${h.t('chartmr')}, to medium at ${h.t('chartmed')}. Its ${ord} numbers differ from the Certified Angus Beef names.`, ...(h.rad.tall.notemr ? [`The chart's footnote for its 1 1/2 inch ${ord} row says to take the ${ord} off at ${h.t('notemr')} for medium rare or ${h.t('notemed')} for medium and let it stand ${h.t('stand')}. ${h.t('notemr')} is below the FSIS instruction above, which is ${h.t('min')} before removing meat from the heat.`] : [])]) + h.note('bw-grill')]] : []),

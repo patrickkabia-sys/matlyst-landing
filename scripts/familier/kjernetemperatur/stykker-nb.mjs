@@ -15,7 +15,7 @@ export const STYKKER = {
     title: 'Kjernetemperatur t-bone',
     h1: 'Kjernetemperatur t-bone',
     description: `T-bone er helt storfekjøtt. For biff oppgir ${h.k('mp-storfe')} medium ${h.t('medium')} og gjennomstekt ${h.t('gj')}.`,
-    lead: `T-bone er et helt stykke storfe med bein, og for biff oppgir ${h.k('mp-storfe')} medium ved ${h.t('medium')} og gjennomstekt ved ${h.t('gj')}. Mattilsynet skriver at det er overflaten som må bli godt stekt.`,
+    lead: `Det er overflaten som må bli godt stekt, skriver Mattilsynet. T-bone er et helt stykke storfe med bein, og for biff oppgir ${h.k('mp-storfe')} medium ved ${h.t('medium')} og gjennomstekt ved ${h.t('gj')}.`,
     blokker: [
       ['Dette sier Mattilsynet', HELE(h, 'T-bone') + h.p([h.s('mt-grill')])],
       ['Hvor varm skal en t-bone være?', h.tabell({ tittel: 'Biff av storfe, slik MatPrat oppgir det', kolonner: ['Grad', 'Kjernetemperatur'], rader: [['Medium', 'medium'], ['Gjennomstekt', 'gj']] }) + h.p([`Tallene gjelder biff av storfe. Kilden nevner ikke t-bone ved temperaturen. ${SMAK}`, `${h.k('mp-grill')} beskriver biff slik: rødt kjøtt ved ${h.n('rod-min')} til ${h.t('rod-maks')}, rosa ved ${h.t('rosa')} og godt stekt ved ${h.t('godt')}.`, kilde(h, 'mp-storfe', 'Steke- og koketips for storfekjøtt')])],
@@ -33,7 +33,7 @@ export const STYKKER = {
     title: 'Kjernetemperatur tomahawk',
     h1: 'Kjernetemperatur tomahawk',
     description: `Tomahawk: ${fire(h)}. Tallene er fra én oppskrift hos ${h.k('mp-tomahawk')}.`,
-    lead: `Tomahawk har disse gradene: ${fire(h)}. Tallene er fra én oppskrift hos ${h.k('mp-tomahawk')}, ikke en generell tabell. Mattilsynet skriver at det er overflaten på hele kjøttstykker som må bli godt stekt.`,
+    lead: `Overflaten på hele kjøttstykker må bli godt stekt, skriver Mattilsynet. Tomahawk har disse gradene: ${fire(h)}. Tallene er fra én oppskrift hos ${h.k('mp-tomahawk')}, ikke en generell tabell.`,
     blokker: [
       ['Dette sier Mattilsynet', HELE(h, 'Tomahawk')],
       ['Hvor varm skal en tomahawk være?', h.tabell({ tittel: 'Kjernetemperatur for tomahawk, MatPrat', kolonner: ['Grad', 'Kjernetemperatur'], rader: GRADER }) + h.p([SMAK, h.s('stiger'), kilde(h, 'mp-tomahawk', 'Tomahawk med grillet søtpotet')])],
@@ -51,7 +51,7 @@ export const STYKKER = {
     title: 'Kjernetemperatur côte de boeuf',
     h1: 'Kjernetemperatur côte de boeuf',
     description: `Côte de boeuf: ${fire(h)}. Fra én oppskrift hos ${h.k('mp-cote')}.`,
-    lead: `Côte de boeuf har disse gradene: ${fire(h)}. Tallene er fra én oppskrift hos ${h.k('mp-cote')}, der kjøttet hviler i ${h.t('hvile')}. Mattilsynet skriver at det på hele stykker holder at overflaten er godt stekt.`,
+    lead: `På hele stykker holder det at overflaten er godt stekt, skriver Mattilsynet. Côte de boeuf har disse gradene: ${fire(h)}. Tallene er fra én oppskrift hos ${h.k('mp-cote')}, der kjøttet hviler i ${h.t('hvile')}.`,
     blokker: [
       ['Dette sier Mattilsynet', HELE(h, 'Côte de boeuf')],
       ['Hvor varm skal en côte de boeuf være?', h.tabell({ tittel: 'Kjernetemperatur for côte de boeuf, MatPrat', kolonner: ['Grad', 'Kjernetemperatur'], rader: GRADER }) + h.p([SMAK, kilde(h, 'mp-cote', 'Côte de boeuf')])],
@@ -69,7 +69,7 @@ export const STYKKER = {
     title: 'Kjernetemperatur ytrefilet',
     h1: 'Kjernetemperatur ytrefilet',
     description: `Ytrefilet: ${fire(h, 'filet-')}, ifølge ${h.k('mp-storfe')}.`,
-    lead: `${h.k('mp-storfe')} oppgir for hel ytrefilet: ${fire(h, 'filet-')}. For skiver av ytrefilet som biff oppgir samme kilde medium ved ${h.t('medium')}. Mattilsynet skriver at det på hele stykker holder at overflaten er godt stekt.`,
+    lead: `På hele stykker holder det at overflaten er godt stekt, skriver Mattilsynet. ${h.k('mp-storfe')} oppgir for hel ytrefilet: ${fire(h, 'filet-')}. For skiver av ytrefilet som biff oppgir samme kilde medium ved ${h.t('medium')}.`,
     blokker: [
       ['Dette sier Mattilsynet', HELE(h, 'Ytrefilet')],
       ['Hvor varm skal ytrefilet være?', h.tabell({ tittel: 'Hel ytrefilet, MatPrat', kolonner: ['Grad', 'Kjernetemperatur'], rader: GRADER.map(([navn, f]) => [navn, `filet-${f}`]) }) + h.p([SMAK, `For ytrefiletbiff i panne oppgir kilden medium ${h.t('medium')} og gjennomstekt ${h.t('gj')}.`, kilde(h, 'mp-storfe', 'Steke- og koketips for storfekjøtt')])],
@@ -87,7 +87,7 @@ export const STYKKER = {
     title: 'Kjernetemperatur culotte',
     h1: 'Kjernetemperatur culotte i ovn',
     description: `Culotte i ovn tas ut ved ${h.t('ferdig')} etter steking på ${h.t('ovn')}. Tallet er fra én oppskrift hos ${h.k('mp-culotte')}.`,
-    lead: `Hel culotte stekes ved ${h.t('ovn')} til kjernetemperaturen er ${h.t('ferdig')} og hviler i minst ${h.t('hvile')}. Det er fra én oppskrift hos ${h.k('mp-culotte')}. Mattilsynet skriver at det på hele stykker holder at overflaten er godt stekt.`,
+    lead: `På hele stykker holder det at overflaten er godt stekt, skriver Mattilsynet. Hel culotte stekes ved ${h.t('ovn')} til kjernetemperaturen er ${h.t('ferdig')} og hviler i minst ${h.t('hvile')}. Det er fra én oppskrift hos ${h.k('mp-culotte')}.`,
     blokker: [
       ['Dette sier Mattilsynet', HELE(h, 'Culotte')],
       ['Hvor varm skal en culotte være?', h.p([h.s('ovnsteg'), 'Tallet er fra én oppskrift og er et smaksråd.', kilde(h, 'mp-culotte', 'Culotte i ovn')])],
@@ -105,7 +105,7 @@ export const STYKKER = {
     title: 'Kjernetemperatur flankstek',
     h1: 'Kjernetemperatur flankstek',
     description: `Medium rosa flankstek ligger mellom ${h.n('rosa-min')} og ${h.t('rosa-maks')}. Tallet er fra én oppskrift hos ${h.k('mp-flank')}.`,
-    lead: `Medium rosa flankstek bør ligge mellom ${h.n('rosa-min')} og ${h.t('rosa-maks')}, etter én oppskrift hos ${h.k('mp-flank')}. Mattilsynet skriver at overflaten på hele kjøttstykker må bli godt stekt.`,
+    lead: `Overflaten på hele kjøttstykker må bli godt stekt, skriver Mattilsynet. Medium rosa flankstek bør ligge mellom ${h.n('rosa-min')} og ${h.t('rosa-maks')}, etter én oppskrift hos ${h.k('mp-flank')}.`,
     blokker: [
       ['Dette sier Mattilsynet', HELE(h, 'Flankstek')],
       ['Hvor varm skal flankstek være?', h.p([`Oppskriften hos ${h.k('mp-flank')} oppgir ${h.t('rosa')} for medium rosa. Det er et smaksråd.`, kilde(h, 'mp-flank', 'Flank steak fajitas')])],
@@ -123,7 +123,7 @@ export const STYKKER = {
     title: 'Kjernetemperatur og steketid wagyu',
     h1: 'Kjernetemperatur og steketid for wagyu',
     description: `Wagyu er storfekjøtt, og skiver på 1 ½ til 2 cm stekes kort. For biff oppgir ${h.k('mp-storfe')} medium ${h.t('medium')}.`,
-    lead: `Wagyu er storfekjøtt, og biff av storfe er medium ved ${h.t('medium')} og gjennomstekt ved ${h.t('gj')}, ifølge ${h.k('mp-storfe')}. Mattilsynet skriver at det på hele stykker holder at overflaten er godt stekt.`,
+    lead: `På hele stykker holder det at overflaten er godt stekt, skriver Mattilsynet. Wagyu er storfekjøtt, og biff av storfe er medium ved ${h.t('medium')} og gjennomstekt ved ${h.t('gj')}, ifølge ${h.k('mp-storfe')}.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([h.s('mt-hele'), 'Et helt stykke wagyu er et helt stykke storfe.'])],
       ['Hva er wagyu?', h.p([h.s('hva')])],

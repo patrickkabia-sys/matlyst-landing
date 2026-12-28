@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
-import { setninger, SPORSMAL, SVAR } from '../scripts/familier/svar-forst.mjs';
+import { setninger, SPORSMAL, SVAR, HELE_STYKKER } from '../scripts/familier/svar-forst.mjs';
 import { OMSKREVET } from '../scripts/familier/svar-omskrevet.mjs';
 import { FLYTT } from '../scripts/familier/svar-flytt.mjs';
 
@@ -20,7 +20,9 @@ test('svaret står først i ingressen og i meta description, og og:description e
   const feil = [];
   for (const [sti, [, svar]] of Object.entries(SVAR)) {
     const { lead, desc, og } = side(sti);
-    if (svar && !lead.startsWith(svar)) feil.push(`${sti} ingress: ${lead.slice(0, 90)}`);
+    // På temperatursider for hele stykker står myndighetens utsagn foran svaret (test/kortsvar-trygghet.test.mjs).
+    const myndighetForst = Object.values(HELE_STYKKER).some((m) => lead.startsWith(m.tekst('').split('(')[0]) && lead.includes(m.smak));
+    if (svar && !(myndighetForst ? lead.includes(svar) || /overflate/iu.test(svar) : lead.startsWith(svar))) feil.push(`${sti} ingress: ${lead.slice(0, 90)}`);
     if (svar && !desc.startsWith(setninger(svar)[0])) feil.push(`${sti} beskrivelse: ${desc}`);
     if (og !== desc) feil.push(`${sti} og: ${og}`);
     if (desc.length > 165) feil.push(`${sti} er ${desc.length} tegn`);

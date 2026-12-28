@@ -178,7 +178,7 @@ export const TEKST = {
       title: 'Hur mycket julskinka per person? Kalkylator och tabell',
       h1: 'Hur mycket julskinka per person?',
       description: `Svenskt Kött (2025): ${h.r('jul-min', 'jul-maks')} per person på ett julbord med många rätter, och ${h.t('sjalv-utan')} när du lagar skinkan själv. Kalkylator, tabell för 2 till 12 personer och källor.`,
-      lead: `På ett julbord med många rätter räcker ${h.r('jul-min', 'jul-maks')} julskinka per person, enligt Svenskt Kött. Lagar du skinkan själv är det ${h.t('sjalv-utan')} utan ben och ${h.t('sjalv-med')} med ben.`,
+      lead: `På ett julbord med många rätter räcker ${h.r('jul-min', 'jul-maks')} julskinka per person, enligt Svenskt Kött.`,
       svar: `<b>${h.r('jul-min', 'jul-maks')} julskinka per person</b> på ett julbord med många rätter. Egen skinka: ${h.t('sjalv-utan')} utan ben, ${h.t('sjalv-med')} med ben. Till 8 personer blir det ${h.sumR('jul-min', 'jul-maks', 8)} på ett julbord.`,
       avsnitt: [
         ['Det som ändrar mängden', p(`${h.k('skjul')} anger ${h.r('jul-min', 'jul-maks')} per person på ett traditionellt julbord där mycket annat står framdukat. ${h.k('skgris')} anger ${h.t('sjalv-utan')} per person utan ben och ${h.t('sjalv-med')} med ben när du lagar skinkan själv, och ${h.t('farg')} av färdiglagad skinka.`, `Som pålägg anger Svenskt Kött ${h.t('skinka-pal')} skinka per portion. Kassler är ${h.t('kassler')} utan ben och ${h.t('kassler-ben')} med ben. Skinkstek: ${h.s('stek')}`, BARN)],

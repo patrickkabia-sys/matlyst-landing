@@ -14,7 +14,7 @@ export const TEKST = {
     title: 'Hur länge ska kalkonen vara i ugnen? Tid och temperatur',
     h1: 'Hur länge ska kalkonen vara i ugnen?',
     description: `Svensk Fågel (2024) räknar med ${h.t('sf-kilo')} vid ${h.t('sf-temp')}, Christian Hellberg med ${h.t('h-kilo')}. Tre svenska källor sida vid sida, med innertemperatur.`,
-    lead: `${h.k('sfjul')} räknar med ${h.t('sf-kilo')} vid ${h.t('sf-temp')}, efter ${h.t('sf-start')} i ugnen först. Kalkonen är klar när innertemperaturen har nått ${h.t('sf-klar')}. Källorna är inte överens om tiden, så tabellen visar dem sida vid sida.`,
+    lead: `${h.k('sfjul')} räknar med ${h.t('sf-kilo')} vid ${h.t('sf-temp')}, efter ${h.t('sf-start')} först på ${h.t('sf-start-temp')}. Kalkonen är klar när innertemperaturen har nått ${h.t('sf-klar')}. Källorna är inte överens om tiden, så tabellen visar dem sida vid sida.`,
     kilder: [
       `Om skinnet: ${h.s('folie')}`,
       `Om skyn: ${h.s('osa')}`,
@@ -25,7 +25,7 @@ export const TEKST = {
       tittel: 'Tre källor, sida vid sida', kilde: 'sfjul', intro: 'Alla tre är svenska och gäller en hel kalkon.',
       kolonner: ['Källa', 'Starten', 'Sedan', 'Tid', 'Klar vid'],
       rader: [
-        ['Svensk Fågel, julrecept (2024)', { tekst: `${h.t('sf-start')}` }, { tekst: `${h.t('sf-temp')} varmluft` }, 'sf-kilo', 'sf-klar'],
+        ['Svensk Fågel, julrecept (2024)', { tekst: `${h.t('sf-start-temp')} varmluft i ${h.t('sf-start')}` }, { tekst: `${h.t('sf-temp')} varmluft` }, 'sf-kilo', 'sf-klar'],
         ['Christian Hellberg hos Svensk Fågel (2024)', { tekst: `${h.t('h-start')} i cirka ${h.t('h-start-tid')}` }, 'h-temp', 'h-kilo', 'h-klar'],
         ['Arla (2026)', 'a-temp', 'a-sank', null, 'a-klar'],
       ],

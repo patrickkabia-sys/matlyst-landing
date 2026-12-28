@@ -182,16 +182,13 @@ export const SPORSMAL = Object.freeze({
     ['Hvor varm skal indrefileten av svin være?', 'For gjennomstekt indrefilet og ytrefilet av svin oppgir MatPrat (2025) 75 °C. Medium pluss er 70 °C og medium 65 °C.'],
   ],
   'kjernetemperatur/lammefilet/': [
-    ['Hvor varm skal ytrefilet av lam være?', 'MatPrat (2020) oppgir 60 til 65 °C for medium og 75 °C for gjennomstekt, både for ytrefilet og lammecarré.'],
+    ['Hvor varm skal ytrefilet av lam være?', 'Som smaksråd: 60 til 65 °C er medium og 75 °C gjennomstekt for ytrefilet og lammecarré, ifølge MatPrat (2020).'],
   ],
   'kjernetemperatur/roastbiff/': [
-    ['Hva slags kjøtt kan bli roastbiff, og hvor varm skal den være?', 'Roastbiff av ytrefilet, flatbiff eller mørbrad har kjernetemperatur 56 °C, ifølge MatPrat (2014).'],
+    ['Hva slags kjøtt kan bli roastbiff, og hvor varm skal den være?', 'Som smaksråd: roastbiff av ytrefilet, flatbiff eller mørbrad har kjernetemperatur 56 °C, ifølge MatPrat (2014).'],
   ],
   'kjernetemperatur/kalkun/': [
     ['Hvor varm skal kalkunfileten være?', 'Gjennomstekt er minst 75 °C i kjernen, ifølge Mattilsynet (2023). MatPrat (2025) oppgir 65 °C for kalkunfilet, og det er lavere enn gjennomstekt.'],
-  ],
-  'kjernetemperatur/laks/': [
-    ['Hvor varm skal laksen være?', 'Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter. Fisk som skal spises rå eller nesten rå, skal enten frysebehandles eller behandles på annen måte som dreper parasitter, ifølge Mattilsynet (2025).'],
   ],
   'mengde-per-person/koldtbord/': [
     ['Hvor mye ørret trenger man på koldtbordet?', 'MatPrat (2025) regner 60 g kokt ørret per porsjon.'],
@@ -237,7 +234,37 @@ export function beskrivelse(svar, rest) {
 
 /** Siden med svaret først. `sti` er med språkmappe og uten ledende skråstrek. Sider uten oppføring kommer urørt tilbake. */
 export function svarForst(side, sti, kontekst) {
-  return kildenSist(medSporsmal(side, sti, kontekst));
+  return myndighetForst(kildenSist(medSporsmal(side, sti, kontekst)), sti, kontekst);
+}
+
+/**
+ * Kortsvaret (ingressen) brukes ordrett i appen og må stå på egne bein. På temperatursider for hele stykker med
+ * en stekegrad under grensen står myndighetens utsagn først og gradene etter, merket som smaksråd.
+ * Mattilsynet: «hele kjøttstykker som biff og koteletter». Livsmedelsverket: «kött i skivor eller bit».
+ * Fødevarestyrelsen: «hele kødstykker … stege som f.eks. roastbeef og svinekam». Fisk, fjørfe og kvernet kjøtt har egne regler.
+ */
+export const HELE_STYKKER = Object.freeze({
+  nb: { grense: 75, kilde: 'mt-sommer', finnes: /overflate/iu,
+    tekst: (aar) => `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver Mattilsynet (${aar}).`,
+    smak: 'Stekegradene er smaksråd.' },
+  sv: { grense: 70, kilde: 'lmv-grilla', finnes: /ytan blir|Gravida bör/u,
+    tekst: (aar) => `För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, skriver Livsmedelsverket (${aar}).`,
+    gravid: 'Gravida bör inte äta det blodigt (rare) om det inte varit fryst i minst 3 dygn, på grund av toxoplasma.',
+    smak: 'Stekgraderna är smakråd.' },
+  da: { grense: 75, kilde: 'fvst-varm', finnes: /bakterier på overfladen/u,
+    tekst: (aar) => `Hele kødstykker har normalt kun bakterier på overfladen, skriver Fødevarestyrelsen (${aar}).`,
+    smak: 'Stegegraderne er smagsråd.' },
+});
+export const IKKE_HELT_STYKKE = /\/(laks|torsk|kylling|kyckling|kalkun|kalkon|and|kjottdeig|hakket-koed|kottfars)\/$/u;
+const lavesteGrad = (t) => Math.min(...[...t.matchAll(/(\d+)(?:\s*(?:-|–|til|till)\s*\d+)?\s*°C/gu)].map((m) => Number(m[1])));
+
+function myndighetForst(side, sti, { marked, familie, kilder }) {
+  const m = HELE_STYKKER[marked];
+  if (familie !== 'kjernetemperatur' || !m || IKKE_HELT_STYKKE.test(sti) || !/(^|\/)(kjernetemperatur|innertemperatur|kernetemperatur)\/[^/]+\/$/u.test(sti)) return side;
+  const grader = setninger(side.lead).filter((s) => !m.finnes.test(s)).join(' ');
+  if (!(lavesteGrad(grader) < m.grense)) return side;
+  const gravid = m.gravid && /(?<!medium )\brare\b/u.test(grader) ? [m.gravid] : [];
+  return { ...side, lead: [m.tekst(kilder[m.kilde].aar), ...gravid, m.smak, grader].join(' ') };
 }
 
 function medSporsmal(side, sti, kontekst) {

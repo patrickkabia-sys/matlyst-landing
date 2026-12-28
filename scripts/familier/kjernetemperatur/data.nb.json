@@ -1319,7 +1319,8 @@
         "parasitt": "mt-parasitt|Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter.",
         "frys": "mt-parasitt|For å drepe parasittene, skal temperaturen senkes i alle deler av fisken: -20 °C i minst 24 timer, eller -35 °C i minst 15 timer.",
         "oppdrett": "mt-sushi|Norsk oppdrettslaks og aure som blir brukt til sushi, treng ikkje frysast først, då undersøkingar viser at slik oppdrettsfisk ikkje inneheld levande parasittar.",
-        "krav": "mt-parasitt|Fiskerivaren skal enten frysebehandles eller behandles på annen måte som dreper parasitter."
+        "krav": "mt-parasitt|Fiskerivaren skal enten frysebehandles eller behandles på annen måte som dreper parasitter.",
+        "vill": "mt-sushi|I tillegg til å fjerne synlege kveis, skal ein djupfryse villfisk som skal etast rå i minst eitt døgn."
       }
     },
     {
@@ -1389,7 +1390,8 @@
         "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press.",
         "parasitt": "mt-parasitt|Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter.",
         "frys": "mt-parasitt|For å drepe parasittene, skal temperaturen senkes i alle deler av fisken: -20 °C i minst 24 timer, eller -35 °C i minst 15 timer.",
-        "krav": "mt-parasitt|Fiskerivaren skal enten frysebehandles eller behandles på annen måte som dreper parasitter."
+        "krav": "mt-parasitt|Fiskerivaren skal enten frysebehandles eller behandles på annen måte som dreper parasitter.",
+        "vill": "mt-sushi|I tillegg til å fjerne synlege kveis, skal ein djupfryse villfisk som skal etast rå i minst eitt døgn."
       }
     },
     {

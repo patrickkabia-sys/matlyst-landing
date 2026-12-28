@@ -1,0 +1,43 @@
+// Appen viser kortsvaret på nettsiden ordrett (Spotlight) og legger ikke til noe selv. På temperatursider for hele
+// stykker med en grad under trygghetsreferansen må myndighetens utsagn stå først, og på svensk forbeholdet for gravide.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { IKKE_HELT_STYKKE } from '../scripts/familier/svar-forst.mjs';
+
+const les = (s) => s.replace(/<[^>]+>/g, '').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&nbsp;|\u00a0/g, ' ');
+const SPRAK = [
+  { rot: 'kjernetemperatur', grense: 75, enhet: 'C', utsagn: /overflatene blir godt stekt[^.]*, skriver Mattilsynet \(\d{4}\)/u },
+  { rot: 'sv/innertemperatur', grense: 70, enhet: 'C', utsagn: /ytan blir ordentligt tillagad, skriver Livsmedelsverket \(\d{4}\)/u },
+  { rot: 'da/kernetemperatur', grense: 75, enhet: 'C', utsagn: /kun bakterier på overfladen, skriver Fødevarestyrelsen \(\d{4}\)/u },
+  { rot: 'en/internal-temperature', grense: 145, enhet: 'F', utsagn: /(federal minimum|safe at|raw ham needs|raw beef roast is safe)[^.]*145°F|145°F[^.]*FoodSafety/u },
+];
+// Fisk har parasittregelen i stedet for et utsagn om overflaten: myndighetene har ikke noe slikt utsagn for fisk.
+const kortsvar = (fil) => {
+  const h = readFileSync(fil, 'utf8');
+  return les((h.match(/<div class="(?:answer|kortsvar)">([\s\S]*?)<\/div>/) ?? h.match(/<p class="lead">([\s\S]*?)<\/p>/))?.[1] ?? '').replace(/\s+/g, ' ').trim();
+};
+const sider = (rot) => readdirSync(rot).filter((n) => existsSync(`${rot}/${n}/index.html`)).map((n) => `${rot}/${n}/`);
+
+for (const { rot, grense, enhet, utsagn } of SPRAK) {
+  test(`${rot}: myndighetens utsagn står før grader under ${grense} °${enhet}`, () => {
+    const feil = [];
+    for (const sti of sider(rot).filter((s) => !IKKE_HELT_STYKKE.test(s))) {
+      const t = kortsvar(`${sti}index.html`);
+      const grader = [...t.matchAll(new RegExp(`(\\d+)(?:\\s*(?:-|–|til|till|to)\\s*\\d+)?\\s*°${enhet}`, 'gu'))];
+      const under = grader.filter((m) => Number(m[1]) < grense);
+      if (!under.length) continue;
+      const u = utsagn.exec(t);
+      if (!u || u.index > under[0].index) feil.push(`${sti}: ${t}`);
+      if (rot.startsWith('sv/') && /(?<!medium )\brare\b/u.test(t) && !/Gravida bör[^.]*rare[^.]*toxoplasma/u.test(t)) feil.push(`${sti} mangler forbeholdet`);
+    }
+    assert.deepEqual(feil, []);
+  });
+  test(`${rot}: kortsvaret er kort nok for appen og bruker gradtegn`, () => {
+    for (const sti of sider(rot)) {
+      const t = kortsvar(`${sti}index.html`);
+      assert.ok(t.length <= 500, `${sti}: ${t.length} tegn`);
+      assert.doesNotMatch(t, /[º˚]/u, sti);
+    }
+  });
+}
