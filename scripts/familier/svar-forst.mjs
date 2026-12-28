@@ -1,0 +1,131 @@
+// Første setning under h1: ett kort svar med tallet og kilden siden alt har. Samme setning starter meta description og Article-beskrivelsen.
+// Oppføring: 'sti/': [hva, svar]. hva er antall setninger i ingressen som svaret erstatter (de sier det samme), eller 'flytt'
+// (første setning flyttes ned til nummer to), eller ['ta', i] (setning i tas ut og svaret, eller setningen selv, settes først). svar null betyr at ingressen alt åpner med svaret, og bare beskrivelsen rettes.
+// Et tredje ledd er en fast fortsettelse av beskrivelsen. Tallene må stå på siden fra før (familievakten). Oppføringene voktes i test/svar-forst.test.mjs. Ingen egne tall eller råd.
+const BEHOLD = [0, null];
+
+export const SVAR = Object.freeze({
+  // Steketid
+  'steketid/svinestek/': [1, 'En surret svinestek uten svor på 1,5 kg stekes i ca. 2 timer ved 125 °C, ifølge MatPrat (2025).'],
+  'steketid/ribbe/': [1, 'Ribbe dampes ca. 45 minutter ved 230 °C og stekes deretter ca. 1 til 1,5 timer ved 200 °C, ifølge MatPrat (2025).'],
+  'steketid/bakt-potet/': [1, 'En bakt potet i folie stekes 1 til 1,5 timer midt i ovnen på 220 °C, og kanskje lenger hvis den er stor, ifølge MatPrat (2014).'],
+  'steketid/egg/': BEHOLD, 'steketid/hel-kylling/': BEHOLD, 'steketid/kalkun/': BEHOLD, 'steketid/kyllingfilet/': BEHOLD, 'steketid/laks-i-ovn/': BEHOLD,
+  'steketid/lammelar/': BEHOLD, 'steketid/pinnekjott/': BEHOLD, 'steketid/poteter-og-ris/': BEHOLD, 'steketid/roastbiff/': BEHOLD,
+  'sv/tillagningstid/biff-i-panna/': [2, 'En biff på 1,5 cm tar 2 till 3 minuter per sida och en karré på 2 cm tar 3 till 4 minuter per sida, enligt Svenskt Kött (2024).'],
+  'sv/tillagningstid/hel-kyckling/': [1, 'En hel kyckling tillagas i ugnen på 150 till 175 °C i cirka 1 timme, eller tills termometern visar 82 °C, enligt Kronfågel (2026).'],
+  'sv/tillagningstid/flaskstek/': BEHOLD, 'sv/tillagningstid/julskinka/': BEHOLD, 'sv/tillagningstid/kalkon/': BEHOLD, 'sv/tillagningstid/koka-agg/': BEHOLD,
+  'sv/tillagningstid/koka-potatis/': BEHOLD, 'sv/tillagningstid/kycklingfile/': BEHOLD, 'sv/tillagningstid/lammstek/': BEHOLD, 'sv/tillagningstid/lax-i-ugn/': BEHOLD, 'sv/tillagningstid/rostbiff/': BEHOLD,
+  'da/stegetid/aeg/': ['flytt', null], 'da/stegetid/bagt-kartoffel/': ['flytt', null],
+  'da/stegetid/and/': BEHOLD, 'da/stegetid/flaeskesteg/': BEHOLD, 'da/stegetid/hel-kylling/': BEHOLD, 'da/stegetid/kalkun/': BEHOLD, 'da/stegetid/kyllingebryst/': BEHOLD,
+  'da/stegetid/laks-i-ovn/': BEHOLD, 'da/stegetid/lammekoelle/': BEHOLD, 'da/stegetid/roastbeef/': BEHOLD, 'da/stegetid/svinemoerbrad/': BEHOLD,
+  'en/cooking-times/corned-beef/': [1, 'In the oven or on the stove, corned beef takes about 1 hour per pound, according to USDA FSIS (2024).'],
+  'en/cooking-times/ham/': [3, 'A whole, bone-in smoked ham that needs cooking takes 18 to 20 minutes per pound at 325°F (163°C), and a fully cooked whole ham takes 15 to 18 minutes per pound, according to USDA FSIS (2025).'],
+  'en/cooking-times/turkey/': [['ta', 1], 'A 16-pound unstuffed turkey takes 3 3/4 to 4 1/4 hours at 325°F (163°C), according to USDA FSIS (2024).'],
+  'en/cooking-times/brisket-and-pot-roast/': BEHOLD, 'en/cooking-times/chicken-breast/': BEHOLD, 'en/cooking-times/chicken-thighs-and-wings/': BEHOLD, 'en/cooking-times/fried-smoked-grilled-turkey/': BEHOLD,
+  'en/cooking-times/hard-boiled-eggs/': BEHOLD, 'en/cooking-times/leg-of-lamb/': BEHOLD, 'en/cooking-times/pork-roast/': BEHOLD, 'en/cooking-times/roast-beef/': BEHOLD, 'en/cooking-times/thaw-turkey/': BEHOLD,
+  'en/cooking-times/turkey-breast/': BEHOLD, 'en/cooking-times/turkey-legs-and-wings/': BEHOLD, 'en/cooking-times/whole-chicken/': BEHOLD,
+
+  // Mengde per person
+  'mengde-per-person/kalkun/': [1, 'Regn 500 g hel kalkun per person, eller 200 g kalkunfilet eller kalkunbryst, ifølge MatPrat (2025).', 'Det er 4 kg til 8 personer, 5 kg til 10 og 6 kg til 12.'],
+  'mengde-per-person/pinnekjott/': [1, 'Regn 400 g tørket pinnekjøtt per person, eller 530 g ferdig utvannet, ifølge MatPrat (2025).'],
+  'mengde-per-person/ribbe/': [1, 'Regn 300 g ribbe per person, ifølge MatPrat (2025).'],
+  'mengde-per-person/poteter/': [1, 'Regn 200 g poteter per person, ifølge MatPrat (2023).'],
+  'mengde-per-person/laks/': [1, 'Til middag kan du regne 200 g fiskefilet per person, ifølge MatPrat (2023).'],
+  'mengde-per-person/julemat/': [0, 'Regn 300 g ribbe, 400 g pinnekjøtt eller 500 g hel kalkun per person, ifølge MatPrat (2025).'],
+  'mengde-per-person/biff/': [1, 'Regn 200 g biff eller filet per person, ifølge MatPrat (2014).'],
+  'mengde-per-person/fisk/': [1, 'Regn 200 g fiskefilet per person, ifølge MatPrat (2023).'],
+  'mengde-per-person/grillmat/': [0, 'Regn 150 g pølser eller 250 g koteletter per person, ifølge MatPrat (2023).'],
+  'mengde-per-person/kjott/': [0, 'Regn 150 g kjøtt uten ben til gryte og 200 g filet eller biff per person, ifølge MatPrat (2014).'],
+  'mengde-per-person/kjottdeig/': [1, 'Regn 100 til 150 g kjøttdeig per person, ifølge MatPrat (2023).'],
+  'mengde-per-person/koldtbord/': [1, 'Regn 500 til 600 g mat per person til koldtbord, ifølge MatPrat (2025).'],
+  'mengde-per-person/kylling/': [1, 'Regn 500 g hel kylling per person, ifølge MatPrat (2023).'],
+  'mengde-per-person/lam/': [1, 'Regn 300 g per person til fårikål og lammekoteletter, ifølge MatPrat (2014).'],
+  'mengde-per-person/lutefisk/': [1, 'Regn 500 g lutefisk per person, og 750 g for storspisere, ifølge MatPrat (2025).'],
+  'mengde-per-person/mat-til-selskap/': [1, 'Regn ca. 500 g mat per person til selskap, ifølge MatPrat (2014).'],
+  'mengde-per-person/pasta/': [1, 'Regn 60 til 100 g tørr spagetti eller tagliatelle per person, ifølge MatPrat (2023).'],
+  'mengde-per-person/reker-og-skalldyr/': [1, 'Regn 400 til 500 g reker med skall per person til hovedrett, ifølge MatPrat (2023).'],
+  'mengde-per-person/ris/': [1, 'Regn 1 dl tørr ris per person, omtrent 60 g, ifølge MatPrat (2023).'],
+  'mengde-per-person/salat/': [1, 'Regn ca. 150 g salat og råkost per person, ifølge MatPrat (2023).'],
+  'mengde-per-person/spekemat/': [1, 'Regn 150 g spekemat per person som anretning med lett tilbehør, ifølge MatPrat (2026).'],
+  'mengde-per-person/suppe/': [2, 'Regn 2 dl suppe per person til forrett og 4 til 6 dl til hovedrett, ifølge MatPrat (2023).'],
+  'mengde-per-person/svin/': [1, 'Regn 250 g svinekoteletter, 200 g skinkestek eller 300 g ribbe per person, ifølge MatPrat (2023 og 2025).'],
+  'sv/hur-mycket-per-person/julskinka/': BEHOLD,
+  'sv/hur-mycket-per-person/potatis/': [1, 'Räkna med runt 200 g potatis per person, enligt Arla (2026).'],
+  'sv/hur-mycket-per-person/ris/': [1, 'Räkna ungefär 0,5 dl okokt ris per person, enligt Arla (2026).'],
+  'sv/hur-mycket-per-person/biff/': BEHOLD, 'sv/hur-mycket-per-person/buffe/': BEHOLD, 'sv/hur-mycket-per-person/kalv/': BEHOLD, 'sv/hur-mycket-per-person/korv/': BEHOLD, 'sv/hur-mycket-per-person/kott/': BEHOLD,
+  'sv/hur-mycket-per-person/kottfars/': BEHOLD, 'sv/hur-mycket-per-person/kyckling/': BEHOLD, 'sv/hur-mycket-per-person/lam/': BEHOLD, 'sv/hur-mycket-per-person/lax/': BEHOLD, 'sv/hur-mycket-per-person/midsommar/': BEHOLD,
+  'sv/hur-mycket-per-person/pasta/': BEHOLD, 'sv/hur-mycket-per-person/rakor/': BEHOLD, 'sv/hur-mycket-per-person/sallad/': BEHOLD, 'sv/hur-mycket-per-person/svin/': BEHOLD,
+  'da/hvor-meget-pr-person/flaeskesteg/': ['flytt', null],
+  'da/hvor-meget-pr-person/julemad/': [0, 'Regn 300 g flæskesteg med ben pr. voksen til julemiddagen, skriver Danish Crown (2026).'],
+  'da/hvor-meget-pr-person/and/': BEHOLD, 'da/hvor-meget-pr-person/fisk/': BEHOLD, 'da/hvor-meget-pr-person/gaester/': BEHOLD, 'da/hvor-meget-pr-person/groentsager/': BEHOLD,
+  'da/hvor-meget-pr-person/hakket-koed/': BEHOLD, 'da/hvor-meget-pr-person/julefrokost/': BEHOLD, 'da/hvor-meget-pr-person/kalkun/': BEHOLD, 'da/hvor-meget-pr-person/kartofler/': BEHOLD,
+  'da/hvor-meget-pr-person/kylling/': BEHOLD, 'da/hvor-meget-pr-person/laks/': BEHOLD, 'da/hvor-meget-pr-person/lam/': BEHOLD, 'da/hvor-meget-pr-person/pasta/': BEHOLD,
+  'da/hvor-meget-pr-person/rejer/': BEHOLD, 'da/hvor-meget-pr-person/ris/': BEHOLD, 'da/hvor-meget-pr-person/risalamande/': BEHOLD,
+  'en/how-much-per-person/thanksgiving-dinner/': [0, 'Plan on 1 1/4 lb (565 g) of turkey per person for Thanksgiving dinner, according to Whole Foods Market (2026).'],
+  ...Object.fromEntries(['burgers', 'chicken', 'ham', 'mashed-potatoes', 'meat-for-a-party', 'pasta', 'potato-salad', 'prime-rib', 'rice', 'salad', 'stuffing', 'tacos', 'turkey', 'vegetables']
+    .map((s) => [`en/how-much-per-person/${s}/`, BEHOLD])),
+
+  // Holdbarhet
+  'holdbarhet/rester/': [1, 'Restemat holder seg 2 til 4 dager i kjøleskapet, ifølge Mattilsynet (2026).'],
+  'sv/hallbarhet/brod/': [1, 'Mjukt bröd möglar ofta efter ungefär 1 vecka, men vissa bröd håller längre, enligt Livsmedelsverket (2026).'],
+  'sv/hallbarhet/elavbrott/': [2, 'Maten i kylen kan bedömas om strömavbrottet varat högst 7 timmar när kylen höll 4 °C, eller högst 4 timmar vid 8 °C, enligt Livsmedelsverket (2026).'],
+  'sv/hallbarhet/framme/': [2, 'Kylvaror får stå framme högst 4 timmar vid högst 20 °C, enligt Livsmedelsverket (2026).'],
+  'sv/hallbarhet/kylskapstemperatur/': BEHOLD, 'sv/hallbarhet/matrester/': BEHOLD,
+  'da/holdbarhed/fisk/': [['ta', 1], 'Frisk fisk kan kun holde sig 1 døgn i køleskabet ved 5 °C, som er en typisk køleskabstemperatur, skriver Forbrugerrådet Tænk (2025).'],
+  ...Object.fromEntries(['aeg', 'baer', 'groentsager', 'hakket-koed', 'maelk', 'ost', 'paalaeg', 'rester', 'roeget-fisk'].map((s) => [`da/holdbarhed/${s}/`, BEHOLD])),
+  'en/how-long-does-it-last/cooked-pasta/': [1, 'Cooked pasta lasts 3 to 4 days in the refrigerator, says USDA FSIS (2020), under the leftovers rule because plain cooked pasta is not on the chart.'],
+  'en/how-long-does-it-last/cooked-rice/': [['ta', 1], 'Cooked rice falls under the general leftovers rule of 3 to 4 days in the refrigerator, says USDA FSIS (2020).'],
+  'en/how-long-does-it-last/ham/': [2, 'A whole cooked, store-wrapped ham lasts 1 week in the refrigerator, while slices, halves, and spiral cuts last 3 to 5 days, according to FoodSafety.gov (2023).'],
+  'en/how-long-does-it-last/hard-boiled-eggs/': [1, 'Hard-boiled eggs last 1 week in the refrigerator, according to FoodSafety.gov (2023).'],
+  'en/how-long-does-it-last/hot-dogs/': [2, 'Hot dogs last 1 week once the package is opened and 2 weeks unopened, according to FoodSafety.gov (2023).'],
+  ...Object.fromEntries(['bacon', 'casseroles', 'deli-meat', 'egg-salad', 'eggs', 'ground-beef', 'leftovers', 'pizza', 'pumpkin-pie', 'raw-chicken', 'salmon', 'shrimp', 'soup', 'steak', 'turkey-leftovers']
+    .map((s) => [`en/how-long-does-it-last/${s}/`, BEHOLD])),
+
+  // Fløte og meieri
+  'erstatning/floete/': [0, 'I mat kan matfløte ta over for kremfløte, men bare kremfløte kan piskes, ifølge Melk.no.'],
+  'erstatning/creme-fraiche/': [0, 'I kalde retter kan rømme, kvarg og matyoghurt erstatte crème fraîche, mens de i varme retter må tilsettes rett før servering, ifølge Melk.no.'],
+  'erstatning/romme/': [0, 'I stedet for rømme kan du bruke crème fraîche i varme retter og kvarg i kalde retter, ifølge Melk.no.'],
+  'erstatning/melk/': [0, 'I muffins kan ris-, mandel- eller havremelk erstatte melk i samme mengde, ifølge Idun.'],
+  'erstatning/kulturmelk-og-kefir/': [0, 'Kefir og kulturmelk kan erstatte hverandre i samme mengde, ifølge MatPrat.'],
+  'da/erstatning/floede/': BEHOLD, 'da/erstatning/creme-fraiche/': BEHOLD,
+  'da/erstatning/kaernemaelk/': [['ta', 1], null],
+  'en/substitutes/half-and-half/': [0, 'Use 1 cup of undiluted evaporated milk for 1 cup of half-and-half, according to Illinois, Utah State, Colorado State, and NDSU Extension.'],
+  'en/substitutes/heavy-cream/': [0, 'Use 3/4 cup of milk plus 1/3 cup of butter for each cup of heavy cream in baking, according to Colorado State, Utah State, and Illinois Extension.'],
+  'en/substitutes/buttermilk/': [0, 'For 1 cup of buttermilk, stir 1 tablespoon of lemon juice or vinegar into enough regular milk to make 1 cup, according to Nebraska Extension.'],
+  'en/substitutes/milk/': [0, 'Use 1/2 cup of evaporated milk plus 1/2 cup of water for 1 cup of whole milk, according to Colorado State Extension.'],
+  'en/substitutes/sour-cream/': [0, 'Use 1 cup of plain yogurt for 1 cup of sour cream, according to Utah State Extension.'],
+});
+
+const DL_KILDE = { nb: ', ifølge Matvaretabellen.', sv: ', enligt norska Matvaretabellen.', da: ', ifølge den norske Matvaretabellen.' };
+// Deler ved punktum foran stor forbokstav, tall eller anførselstegn. Forkortelsene har punktum uten å avslutte setningen.
+export const setninger = (tekst) => tekst.split(/(?<=[.!?»”«])(?<!\b(?:ca|pr)\.)\s+(?=[A-ZÆØÅÄÖ0-9«»”“])/u);
+
+const MAKS = 165;
+export function beskrivelse(svar, rest) {
+  let ut = svar;
+  for (const s of rest) {
+    if (ut.length + 1 + s.length > MAKS) break;
+    ut = `${ut} ${s}`;
+  }
+  return ut;
+}
+
+/** Siden med svaret først. `sti` er med språkmappe og uten ledende skråstrek. Sider uten oppføring kommer urørt tilbake. */
+export function svarForst(side, sti, { marked, familie, rad }) {
+  let oppforing = SVAR[sti];
+  const gamle = setninger(side.lead);
+  if (!oppforing && familie === 'dl-til-gram' && rad && DL_KILDE[marked]) oppforing = [1, gamle[0].replace(/\.$/u, DL_KILDE[marked])];
+  if (!oppforing) return side;
+  const [hva, svar, tillegg] = oppforing;
+  const setn = Array.isArray(hva) ? [svar ?? gamle[hva[1]], ...gamle.filter((_, i) => i !== hva[1])]
+    : hva === 'flytt' ? [gamle[1], gamle[0], ...gamle.slice(2)] : svar ? [svar, ...gamle.slice(hva)] : gamle;
+  // Fortsettelsen er helst den gamle beskrivelsens setninger uten tall («Med tider for skinkestek …»), ellers resten av ingressen.
+  const hale = setninger(side.description).filter((s) => !/\d/u.test(s) && s !== setn[0]);
+  const description = !tillegg && side.description.startsWith(setn[0]) ? side.description : beskrivelse(setn[0], tillegg ? [tillegg] : hale.length ? hale : setn.slice(1));
+  return {
+    ...side,
+    lead: setn.join(' '),
+    description,
+    schemas: side.schemas.map((s) => (typeof s === 'object' && s.description === side.description ? { ...s, description } : s)),
+  };
+}

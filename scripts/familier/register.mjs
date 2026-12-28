@@ -9,6 +9,7 @@
 //   navSide(data, rader), sideForRad(rad, data, rader) og tillatteTall(rad, data).
 // Samme rad-id på to markeder betyr «samme vare» og gir hreflang mellom språkene.
 import { fileURLToPath } from 'node:url';
+import { svarForst } from './svar-forst.mjs';
 
 // felles.mjs trenger zod. Mange tester kopierer generatorene til mapper uten node_modules, og generatorene
 // har ellers ingen avhengigheter. Derfor lastes felles.mjs mykt: uten zod virker registeret så lenge
@@ -138,8 +139,11 @@ export async function familieSider(marked, familier = FAMILIER, basis = {}) {
     if (!m) continue;
     const { data, rader } = lesFamilie(familie, marked);
     const mal = await import(new URL(`mal-${marked}.mjs`, familie.mappe));
-    ut[m.rot] = kontroller(familie, marked, 'nav', mal.navSide(data, rader));
-    for (const rad of rader) ut[`${m.rot}${rad.slug}/`] = kontroller(familie, marked, rad.id, mal.sideForRad(rad, data, rader));
+    ut[m.rot] = svarForst(kontroller(familie, marked, 'nav', mal.navSide(data, rader)), `${SPRAKMAPPE[marked]}${m.rot}`, { marked, familie: familie.id });
+    for (const rad of rader) {
+      const side = kontroller(familie, marked, rad.id, mal.sideForRad(rad, data, rader));
+      ut[`${m.rot}${rad.slug}/`] = svarForst(side, `${SPRAKMAPPE[marked]}${m.rot}${rad.slug}/`, { marked, familie: familie.id, rad });
+    }
   }
   return rettFamilieLenker(ut, marked, familier);
 }
