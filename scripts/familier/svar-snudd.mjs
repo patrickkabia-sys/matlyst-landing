@@ -67,7 +67,7 @@ export const SNUDD = {
   'en/cooking-times/leg-of-lamb/': 'A bone-in leg of lamb of 5 to 7 pounds takes 20 to 25 minutes per pound at 325°F (163°C), according to USDA FSIS (2024).',
   'en/cooking-times/pork-roast/': 'A pork loin roast of 2 to 5 pounds takes 20 minutes per pound at 350°F (177°C), according to USDA FSIS (2024).',
   'en/cooking-times/turkey-legs-and-wings/': 'At 325°F (163°C), turkey drumsticks take 2 to 2 1/4 hours, thighs 1 3/4 to 2 hours, and wings 1 3/4 to 2 1/4 hours, per FSIS.',
-  'en/how-long-does-it-last/cooked-pasta/': 'Cooked pasta lasts 3 to 4 days in the refrigerator. USDA FSIS (2020) gives that limit for leftovers, since plain cooked pasta is not on the chart.',
+  'en/how-long-does-it-last/cooked-pasta/': 'Cooked pasta lasts 3 to 4 days in the refrigerator, says USDA FSIS (2020). That is the leftovers limit, since plain cooked pasta is not on the chart.',
   'en/how-much-per-person/chicken/': 'Bone-in chicken takes 3/4 to 1 lb (340 g to 455 g) per serving, according to Iowa State Extension.',
   'en/how-much-per-person/pasta/': 'Plan on 2 oz (55 g) of dry pasta per person, says Iowa State Extension, citing the USDA.',
   'en/how-much-per-person/salad/': 'Plan on 2 cups (480 mL) of salad per person, says Whole Foods Market (2026).',

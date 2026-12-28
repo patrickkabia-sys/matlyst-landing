@@ -66,3 +66,15 @@ test('spørsmålene står synlig som underoverskrift med svaret rett under, ette
     for (const [q, a] of sporsmal) assert.ok(html.includes(`<h2 data-sporsmal>${q}</h2>\n<p>${a}</p>`), `${sti}: ${q}`);
   }
 });
+
+// Innholdssidene har spørsmålet som overskrift (H1 eller H2). Andelen skal ikke falle.
+test('innholdssidene har spørsmål som overskrift, høyst tre regelspørsmål per side', () => {
+  let med = 0;
+  for (const sti of innholdssider) {
+    const html = readFileSync(`${sti}index.html`, 'utf8');
+    const antall = (html.match(/<h2 data-sporsmal>/g) ?? []).length;
+    assert.ok(antall <= 3, `${sti}: ${antall}`);
+    if (/<h[12][^>]*>[^<]*\?<\/h[12]>/.test(html)) med += 1;
+  }
+  assert.ok(med / innholdssider.length >= 0.9, `${med} av ${innholdssider.length} sider har spørsmål i H1 eller H2`);
+});

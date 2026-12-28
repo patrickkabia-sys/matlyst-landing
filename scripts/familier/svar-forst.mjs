@@ -5,6 +5,7 @@
 const BEHOLD = [0, null];
 
 import { SNUDD } from './svar-snudd.mjs';
+import { regelSporsmal } from './sporsmal-regler.mjs';
 
 const GRUNN = Object.freeze({
   // Steketid
@@ -219,7 +220,11 @@ export function beskrivelse(svar, rest) {
 /** Siden med svaret først. `sti` er med språkmappe og uten ledende skråstrek. Sider uten oppføring kommer urørt tilbake. */
 export function svarForst(side, sti, kontekst) {
   const ut = medSvar(side, sti, kontekst);
-  const sporsmal = SPORSMAL[sti];
+  let sporsmal = SPORSMAL[sti];
+  if (!sporsmal && !/<h2[^>]*>[^<]*\?<\/h2>/u.test(`${ut.rik ?? ''}${JSON.stringify(ut.blokker ?? '')}`)) {
+    const regel = regelSporsmal(ut, sti, kontekst, setninger);
+    if (regel) sporsmal = [regel];
+  }
   if (!sporsmal) return ut;
   // Spørsmålene står etter kalkulator og tabeller, foran «Les også» og kildene. attributtet holder app-bevis unna dem.
   const her = [ut.rik.indexOf('<div class="related">'), ut.rik.search(/<h2[^>]*>(?:Kilder|Källor|Sources)</u)].filter((i) => i >= 0).sort((a, b) => a - b)[0] ?? ut.rik.length;
