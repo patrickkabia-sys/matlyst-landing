@@ -512,7 +512,7 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/da/kernetemperatur/oksefilet/": {
-  "hash": "51416f0ef7e6d322",
+  "hash": "4c7031090faf3fd2",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/roastbeef/": {
@@ -1644,8 +1644,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/en/air-fryer/steak/": {
-  "hash": "ddb692293aa50737",
-  "dato": "2026-11-21"
+  "hash": "6f26b4e79e17383e",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/air-fryer/vegetables/": {
   "hash": "504ed133dfeb6a98",
@@ -1828,11 +1828,11 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/cooking-times/pork-roast/": {
-  "hash": "f6a78d0499d0f9d9",
+  "hash": "44023bf57a5e7f1c",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/cooking-times/roast-beef/": {
-  "hash": "39762e71e6975353",
+  "hash": "109d2a36371e9d54",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/cooking-times/thaw-turkey/": {
@@ -2124,7 +2124,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/salmon/": {
-  "hash": "0a5278f6438139c4",
+  "hash": "7d28320bbb019b28",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/sausage/": {
@@ -3192,8 +3192,8 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/frysing/fisk/": {
-  "hash": "87005547e3123791",
-  "dato": "2026-11-21"
+  "hash": "bf222dc63e9765d6",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/frysing/frukt-og-gronnsaker/": {
   "hash": "cf7e8f0135613c15",
@@ -3380,7 +3380,7 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/kjernetemperatur/kalkun/": {
-  "hash": "b7437ce6c142bd84",
+  "hash": "c3c1f82c6965e286",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/kjottdeig/": {
@@ -3392,12 +3392,12 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/laks/": {
-  "hash": "e8a4ae379dd4ee18",
-  "dato": "2026-11-21"
+  "hash": "6892c43b7a997151",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/lammefilet/": {
-  "hash": "27f7f14afea13b67",
-  "dato": "2026-11-21"
+  "hash": "2179f56cfcfdcf8b",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/lammelar/": {
   "hash": "8480544f22118573",
@@ -3408,19 +3408,19 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/kjernetemperatur/roastbiff/": {
-  "hash": "a539b6d897a0c8df",
-  "dato": "2026-11-21"
+  "hash": "e71846ea29fc7c98",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/svinefilet/": {
-  "hash": "ad030eba3b2dbe78",
-  "dato": "2026-11-21"
+  "hash": "118b0eca871cb247",
+  "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/svinenakke/": {
   "hash": "f8584e0c9b9bf0ed",
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/kjernetemperatur/svinestek/": {
-  "hash": "e222f1203579c759",
+  "hash": "358d07ffdfa08398",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/kjernetemperatur/torsk/": {
@@ -3456,7 +3456,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/julemat/": {
-  "hash": "a356e4ebde633053",
+  "hash": "918dd3020099f4e2",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/kalkun/": {
@@ -3472,7 +3472,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/koldtbord/": {
-  "hash": "16b2e20d264a213c",
+  "hash": "94539fe24c426cbf",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/mengde-per-person/kylling/": {
@@ -3620,7 +3620,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/steketid/svinestek/": {
-  "hash": "4b40c8feea855e35",
+  "hash": "a5c7a289de8295fb",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/": {
@@ -4120,7 +4120,7 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/sv/tillagningstid/biff-i-panna/": {
-  "hash": "b999e8f7660d0bb7",
+  "hash": "2caf17fca7c6b077",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/sv/tillagningstid/flaskstek/": {

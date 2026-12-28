@@ -101,6 +101,7 @@ export const SPORSMAL = Object.freeze({
   'steketid/svinestek/': [
     ['Hvor lenge skal surret svinestek stå i ovnen?', 'En surret svinestek uten svor på 1,5 kg er vanligvis ferdig etter ca. 2 timer ved 125 °C, ifølge MatPrat (2025).'],
     ['Hvor lang steketid har skinkestek med svor?', 'Damp den først i 45 minutter ved 230 °C, og stek den så ca. 1,5 til 2 timer ved 175 °C, sier MatPrat (2025).'],
+    ['Hvor lenge skal svinekam stekes?', 'Svinekam med svor dampes 45 minutter ved 230 °C og stekes så ca. 1 til 1,5 timer ved 175 °C, ifølge MatPrat (2025).'],
   ],
   'mengde-per-person/kalkun/': [
     ['Hvor stor kalkun trenger vi?', 'Regn 500 g hel kalkun til hver, sier MatPrat (2025). Til 8 personer blir det 4 kg, og til 10 personer 5 kg.'],
@@ -122,6 +123,7 @@ export const SPORSMAL = Object.freeze({
   ],
   'mengde-per-person/julemat/': [
     ['Hvor mye julemat skal man beregne?', 'Det kommer an på retten: 300 g ribbe, 400 g tørket pinnekjøtt eller 500 g hel kalkun til hver, ifølge MatPrat (2025).'],
+    ['Hvor mye reinsdyrstek skal man beregne?', 'Regn 200 g reinsdyrstek til hver, ifølge MatPrat (2025).'],
   ],
   'kjernetemperatur/kylling/': [
     ['Når er kyllingen ferdig?', 'Kyllingen er ferdig når den er gjennomstekt, det vil si minst 75 °C i kjernen, ifølge Mattilsynet.'],
@@ -129,6 +131,7 @@ export const SPORSMAL = Object.freeze({
   ],
   'kjernetemperatur/svinestek/': [
     ['Når er svinesteken ferdig?', 'Mattilsynet (2023) skriver at gjennomstekt betyr minst 75 °C i kjernen. MatPrat (2025) oppgir 75 °C for gjennomstekt svinestek.'],
+    ['Hvor varm skal svinekammen være?', 'MatPrat (2025) oppgir 75 °C i kjernen for gjennomstekt svinekam, det samme som for skinkestek.'],
   ],
   'erstatning/floete/': [
     ['Kan jeg bruke matfløte i stedet for kremfløte?', 'Ja, i mat, men ikke til pisking: bare kremfløte kan piskes til krem, ifølge Melk.no.'],
@@ -147,6 +150,47 @@ export const SPORSMAL = Object.freeze({
   ],
   'da/hvor-meget-pr-person/and/': [
     ['Hvor stor en and skal man købe til 4 personer?', 'Madens Verden (2025) anbefaler en and på 3 til 3,5 kg til 4 personer.'],
+  ],
+  'kjernetemperatur/svinefilet/': [
+    ['Hvor varm skal indrefileten av svin være?', 'For gjennomstekt indrefilet og ytrefilet av svin oppgir MatPrat (2025) 75 °C. Medium pluss er 70 °C og medium 65 °C.'],
+  ],
+  'kjernetemperatur/lammefilet/': [
+    ['Hvor varm skal ytrefilet av lam være?', 'MatPrat (2020) oppgir 60 til 65 °C for medium og 75 °C for gjennomstekt, både for ytrefilet og lammecarré.'],
+  ],
+  'kjernetemperatur/roastbiff/': [
+    ['Hva slags kjøtt kan bli roastbiff, og hvor varm skal den være?', 'Roastbiff av ytrefilet, flatbiff eller mørbrad har kjernetemperatur 56 °C, ifølge MatPrat (2014).'],
+  ],
+  'kjernetemperatur/kalkun/': [
+    ['Hvor varm skal kalkunfileten være?', 'Mattilsynet (2023) skriver at gjennomstekt betyr minst 75 °C i kjernen. MatPrat (2025) oppgir 65 °C for kalkunfilet.'],
+  ],
+  'kjernetemperatur/laks/': [
+    ['Hvor varm skal laksen være?', 'MatPrat (2026) oppgir ca. 60 °C i kjernen, eller lavere om du vil ha en rå kjerne.'],
+  ],
+  'mengde-per-person/koldtbord/': [
+    ['Hvor mye ørret trenger man på koldtbordet?', 'MatPrat (2025) regner 60 g kokt ørret per porsjon.'],
+  ],
+  'frysing/fisk/': [
+    ['Hvor lenge kan laks og ørret ligge i fryseren?', 'Laks og makrell holder ca. 3 måneder, og sjøørret 3 til 4 måneder, ifølge MatPrat (2023).'],
+    ['Hva med torsk, sei og kveite?', 'Torsk og sei holder ca. 6 måneder i fryseren, og kveite 3 til 4 måneder, sier MatPrat (2023).'],
+  ],
+  'sv/tillagningstid/biff-i-panna/': [
+    ['Hur länge steker man entrecôte?', 'En entrecôte på 1,5 cm tar 2 till 3 minuter per sida, enligt Svenskt Kött (2024).'],
+  ],
+  'da/kernetemperatur/oksefilet/': [
+    ['Hvor varm skal en tyndsteg være?', 'Madens Verden (2026) skriver 54-57 °C for medium-rare og 58-62 °C for medium.'],
+  ],
+  'en/air-fryer/steak/': [
+    ['How long does a ribeye take in the air fryer?', 'Cosori (2026) lists a one-inch boneless ribeye at 450°F (232°C) for 6 to 12 minutes.'],
+    ['What about filet mignon?', 'Mississippi State Extension (2024) lists an eight-ounce filet mignon at 400°F (204°C) for 18 minutes.'],
+  ],
+  'en/internal-temperature/salmon/': [
+    ['What temperature should cod and trout be?', 'Cod and trout are done at 145°F (63°C), the same as other fish on the FoodSafety.gov (2024) chart.'],
+  ],
+  'en/cooking-times/roast-beef/': [
+    ['How long does it take to roast a beef tenderloin?', 'A whole tenderloin of 4 to 6 pounds takes 45 to 60 minutes at 425°F (218°C), says USDA FSIS (2024).'],
+  ],
+  'en/cooking-times/pork-roast/': [
+    ['How long does pork tenderloin take?', 'A pork tenderloin of 1/2 to 1 1/2 pounds takes 20 to 27 minutes at 425°F (218°C) to 450°F (232°C), says USDA FSIS (2024).'],
   ],
 });
 
