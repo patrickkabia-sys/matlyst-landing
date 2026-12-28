@@ -191,7 +191,7 @@ export const SPORSMAL = Object.freeze({
     ['Hvor varm skal kalkunfileten være?', 'Gjennomstekt er minst 75 °C i kjernen, ifølge Mattilsynet (2023). MatPrat (2025) oppgir 65 °C for kalkunfilet, og det er lavere enn gjennomstekt.'],
   ],
   'kjernetemperatur/laks/': [
-    ['Hvor varm skal laksen være?', 'Over 60 °C i ett minutt dreper de fleste parasitter, skriver Mattilsynet (2025). Smaksrådet fra MatPrat (2026) for fisk i ovn er ca. 60 °C.'],
+    ['Hvor varm skal laksen være?', 'Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter. Fisk som skal spises rå eller nesten rå, skal enten frysebehandles eller behandles på annen måte som dreper parasitter, ifølge Mattilsynet (2025).'],
   ],
   'mengde-per-person/koldtbord/': [
     ['Hvor mye ørret trenger man på koldtbordet?', 'MatPrat (2025) regner 60 g kokt ørret per porsjon.'],

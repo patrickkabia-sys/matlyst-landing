@@ -340,10 +340,10 @@ export const TEKST = {
     ord: 'laks',
     title: 'Kjernetemperatur laks',
     h1: 'Kjernetemperatur laks',
-    description: `Over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')}. Smaksråd for fisk i ovn: ca. ${h.t('fisk')}.`,
-    lead: `Varmebehandling til en kjernetemperatur over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, og fisk som skal spises rå, skal i utgangspunktet fryses først, ifølge ${h.k('mt-parasitt')}. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. ${h.k('mp-ingefarglaze')} oppgir ${h.t('glaze')} i en laksoppskrift.`,
+    description: `Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Smaksråd fra ${h.k('mp-fisk')}: ca. ${h.t('fisk')}.`,
+    lead: `Fisk som skal spises rå eller nesten rå, skal enten frysebehandles eller behandles på annen måte som dreper parasitter, ifølge ${h.k('mt-parasitt')}. Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. ${h.k('mp-ingefarglaze')} oppgir ${h.t('glaze')} i en laksoppskrift.`,
     blokker: [
-      ['Dette sier Mattilsynet', h.p([h.s('parasitt'), `Fisk som skal spises rå eller nesten rå, skal i utgangspunktet fryses først. ${h.s('frys')}`, `Norsk oppdrettslaks og ørret til sushi trenger ikke fryses først, ifølge ${h.k('mt-sushi')}.`, `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
+      ['Dette sier Mattilsynet', h.p([h.s('krav'), h.s('parasitt'), h.s('frys'), h.s('oppdrett'), `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
       ['Tabellen for fisk', h.tabell({
         tittel: 'Kjernetemperatur for fisk i ovn, MatPrat',
         kolonner: ['Rett', 'Ovn', 'Tid', 'Kjernetemperatur'],
@@ -353,9 +353,9 @@ export const TEKST = {
       ['Slik ser du at laksen er ferdig', h.p([h.s('laks-rosa'), h.s('fisk-ferdig'), `${h.k('mp-fisk-kjokken')} skriver også at kjernetemperaturen er ca. ${h.t('kjokken')} for fisk, og noe lavere for enkelte fiskeslag.`])],
     ],
     faq: [
-      ['Hvilken temperatur skal laks ha?', `Over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Smaksrådet fra ${h.k('mp-fisk')} er ca. ${h.t('fisk')}.`],
+      ['Hvilken temperatur skal laks ha?', `Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Smaksrådet fra ${h.k('mp-fisk')} for fisk i ovn er ca. ${h.t('fisk')}.`],
       ['Hvor lenge skal laks stekes i ovn?', 'Se <a href="/steketid/laks-i-ovn/">hvor lenge laks skal stå i ovnen</a>.'],
-      ['Må rå laks fryses?', `${h.k('mt-parasitt')} skriver: ${h.s('frys')}`],
+      ['Må rå laks fryses?', `Fisk som skal spises rå eller nesten rå, skal enten frysebehandles eller behandles på annen måte som dreper parasitter, ifølge ${h.k('mt-parasitt')}. Om oppdrettsfisk skriver ${h.k('mt-sushi')}: ${h.s('oppdrett')}`],
     ],
     soster: [['/steketid/laks-i-ovn/', 'Hvor lenge skal laks stå i ovnen?']],
     andre: [['/kjernetemperatur/torsk/', 'Kjernetemperatur torsk']],
@@ -365,10 +365,10 @@ export const TEKST = {
     ord: 'torsk',
     title: 'Kjernetemperatur torsk',
     h1: 'Kjernetemperatur torsk',
-    description: `Over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')}. Kokt torsk i skiver trekker ${h.t('kokt')}.`,
-    lead: `Varmebehandling til en kjernetemperatur over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, og fisk som skal spises rå, skal i utgangspunktet fryses først, ifølge ${h.k('mt-parasitt')}. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. Kokt fisk i skiver trekker ${h.t('kokt')}.`,
+    description: `Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Kokt torsk i skiver trekker ${h.t('kokt')}.`,
+    lead: `Fisk som skal spises rå eller nesten rå, skal enten frysebehandles eller behandles på annen måte som dreper parasitter, ifølge ${h.k('mt-parasitt')}. Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. Kokt fisk i skiver trekker ${h.t('kokt')}.`,
     blokker: [
-      ['Dette sier Mattilsynet', h.p([h.s('parasitt'), `Fisk som skal spises rå eller nesten rå, skal i utgangspunktet fryses først. ${h.s('frys')}`, `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
+      ['Dette sier Mattilsynet', h.p([h.s('krav'), h.s('parasitt'), h.s('frys'), `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
       ['Fisk og kokt fisk i tabellen', h.tabell({
         tittel: 'Kjernetemperatur og tid for fisk, MatPrat',
         kolonner: ['Rett', 'Tall'],
@@ -377,7 +377,7 @@ export const TEKST = {
       ['Torskefilet i fatet', h.p([`Oppskriften ${h.k('mp-torsk')} setter fisken midt i ovnen på ${h.t('opp-ovn')} i ${h.t('opp-tid')}, avhengig av tykkelsen på stykkene.`, h.s('fisk-ferdig')])],
     ],
     faq: [
-      ['Hvilken kjernetemperatur har torsk?', `Over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Smaksrådet fra ${h.k('mp-fisk')} for fisk i ovn er ca. ${h.t('fisk')}.`],
+      ['Hvilken kjernetemperatur har torsk?', `Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Smaksrådet fra ${h.k('mp-fisk')} for fisk i ovn er ca. ${h.t('fisk')}.`],
       ['Hvor lenge trekker kokt torsk?', `Ifølge ${h.k('mp-fisk')} trekker fisk i skiver ${h.t('kokt')}. Stykker tykkere enn ${h.t('kokt-tykk')} trekker ${h.t('kokt-lenge')}.`],
     ],
     andre: [['/kjernetemperatur/laks/', 'Kjernetemperatur laks']],
