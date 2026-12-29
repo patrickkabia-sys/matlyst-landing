@@ -129,7 +129,7 @@ export const TEKST = {
       ['Ribbe har ingen kjernetemperatur i tabellen', h.p([`I tabellen fra ${h.k('mp-svin')} står ribbe med mengde og steketid, men uten kjernetemperatur. Se <a href="/steketid/ribbe/">hvor lenge ribba skal stekes</a>.`])],
     ],
     faq: [
-      ['Hvilken temperatur skal svinestek ha?', `På hele stykker holder det at overflaten er godt stekt, og gjennomstekt betyr minst ${h.t('mt-gjennom')}, skriver ${h.k('mt-sommer')}. ${h.k('mp-svin')} oppgir ${h.t('surret-gj')} for gjennomstekt, og medium pluss ${h.t('surret-pluss')} for surret stek og ${h.t('kam-pluss')} for skinkestek og svinekam.`],
+      ['Hvilken temperatur skal svinestek ha?', `Gjennomstekt betyr minst ${h.t('mt-gjennom')}, skriver ${h.k('mt-sommer')}. ${h.k('mp-svin')} oppgir ${h.t('surret-gj')} for gjennomstekt, og medium pluss ${h.t('surret-pluss')} for surret stek og ${h.t('kam-pluss')} for skinkestek og svinekam.`],
       ['Hvor lang tid tar en svinestek?', 'Se <a href="/steketid/svinestek/">hvor lenge svinesteken skal stekes</a>, med tider per stykke.'],
       ['Hva med ribbe?', `${h.k('mp-svin')} oppgir ingen kjernetemperatur for ribbe, så vi har ikke noe tall for den.`],
     ],

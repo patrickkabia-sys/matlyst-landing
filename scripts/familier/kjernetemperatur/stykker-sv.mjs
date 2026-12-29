@@ -101,7 +101,7 @@ export const STYKKER = {
     description: (h) => `Wagyu är nötkött. Svenskt Kött anger för nöt rare ${h.t('rare')}, medium ${h.t('medium')} och genomstekt ${h.t('genomstekt')}.`,
     lead: (h) => `Wagyu är nötkött, och för omalet nötkött anger ${h.k('sktemp')} rare ${h.t('rare')}, medium ${h.t('medium')} och genomstekt ${h.t('genomstekt')}.`,
     ekstra: () => ['Vi har inte hittat någon svensk källa med en egen temperatur för wagyu.'],
-    faq: (h) => [['Har wagyu en egen innertemperatur?', `Vi har inte hittat någon. ${h.k('sktemp')} anger ${h.t('medium')} för medium nötkött.`]],
+    faq: (h) => [['Har wagyu en egen innertemperatur?', `Vi har inte hittat någon egen innertemperatur för wagyu. ${h.k('sktemp')} anger ${h.t('medium')} för medium nötkött.`]],
     lenker: [['entrecote', 'Innertemperatur entrecôte'], ['oxfile', 'Innertemperatur oxfilé']],
   }),
 };
