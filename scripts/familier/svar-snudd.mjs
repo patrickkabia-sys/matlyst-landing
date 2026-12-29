@@ -52,7 +52,7 @@ export const SNUDD = {
   'da/stegetid/flaeskesteg/': 'Flæskesteg får cirka 60-75 min. pr. kg ved 180-200 °C i ovnen, ifølge Madens Verden (2026).',
   'da/stegetid/kalkun/': 'Kalkun får cirka 45 min. pr. kg ved 160 °C, og der er tabel for forskellige vægte, ifølge Madens Verden (2024).',
   'da/stegetid/laks-i-ovn/': 'En lakseside på cirka 800 g får cirka 20 minutter ved 200 °C varmluft, ifølge Madens Verden (2025).',
-  'da/stegetid/lammekoelle/': 'Lammekølle får ved 150-175 °C cirka 45-60 min. pr. kg til rosa og cirka 55-70 min. pr. kg til medium, ifølge Madens Verden (2026).',
+  'da/stegetid/lammekoelle/': 'Som smagsråd skriver Madens Verden (2026), at lammekølle ved 150-175 °C får cirka 45-60 min. pr. kg til rosa og cirka 55-70 min. pr. kg til medium.',
   'da/stegetid/svinemoerbrad/': 'Som smagsråd skriver Madens Verden (2026), at svinemørbrad brunes på panden og derefter får cirka 15-25 minutter ved 175 °C til rosa.',
 
   'en/air-fryer/burgers/': 'Burgers get three very different air fryer settings in the three sources, from very hot to fairly low.',

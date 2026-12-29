@@ -312,15 +312,59 @@ test('rådet om nedsatt immunforsvar på samlesiden står under Mattilsynets tal
   assert.match(del, /^<h2[^>]*>Mattilsynets tall/u);
 });
 
-// Overflateregelen står før rådet til gravide, ellers leses den som et unntak fra rådet.
-test('svenske stykksider: overflatesetningen står før rådet til gravide i kortsvaret', () => {
-  const stykker = alle.filter((s) => /^sv\/innertemperatur\/[^/]+\/$/u.test(s) && foran(s)?.grader === true);
-  assert.equal(stykker.length, 11, stykker.join(', '));
-  for (const sti of stykker) {
-    const k = kortsvar(fil(sti));
-    const yta = k.indexOf('ytan blir ordentligt tillagad');
-    const gravida = k.indexOf('Gravida och personer');
-    assert.ok(yta >= 0 && gravida >= 0, `${sti}: mangler en av setningene`);
-    assert.ok(yta < gravida, `${sti}: rådet til gravide står før overflatesetningen`);
+// Rådet til gravide og tallet står først: visningen kan kutte kortsvaret, og da skal det viktigste allerede være lest.
+const FORST = 150;
+const APNING = {
+  nb: [/Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver FHI \(\d{4}\)/u],
+  sv: [/Gravida och personer med kraftigt nedsatt immunförsvar/u, new RegExp(`minst ${TOXO_SV_MIN}-${TOXO_SV_MAKS} °C`, 'u')],
+  da: [/[Gg]ravide skal gennemstege kødet/u],
+};
+const OVERFLATE = /overflat|overflad|ytan blir/iu;
+// Sidene der åpningen har rådet til gravide: stykksider og samlesider for storfe, kalv, svin og lam.
+const RISIKOSIDER = [...alle.filter((s) => foran(s)?.setninger.some((x) => RISIKO[sprak(s)](x))), 'airfryer/biff/'];
+
+test('storfe, kalv, svin og lam: rådet til gravide og tallet er komplett i de første 150 tegnene av kortsvaret', () => {
+  for (const [marked, antall] of [['nb', 19], ['sv', 11], ['da', 22]]) {
+    assert.ok(RISIKOSIDER.filter((s) => sprak(s) === marked).length >= antall, `${marked}: ${RISIKOSIDER.filter((s) => sprak(s) === marked).length}`);
   }
+  const feil = RISIKOSIDER.flatMap((sti) => {
+    const k = kortsvar(fil(sti));
+    const forst = k.slice(0, FORST);
+    // Norsk råd til gravide har ikke noe tall i kilden. Dansk svin og lam har et tall fra Fødevarestyrelsen. For okse og kalv oppgir den ingen grad til gravide.
+    const krav = [...APNING[sprak(sti)], ...(sprak(sti) === 'da' && k.includes(`over ${TOXO_DA} °C`) ? [new RegExp(`over ${TOXO_DA} °C`, 'u')] : [])];
+    return krav.every((r) => r.test(forst)) && k.length <= 500 ? [] : [`${sti} (${k.length}): ${forst}`];
+  });
+  assert.deepEqual(feil, []);
+});
+
+test('rådet til gravide står før overflatesetningen i kortsvaret', () => {
+  const med = RISIKOSIDER.filter((s) => OVERFLATE.test(kortsvar(fil(s))));
+  assert.ok(med.filter((s) => sprak(s) === 'sv').length === 11, med.join(', '));
+  assert.ok(med.length >= 40, `${med.length}`);
+  assert.deepEqual(med.filter((s) => {
+    const k = kortsvar(fil(s));
+    return k.search(APNING[sprak(s)][0]) > k.search(OVERFLATE);
+  }), []);
+});
+
+// Rådet til alle om svin, lam og vilt skal ikke kuttes bort, ellers ser det ut som bare gravide må gjennomsteke.
+test('dansk svin og lam: rådet til alle er komplett i de første 150 tegnene av kortsvaret', () => {
+  const sider = RISIKOSIDER.filter((s) => sprak(s) === 'da' && foran(s).setninger.some((x) => x.includes(`over ${TOXO_DA} °C`)));
+  assert.equal(sider.length, 10, sider.join(', '));
+  assert.deepEqual(sider.filter((s) => !kortsvar(fil(s)).slice(0, FORST).includes('undgå svin, lam og vildt, der ikke er gennemstegt;')), []);
+});
+
+// Står rådet om svekket immunforsvar etter «Ellers», leses gruppen som en av de andre.
+test('norsk: rådet om nedsatt immunforsvar står før overflaterådet når begge er i kortsvaret', () => {
+  const begge = RISIKOSIDER.map((s) => [s, kortsvar(fil(s))]).filter(([s, k]) => sprak(s) === 'nb' && /immunforsvar/u.test(k) && OVERFLATE.test(k));
+  assert.ok(begge.length >= 3, `${begge.length}`);
+  assert.deepEqual(begge.filter(([, k]) => k.indexOf('immunforsvar') > k.search(OVERFLATE)).map(([s]) => s), []);
+});
+
+test('overflaterådet på stykksidene åpner med bindeordet', () => {
+  const krav = { nb: /(?<=\. )Ellers er det nok at overflatene blir godt stekt/u, sv: /(?<=\. )För övriga räcker det att ytan blir/u };
+  // Svensk: bare stykksidene har to råd. Samlesiden, flaskfile og julskinka har ikke overflaterådet.
+  const sider = RISIKOSIDER.filter((s) => sprak(s) === 'nb' || /^sv\/innertemperatur\/[^/]+\/$/u.test(s));
+  assert.equal(sider.length, 30, sider.join(', '));
+  assert.deepEqual(sider.filter((s) => !krav[sprak(s)].test(kortsvar(fil(s)))), []);
 });

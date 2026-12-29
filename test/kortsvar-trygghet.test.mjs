@@ -9,8 +9,8 @@ const IKKE_HELT_STYKKE = /\/(laks|torsk|kylling|kyckling|kalkun|kalkon|and|kjott
 const les = (s) => s.replace(/<[^>]+>/g, '').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&nbsp;|\u00a0/g, ' ');
 const SPRAK = [
   { rot: 'kjernetemperatur', grense: 75, enhet: 'C', utsagn: /overflatene blir godt stekt[^.]*, skriver Mattilsynet \(\d{4}\)/u },
-  { rot: 'sv/innertemperatur', grense: 70, enhet: 'C', utsagn: /minst 60-65 °C, enligt Livsmedelsverket \(\d{4}\)/u },
-  { rot: 'da/kernetemperatur', grense: 75, enhet: 'C', utsagn: /(kun bakterier på overfladen, skriver Fødevarestyrelsen \(\d{4}\)|Fødevarestyrelsen \(\d{4}\) skriver, at man bør undgå kød af svin)/u },
+  { rot: 'sv/innertemperatur', grense: 70, enhet: 'C', utsagn: /minst 60-65 °C på grund av toxoplasma, enligt Livsmedelsverket \(\d{4}\)/u },
+  { rot: 'da/kernetemperatur', grense: 75, enhet: 'C', utsagn: /(kun bakterier på overfladen, skriver Fødevarestyrelsen \(\d{4}\)|Fødevarestyrelsen \(\d{4}\): Gravide skal gennemstege kødet; undgå svin, lam og vildt, der ikke er gennemstegt; toxoplasma ødelægges ved over 67 °C)/u },
   { rot: 'en/internal-temperature', grense: 145, enhet: 'F', utsagn: /(federal minimum|safe at|raw ham needs|raw beef roast is safe)[^.]*145°F|145°F[^.]*FoodSafety/u },
 ];
 // Fisk har parasittregelen i stedet for et utsagn om overflaten: myndighetene har ikke noe slikt utsagn for fisk.
