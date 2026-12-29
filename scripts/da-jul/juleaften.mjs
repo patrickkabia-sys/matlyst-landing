@@ -142,7 +142,7 @@ const TITTEL = 'Juleaften: tidsplan for and og flæskesteg';
 const BESKRIVELSE = 'Tidsplan for juleaften fra tre uger før: mængder pr. gæst til and og flæskesteg, stegetid og hvornår stegen skal i ovnen. Alle tal har kilde og dato.';
 const H1 = 'Juleaften: tidsplan, mængder og stegetid for and og flæskesteg';
 
-const svarTekst = `${fvst('fvst-toxo')} skriver, at man bør undgå kød af svin, lam og vildt, der ikke er gennemstegt.${tekst('fvst-undga')} Gravide skal gennemstege kødet.${tekst('fvst-gravid')} Tiderne nedenfor er smagsråd. Regn ${t('fl-dc')} rå flæskesteg pr. voksen til juleaften, en and på cirka tre kilo til ${t('and-4pers')}, og tø anden op i køleskabet i ${t('opto-3')}. Anden skal have ${t('and-3kg')} ved ${t('and-temp')}, flæskestegen ${t('fl-tid')} ved ${t('fl-temp')}. Alle tal har en kilde nederst.`;
+const svarTekst = `${fvst('fvst-toxo')} skriver, at man bør undgå kød af svin, lam og vildt, der ikke er gennemstegt.${tekst('fvst-undga')} Gravide skal gennemstege kødet.${tekst('fvst-gravid')} Stegetiderne nedenfor er smagsråd. Regn ${t('fl-dc')} rå flæskesteg pr. voksen til juleaften, en and på cirka tre kilo til ${t('and-4pers')}, og tø anden op i køleskabet i ${t('opto-3')}. Anden skal have ${t('and-3kg')} ved ${t('and-temp')}, flæskestegen ${t('fl-tid')} ved ${t('fl-temp')}. Alle tal har en kilde nederst.`;
 const seksjoner = avsnitt();
 const rik = byggRik({ lang: 'da', svarTekst, seksjoner }).html;
 
