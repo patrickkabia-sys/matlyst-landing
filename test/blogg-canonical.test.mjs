@@ -46,7 +46,7 @@ test('innleggene har canonical til temasiden, ingen hreflang og lenkeboksen rett
     const boks = html.indexOf('data-kanonisk-lenke');
     assert.ok(boks > -1, `${sti}: lenkeboks`);
     assert.ok(html.slice(boks, boks + 700).includes(`<a href="${maal}">`), `${sti}: lenke til ${maal}`);
-    assert.ok(boks > html.indexOf('<p class="lead">') && boks < html.indexOf('class="blogg-forside"'), `${sti}: boksen står mellom ingress og forsidebilde`);
+    assert.ok(boks > html.indexOf('<p class="lead">') && boks < html.indexOf(html.includes('class="blogg-forside"') ? 'class="blogg-forside"' : 'class="blogg-tabell"'), `${sti}: boksen står mellom ingress og forsidebilde eller tabell`);
     assert.ok(!/[–—]/u.test(html.slice(boks, boks + 400).split('</section>')[0]), `${sti}: ingen tankestrek i boksen`);
     assert.equal(bloggKanonisk(sti), maal, tema + lang);
   }

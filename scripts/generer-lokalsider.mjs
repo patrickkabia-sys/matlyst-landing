@@ -874,7 +874,7 @@ for (const lang of SPRAK) {
 ${nav(lang,rel(indeks.path))}${indeksMain(lang)}${footer(lang)}<script src="/site.js" defer></script></body></html>`);
   for (const a of bloggArtikler(lang)) {
     // Innlegg med canonical til en temaside står ikke i sidekartet (BLOGG_KANONISK i blogg.mjs).
-    write(`../${lang}/${rel(a.path)}index.html`, `${head({lang,path:rel(a.path),title:`${a.title} | Matlyst`,description:a.description,image:`/images/blogg/${lang}/${a.tema}/${a.karusell.bilder[0]}`,schema:artikkelSchema(a)})}<body data-locale="${lang}">
+    write(`../${lang}/${rel(a.path)}index.html`, `${head({lang,path:rel(a.path),title:`${a.title} | Matlyst`,description:a.description,image:a.karusell.bilder.length?`/images/blogg/${lang}/${a.tema}/${a.karusell.bilder[0]}`:'/images/og.jpg',schema:artikkelSchema(a)})}<body data-locale="${lang}">
 ${nav(lang,rel(a.path))}${artikkelMain(a, storeButtons(lang))}${footer(lang)}<script src="/site.js" defer></script></body></html>`, { iSitemap: !kanoniskMaal(a.path) });
   }
   for (const a of autoArtikler(lang)) {

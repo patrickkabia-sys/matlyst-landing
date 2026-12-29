@@ -4,6 +4,7 @@
 // Prosaen i tekst-sv.mjs skriver aldri et tall selv: den henter dem med t(felt), og t() og s() noterer kilden,
 // så kildelista på siden er nøyaktig de kildene siden bruker. Sitatene kontrolleres av holdbarhet/kildekontroll.mjs.
 // Forfatterlinje: ingen (Organization, som /sv/verktyg/dl-till-gram/). Se test/familier-sv.test.mjs.
+import { myndighetsAvsnitt } from './myndighet.mjs';
 import { publiserbare } from './felles.mjs';
 import { artikkel, brodsmuler, elementliste } from './skjema.mjs';
 
@@ -110,7 +111,7 @@ export function lagMal(cfg) {
     h.k(tb.kilde);
     const lenker = [...(s.soster ? [s.soster] : []), [cfg.rot, cfg.alleTekst], ...(s.andre ?? [])];
     const rik = [
-      `<h2>${esc(cfg.kilderH2 ?? 'Det här säger källorna')}</h2>${p(s.kilder)}`,
+      `<h2>${esc(cfg.kilderH2 ?? 'Det här säger källorna')}</h2>${p([...myndighetsAvsnitt(rad, h.s), ...s.kilder])}`,
       `<h2>${esc(tb.tittel)}</h2>${p([tb.intro])}${tabell(h, tb)}<p><small>Källa: ${h.k(tb.kilde)}, ”${esc(data.kilder[tb.kilde].navn)}”. Läst ${svenskDato(data.kilder[tb.kilde].hentet)}.</small></p>${p(tb.etter ?? [])}`,
       ...(s.ekstra ?? []).map(([tittel, html]) => `<h2>${esc(tittel)}</h2>${html}`),
       APP,

@@ -4,6 +4,7 @@
 // Prosaen i tekst-da.mjs skriver aldri et tall selv: den henter dem med t(felt), og t() noterer kilden, så kildelista på siden er
 // nøyaktig de kildene siden bruker. Setninger fra kilden hentes ordrett med s(id) (radens `tekst`, «kildeId|sitat»).
 // Ingen forfatterlinje og ingen Person-forfatter: danske sider følger /da/vaerktoejer/dl-til-gram/ (Organization).
+import { myndighetsAvsnitt } from '../myndighet.mjs';
 import { publiserbare } from '../felles.mjs';
 import { artikkel, brodsmuler, elementliste } from '../skjema.mjs';
 
@@ -121,7 +122,7 @@ export function lagMal(cfg) {
     h.k(tb.kilde);
     const lenker = [...(s.soster ? [s.soster] : []), [cfg.rot, cfg.alleTekst], ...(s.andre ?? [])];
     const rik = [
-      `<h2>${esc(cfg.kilderTitel)}</h2>${p(s.kilder)}`,
+      `<h2>${esc(cfg.kilderTitel)}</h2>${p([...myndighetsAvsnitt(rad, h.s), ...s.kilder])}`,
       `<h2>${esc(tb.tittel)}</h2>${p([tb.intro])}${tabell(h, tb)}<p><small>Kilde: ${h.k(tb.kilde)}, »${esc(data.kilder[tb.kilde].navn)}«. Læst ${danskDato(data.kilder[tb.kilde].hentet)}.</small></p>${p(tb.etter ?? [])}`,
       ...(s.ekstra ?? []).map(([tittel, html]) => `<h2>${esc(tittel)}</h2>${html}`),
       APP,

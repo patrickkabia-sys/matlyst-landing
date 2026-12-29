@@ -219,6 +219,13 @@
       "adresse": "https://www.mattilsynet.no/mat-og-drikke/forbrukere/mat-i-sommervarmen",
       "hentet": "2026-11-21"
     },
+    "fhi": {
+      "navn": "Toksoplasmose, håndbok for helsepersonell",
+      "utgiver": "FHI",
+      "aar": 2026,
+      "adresse": "https://fhi.no/sm/smittevernhandboka/sykdommer-a-a/toksoplasmose/",
+      "hentet": "2026-12-29"
+    },
     "ar-airfryer": {
       "navn": "Airfryer: anvendelse, opskrifter og tips",
       "utgiver": "Arla",
@@ -2172,7 +2179,8 @@
       "tekst": {
         "mt-sommer: hele-biter": "Ved steiking av heile kjøttstykke som biff og kotelettar er det nok at overflatene blir godt steikte, fordi det er her bakteriane finst på kjøttet.",
         "mp-biff: krydre": "Gni kjøttet godt inn med salt, pepper og olje.",
-        "mp-biff: tid-varierer": "Tid kan variere mellom produsentene, så sjekk med jevne mellomrom for å unngå overstekt biff."
+        "mp-biff: tid-varierer": "Tid kan variere mellom produsentene, så sjekk med jevne mellomrom for å unngå overstekt biff.",
+        "fhi": "alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {

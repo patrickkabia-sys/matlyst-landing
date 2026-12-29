@@ -218,7 +218,7 @@ test('bloggen: galleriraden er fokuserbar, ellers kan tastaturet ikke sveipe den
     rader += rad.length;
     for (const t of rad) assert.equal(t.match(/\stabindex="[^"]*"/gu)?.length, 1, `${s.sti}: nøyaktig ett tabindex`), assert.match(t, /\stabindex="0"/u, s.sti);
   }
-  assert.ok(rader >= 29, `forventet minst 29 galleririder, fant ${rader}`);
+  assert.ok(rader >= 28, `forventet minst 28 galleririder, fant ${rader}`);
   assert.equal(rader, galleri, 'én rad per galleri');
   assert.match(les('scripts/blogg.mjs'), /<div class="blogg-galleri-rad" tabindex="0">/u);
 });

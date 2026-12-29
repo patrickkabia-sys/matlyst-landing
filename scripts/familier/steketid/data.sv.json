@@ -7,112 +7,133 @@
       "utgiver": "Svensk Fågel",
       "aar": 2024,
       "adresse": "https://svenskfagel.se/recept/julrecept-pa-svensk-fagel/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "sfhellberg": {
       "navn": "Christian Hellbergs helstekta kalkon med vitlöksrubb",
       "utgiver": "Svensk Fågel",
       "aar": 2024,
       "adresse": "https://svenskfagel.se/recept/christian-hellbergs-helstekta-kalkon-med-vitloksrubb/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "arlakalkon": {
       "navn": "Kalkon i ugn",
       "utgiver": "Arla",
       "aar": 2026,
       "adresse": "https://www.arla.se/recept/kalkon-i-ugn/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "sfsakra": {
       "navn": "Säkra kycklingtips",
       "utgiver": "Svensk Fågel",
       "aar": 2024,
       "adresse": "https://svenskfagel.se/halsa-och-recept/sakra-kycklingstips/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "skjul": {
       "navn": "Allt du vill veta om julskinka",
       "utgiver": "Svenskt Kött",
       "aar": 2025,
       "adresse": "https://svensktkott.se/aktuellt/allt-du-vill-veta-om-julskinka/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "skkokt": {
       "navn": "Kokt julskinka",
       "utgiver": "Svenskt Kött",
       "aar": 2026,
       "adresse": "https://svensktkott.se/recept/kokt-julskinka/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "agg": {
       "navn": "Vanliga frågor om ägg",
       "utgiver": "Svenska Ägg",
       "aar": 2026,
       "adresse": "https://www.svenskaagg.se/om-agg/faq",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "sktemp": {
       "navn": "Temperaturer, tider och tips när du ska tillaga kött",
       "utgiver": "Svenskt Kött",
       "aar": 2024,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/laga-kott/temperaturer/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "skugn": {
       "navn": "Steka kött i ugn",
       "utgiver": "Svenskt Kött",
       "aar": 2026,
       "adresse": "https://svensktkott.se/kottskolan/steka-kott-i-ugn/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "skskink": {
       "navn": "Skinkstekens hemlighet: ljuvlig fläskstek i ugn",
       "utgiver": "Svenskt Kött",
       "aar": 2020,
       "adresse": "https://svensktkott.se/blogg/skinkstekens-hemlighet-ljuvlig-flaskstek-i-ugn/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "kron": {
       "navn": "Tillagning (Kycklingguiden)",
       "utgiver": "Kronfågel",
       "aar": 2026,
       "adresse": "https://www.kronfagel.se/kycklingguide/tillagning/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "arlafile": {
       "navn": "Kycklingfilé i ugn",
       "utgiver": "Arla",
       "aar": 2026,
       "adresse": "https://www.arla.se/recept/kycklingfile-i-ugn/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "findus": {
       "navn": "Laxfilé, ASC-certifierad",
       "utgiver": "Findus",
       "aar": 2026,
       "adresse": "https://www.findus.se/var-mat/fisk/asc-certifierad-laxfile",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "arlalaxsida": {
       "navn": "Laxsida i ugn",
       "utgiver": "Arla",
       "aar": 2026,
       "adresse": "https://www.arla.se/recept/laxsida-i-ugn/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "arlalax": {
       "navn": "Lax i ugn",
       "utgiver": "Arla",
       "aar": 2026,
       "adresse": "https://www.arla.se/recept/lax-i-ugn/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "arlapotatis": {
       "navn": "Koka potatis",
       "utgiver": "Arla",
       "aar": 2026,
       "adresse": "https://www.arla.se/artiklar/koka-potatis-tider-tips/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
+    },
+    "lmv-toxoplasma": {
+      "navn": "Toxoplasma",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/parasiter/toxoplasma/",
+      "hentet": "2026-12-29"
+    },
+    "lmv-pseudoterranova": {
+      "navn": "Pseudoterranova",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/parasiter/Pseudoterranova/",
+      "hentet": "2026-12-29"
+    },
+    "lmv-campylobacter": {
+      "navn": "Campylobacter",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/bakterier/campylobacter/",
+      "hentet": "2026-12-29"
     }
   },
   "rader": [
@@ -121,7 +142,7 @@
       "slug": "kalkon",
       "navn": "Kalkon",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "sf-start-temp": {
@@ -223,7 +244,8 @@
       },
       "tekst": {
         "folie": "sfjul|Täck med aluminiumfolie om skinnet börjar få mycket färg.",
-        "osa": "sfjul|Ös var 45:e minut med skyn som bildas i pannan"
+        "osa": "sfjul|Ös var 45:e minut med skyn som bildas i pannan",
+        "lmv-kyckling": "lmv-campylobacter|Genomstek alltid kyckling"
       }
     },
     {
@@ -231,7 +253,7 @@
       "slug": "julskinka",
       "navn": "Julskinka",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "tid-min": {
@@ -288,6 +310,9 @@
           "kilde": "skkokt",
           "merknad": "Det tar 1−1 ¾ timme per kilo skinka."
         }
+      },
+      "tekst": {
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
       }
     },
     {
@@ -295,7 +320,7 @@
       "slug": "koka-agg",
       "navn": "Ägg",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "k3": {
@@ -371,7 +396,7 @@
       "slug": "rostbiff",
       "navn": "Rostbiff",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "eng-temp": {
@@ -452,7 +477,7 @@
       "slug": "flaskstek",
       "navn": "Fläskstek",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "temp": {
@@ -550,7 +575,7 @@
       "slug": "lammstek",
       "navn": "Lammstek och lammsadel",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "temp": {
@@ -641,7 +666,7 @@
       "slug": "biff-i-panna",
       "navn": "Biff, karré och kotlett i stekpanna",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "biff-min": {
@@ -775,7 +800,7 @@
       "slug": "hel-kyckling",
       "navn": "Hel kyckling i ugn",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "temp-min": {
@@ -835,7 +860,8 @@
       },
       "tekst": {
         "term": "kron|Använd termometer och placera intill benet",
-        "rimma": "kron|Gör en rimlag på 2% salt, 1% socker och vatten."
+        "rimma": "kron|Gör en rimlag på 2% salt, 1% socker och vatten.",
+        "lmv-kyckling": "lmv-campylobacter|Genomstek alltid kyckling"
       }
     },
     {
@@ -843,7 +869,7 @@
       "slug": "kycklingfile",
       "navn": "Kycklingfilé",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "panna": {
@@ -903,7 +929,8 @@
       },
       "tekst": {
         "frys": "arlafile|Ja du kan tillaga kycklingfilé direkt från frysen i ugnen.",
-        "frystid": "arlafile|Tänk på att tillagningstiden kommer variera då det kommer ta mycket längre tid att tillaga den frysta filén än om den är kylskåpskall."
+        "frystid": "arlafile|Tänk på att tillagningstiden kommer variera då det kommer ta mycket längre tid att tillaga den frysta filén än om den är kylskåpskall.",
+        "lmv-kyckling": "lmv-campylobacter|Genomstek alltid kyckling"
       }
     },
     {
@@ -911,7 +938,7 @@
       "slug": "lax-i-ugn",
       "navn": "Lax i ugn",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "f-temp": {
@@ -1010,6 +1037,9 @@
           "kilde": "arlalaxsida",
           "merknad": "baka i 30–40 min tills laxen är genomstekt och innertemperaturen är ca 56°."
         }
+      },
+      "tekst": {
+        "lmv-parasit": "lmv-pseudoterranova|Pseudoterranova decipiens dör om fisken hettas upp till en kärntemperatur på 55-60 °C i en minut."
       }
     },
     {
@@ -1017,7 +1047,7 @@
       "slug": "koka-potatis",
       "navn": "Kokt potatis",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "farsk-min": {

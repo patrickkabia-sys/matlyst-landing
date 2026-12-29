@@ -8,6 +8,7 @@ import { SNUDD } from './svar-snudd.mjs';
 import { regelSporsmal } from './sporsmal-regler.mjs';
 import { OMSKREVET } from './svar-omskrevet.mjs';
 import { FLYTT } from './svar-flytt.mjs';
+import { foran, SMAK } from './myndighet.mjs';
 
 const flytt = (tekst) => Object.entries(FLYTT).reduce((t, [fra, til]) => t.replace(fra, til), tekst);
 /** Kilden sist: samme bytte i ingress, beskrivelse, skjema og spørsmålssvar. */
@@ -234,49 +235,45 @@ export function beskrivelse(svar, rest) {
 
 /** Siden med svaret først. `sti` er med språkmappe og uten ledende skråstrek. Sider uten oppføring kommer urørt tilbake. */
 export function svarForst(side, sti, kontekst) {
-  return myndighetForst(kildenSist(medSporsmal(side, sti, kontekst)), sti, kontekst);
+  return myndighetForst(kildenSist(medSporsmal(side, sti, kontekst)), sti);
 }
 
 /**
- * Kortsvaret (ingressen) brukes ordrett i appen og må stå på egne bein. På temperatursider for hele stykker med
- * en stekegrad under grensen står myndighetens utsagn først og gradene etter, merket som smaksråd.
- * Mattilsynet: «hele kjøttstykker som biff og koteletter». Livsmedelsverket: «kött i skivor eller bit».
- * Fødevarestyrelsen: «hele kødstykker … stege som f.eks. roastbeef og svinekam». Fisk, fjørfe og kvernet kjøtt har egne regler.
+ * Kortsvaret (ingressen) brukes ordrett i appen og må stå på egne bein. Myndighetens setning står først, med rådet til
+ * risikogruppene, og stekegradene etter er merket som smaksråd (setningene står i myndighet.mjs).
+ * Blir kortsvaret over 500 tegn, kuttes stekerådet bakfra, aldri myndighetens del.
  */
-export const HELE_STYKKER = Object.freeze({
-  nb: { grense: 75, kilde: 'mt-sommer', finnes: /overflate/iu,
-    tekst: (aar) => `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver Mattilsynet (${aar}).`,
-    smak: 'Stekegradene er smaksråd.', merke: 'Det er et smaksråd, ikke en trygghetsgrense.' },
-  sv: { grense: 70, kilde: 'lmv-grilla', finnes: /ytan blir|Gravida bör/u,
-    tekst: (aar) => `För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, skriver Livsmedelsverket (${aar}).`,
-    gravid: 'Gravida bör inte äta det blodigt (rare) om det inte varit fryst i minst 3 dygn, på grund av toxoplasma.',
-    smak: 'Stekgraderna är smakråd.', merke: 'Det är ett smakråd, inte en säkerhetsgräns.' },
-  da: { grense: 75, kilde: 'fvst-varm', finnes: /bakterier på overfladen/u,
-    tekst: (aar) => `Hele kødstykker har normalt kun bakterier på overfladen, skriver Fødevarestyrelsen (${aar}).`,
-    smak: 'Stegegraderne er smagsråd.', merke: 'Det er et smagsråd, ikke en sikkerhedsgrænse.' },
+const GRENSE = Object.freeze({
+  nb: { grense: 75, merke: 'Det er et smaksråd, ikke en trygghetsgrense.' },
+  sv: { grense: 70, merke: 'Det är ett smakråd, inte en säkerhetsgräns.' },
+  da: { grense: 75, merke: 'Det er et smagsråd, ikke en sikkerhedsgrænse.' },
 });
-export const IKKE_HELT_STYKKE = /\/(laks|torsk|kylling|kyckling|kalkun|kalkon|and|kjottdeig|hakket-koed|kottfars)\/$/u;
+export const MERKER = Object.freeze(Object.values(GRENSE).map((g) => g.merke));
 const ALT_MERKET = /smaksråd|smakråd|smagsråd|trygghetsgrense|säkerhetsgräns|sikkerhedsgrænse/iu;
 // Tall under 30 °C er ikke stekegrader (temperaturen stiger 1 til 3 °C under hvile).
 const lavesteGrad = (t) => Math.min(...[...t.matchAll(/(\d+)(?:\s*(?:-|–|til|till)\s*\d+)?\s*°C/gu)].map((m) => Number(m[1])).filter((n) => n >= 30));
 
-function myndighetForst(side, sti, { marked, familie, kilder }) {
-  const m = HELE_STYKKER[marked];
-  if (familie !== 'kjernetemperatur' || !m || IKKE_HELT_STYKKE.test(sti) || !/(^|\/)(kjernetemperatur|innertemperatur|kernetemperatur)\/[^/]+\/$/u.test(sti)) return side;
+function myndighetForst(side, sti) {
+  const f = foran(sti);
+  if (!f) return side;
+  const m = GRENSE[f.marked];
   // Spørsmålssvarene med en stekegrad under grensen merkes som smaksråd, slik kortsvaret er.
-  const merk = (svar) => (lavesteGrad(svar) < m.grense && !ALT_MERKET.test(svar) ? `${svar} ${m.merke}` : svar);
-  side = {
+  const merk = (svar) => (f.grader && lavesteGrad(svar) < m.grense && !ALT_MERKET.test(svar) ? `${svar} ${m.merke}` : svar);
+  // Overflateregelen står alt først. En omskriving av den uten egne tall gjentas ikke.
+  const sagt = (s) => /overflat|overflad/iu.test(s) && !/°C|grader/u.test(s) && f.setninger.some((x) => /overflat|overflad/iu.test(x));
+  const rest = setninger(side.lead).map((s) => s.replace(/^På hele stykker holder det at overflaten er godt stekt, og g/u, 'G'))
+    .filter((s) => !f.setninger.includes(s) && !sagt(s));
+  const lead = (grader) => [...f.setninger, ...(f.grader === 'alltid' || (f.grader && lavesteGrad(grader.join(' ')) < m.grense) ? [SMAK[f.marked]] : []), ...grader].join(' ');
+  while (rest.length && lead(rest).length > 500) rest.pop();
+  return {
     ...side,
+    lead: lead(rest),
     faq: side.faq?.map(([q, a]) => [q, merk(a)]),
     schemas: side.schemas.map((s) => (s?.['@type'] === 'FAQPage'
       ? { ...s, mainEntity: s.mainEntity.map((e) => ({ ...e, acceptedAnswer: { ...e.acceptedAnswer, text: merk(e.acceptedAnswer.text) } })) }
       : s)),
     rik: side.rik.replace(/(<h2 data-sporsmal>[^<]*<\/h2>\n<p>)([^<]*)(<\/p>)/gu, (_, a, svar, b) => `${a}${merk(svar)}${b}`),
   };
-  const grader = setninger(side.lead).filter((s) => !m.finnes.test(s)).join(' ');
-  if (!(lavesteGrad(grader) < m.grense)) return side;
-  const gravid = m.gravid && /(?<!medium )\brare\b/u.test(grader) ? [m.gravid] : [];
-  return { ...side, lead: [m.tekst(kilder[m.kilde].aar), ...gravid, m.smak, grader].join(' ') };
 }
 
 function medSporsmal(side, sti, kontekst) {

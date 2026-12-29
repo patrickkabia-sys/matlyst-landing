@@ -105,7 +105,7 @@ const TITTEL = 'Nytårsmiddag: torsk, oksemørbrad og tidsplan';
 const BESKRIVELSE = 'Tidsplan for nytårsaften med kogt torsk eller oksemørbrad: mængder pr. gæst, tilberedning og klokkeslæt. Alle tal har kilde og dato.';
 const H1 = 'Nytårsmiddag derhjemme: tidsplan, mængder og tilberedning';
 
-const svarTekst = `Regn ${t('to-vaegt')} hel torsk eller ${t('ok-vaegt')} afpudset oksemørbrad til ${t('to-pers')}. Torsken koger i ${t('to-kog')} og trækker i ca. ${t('to-traek')}. Oksemørbraden får omkring ${t('ok-tid')} ved ${t('ok-ovn')} og hviler i ${t('ok-hvile')}. Spiser I ${kl(MIDDAG_MIN)}, skal torsken i gryden ${kl(TORSK_START)} eller mørbraden i ovnen ${kl(OKSE_START)}. Alle tider og mængder er vejledende.`;
+const svarTekst = `Hele kødstykker har normalt kun bakterier på overfladen, skriver ${fvst('fvst-varm')}.${tekst('fvst-hele')} Gravide skal gennemstege kødet.${tekst('fvst-gravid')} Regn ${t('to-vaegt')} hel torsk eller ${t('ok-vaegt')} afpudset oksemørbrad til ${t('to-pers')}. Torsken koger i ${t('to-kog')} og trækker i ca. ${t('to-traek')}. Oksemørbraden får omkring ${t('ok-tid')} ved ${t('ok-ovn')} og hviler i ${t('ok-hvile')}. Spiser I ${kl(MIDDAG_MIN)}, skal torsken i gryden ${kl(TORSK_START)} eller mørbraden i ovnen ${kl(OKSE_START)}.`;
 const rik = byggRik({ lang: 'da', svarTekst, seksjoner: avsnitt() }).html;
 
 export const side = {

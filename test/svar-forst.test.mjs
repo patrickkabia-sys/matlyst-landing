@@ -2,9 +2,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
-import { setninger, SPORSMAL, SVAR, HELE_STYKKER } from '../scripts/familier/svar-forst.mjs';
+import { setninger, SPORSMAL, SVAR, MERKER } from '../scripts/familier/svar-forst.mjs';
 import { OMSKREVET } from '../scripts/familier/svar-omskrevet.mjs';
 import { FLYTT } from '../scripts/familier/svar-flytt.mjs';
+import { foran } from '../scripts/familier/myndighet.mjs';
 
 const les = (s) => s.replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&nbsp;|\u00a0/g, ' ');
 const side = (sti) => {
@@ -20,9 +21,9 @@ test('svaret står først i ingressen og i meta description, og og:description e
   const feil = [];
   for (const [sti, [, svar]] of Object.entries(SVAR)) {
     const { lead, desc, og } = side(sti);
-    // På temperatursider for hele stykker står myndighetens utsagn foran svaret (test/kortsvar-trygghet.test.mjs).
-    const myndighetForst = Object.values(HELE_STYKKER).some((m) => lead.startsWith(m.tekst('').split('(')[0]) && lead.includes(m.smak));
-    if (svar && !(myndighetForst ? lead.includes(svar) || /overflate/iu.test(svar) : lead.startsWith(svar))) feil.push(`${sti} ingress: ${lead.slice(0, 90)}`);
+    // På mattrygghetssidene står myndighetens setning foran svaret, og svaret kan kuttes om kortsvaret blir for langt (myndighet.mjs).
+    const myndighetForst = foran(sti);
+    if (svar && !(myndighetForst ? lead.startsWith(myndighetForst.setninger[0]) : lead.startsWith(svar))) feil.push(`${sti} ingress: ${lead.slice(0, 90)}`);
     if (svar && !desc.startsWith(setninger(svar)[0])) feil.push(`${sti} beskrivelse: ${desc}`);
     if (og !== desc) feil.push(`${sti} og: ${og}`);
     if (desc.length > 165) feil.push(`${sti} er ${desc.length} tegn`);
@@ -88,7 +89,7 @@ test('spørsmålene står synlig som underoverskrift med svaret rett under, ette
       // Et svar som gjentar ingressen ordrett, får egen ordlyd eller tas bort.
       const svar = lead.includes(a) ? OMSKREVET[sti] : a;
       // Stekegrader under grensen får et merke etter seg (test/kortsvar-trygghet.test.mjs).
-      const merker = ['', ...Object.values(HELE_STYKKER).map((m) => ` ${m.merke}`)];
+      const merker = ['', ...MERKER.map((m) => ` ${m}`)];
       if (svar) assert.ok(merker.some((x) => html.includes(`<h2 data-sporsmal>${q}</h2>\n<p>${svar}${x}</p>`)), `${sti}: ${q}`);
     }
   }

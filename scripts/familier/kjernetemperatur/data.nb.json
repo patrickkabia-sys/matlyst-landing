@@ -7,203 +7,210 @@
       "utgiver": "Mattilsynet",
       "aar": 2023,
       "adresse": "https://www.mattilsynet.no/mat-og-drikke/forbrukere/mat-i-sommervarmen",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mt-rykende": {
       "navn": "Varm mat skal være rykende varm",
       "utgiver": "Mattilsynet",
       "aar": 2022,
       "adresse": "https://www.mattilsynet.no/mat-og-drikke/matservering/mathandtering-hygiene/varm-mat-skal-vaere-rykende-varm",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mt-hamburger": {
       "navn": "Er det trygt å servere medium stekte hamburgere?",
       "utgiver": "Mattilsynet",
       "aar": 2022,
       "adresse": "https://www.mattilsynet.no/mat-og-drikke/matservering/salg-medium-stekte-hamburgere",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-storfe": {
       "navn": "Steke- og koketips for storfekjøtt",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-storfekjott/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-svin": {
       "navn": "Steke- og koketips for svin",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2025,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-svinekjott/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-lam": {
       "navn": "Steke- og koketips for lammekjøtt",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2020,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-lammekjott/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-kylling": {
       "navn": "Steke- og koketips for kylling",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-kylling/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-kalkun": {
       "navn": "Steke- og koketips for kalkun",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2025,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-kalkun/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-fisk": {
       "navn": "Steke- og koketips for fisk og skalldyr",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2026,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-fisk-og-skalldyr/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-grill": {
       "navn": "Grilltider, metoder og temperaturer",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2018,
       "adresse": "https://www.matprat.no/artikler/tema/grilltider-metoder-og-temperaturer/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-hel-kalkun": {
       "navn": "Slik steker du hel kalkun",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2025,
       "adresse": "https://www.matprat.no/artikler/tilberedning/slik-steker-du-hel-kalkun/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-kalkun-pose": {
       "navn": "Saftig kalkun i stekepose",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2022,
       "adresse": "https://www.matprat.no/artikler/tilberedning/saftig-kalkun-i-stekepose/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-kyllingfilet": {
       "navn": "Hvordan steke saftig kyllingfilet",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2026,
       "adresse": "https://www.matprat.no/artikler/tilberedning/slik-steker-du-kyllingfilet/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-lammelar-lang": {
       "navn": "Langtidsstekt lammelår",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2019,
       "adresse": "https://www.matprat.no/artikler/tilberedning/langtidsstekt-lammelar/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-lammestek": {
       "navn": "Slik steker du lammestek",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/artikler/tilberedning/slik-steker-du-lammestek/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-svinestek": {
       "navn": "Surret svinestek (Oppdelingsguiden)",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2025,
       "adresse": "https://www.matprat.no/oppdelingsguiden/svin/svinebog/surret-svinestek/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-entrecote": {
       "navn": "Helstekt entrecôte i ovn",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/oppskrifter/gjester/helstekt-entrecote/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-roastbiff": {
       "navn": "Perfekt stekt roastbiff",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/oppskrifter/tradisjon/roastbiff/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-fisk-kjokken": {
       "navn": "Fisk og skalldyr: På kjøkkenet",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/artikler/ravarer/fisk-og-skalldyr-pa-kjokkenet/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-ingefarglaze": {
       "navn": "Ovnsbakt laksefilet med ingefærglaze",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2016,
       "adresse": "https://www.matprat.no/oppskrifter/rask/laks-med-ingefarglaze/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-torsk": {
       "navn": "Ovnsbakt torsk med varm soppsalat",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2018,
       "adresse": "https://www.matprat.no/oppskrifter/familien/ovnsbakt-torsk-med-varm-soppsalat/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-and": {
       "navn": "Helstekt and",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/oppskrifter/gjester/helstekt-and/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-tomahawk": {
       "navn": "Tomahawk med grillet søtpotet",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2018,
       "adresse": "https://www.matprat.no/oppskrifter/kos/tomahawk-med-grillet-sotpotet/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "mp-cote": {
       "navn": "Côte de boeuf",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2022,
       "adresse": "https://www.matprat.no/oppskrifter/gjester/cote-de-boeuf/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "mp-culotte": {
       "navn": "Culotte i ovn",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2024,
       "adresse": "https://www.matprat.no/oppskrifter/gjester/culotte-i-ovn/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "mp-flank": {
       "navn": "Flank steak fajitas",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2024,
       "adresse": "https://www.matprat.no/oppskrifter/gjester/flank-steak-fajitas/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "mp-wagyu": {
       "navn": "Wagyu, verdens beste biff",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2024,
       "adresse": "https://www.matprat.no/artikler/tema/wagyu---verdens-beste-biff/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "mt-parasitt": {
       "navn": "Krav som gjelder parasitter for fiskerivarer som skal spises rå eller nesten rå",
       "utgiver": "Mattilsynet",
       "aar": 2025,
       "adresse": "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/fisk-og-sjomat/krav-som-gjelder-parasitter-for-fiskerivarer-som-skal-spises-ra-eller-nesten-ra",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "mt-sushi": {
       "navn": "Slik lagar du sushi som er trygg å ete",
       "utgiver": "Mattilsynet",
       "aar": 2023,
       "adresse": "https://www.mattilsynet.no/mat-og-drikke/forbrukere/slik-lager-du-sushi-som-er-trygg-a-spise",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
+    },
+    "fhi": {
+      "navn": "Toksoplasmose, håndbok for helsepersonell",
+      "utgiver": "FHI",
+      "aar": 2026,
+      "adresse": "https://fhi.no/sm/smittevernhandboka/sykdommer-a-a/toksoplasmose/",
+      "hentet": "2026-12-29"
     }
   },
   "rader": [
@@ -212,7 +219,7 @@
       "slug": "kylling",
       "navn": "Kylling",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "mt-gjennom": {
@@ -318,7 +325,7 @@
       "slug": "kalkun",
       "navn": "Kalkun",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "mt-gjennom": {
@@ -411,7 +418,7 @@
       "slug": "svinefilet",
       "navn": "Svinefilet",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "mt-gjennom": {
@@ -516,6 +523,9 @@
           "kilde": "mp-grill",
           "merknad": "Ytrefilet i skiver | Grill i 3-5 minutter på hver side på medium varm grill. | Medium: 65 °C / Medium pluss: 70 °C / Gjennomstekt: 75 °C"
         }
+      },
+      "tekst": {
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -523,7 +533,7 @@
       "slug": "svinestek",
       "navn": "Svinestek",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "mt-gjennom": {
@@ -601,7 +611,8 @@
       },
       "tekst": {
         "svin-ferdig": "mp-svinestek|Stikk et steketermometer inn i den tykkeste delen av steken.",
-        "mt-grill": "mt-sommer|Ved steiking av heile kjøttstykke som biff og kotelettar er det nok at overflatene blir godt steikte, fordi det er her bakteriane finst på kjøttet."
+        "mt-grill": "mt-sommer|Ved steiking av heile kjøttstykke som biff og kotelettar er det nok at overflatene blir godt steikte, fordi det er her bakteriane finst på kjøttet.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -609,7 +620,7 @@
       "slug": "svinenakke",
       "navn": "Svinenakke",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "mt-gjennom": {
@@ -708,6 +719,9 @@
           "kilde": "mp-grill",
           "merknad": "Sommerkoteletter/koteletter | Grill kotelettene i 3-4 minutter på hver side. | Medium: 70 °C / Gjennomstekt: 75 °C"
         }
+      },
+      "tekst": {
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -715,7 +729,7 @@
       "slug": "biff",
       "navn": "Biff",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "medium": {
@@ -776,7 +790,8 @@
       "tekst": {
         "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
         "mt-grill-biff": "mt-sommer|Ved steiking av heile kjøttstykke som biff og kotelettar er det nok at overflatene blir godt steikte, fordi det er her bakteriane finst på kjøttet.",
-        "mt-ham-biff": "mt-hamburger|Biffen er derfor trygg når overflaten er stekt."
+        "mt-ham-biff": "mt-hamburger|Biffen er derfor trygg når overflaten er stekt.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -784,7 +799,7 @@
       "slug": "roastbiff",
       "navn": "Roastbiff",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "ferdig": {
@@ -838,7 +853,8 @@
       },
       "tekst": {
         "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
-        "roast-kald": "mp-roastbiff|Avkjøl kjøttet helt før du skjærer det i skiver."
+        "roast-kald": "mp-roastbiff|Avkjøl kjøttet helt før du skjærer det i skiver.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -846,7 +862,7 @@
       "slug": "oksefilet",
       "navn": "Oksefilet",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "filet-lite": {
@@ -917,7 +933,8 @@
         }
       },
       "tekst": {
-        "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte"
+        "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -925,7 +942,7 @@
       "slug": "entrecote",
       "navn": "Entrecôte",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "hel-lite": {
@@ -990,7 +1007,8 @@
         }
       },
       "tekst": {
-        "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte"
+        "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -998,7 +1016,7 @@
       "slug": "lammelar",
       "navn": "Lammelår",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "ben-medium": {
@@ -1100,7 +1118,8 @@
       },
       "tekst": {
         "lamb-rosa": "mp-lammestek|Enten du foretrekker lett rosa eller helt gjennomstekt lammestek kan det være vanskelig å vite når kjøttet er ferdig stekt.",
-        "lamb-term": "mp-lammestek|Stikk termometeret på skrå inn i steken, slik at det sitter midt i den tykkeste delen av låret."
+        "lamb-term": "mp-lammestek|Stikk termometeret på skrå inn i steken, slik at det sitter midt i den tykkeste delen av låret.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -1108,7 +1127,7 @@
       "slug": "lammefilet",
       "navn": "Lammefilet og lammecarré",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "ytre-lite": {
@@ -1189,6 +1208,9 @@
           "kilde": "mp-lam",
           "merknad": "Koteletter / Kotelettkam / Enkle/ doble | 200-300 g | Brunes raskt på hver side i stekepanne på sterk varme. Etterstekes på svak varme ca. 2 minutter."
         }
+      },
+      "tekst": {
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -1196,7 +1218,7 @@
       "slug": "kjottdeig",
       "navn": "Kjøttdeig og hamburger",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "over": {
@@ -1255,7 +1277,7 @@
       "slug": "laks",
       "navn": "Laks",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "fisk": {
@@ -1328,7 +1350,7 @@
       "slug": "torsk",
       "navn": "Torsk",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "fisk": {
@@ -1426,7 +1448,7 @@
       "slug": "t-bone",
       "navn": "T-bone",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "medium": {
@@ -1475,7 +1497,8 @@
       "tekst": {
         "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
         "mt-grill": "mt-sommer|Ved steiking av heile kjøttstykke som biff og kotelettar er det nok at overflatene blir godt steikte, fordi det er her bakteriane finst på kjøttet.",
-        "stek": "mp-storfe|T-benstek / Filetkam | 300 g | Brunes raskt på sterk varme, etterstekes på lavere varme. 4 minutter på hver side."
+        "stek": "mp-storfe|T-benstek / Filetkam | 300 g | Brunes raskt på sterk varme, etterstekes på lavere varme. 4 minutter på hver side.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -1483,7 +1506,7 @@
       "slug": "tomahawk",
       "navn": "Tomahawk",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "lite": {
@@ -1514,7 +1537,8 @@
       "tekst": {
         "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
         "indirekte": "mp-tomahawk|Grill kjøttet på direkte varme til du får en fin stekeskorpe på begge sider. Er tomahawk'en ekstra tykk kan du gjerne også brune biffen på siden.",
-        "stiger": "mp-tomahawk|Husk at kjøttet vil stige 1-3 °C under hviling, så ta det med i beregningen."
+        "stiger": "mp-tomahawk|Husk at kjøttet vil stige 1-3 °C under hviling, så ta det med i beregningen.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -1522,7 +1546,7 @@
       "slug": "cote-de-boeuf",
       "navn": "Côte de boeuf",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "lite": {
@@ -1571,7 +1595,8 @@
       "tekst": {
         "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
         "porsjon": "mp-cote|En Côte de Boeuf kan variere i størrelse, men beregn 2-3 porsjoner per stykke.",
-        "ovnsett": "mp-cote|Stikk et steketermometer i den tykkeste delen av kjøttet, og sett formen i ovn på 125 °C og stek i ca. 15 minutter, eller til ønsket kjernetemperatur."
+        "ovnsett": "mp-cote|Stikk et steketermometer i den tykkeste delen av kjøttet, og sett formen i ovn på 125 °C og stek i ca. 15 minutter, eller til ønsket kjernetemperatur.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -1579,7 +1604,7 @@
       "slug": "ytrefilet",
       "navn": "Ytrefilet",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "medium": {
@@ -1633,7 +1658,8 @@
       },
       "tekst": {
         "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
-        "hel": "mp-grill|Flytt kjøttet til indirekte varme og la kjøttet ettersteke under lokk i 30-35 minutter til ønsket kjernetemperatur."
+        "hel": "mp-grill|Flytt kjøttet til indirekte varme og la kjøttet ettersteke under lokk i 30-35 minutter til ønsket kjernetemperatur.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -1641,7 +1667,7 @@
       "slug": "culotte",
       "navn": "Culotte",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "ovn": {
@@ -1666,7 +1692,8 @@
       "tekst": {
         "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
         "ovnsteg": "mp-culotte|Legg kjøttet med fettlokket opp på en rist, og stek ved 125 °C i ovn til kjøttet har en kjernetemperatur på 56 °C.",
-        "fibre": "mp-culotte|Skjær i tynne skiver på tvers av fibrene."
+        "fibre": "mp-culotte|Skjær i tynne skiver på tvers av fibrene.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -1674,7 +1701,7 @@
       "slug": "flankstek",
       "navn": "Flankstek",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rosa-min": {
@@ -1705,7 +1732,8 @@
       "tekst": {
         "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
         "panne": "mp-flank|Stek det i en varm panne med litt olje og smør på middels høy varme",
-        "hvile": "mp-flank|La kjøttet hvile i 10 minutter før du skjærer det i skiver på tvers av fibrene."
+        "hvile": "mp-flank|La kjøttet hvile i 10 minutter før du skjærer det i skiver på tvers av fibrene.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -1713,7 +1741,7 @@
       "slug": "wagyu",
       "navn": "Wagyu",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "medium": {
@@ -1734,7 +1762,8 @@
         "tykk": "mp-wagyu|Tykkelsen på stykkene som skal tilberedes bør være 1 ½ - 2 cm",
         "hva": "mp-wagyu|Dette er storfekjøtt særklasse, med en fettmarmorering så pen at det nesten er hvitt",
         "tid": "mp-wagyu|Steketiden er kort, 1 ½ - 2 minutter på hver side holder.",
-        "panne": "mp-wagyu|På grunn av fettinnholdet i kjøttet er det ikke nødvendig med fett i pannen."
+        "panne": "mp-wagyu|På grunn av fettinnholdet i kjøttet er det ikke nødvendig med fett i pannen.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     }
   ]

@@ -526,7 +526,7 @@ export const TEKST = {
     h1: 'Biff i airfryer: tid og temperatur',
     description: `MatPrat stekte ${h.t('mp-vekt')} entrecôte på ${h.t('mp-temp')} i ca. ${h.t('mp-tid')}. Kjernetemperaturen fra lite stekt, ${h.t('kjerne-lite')}, til gjennomstekt, ${h.t('kjerne-gjennom')}.`,
     lead: 'MatPrat har en oppskrift på entrecôte i airfryer med tid, hviletid og kjernetemperatur for hver stekegrad. Her står alle tallene.',
-    svar: `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver ${h.k('mt-sommer')}. Som smaksråd, ikke trygghetsgrense: ${h.k('mp-biff')} stekte ${h.t('mp-vekt')} entrecôte på ${h.t('mp-temp')} i ca. ${h.t('mp-tid')}. Kjernetemperaturen hos ${h.k('mp-biff')} er ${h.t('kjerne-lite')} for lite stekt og ${h.t('kjerne-gjennom')} for gjennomstekt. ${SVAR_ADVARSEL}`,
+    svar: `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver ${h.k('mt-sommer')}. Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver ${h.k('fhi')}. Som smaksråd, ikke trygghetsgrense: ${h.k('mp-biff')} stekte ${h.t('mp-vekt')} entrecôte på ${h.t('mp-temp')} i ca. ${h.t('mp-tid')}. Kjernetemperaturen hos ${h.k('mp-biff')} er ${h.t('kjerne-lite')} for lite stekt og ${h.t('kjerne-gjennom')} for gjennomstekt. ${SVAR_ADVARSEL}`,
     tabell: {
       tittel: 'Tid og temperatur for entrecôte', intro: `Én oppskrift fra MatPrat. Tiden gjelder ${h.t('mp-vekt')} entrecôte, og tykkelsen er ikke oppgitt.`,
       kolonner: ['Hva', 'Tall'],
@@ -807,7 +807,7 @@ export function NAV({ rader, h, sti, tabell, p, esc }) {
     description: `Tid og temperatur i airfryer for kylling, laks, pommes frites, bacon og mer, med kilde og år. Omregner fra ovn, kjernetemperaturer og to kilder side om side der de er uenige.`,
     h1: 'Airfryer: tid og temperatur, og omregner fra ovn',
     lead: 'Tider og temperaturer for vanlig mat i airfryer, hentet fra navngitte kilder med år. Der kildene er uenige, står begge. Alt er veiledende.',
-    svar: `Velg råvaren i tabellen for tid og temperatur med kilde og år, eller regn om fra ovn til airfryer med omregneren under. Der kildene er uenige, står begge. Alt er veiledende, og kjernetemperaturen avgjør for kjøtt, kylling og fisk.`,
+    svar: `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver ${bi.k('mt-sommer')}. Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver ${bi.k('fhi')}. Stekegradene er smaksråd. Velg råvaren i tabellen for tid og temperatur med kilde og år, eller regn om fra ovn til airfryer med omregneren under. Der kildene er uenige, står begge. Alt er veiledende, og kjernetemperaturen avgjør for kjøtt, kylling og fisk.`,
     seksjoner: [
       ['Omregner: temperatur og tid', `${p('Skriv inn temperaturen og tiden fra ovnsoppskriften, så får du et tall å begynne med i airfryeren.')}${kalkulator(ovn)}`],
       ['Tid og temperatur for vanlig mat', `${p('Hver rad viser én kilde. Trykk på matvaren for å se alle kildene vi har brukt, med hva de gjelder. Tallene er veiledende, og de varierer med airfryer, mengde og tykkelse.')}${tabell('Tid og temperatur for vanlig mat', ['Matvare', 'Kilde', 'Temperatur', 'Tid'], hurtig)}`],

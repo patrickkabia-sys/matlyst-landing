@@ -176,6 +176,27 @@
       "aar": 2026,
       "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/parasiter/anisakis/",
       "hentet": "2026-11-21"
+    },
+    "lmv-toxoplasma": {
+      "navn": "Toxoplasma",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/parasiter/toxoplasma/",
+      "hentet": "2026-12-29"
+    },
+    "lmv-pseudoterranova": {
+      "navn": "Pseudoterranova",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/parasiter/Pseudoterranova/",
+      "hentet": "2026-12-29"
+    },
+    "lmv-campylobacter": {
+      "navn": "Campylobacter",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/bakterier/campylobacter/",
+      "hentet": "2026-12-29"
     }
   },
   "rader": [
@@ -407,7 +428,8 @@
       "tekst": {
         "vs-ugn": "akyckling|Det går snabbare att tillaga kyckling i airfryer än i ugn och du får dessutom en krispigare yta på kycklingen.",
         "saftig": "akyckling|Den blir dock inte lika saftig som när du tillagar den i ugn.",
-        "vanda": "obh|Vänd kycklingbitarna efter halva tiden och använd en köttermometer för att kontrollera innertemperaturen."
+        "vanda": "obh|Vänd kycklingbitarna efter halva tiden och använd en köttermometer för att kontrollera innertemperaturen.",
+        "lmv-kyckling": "lmv-campylobacter|Genomstek alltid kyckling"
       }
     },
     {
@@ -486,7 +508,8 @@
         }
       },
       "tekst": {
-        "vs-ugn": "aklubbor|Det går snabbare att tillaga kyckling i airfryer än i ugn och du får dessutom en krispigare yta på kycklingen."
+        "vs-ugn": "aklubbor|Det går snabbare att tillaga kyckling i airfryer än i ugn och du får dessutom en krispigare yta på kycklingen.",
+        "lmv-kyckling": "lmv-campylobacter|Genomstek alltid kyckling"
       }
     },
     {
@@ -553,7 +576,8 @@
         }
       },
       "tekst": {
-        "vs-ugn": "avingar|Det går snabbare att tillaga kyckling i airfryer än i ugn och du får dessutom en krispigare yta på kycklingen."
+        "vs-ugn": "avingar|Det går snabbare att tillaga kyckling i airfryer än i ugn och du får dessutom en krispigare yta på kycklingen.",
+        "lmv-kyckling": "lmv-campylobacter|Genomstek alltid kyckling"
       }
     },
     {
@@ -602,7 +626,8 @@
         }
       },
       "tekst": {
-        "riktning": "ahel|Lägg kycklingen i airfryerns korg med bröstsidan nedåt."
+        "riktning": "ahel|Lägg kycklingen i airfryerns korg med bröstsidan nedåt.",
+        "lmv-kyckling": "lmv-campylobacter|Genomstek alltid kyckling"
       }
     },
     {
@@ -691,7 +716,8 @@
         "fryst": "alax|Ja, det funkar väldigt bra att tillaga fryst lax i airfryer och du behöver inte tina fisken innan.",
         "torka": "alax|Torka av laxen med hushållspapper innan tillagning.",
         "odlad": "lmv-anisakis|Odlad lax behöver inte frysas.",
-        "frys": "lmv-anisakis|Frys färsk vildfångad fisk som ska ätas rå, gravas, lättmarineras eller kallrökas i -18 °C i minst tre dygn."
+        "frys": "lmv-anisakis|Frys färsk vildfångad fisk som ska ätas rå, gravas, lättmarineras eller kallrökas i -18 °C i minst tre dygn.",
+        "lmv-parasit": "lmv-pseudoterranova|Pseudoterranova decipiens dör om fisken hettas upp till en kärntemperatur på 55-60 °C i en minut."
       }
     },
     {
@@ -1008,7 +1034,8 @@
         }
       },
       "tekst": {
-        "putsa": "aflask|Putsa köttet fri från hinnor och senor."
+        "putsa": "aflask|Putsa köttet fri från hinnor och senor.",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
       }
     },
     {

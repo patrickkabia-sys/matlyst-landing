@@ -7,84 +7,105 @@
       "utgiver": "Madens Verden",
       "aar": 2026,
       "adresse": "https://madensverden.dk/kernetemperatur-og-stegetid-paa-alt-koed/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mv-kalkun": {
       "navn": "Stegetid på kalkun: tid pr. kilo og kernetemperatur",
       "utgiver": "Madens Verden",
       "aar": 2024,
       "adresse": "https://madensverden.dk/stegetid-paa-kalkun-pr-kilo-ovn/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "lf-stegning": {
       "navn": "Stegetider: stegning i ovn og på pande",
       "utgiver": "Landbrug & Fødevarer (voresmad.dk)",
       "aar": 2018,
       "adresse": "https://voresmad.dk/media/iged0rru/stegetider-2018-web.pdf",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "dc-flaesk": {
       "navn": "Flæskesteg med sprøde svær: guide til flæskesteg i ovnen",
       "utgiver": "Danish Crown",
       "aar": 2026,
       "adresse": "https://www.danishcrown.com/da-dk/opskrifter/guide-saadan-laver-du-flaeskesteg-i-ovnen/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mv-stegeso": {
       "navn": "Flæskesteg i stegeso",
       "utgiver": "Madens Verden",
       "aar": 2024,
       "adresse": "https://madensverden.dk/flaeskesteg-i-stegeso/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mv-kartoffel": {
       "navn": "Bagekartofler: bedste opskrift",
       "utgiver": "Madens Verden",
       "aar": 2025,
       "adresse": "https://madensverden.dk/bagekartofler-bedste-opskrift/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mv-lakseside": {
       "navn": "Hel lakseside i ovn eller på grill",
       "utgiver": "Madens Verden",
       "aar": 2025,
       "adresse": "https://madensverden.dk/hel-lakseside-i-ovn-eller-grill-skal-steges-i-20-minutter/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "arla-aeg": {
       "navn": "Sådan koger du dine æg",
       "utgiver": "Arla",
       "aar": 2017,
       "adresse": "https://www.arla.dk/opskrifter/leksikon/viden/koge-ag/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mv-haardkogt": {
       "navn": "Hårdkogte æg: kogetid på 8 minutter",
       "utgiver": "Madens Verden",
       "aar": 2025,
       "adresse": "https://madensverden.dk/haardkogte-aeg-skal-koges-i-8-minutter/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mv-bloedkogt": {
       "navn": "Blødkogt æg: kogetid og den nemme metode",
       "utgiver": "Madens Verden",
       "aar": 2026,
       "adresse": "https://madensverden.dk/bloedkogt-aeg/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mv-smilende": {
       "navn": "Smilende æg: kogetid på 7 minutter",
       "utgiver": "Madens Verden",
       "aar": 2024,
       "adresse": "https://madensverden.dk/smilende-aeg/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "fvst-varm": {
       "navn": "Varm mad ordentligt op i private hjem",
       "utgiver": "Fødevarestyrelsen",
       "aar": 2026,
       "adresse": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/god-koekkenhygiejne/fem-raad-til-god-koekkenhygiejne/varm-mad-ordentligt-op",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
+    },
+    "fvst-graviditet": {
+      "navn": "Gravid",
+      "utgiver": "Fødevarestyrelsen",
+      "aar": 2026,
+      "adresse": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/de-officielle-kostraad/kostraad-til-dig/gravid-eller-ammende/gravid",
+      "hentet": "2026-12-29"
+    },
+    "fvst-toxoplasma": {
+      "navn": "Toxoplasma gondii i fødevarer",
+      "utgiver": "Fødevarestyrelsen",
+      "aar": 2026,
+      "adresse": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/foedevaresikkerhed/bakterier-virus-og-parasitter/parasitter-i-foedevarer/toxoplasma-gondii-i-foedevarer",
+      "hentet": "2026-12-29"
+    },
+    "fvst-fiskevarer": {
+      "navn": "Parasitter i fiskevarer",
+      "utgiver": "Fødevarestyrelsen",
+      "aar": 2026,
+      "adresse": "https://foedevarestyrelsen.dk/lovstof/vejledninger/hygiejnevejledningen/69-parasitter-i-fiskevarer",
+      "hentet": "2026-12-29"
     }
   },
   "rader": [
@@ -93,7 +114,7 @@
       "slug": "flaeskesteg",
       "navn": "Flæskesteg",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "ovn-min": {
@@ -227,7 +248,10 @@
         "sv": "mv-kerne|Sprøde svær styres også af overvarme",
         "vejl": "mv-kerne|Stegetiden er kun vejledende.",
         "termo": "mv-kerne|Brug derfor stegetiden til planlægning, men lad kernetemperaturen afgøre, hvornår kødet er færdigt.",
-        "hvile": "mv-kerne|Pak ikke kødet tæt ind i sølvpapir."
+        "hvile": "mv-kerne|Pak ikke kødet tæt ind i sølvpapir.",
+        "fvst-undga": "fvst-toxoplasma|Undgå at spise råt kød eller kød, der ikke er gennemstegt af svin, lam og vildt",
+        "fvst-toxo": "fvst-toxoplasma|cysterne bliver ødelagt ved rygning, saltning og opvarmning til over 67 grader eller ved frysning til -20 grader i tre døgn.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød."
       }
     },
     {
@@ -235,7 +259,7 @@
       "slug": "and",
       "navn": "And",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "ovn-min": {
@@ -315,7 +339,8 @@
         "laar": "mv-kerne|Mål i inderlåret",
         "flere": "mv-kerne|Ved en hel kylling, kalkun eller and bør du kontrollere temperaturen flere steder.",
         "vejl": "mv-kerne|Stegetiden er kun vejledende.",
-        "bryst": "mv-kerne|Dansk forsigtighedsanbefaling"
+        "bryst": "mv-kerne|Dansk forsigtighedsanbefaling",
+        "fvst-fjerkrae": "fvst-varm|Fisk og fjerkræ bør også være helt gennemstegt."
       }
     },
     {
@@ -323,7 +348,7 @@
       "slug": "kalkun",
       "navn": "Kalkun",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "ovn-min": {
@@ -408,7 +433,8 @@
       "tekst": {
         "tabel": "mv-kalkun|Kalkunens vægt | Vejledende stegetid 3 kg | Ca. 2 timer og 15 minutter 4 kg | Ca. 3 timer 5 kg | Ca. 3 timer og 45 minutter 6 kg | Ca. 4 timer og 30 minutter 7 kg | Ca. 5 timer og 15 minutter 8 kg | Ca. 6 timer",
         "tabelnote": "mv-kalkun|Tabellen er en tommelfingerregel til planlægning, ikke en garanti for, hvornår kalkunen er færdig.",
-        "flere": "mv-kerne|Mål flere steder"
+        "flere": "mv-kerne|Mål flere steder",
+        "fvst-fjerkrae": "fvst-varm|Fisk og fjerkræ bør også være helt gennemstegt."
       }
     },
     {
@@ -416,7 +442,7 @@
       "slug": "hel-kylling",
       "navn": "Hel kylling",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "ovn": {
@@ -465,7 +491,8 @@
       "tekst": {
         "maal": "mv-kerne|Mål i bryst og inderlår",
         "flere": "mv-kerne|Ved en hel kylling, kalkun eller and bør du kontrollere temperaturen flere steder.",
-        "vejl": "mv-kerne|Stegetiden er kun vejledende."
+        "vejl": "mv-kerne|Stegetiden er kun vejledende.",
+        "fvst-kylling": "fvst-varm|Både kylling og hakkebøf bør være gennemstegt, så du er sikker på, at eventuelle bakterier er dræbt."
       }
     },
     {
@@ -473,7 +500,7 @@
       "slug": "kyllingebryst",
       "navn": "Kyllingebryst",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "tid-min": {
@@ -539,7 +566,8 @@
       },
       "tekst": {
         "laarnote": "mv-kerne|Højere temperatur giver ofte mere mørt lårkød",
-        "vejl": "mv-kerne|Stegetiden er kun vejledende."
+        "vejl": "mv-kerne|Stegetiden er kun vejledende.",
+        "fvst-kylling": "fvst-varm|Både kylling og hakkebøf bør være gennemstegt, så du er sikker på, at eventuelle bakterier er dræbt."
       }
     },
     {
@@ -547,7 +575,7 @@
       "slug": "roastbeef",
       "navn": "Roastbeef",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "roed-min": {
@@ -651,7 +679,8 @@
         "eftervarme": "mv-kerne|En større steg stiger typisk 2-4 grader under hviletiden.",
         "ingen": "mv-kerne|Pak ikke kødet tæt ind i sølvpapir.",
         "vejl": "mv-kerne|Stegetiden er kun vejledende.",
-        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet."
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød."
       }
     },
     {
@@ -659,7 +688,7 @@
       "slug": "lammekoelle",
       "navn": "Lammekølle",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "rosa-kerne-min": {
@@ -749,7 +778,10 @@
       },
       "tekst": {
         "rosa": "mv-kerne|Lam og kalvekød kan tilberedes rosa, når der er tale om hele kødstykker.",
-        "vejl": "mv-kerne|Stegetiden er kun vejledende."
+        "vejl": "mv-kerne|Stegetiden er kun vejledende.",
+        "fvst-undga": "fvst-toxoplasma|Undgå at spise råt kød eller kød, der ikke er gennemstegt af svin, lam og vildt",
+        "fvst-toxo": "fvst-toxoplasma|cysterne bliver ødelagt ved rygning, saltning og opvarmning til over 67 grader eller ved frysning til -20 grader i tre døgn.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød."
       }
     },
     {
@@ -757,7 +789,7 @@
       "slug": "svinemoerbrad",
       "navn": "Svinemørbrad",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "rosa-kerne-min": {
@@ -841,7 +873,10 @@
       },
       "tekst": {
         "kunhel": "mv-kerne|Kun hel udskæring",
-        "vejl": "mv-kerne|Stegetiden er kun vejledende."
+        "vejl": "mv-kerne|Stegetiden er kun vejledende.",
+        "fvst-undga": "fvst-toxoplasma|Undgå at spise råt kød eller kød, der ikke er gennemstegt af svin, lam og vildt",
+        "fvst-toxo": "fvst-toxoplasma|cysterne bliver ødelagt ved rygning, saltning og opvarmning til over 67 grader eller ved frysning til -20 grader i tre døgn.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød."
       }
     },
     {
@@ -849,7 +884,7 @@
       "slug": "aeg",
       "navn": "Æg",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "arla-bloed-min": {
@@ -939,7 +974,7 @@
       "slug": "bagt-kartoffel",
       "navn": "Bagt kartoffel",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "temp": {
@@ -1045,7 +1080,7 @@
       "slug": "laks-i-ovn",
       "navn": "Laks i ovn",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "tid": {
@@ -1088,7 +1123,8 @@
       "tekst": {
         "flager": "mv-lakseside|Den er færdig, når kødet let kan deles i flager med en gaffel.",
         "taer": "mv-lakseside|Det vigtigste er ikke at give laksen unødigt lang tid.",
-        "tykt": "mv-lakseside|Derfor afhænger stegetiden ikke kun af vægten, men også af tykkelsen på fisken."
+        "tykt": "mv-lakseside|Derfor afhænger stegetiden ikke kun af vægten, men også af tykkelsen på fisken.",
+        "fvst-parasit": "fvst-fiskevarer|Varmebehandling til en kernetemperatur på over 60 °C i et minut dræber de fleste parasitter."
       }
     }
   ]

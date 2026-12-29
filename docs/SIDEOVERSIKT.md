@@ -38,11 +38,11 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | beste-handleliste-app | Beste handleliste-app: sju apper sammenlignet | guide-lang | `/beste-handleliste-app/` (1) | `/sv/basta-inkopslista-app/` (1) | `/da/bedste-indkoebsliste-app/` (1) | `/en/best-grocery-list-app/` (1) | sammenligning/da.mjs, sammenligning/en.mjs, sammenligning/nb.mjs, sammenligning/sv.mjs |  | 2026-12-16 |
 | beste-oppskriftsapp | Beste oppskriftsapp: sju apper sammenlignet | guide-lang | `/beste-oppskriftsapp/` (1) | `/sv/basta-receptapp/` (1) | `/da/bedste-opskriftsapp/` (1) | `/en/best-recipe-app/` (1) | sammenligning/da.mjs, sammenligning/en.mjs, sammenligning/nb.mjs, sammenligning/sv.mjs |  | 2026-12-16 |
 | beste-ukemeny-app | Beste ukemeny-app og middagsplanlegger | guide-lang | `/beste-ukemeny-app/` (1) | `/sv/basta-veckomeny-app/` (1) | `/da/bedste-madplan-app/` (1) | `/en/best-meal-planning-app/` (1) | sammenligning/da.mjs, sammenligning/en.mjs, sammenligning/nb.mjs, sammenligning/sv.mjs |  | 2026-12-16 |
-| juleaften | Juleaften: tidsplan for and og flæskesteg | guide-lang |  |  | `/da/juleaften/` (1) |  | da-rike-sider.mjs |  | 2026-12-28 |
+| juleaften | Juleaften: tidsplan for and og flæskesteg | guide-lang |  |  | `/da/juleaften/` (1) |  | da-rike-sider.mjs |  | 2026-12-29 |
 | julebord | Julebord hjemme: plan, mengder og handleliste | guide-lang | `/julebord/` (1) | `/sv/julbord/` (1) | `/da/julefrokost/` (1) |  | da-rike-sider.mjs, forfatter.mjs, nb-jul/julebord.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-12-28 |
 | julemiddag | Julemiddag: plan, mengder og handleliste | guide-lang | `/julemiddag/` (1) |  |  |  | forfatter.mjs, nb-jul/julemiddag.mjs, nb-rike-sider.mjs |  | 2026-11-21 |
 | mealime-alternative | Mealime-alternativ: slik tar du oppskriftene med deg | guide-lang | `/mealime-alternativ/` (1) | `/sv/mealime-alternativ/` (1) | `/da/mealime-alternativ/` (1) | `/en/mealime-alternative/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
-| nytaarsmiddag | Nytårsmiddag: torsk, oksemørbrad og tidsplan | guide-lang |  |  | `/da/nytaarsmiddag/` (1) |  | da-rike-sider.mjs |  | 2026-12-28 |
+| nytaarsmiddag | Nytårsmiddag: torsk, oksemørbrad og tidsplan | guide-lang |  |  | `/da/nytaarsmiddag/` (1) |  | da-rike-sider.mjs |  | 2026-12-29 |
 | nyttarsmiddag | Nyttårsmiddag: kalkun, tider og mengder | guide-lang | `/nyttarsmiddag/` (1) | `/sv/nyarsmiddag/` (1) |  |  | forfatter.mjs, nb-jul/nyttarsmiddag.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-12-27 |
 | oda | Handleliste til Oda: fra oppskrift til handlekurv | guide-lang | `/oda/` (1) |  |  |  | nb-rike-sider.mjs |  | 2026-12-15 |
 | om | Om Matlyst: hvem som lager appen | guide-lang | `/om/` (1) | `/sv/om/` (1) | `/da/om/` (1) | `/en/about/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
@@ -67,22 +67,22 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | tom-kjoleskapet | Tøm kjøleskapet med lagrede oppskrifter | guide-kort | `/tom-kjoleskapet/` (1) | `/sv/tom-kylskapet/` (1) | `/da/toem-koeleskabet/` (1) | `/en/empty-the-fridge/` (1) | undersider-alle-sprak.mjs |  | 2026-11-22 |
 | ukemeny | Ukemeny-app: planlegg middagene for uka | guide-kort | `/ukemeny/` (1) | `/sv/veckomeny-app/` (1) | `/da/madplan-app/` (1) | `/en/meal-plan-app/` (1) | en-appsider.mjs, nordiske-appsider.mjs, undersider-alle-sprak.mjs |  | 2026-12-28 |
 | vilkar | Brukervilkår: Matlyst | juss | `/vilkar.html` (1) | `/sv/villkor/` (1) | `/da/vilkaar/` (1) | `/en/terms/` (1) | juridisk-tekster.mjs |  | 2026-11-19 |
-| familie:airfryer | Airfryer: tid og temperatur for vanlig mat | guide-lang | `/airfryer/` (20) | `/sv/airfryer/` (17) | `/da/airfryer/` (12) | `/en/air-fryer/` (18) | scripts/familier/airfryer/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/airfryer/data.da.json, scripts/familier/airfryer/data.en.json, scripts/familier/airfryer/data.nb.json, scripts/familier/airfryer/data.sv.json | 2026-12-28 |
+| familie:airfryer | Airfryer: tid og temperatur for vanlig mat | guide-lang | `/airfryer/` (20) | `/sv/airfryer/` (17) | `/da/airfryer/` (12) | `/en/air-fryer/` (18) | scripts/familier/airfryer/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/airfryer/data.da.json, scripts/familier/airfryer/data.en.json, scripts/familier/airfryer/data.nb.json, scripts/familier/airfryer/data.sv.json | 2026-12-29 |
 | familie:dl-til-gram | Dl til gram: kalkulator og tabell for 29 varer | omregner | `/verktoy/dl-til-gram/` (30) | `/sv/verktyg/dl-till-gram/` (29) | `/da/vaerktoejer/dl-til-gram/` (29) | `/en/tools/cups-to-grams/` (43) | scripts/familier/dl-til-gram/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-nordisk.mjs, mal-sv.mjs) | scripts/familier/dl-til-gram/data.da.json, scripts/familier/dl-til-gram/data.en.json, scripts/familier/dl-til-gram/data.nb.json, scripts/familier/dl-til-gram/data.sv.json | 2026-12-28 |
 | familie:erstatning | Erstatning: hva kan jeg bruke i stedet? | guide-lang | `/erstatning/` (19) | `/sv/ersatta/` (8) | `/da/erstatning/` (9) | `/en/substitutes/` (23) | scripts/familier/erstatning/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/erstatning/data.da.json, scripts/familier/erstatning/data.en.json, scripts/familier/erstatning/data.nb.json, scripts/familier/erstatning/data.sv.json | 2026-12-28 |
 | familie:frysing | Hvor lenge kan mat ligge i fryseren? Tabell med kilder | guide-lang | `/frysing/` (14) | `/sv/frysa/` (12) | `/da/kan-man-fryse/` (9) | `/en/can-you-freeze/` (22) | scripts/familier/frysing/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/frysing/data.da.json, scripts/familier/frysing/data.en.json, scripts/familier/frysing/data.nb.json, scripts/familier/frysing/data.sv.json | 2026-12-28 |
 | familie:holdbarhet | Holdbarhet: hvor lenge holder maten i kjøleskapet? | guide-lang | `/holdbarhet/` (8) | `/sv/hallbarhet/` (11) | `/da/holdbarhed/` (11) | `/en/how-long-does-it-last/` (22) | scripts/familier/holdbarhet/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/holdbarhet/data.da.json, scripts/familier/holdbarhet/data.en.json, scripts/familier/holdbarhet/data.nb.json, scripts/familier/holdbarhet/data.sv.json | 2026-12-28 |
-| familie:kjernetemperatur | Kjernetemperatur: tabell for kjøtt og fisk | guide-lang | `/kjernetemperatur/` (22) | `/sv/innertemperatur/` (16) | `/da/kernetemperatur/` (20) | `/en/internal-temperature/` (24) | scripts/familier/kjernetemperatur/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/kjernetemperatur/data.da.json, scripts/familier/kjernetemperatur/data.en.json, scripts/familier/kjernetemperatur/data.nb.json, scripts/familier/kjernetemperatur/data.sv.json | 2026-12-28 |
+| familie:kjernetemperatur | Kjernetemperatur: tabell for kjøtt og fisk | guide-lang | `/kjernetemperatur/` (22) | `/sv/innertemperatur/` (16) | `/da/kernetemperatur/` (20) | `/en/internal-temperature/` (24) | scripts/familier/kjernetemperatur/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/kjernetemperatur/data.da.json, scripts/familier/kjernetemperatur/data.en.json, scripts/familier/kjernetemperatur/data.nb.json, scripts/familier/kjernetemperatur/data.sv.json | 2026-12-29 |
 | familie:mengde-per-person | Hvor mye mat per person? Kalkulator og tabell | guide-lang | `/mengde-per-person/` (24) | `/sv/hur-mycket-per-person/` (18) | `/da/hvor-meget-pr-person/` (18) | `/en/how-much-per-person/` (16) | scripts/familier/mengde-per-person/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/mengde-per-person/data.da.json, scripts/familier/mengde-per-person/data.en.json, scripts/familier/mengde-per-person/data.nb.json, scripts/familier/mengde-per-person/data.sv.json | 2026-12-28 |
 | familie:rester | Hva kan jeg lage med det jeg har? | guide-lang | `/hva-kan-jeg-lage/` (16) | `/sv/recept-pa-ingredienser/` (14) | `/da/opskrifter-ud-fra-ingredienser/` (15) | `/en/recipes-by-ingredients/` (13) | scripts/familier/rester/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/rester/data.da.json, scripts/familier/rester/data.en.json, scripts/familier/rester/data.nb.json, scripts/familier/rester/data.sv.json | 2026-12-28 |
-| familie:steketid | Steketid: hvor lenge skal maten stekes? | guide-lang | `/steketid/` (13) | `/sv/tillagningstid/` (12) | `/da/stegetid/` (12) | `/en/cooking-times/` (16) | scripts/familier/steketid/ (mal-da.mjs, mal-en.mjs, mal-felles-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/steketid/data.da.json, scripts/familier/steketid/data.en.json, scripts/familier/steketid/data.nb.json, scripts/familier/steketid/data.sv.json | 2026-12-28 |
+| familie:steketid | Steketid: hvor lenge skal maten stekes? | guide-lang | `/steketid/` (13) | `/sv/tillagningstid/` (12) | `/da/stegetid/` (12) | `/en/cooking-times/` (16) | scripts/familier/steketid/ (mal-da.mjs, mal-en.mjs, mal-felles-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/steketid/data.da.json, scripts/familier/steketid/data.en.json, scripts/familier/steketid/data.nb.json, scripts/familier/steketid/data.sv.json | 2026-12-29 |
 | familie:ukemeny | Ukemenyer: sju middager med handleliste | guide-lang | `/ukemenyer/` (11) | `/sv/veckomenyer/` (11) | `/da/madplaner/` (11) | `/en/weekly-meal-plans/` (11) | scripts/familier/ukemeny/ (mal-da.mjs, mal-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/ukemeny/data.da.json, scripts/familier/ukemeny/data.en.json, scripts/familier/ukemeny/data.nb.json, scripts/familier/ukemeny/data.sv.json | 2026-12-16 |
 | omregner:lengde | Enhetsomregnere for lengde | omregner | `/verktoy/` (6) | `/sv/verktyg/` (6) | `/da/vaerktoejer/` (6) | `/en/tools/` (6) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-28 |
 | omregner:nav | Omregnernes samlesider og enhetsomregneren | omregner | `/verktoy/` (2) | `/sv/verktyg/` (2) | `/da/vaerktoejer/` (2) | `/en/tools/` (2) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-16 |
 | omregner:temperatur | Enhetsomregnere for temperatur | omregner | `/verktoy/` (2) | `/sv/verktyg/` (2) | `/da/vaerktoejer/` (2) | `/en/tools/` (2) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-28 |
 | omregner:vekt | Enhetsomregnere for vekt | omregner | `/verktoy/` (12) | `/sv/verktyg/` (12) | `/da/vaerktoejer/` (12) | `/en/tools/` (12) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-28 |
 | omregner:volum | Enhetsomregnere for volum | omregner | `/verktoy/` (182) | `/sv/verktyg/` (182) | `/da/vaerktoejer/` (156) | `/en/tools/` (110) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-28 |
-| blogg | Bloggen (indeks og artikler) | blogg, guide-lang | `/blogg/` (6) | `/sv/blogg/` (4) | `/da/blog/` (4) | `/en/blog/` (5) | blogg.mjs, blogg-kilde/ (artikler) | blogg-kilde/, scripts/blogg.mjs | 2026-12-16 |
+| blogg | Bloggen (indeks og artikler) | blogg, guide-lang | `/blogg/` (6) | `/sv/blogg/` (4) | `/da/blog/` (4) | `/en/blog/` (5) | blogg.mjs, blogg-kilde/ (artikler) | blogg-kilde/, scripts/blogg.mjs | 2026-12-29 |
 | hoytider | Høytidssider (USA) | guide-lang |  |  |  | `/en/holidays/` (7) | en-hoytider/ |  | 2026-12-27 |
 
 ## Hull
@@ -282,7 +282,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **da** (1)
 
-- https://matlyst-app.no/da/juleaften/ (2026-12-28)
+- https://matlyst-app.no/da/juleaften/ (2026-12-29)
 
 ### julebord
 
@@ -326,7 +326,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **da** (1)
 
-- https://matlyst-app.no/da/nytaarsmiddag/ (2026-12-28)
+- https://matlyst-app.no/da/nytaarsmiddag/ (2026-12-29)
 
 ### nyttarsmiddag
 
@@ -744,9 +744,9 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **nb** (20)
 
-- https://matlyst-app.no/airfryer/ (2026-12-28)
+- https://matlyst-app.no/airfryer/ (2026-12-29)
 - https://matlyst-app.no/airfryer/bacon/ (2026-12-28)
-- https://matlyst-app.no/airfryer/biff/ (2026-12-28)
+- https://matlyst-app.no/airfryer/biff/ (2026-12-29)
 - https://matlyst-app.no/airfryer/egg/ (2026-12-28)
 - https://matlyst-app.no/airfryer/fiskepinner/ (2026-12-28)
 - https://matlyst-app.no/airfryer/frossen-mat/ (2026-12-28)
@@ -771,17 +771,17 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/sv/airfryer/bacon/ (2026-12-28)
 - https://matlyst-app.no/sv/airfryer/bakad-potatis/ (2026-12-28)
 - https://matlyst-app.no/sv/airfryer/fiskpinnar/ (2026-12-28)
-- https://matlyst-app.no/sv/airfryer/flaskfile/ (2026-12-28)
+- https://matlyst-app.no/sv/airfryer/flaskfile/ (2026-12-29)
 - https://matlyst-app.no/sv/airfryer/gronsaker/ (2026-12-28)
 - https://matlyst-app.no/sv/airfryer/hamburgare/ (2026-12-28)
-- https://matlyst-app.no/sv/airfryer/hel-kyckling/ (2026-12-28)
+- https://matlyst-app.no/sv/airfryer/hel-kyckling/ (2026-12-29)
 - https://matlyst-app.no/sv/airfryer/klyftpotatis/ (2026-12-28)
 - https://matlyst-app.no/sv/airfryer/koka-agg/ (2026-12-28)
 - https://matlyst-app.no/sv/airfryer/kottbullar/ (2026-12-28)
-- https://matlyst-app.no/sv/airfryer/kycklingben/ (2026-12-28)
-- https://matlyst-app.no/sv/airfryer/kycklingfile/ (2026-12-28)
-- https://matlyst-app.no/sv/airfryer/kycklingvingar/ (2026-12-28)
-- https://matlyst-app.no/sv/airfryer/lax/ (2026-12-28)
+- https://matlyst-app.no/sv/airfryer/kycklingben/ (2026-12-29)
+- https://matlyst-app.no/sv/airfryer/kycklingfile/ (2026-12-29)
+- https://matlyst-app.no/sv/airfryer/kycklingvingar/ (2026-12-29)
+- https://matlyst-app.no/sv/airfryer/lax/ (2026-12-29)
 - https://matlyst-app.no/sv/airfryer/pommes-frites/ (2026-12-28)
 - https://matlyst-app.no/sv/airfryer/ugn-till-airfryer/ (2026-12-28)
 
@@ -789,13 +789,13 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 - https://matlyst-app.no/da/airfryer/ (2026-12-28)
 - https://matlyst-app.no/da/airfryer/aeg/ (2026-12-28)
-- https://matlyst-app.no/da/airfryer/andebryst/ (2026-12-28)
+- https://matlyst-app.no/da/airfryer/andebryst/ (2026-12-29)
 - https://matlyst-app.no/da/airfryer/bacon/ (2026-12-28)
-- https://matlyst-app.no/da/airfryer/flaeskesteg/ (2026-12-28)
+- https://matlyst-app.no/da/airfryer/flaeskesteg/ (2026-12-29)
 - https://matlyst-app.no/da/airfryer/frikadeller/ (2026-12-28)
-- https://matlyst-app.no/da/airfryer/hel-kylling/ (2026-12-28)
-- https://matlyst-app.no/da/airfryer/kyllingebryst/ (2026-12-28)
-- https://matlyst-app.no/da/airfryer/kyllingelaar/ (2026-12-28)
+- https://matlyst-app.no/da/airfryer/hel-kylling/ (2026-12-29)
+- https://matlyst-app.no/da/airfryer/kyllingebryst/ (2026-12-29)
+- https://matlyst-app.no/da/airfryer/kyllingelaar/ (2026-12-29)
 - https://matlyst-app.no/da/airfryer/laks/ (2026-12-28)
 - https://matlyst-app.no/da/airfryer/ovn-til-airfryer/ (2026-12-28)
 - https://matlyst-app.no/da/airfryer/pommes-frites/ (2026-12-28)
@@ -1180,70 +1180,70 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **nb** (22)
 
-- https://matlyst-app.no/kjernetemperatur/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/biff/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/cote-de-boeuf/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/culotte/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/entrecote/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/flankstek/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/kalkun/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/kjottdeig/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/kylling/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/laks/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/lammefilet/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/lammelar/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/oksefilet/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/roastbiff/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/svinefilet/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/svinenakke/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/svinestek/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/t-bone/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/tomahawk/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/torsk/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/wagyu/ (2026-12-28)
-- https://matlyst-app.no/kjernetemperatur/ytrefilet/ (2026-12-28)
+- https://matlyst-app.no/kjernetemperatur/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/biff/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/cote-de-boeuf/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/culotte/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/entrecote/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/flankstek/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/kalkun/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/kjottdeig/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/kylling/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/laks/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/lammefilet/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/lammelar/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/oksefilet/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/roastbiff/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/svinefilet/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/svinenakke/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/svinestek/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/t-bone/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/tomahawk/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/torsk/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/wagyu/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/ytrefilet/ (2026-12-29)
 
 **sv** (16)
 
-- https://matlyst-app.no/sv/innertemperatur/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/entrecote/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/flankstek/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/griskott/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/kalkon/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/kottfars/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/kyckling/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/notkott-och-lamm/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/oxfile/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/picanha/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/rostbiff/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/ryggbiff/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/t-bone/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/tomahawk/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/vila/ (2026-12-28)
-- https://matlyst-app.no/sv/innertemperatur/wagyu/ (2026-12-28)
+- https://matlyst-app.no/sv/innertemperatur/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/entrecote/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/flankstek/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/griskott/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/kalkon/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/kottfars/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/kyckling/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/notkott-och-lamm/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/oxfile/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/picanha/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/rostbiff/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/ryggbiff/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/t-bone/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/tomahawk/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/vila/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/wagyu/ (2026-12-29)
 
 **da** (20)
 
-- https://matlyst-app.no/da/kernetemperatur/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/and/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/bavette/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/boef/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/cote-de-boeuf/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/culotte/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/flaeskesteg/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/flanksteak/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/flat-iron-steak/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/hakket-koed/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/kalkun/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/kalv/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/kylling/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/lammekoelle/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/nakkesteg/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/oksefilet/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/roastbeef/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/svinemoerbrad/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/t-bone/ (2026-12-28)
-- https://matlyst-app.no/da/kernetemperatur/tomahawk/ (2026-12-28)
+- https://matlyst-app.no/da/kernetemperatur/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/and/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/bavette/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/boef/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/cote-de-boeuf/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/culotte/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/flaeskesteg/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/flanksteak/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/flat-iron-steak/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/hakket-koed/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/kalkun/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/kalv/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/kylling/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/lammekoelle/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/nakkesteg/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/oksefilet/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/roastbeef/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/svinemoerbrad/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/t-bone/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/tomahawk/ (2026-12-29)
 
 **en** (24)
 
@@ -1438,49 +1438,49 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **nb** (13)
 
-- https://matlyst-app.no/steketid/ (2026-12-28)
-- https://matlyst-app.no/steketid/bakt-potet/ (2026-12-28)
-- https://matlyst-app.no/steketid/egg/ (2026-12-28)
-- https://matlyst-app.no/steketid/hel-kylling/ (2026-12-28)
-- https://matlyst-app.no/steketid/kalkun/ (2026-12-28)
-- https://matlyst-app.no/steketid/kyllingfilet/ (2026-12-28)
-- https://matlyst-app.no/steketid/laks-i-ovn/ (2026-12-28)
-- https://matlyst-app.no/steketid/lammelar/ (2026-12-28)
-- https://matlyst-app.no/steketid/pinnekjott/ (2026-12-28)
-- https://matlyst-app.no/steketid/poteter-og-ris/ (2026-12-28)
-- https://matlyst-app.no/steketid/ribbe/ (2026-12-28)
-- https://matlyst-app.no/steketid/roastbiff/ (2026-12-28)
-- https://matlyst-app.no/steketid/svinestek/ (2026-12-28)
+- https://matlyst-app.no/steketid/ (2026-12-29)
+- https://matlyst-app.no/steketid/bakt-potet/ (2026-12-29)
+- https://matlyst-app.no/steketid/egg/ (2026-12-29)
+- https://matlyst-app.no/steketid/hel-kylling/ (2026-12-29)
+- https://matlyst-app.no/steketid/kalkun/ (2026-12-29)
+- https://matlyst-app.no/steketid/kyllingfilet/ (2026-12-29)
+- https://matlyst-app.no/steketid/laks-i-ovn/ (2026-12-29)
+- https://matlyst-app.no/steketid/lammelar/ (2026-12-29)
+- https://matlyst-app.no/steketid/pinnekjott/ (2026-12-29)
+- https://matlyst-app.no/steketid/poteter-og-ris/ (2026-12-29)
+- https://matlyst-app.no/steketid/ribbe/ (2026-12-29)
+- https://matlyst-app.no/steketid/roastbiff/ (2026-12-29)
+- https://matlyst-app.no/steketid/svinestek/ (2026-12-29)
 
 **sv** (12)
 
-- https://matlyst-app.no/sv/tillagningstid/ (2026-12-28)
-- https://matlyst-app.no/sv/tillagningstid/biff-i-panna/ (2026-12-28)
-- https://matlyst-app.no/sv/tillagningstid/flaskstek/ (2026-12-28)
-- https://matlyst-app.no/sv/tillagningstid/hel-kyckling/ (2026-12-28)
-- https://matlyst-app.no/sv/tillagningstid/julskinka/ (2026-12-28)
-- https://matlyst-app.no/sv/tillagningstid/kalkon/ (2026-12-28)
-- https://matlyst-app.no/sv/tillagningstid/koka-agg/ (2026-12-28)
-- https://matlyst-app.no/sv/tillagningstid/koka-potatis/ (2026-12-28)
-- https://matlyst-app.no/sv/tillagningstid/kycklingfile/ (2026-12-28)
-- https://matlyst-app.no/sv/tillagningstid/lammstek/ (2026-12-28)
-- https://matlyst-app.no/sv/tillagningstid/lax-i-ugn/ (2026-12-28)
-- https://matlyst-app.no/sv/tillagningstid/rostbiff/ (2026-12-28)
+- https://matlyst-app.no/sv/tillagningstid/ (2026-12-29)
+- https://matlyst-app.no/sv/tillagningstid/biff-i-panna/ (2026-12-29)
+- https://matlyst-app.no/sv/tillagningstid/flaskstek/ (2026-12-29)
+- https://matlyst-app.no/sv/tillagningstid/hel-kyckling/ (2026-12-29)
+- https://matlyst-app.no/sv/tillagningstid/julskinka/ (2026-12-29)
+- https://matlyst-app.no/sv/tillagningstid/kalkon/ (2026-12-29)
+- https://matlyst-app.no/sv/tillagningstid/koka-agg/ (2026-12-29)
+- https://matlyst-app.no/sv/tillagningstid/koka-potatis/ (2026-12-29)
+- https://matlyst-app.no/sv/tillagningstid/kycklingfile/ (2026-12-29)
+- https://matlyst-app.no/sv/tillagningstid/lammstek/ (2026-12-29)
+- https://matlyst-app.no/sv/tillagningstid/lax-i-ugn/ (2026-12-29)
+- https://matlyst-app.no/sv/tillagningstid/rostbiff/ (2026-12-29)
 
 **da** (12)
 
-- https://matlyst-app.no/da/stegetid/ (2026-12-28)
-- https://matlyst-app.no/da/stegetid/aeg/ (2026-12-28)
-- https://matlyst-app.no/da/stegetid/and/ (2026-12-28)
-- https://matlyst-app.no/da/stegetid/bagt-kartoffel/ (2026-12-28)
-- https://matlyst-app.no/da/stegetid/flaeskesteg/ (2026-12-28)
-- https://matlyst-app.no/da/stegetid/hel-kylling/ (2026-12-28)
-- https://matlyst-app.no/da/stegetid/kalkun/ (2026-12-28)
-- https://matlyst-app.no/da/stegetid/kyllingebryst/ (2026-12-28)
-- https://matlyst-app.no/da/stegetid/laks-i-ovn/ (2026-12-28)
-- https://matlyst-app.no/da/stegetid/lammekoelle/ (2026-12-28)
-- https://matlyst-app.no/da/stegetid/roastbeef/ (2026-12-28)
-- https://matlyst-app.no/da/stegetid/svinemoerbrad/ (2026-12-28)
+- https://matlyst-app.no/da/stegetid/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/aeg/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/and/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/bagt-kartoffel/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/flaeskesteg/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/hel-kylling/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/kalkun/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/kyllingebryst/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/laks-i-ovn/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/lammekoelle/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/roastbeef/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/svinemoerbrad/ (2026-12-29)
 
 **en** (16)
 
@@ -2360,14 +2360,14 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **sv** (4)
 
-- https://matlyst-app.no/sv/blogg/ (2026-12-08)
+- https://matlyst-app.no/sv/blogg/ (2026-12-29)
 - https://matlyst-app.no/sv/blogg/ar-agget-farskt/ (2026-12-08)
 - https://matlyst-app.no/sv/blogg/dubbla-recept/ (2026-12-08)
 - https://matlyst-app.no/sv/blogg/valj-receptapp/ (2026-11-21)
 
 **da** (4)
 
-- https://matlyst-app.no/da/blog/ (2026-12-08)
+- https://matlyst-app.no/da/blog/ (2026-12-29)
 - https://matlyst-app.no/da/blog/er-aegget-friskt/ (2026-12-08)
 - https://matlyst-app.no/da/blog/fordoble-opskrift/ (2026-12-08)
 - https://matlyst-app.no/da/blog/vaelg-opskriftsapp/ (2026-11-21)

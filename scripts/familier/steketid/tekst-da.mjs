@@ -317,7 +317,7 @@ export const TEKST = {
     ],
     faq: [
       ['Hvor længe skal laks have i ovnen?', `${h.k('mv-lakseside')} regner med ${h.t('tid', { ca: true })} ved ${h.t('temp')} varmluft for en lakseside på ${h.t('vaegt', { ca: true })}.`],
-      ['Hvilken kernetemperatur skal laks have?', `${h.k('mv-lakseside')} nævner ${h.t('kerne', { ca: true })} i den tykkeste del, hvis man vil have laksen grundigt gennemtilberedt. Vi har ikke fundet et tal fra Fødevarestyrelsen for laks.`],
+      ['Hvilken kernetemperatur skal laks have?', `${h.k('mv-lakseside')} nævner ${h.t('kerne', { ca: true })} i den tykkeste del, hvis man vil have laksen grundigt gennemtilberedt. ${h.k('fvst-fiskevarer')} skriver i sin vejledning til virksomheder, at varmebehandling til over 60 °C i et minut dræber de fleste parasitter.`],
       ['Hvordan ved man, at laksen er færdig?', h.s('flager')],
     ],
     andre: [[AF + 'laks/', 'Laks i airfryer'], [HVOR + 'fisk/', 'Hvor meget fisk pr. person?']],

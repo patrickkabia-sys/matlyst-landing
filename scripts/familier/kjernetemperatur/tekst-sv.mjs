@@ -131,7 +131,7 @@ export const TEKST = {
     faq: [
       ['Vilken innertemperatur ska nötkött ha för medium?', `${h.k('sktemp')} anger ${h.t('medium')}.`],
       ['Vilken innertemperatur ska lamm ha?', `${h.k('sktemp')} anger samma temperaturer för lamm som för nötkött: rare ${h.t('rare')}, medium ${h.t('medium')} och genomstekt ${h.t('genomstekt')}.`],
-      ['Kan man äta rosastekt kött?', `${h.s('rosa')}`],
+      ['Kan man äta rosastekt kött?', `Till gravida och personer med kraftigt nedsatt immunförsvar skriver Livsmedelsverket: ${h.s('lmv-toxo')} Svenskt Kött skriver för grillat kött: ${h.s('rosa')}`],
     ],
     soster: I('gris', 'Innertemperatur griskött'),
     andre: [I('entrecote', 'Innertemperatur entrecôte'), I('t-bone', 'Innertemperatur T-bone'), I('tomahawk', 'Innertemperatur tomahawk'), I('wagyu', 'Innertemperatur wagyu'), I('vila', 'Vila och eftervärme'), I('kottfars', 'Innertemperatur köttfärs')],
@@ -172,6 +172,8 @@ const OVERSIKT = {
 export function nav({ data, rader, sti, h, p, esc }) {
   const kyl = h(rader.find((r) => r.id === 'kylling'));
   const fars = h(rader.find((r) => r.id === 'kjottdeig'));
+  // Fisksitatet ligger på nötraden, siden fisk ikke har egen rad.
+  const nots = h(rader.find((r) => r.id === 'not-og-lamm'));
   const radene = rader.map((r) => {
     const x = h(r);
     const [etikett, felt] = OVERSIKT[r.id];
@@ -189,7 +191,7 @@ export function nav({ data, rader, sti, h, p, esc }) {
         `${fars.k('sktemp')} anger att köttfärs ska vara genomstekt, till ${fars.t('fars')} innertemperatur.`,
       ])}`,
       `<h2>Siffror för varje sort</h2><p>Välj en sort för alla siffror, reglerna bakom dem och källorna. Källan står i sista kolumnen.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Innertemperatur"><table class="sprik"><thead><tr><th scope="col">Sort</th><th scope="col">Vad</th><th scope="col">Siffra</th><th scope="col">Källa</th></tr></thead><tbody>${radene}</tbody></table></div>`,
-      '<h2>Varor som inte finns här</h2><p>Vi anger bara en siffra när vi har hittat den på en svensk källsida. För fisk har vi inte hittat någon siffra hos en svensk myndighet eller branschorganisation, så fisk har ingen egen sida.</p>',
+      `<h2>Varor som inte finns här</h2><p>Vi anger bara en siffra när vi har hittat den på en svensk källsida. Fisk har ingen egen sida här. Om parasiter i fisk: ${nots.s('lmv-parasit')}</p>`,
       '<div class="related"><h2>Läs också</h2><ul><li><a href="/sv/hallbarhet/">Hur länge håller maten i kylen?</a></li><li><a href="/sv/frysa/">Kan man frysa det?</a></li><li><a href="/sv/tillagningstid/">Tillagningstider: hur länge ska maten vara i ugnen?</a></li><li><a href="/sv/airfryer/">Airfryer: tid och temperatur</a></li><li><a href="/sv/hur-mycket-per-person/">Hur mycket mat per person?</a></li></ul></div>',
     ].join('\n'),
     faqTittel: 'Frågor om innertemperatur',
