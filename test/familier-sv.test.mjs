@@ -9,7 +9,7 @@ import { FAMILIER, familieGrupper, familieSider } from '../scripts/familier/regi
 import { synligTekst, tallUtenforData } from './hjelp/familievakt.mjs';
 
 const ROT = { holdbarhet: 'hallbarhet/', frysing: 'frysa/', kjernetemperatur: 'innertemperatur/' };
-const ANTALL = { holdbarhet: 10, frysing: 11, kjernetemperatur: 6 };
+const ANTALL = { holdbarhet: 10, frysing: 11, kjernetemperatur: 15 };
 const FAM = Object.keys(ROT);
 const familie = (id) => FAMILIER.find((f) => f.id === id);
 const data = (id) => lesData(fileURLToPath(familie(id).mappe), 'sv');

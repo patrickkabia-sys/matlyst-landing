@@ -70,7 +70,7 @@ export function hjelpere(rad, data, brukt = new Set()) {
   };
   /** Kildelinje under en tabell. */
   const note = (id) => `<p><small>Source: ${k(id)}, “${esc(data.kilder[id].navn)}”. Accessed ${engelskDato(data.kilder[id].hentet)}.</small></p>`;
-  return { t, n, k, kp, s, note, brukt };
+  return { t, n, k, kp, s, note, brukt, rad };
 }
 
 function kildeliste(data, brukt) {

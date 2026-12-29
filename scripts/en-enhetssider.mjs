@@ -1,6 +1,6 @@
 // Enhetsomregnere på engelsk: én side per enhetspar (ml til dl, cups til ml, °F til °C osv.) pluss en hub.
 // Hver side har en kalkulator (site.js), en tabell, formel, kjøkkennotat, en grunn til å bruke Matlyst og lenker til beslektede omregninger.
-import { ENHETER, allePar, enhetsKort, kortSetning, konverter, ordVed, parSti, parSlug, tall, tittelOgH1 } from './enheter.mjs';
+import { ENHETER, beskrivelseMedSvar, kortSvarSetning, allePar, enhetsKort, kortSetning, konverter, ordVed, parSti, parSlug, tall, tittelOgH1 } from './enheter.mjs';
 import { verktoyEyebrow } from './verktoy-samle.mjs';
 import { animasjon, byggLese, skjerm } from './rik-sider.mjs';
 
@@ -151,10 +151,10 @@ export function sideForPar(fra, til) {
   ];
   return {
     title,
-    description: `Convert ${F.fl} to ${T.fl} with a free calculator. ${kortSvar}. Includes a conversion chart, the formula, and kitchen tips.`,
+    description: beskrivelseMedSvar(kortSvarSetning('en', fra, til), `Convert ${F.fl} to ${T.fl} with a free calculator. Includes a conversion chart, the formula, and kitchen tips.`, kortSvar),
     eyebrow: verktoyEyebrow('en', 'Unit converter'),
     h1,
-    lead: `${stor(F.fl)} to ${T.fl}, with a chart, the formula, and what to watch for in a recipe.`,
+    lead: `${kortSvarSetning('en', fra, til)} ${stor(F.fl)} to ${T.fl}, with a chart, the formula, and what to watch for in a recipe.`,
     forst: 'Type an amount, pick the units, and read the answer.',
     stegTittel: `How to convert ${F.fl} to ${T.fl}`,
     steg: [['Enter the amount', `Type the number of ${F.fl}.`], ['Check the units', `Make sure From is ${F.fl} and To is ${T.fl}.`], ['Read the answer', `The result appears as you type: ${kortSvar}.`]],

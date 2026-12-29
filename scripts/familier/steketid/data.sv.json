@@ -33,7 +33,7 @@
     "skjul": {
       "navn": "Allt du vill veta om julskinka",
       "utgiver": "Svenskt Kött",
-      "aar": 2026,
+      "aar": 2025,
       "adresse": "https://svensktkott.se/aktuellt/allt-du-vill-veta-om-julskinka/",
       "hentet": "2026-11-21"
     },
@@ -68,7 +68,7 @@
     "skskink": {
       "navn": "Skinkstekens hemlighet: ljuvlig fläskstek i ugn",
       "utgiver": "Svenskt Kött",
-      "aar": 2026,
+      "aar": 2020,
       "adresse": "https://svensktkott.se/blogg/skinkstekens-hemlighet-ljuvlig-flaskstek-i-ugn/",
       "hentet": "2026-11-21"
     },
@@ -124,6 +124,12 @@
       "kontrollert": "2026-11-21",
       "oppdatert": "2026-11-21",
       "tall": {
+        "sf-start-temp": {
+          "verdi": 250,
+          "enhet": "°C",
+          "kilde": "sfjul",
+          "merknad": "Sätt ugnen på 250 grader med varmluft."
+        },
         "sf-start": {
           "verdi": 20,
           "enhet": "minuter",

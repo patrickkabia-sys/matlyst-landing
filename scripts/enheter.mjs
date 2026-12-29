@@ -158,6 +158,21 @@ export function kortSetning(lang, fra, til) {
   return `${presisTekst(start, 4, { komma })} ${ordI(lang, fra, start === 1)} = ${svar} ${ordI(lang, til, svar === '1')}`;
 }
 
+/** Første setning under h1 på en enhetsomregner: regnestykket kortet viser, «1 cl = 10 ml.». */
+export function kortSvarSetning(lang, fra, til) {
+  return `${kortSetning(lang, fra, til)}.`;
+}
+
+/** Beskrivelsen med svaret først: resten av den gamle beskrivelsen, uten regnestykket, så langt 160 tegn holder. */
+export function beskrivelseMedSvar(svar, beskrivelse, regnestykke) {
+  let ut = svar;
+  for (const s of beskrivelse.replace(`: ${regnestykke}.`, '.').split(/(?<=[.!?])\s+(?=[A-ZÆØÅÄÖ0-9°])/u).filter((x) => !x.includes(regnestykke))) {
+    if (ut.length + 1 + s.length > 160) break;
+    ut = `${ut} ${s}`;
+  }
+  return ut;
+}
+
 /**
  * Ferdig kalkulatorkort (form.kalk, data-kalk="enhet") for en enhetsomregner: enhetene i gruppen til `fra` (eller `ids`, for samlesidene),
  * uten varerad. Mengden står ved bytte, svaret har fire gjeldende sifre, og temperatur er affin og kan være negativ. Engelsk tar brøker.

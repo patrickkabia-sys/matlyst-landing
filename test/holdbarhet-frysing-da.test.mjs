@@ -11,13 +11,13 @@ import { NORSKE_RESTORD } from './hjelp/restord.mjs';
 import { synligTekst, tallUtenforData } from './hjelp/familievakt.mjs';
 
 const ROT = { holdbarhet: 'holdbarhed/', frysing: 'kan-man-fryse/', kjernetemperatur: 'kernetemperatur/' };
-const ANTALL = { holdbarhet: 11, frysing: 9, kjernetemperatur: 13 };
+const ANTALL = { holdbarhet: 11, frysing: 9, kjernetemperatur: 20 };
 const FAM = Object.keys(ROT);
 const familie = (id) => FAMILIER.find((f) => f.id === id);
 const data = (id) => lesData(fileURLToPath(familie(id).mappe), 'da');
 const mal = (id) => import(new URL('mal-da.mjs', familie(id).mappe));
 const sider = async (id) => Object.entries(await familieSider('da', [familie(id)]));
-const DOMENER = /^https:\/\/(?:www\.)?(?:foedevarestyrelsen\.dk|taenk\.dk|madensverden\.dk|voresmad\.dk|teknologisk\.dk|arla\.dk)\//u;
+const DOMENER = /^https:\/\/(?:www\.)?(?:foedevarestyrelsen\.dk|taenk\.dk|madensverden\.dk|voresmad\.dk|teknologisk\.dk|arla\.dk|danishcrown\.com)\//u;
 
 /** Brudd: sifrene i verdien står ikke som tall i sitatet. */
 export const verdiManglerISitat = (t) => (t.merknad ? [Math.abs(t.verdi)].filter((v) => !new RegExp(`(?<![\\d])${String(v).replace('.', '[.,]')}(?![\\d])`, 'u').test(t.merknad)) : [t.verdi]);

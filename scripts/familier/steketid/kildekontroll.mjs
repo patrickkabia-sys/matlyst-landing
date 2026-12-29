@@ -8,10 +8,10 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validerData } from '../felles.mjs';
 
-const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', nbsp: ' ', shy: '' };
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', nbsp: ' ', shy: '', deg: '°', aring: 'å', oslash: 'ø', aelig: 'æ', eacute: 'é', ocirc: 'ô', auml: 'ä', ouml: 'ö', ndash: '–', mdash: '—', frac12: '½' };
 const avkod = (s) => s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/giu, (hel, e) => {
   if (e[0] === '#') return String.fromCodePoint(e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : Number(e.slice(1)));
-  return ENT[e.toLowerCase()] ?? hel;
+  return ENT[e] ?? (/^[A-Z]/u.test(e) ? ENT[e.toLowerCase()]?.toUpperCase() : undefined) ?? hel;
 });
 
 /** Kildesidens HTML som én linje tekst, med tabellceller skilt med « | ». */

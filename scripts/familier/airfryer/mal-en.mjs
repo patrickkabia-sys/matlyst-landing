@@ -88,7 +88,7 @@ const faqSkjema = (faq) => ({
 // Appen på sidene. Overskriftene er valgt så app-bevis.mjs legger skjermbilder under dem (plan og cook mode), og ingen andre overskrifter treffer regelene.
 const APP = (tekst) => [
   ['Put dinner on your meal plan', `${p(esc(tekst))}${p('Matlyst saves recipes from the web, puts them on your meal plan, and builds one grocery list from them.')}`],
-  ['Cook with step-by-step timers', p('Cook mode in Matlyst shows one step at a time and suggests a timer when a step mentions a time. The times on this page are a place to start, not a replacement for your recipe.')],
+  ['Cook with step-by-step timers', p('Cook mode in Matlyst turns the steps into a checklist and suggests a timer when a step mentions a time. The times on this page are a place to start, not a replacement for your recipe.')],
 ];
 
 const SKJELETT = { stegTittel: 'How to read the times', forst: '', alternativ: '', grense: '', seksjoner: [], cta: 'Plan your dinners in Matlyst', steg: [['Pick a source', 'Every time has a source and a year, side by side where the sources disagree.']] };

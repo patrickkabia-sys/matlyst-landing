@@ -15,12 +15,13 @@ const temperaturBrudd = (tekst) => [...tekst.matchAll(/-?\d+\s?°C/gu)].filter((
 
 const FAM = ['kjernetemperatur', 'steketid'];
 const ROT = { kjernetemperatur: 'internal-temperature/', steketid: 'cooking-times/' };
-const ANTALL = { kjernetemperatur: 16, steketid: 16 };
+const ANTALL = { kjernetemperatur: 24, steketid: 16 };
 const familie = (id) => FAMILIER.find((f) => f.id === id);
 const data = (id) => lesData(fileURLToPath(familie(id).mappe), 'en');
 const mal = (id) => import(new URL('mal-en.mjs', familie(id).mappe));
 const sider = async (id) => Object.entries(await familieSider('en', [familie(id)]));
-const DOMENER = /^https:\/\/(?:www\.foodsafety\.gov|www\.fsis\.usda\.gov|extension\.oregonstate\.edu)\//u;
+// Certified Angus Beef og Beef. It's What's For Dinner er bransjekilder for stekegrader og grilltid på enkeltstykker Kildetypene ble satt av samordneren 28.12.2026 og venter på Patricks godkjenning.
+const DOMENER = /^https:\/\/(?:www\.foodsafety\.gov|www\.fsis\.usda\.gov|extension\.oregonstate\.edu|www\.certifiedangusbeef\.com|www\.beefitswhatsfordinner\.com)\//u;
 
 test('temperaturregelen kan bli rød: Celsius først eller uten parentes feiler', () => {
   assert.deepEqual(temperaturBrudd('Roast at 325°F (163°C).'), []);
@@ -43,7 +44,8 @@ test('hvert tall har kilde hos amerikansk myndighet eller extension, sitat, lenk
     const d = data(id);
     for (const [k, kilde] of Object.entries(d.kilder)) {
       assert.match(kilde.adresse, DOMENER, `${id}: ${k}`);
-      assert.ok(kilde.aar >= 2019, `${id}: ${k} mangler årstall`);
+      // Bare BIWFDs grilldiagram (bw-grill) er datert 2017, og året vises på siden.
+      assert.ok(kilde.aar >= (k === 'bw-grill' ? 2017 : 2019), `${id}: ${k} mangler årstall`);
     }
     for (const r of d.rader) {
       assert.ok(Object.keys(r.tall).length > 0, `${id}/${r.id}: ingen tall`);

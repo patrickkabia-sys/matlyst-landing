@@ -56,7 +56,8 @@ export function hjelpere(rad, data, brukt = new Set()) {
     const verdi = rad.tekst?.[id];
     if (!verdi) throw new Error(`${rad.id}: sitatet «${id}» finnes ikke i datafila`);
     const [kilde, ...rest] = verdi.split('|');
-    return `”${esc(rest.join('|'))}” (${kp(kilde)})`;
+    // Kildene skriver iblant ringtegn (˚, º) for grader; på siden står det alltid °.
+    return `”${esc(rest.join('|').replace(/[º˚](?=\s?[CF]\b)/gu, '°'))}” (${kp(kilde)})`;
   };
   return { t, n, k, kp, s, brukt };
 }

@@ -12,7 +12,10 @@ const INGEN_FVST = (h, navn, ...ider) => `Vi fandt ingen kernetemperatur for ${n
 const MAAL = (h) => `Om at måle skriver ${h.k('mv-kerne')}: ${h.s('tykkeste', { med: false })}`;
 const HELE = 'Tallene for hele kødstykker viser den ønskede stegegrad, ikke en sikkerhedsgrænse for alle.';
 
+import { OVERSIKT_STYKKER, STYKKER } from './stykker-da.mjs';
+
 export const TEKST = {
+  ...STYKKER,
   kylling: (h) => ({
     ord: 'kylling',
     title: 'Kernetemperatur kylling',
@@ -167,7 +170,7 @@ export const TEKST = {
       ['Hvilken kernetemperatur har en medium bøf?', `${h.k('mv-kerne')} skriver ${h.t('medium')} for medium.`],
       ['Hvilken kernetemperatur har en gennemstegt bøf?', `${h.k('mv-kerne')} skriver ${h.t('gennem')} for gennemstegt.`],
     ],
-    andre: [K('oksefilet', 'Kernetemperatur oksefilet'), K('roastbeef', 'Kernetemperatur roastbeef')],
+    andre: [K('t-bone', 'Kernetemperatur t-bone'), K('tomahawk', 'Kernetemperatur tomahawk'), K('cote-de-boeuf', 'Kernetemperatur côte de boeuf'), K('oksefilet', 'Kernetemperatur oksefilet'), K('roastbeef', 'Kernetemperatur roastbeef')],
   }),
 
   roastbiff: (h) => ({
@@ -220,7 +223,7 @@ export const TEKST = {
     title: 'Kernetemperatur lammekølle',
     h1: 'Kernetemperatur lammekølle',
     description: `Lammekølle er rosa ved ${h.t('rosa')} og medium ved ${h.t('medium')}, skriver ${h.k('mv-kerne')}. Lammeskank og lammebov står med ${h.t('skank')}.`,
-    lead: `${h.k('mv-kerne')} skriver ${h.t('rosa')} for rosa lammekølle og ${h.t('medium')} for medium. Lammekrone og lammeculotte står med ${h.t('krone')}, og lammeskank og lammebov med ${h.t('skank')}.`,
+    lead: `${h.k('mv-kerne')} skriver ${h.t('rosa')} for rosa lammekølle og ${h.t('medium')} for medium. Lammekrone og lammeculotte står med ${h.t('krone')}, og lammeskank og lammebov med ${h.t('skank')} hos ${h.k('mv-kerne')}.`,
     kilder: [
       INGEN_FVST(h, 'lam', 'mv-kerne'),
       `Madens Verden skriver: ${h.s('hele', { med: false })}`,
@@ -264,13 +267,14 @@ export const TEKST = {
     ord: 'hakket kød',
     title: 'Kernetemperatur hakket kød og hakkebøf',
     h1: 'Kernetemperatur hakket kød og hakkebøf',
-    description: `Hakkebøf er gennemstegt ved en kernetemperatur på minimum ${h.t('fvst')}, skriver ${h.k('fvst-varm')}. Landbrug & Fødevarer skriver ${h.t('lf-hakket')}.`,
-    lead: `${h.k('fvst-varm')} skriver, at hakkebøffen er helt gennemstegt, når den er gennemvarm med en kernetemperatur på minimum ${h.t('fvst')}. ${h.k('mv-kerne')} skriver ${h.t('min75')} for hakket kød, og ${h.k('lf-stegning')} skriver ${h.t('lf-hakket')}. Tallene er ikke ens, og her står alle tre.`,
+    description: `En hakkebøf er gennemstegt ved en kernetemperatur på mindst ${h.t('fvst')}, ifølge Fødevarestyrelsen. Her er også de andre danske tal for hakket kød.`,
+    lead: `En hakkebøf er gennemstegt ved en kernetemperatur på mindst ${h.t('fvst')}, ifølge Fødevarestyrelsen.`,
     kilder: [
       `Fødevarestyrelsen skriver om hakket kød: ${h.s('bakterier', { med: false })}`,
       `Styrelsen skriver også: ${h.s('frikadeller', { med: false })}`,
       `${h.k('fvst-varm')} skriver, at bakterier kan vokse, hvis temperaturen kommer under ${h.t('under65')}.`,
       `Landbrug & Fødevarer skriver: ${h.s('lf-gennem', { med: false })}`,
+      `${h.k('mv-kerne')} skriver ${h.t('min75')} for hakket kød, og ${h.k('lf-stegning')} skriver ${h.t('lf-hakket')}. Tallene er ikke ens, og her står alle tre.`,
       `Madens Verden skriver ved hakkebøf, at man ikke kan gå efter farven alene.`,
     ],
     tabell: {
@@ -288,6 +292,7 @@ export const TEKST = {
 };
 
 const OVERSIKT = {
+  ...OVERSIKT_STYKKER,
   kylling: [['Kylling, gennemstegt', 'hel']],
   kalkun: [['Kalkun, gennemstegt', 'hel']],
   and: [['And, gennemstegt', 'hel']],

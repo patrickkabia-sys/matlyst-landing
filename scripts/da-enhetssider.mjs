@@ -1,7 +1,7 @@
 // Enhedsomregnere på dansk: én side pr. enhedspar (ml til dl, cup til ml, °F til °C osv.) plus en hub.
 // Samme motor som den engelske (en-enhetssider.mjs), men med danske tekster, dansk decimalkomma
 // og danske husholdningsmål (1 tsk = 5 ml, 1 spsk = 15 ml, 1 dl = 100 ml).
-import { ENHETER, allePar, enheterFor, enhetsKort, kortSetning, konverter, ordVed, parSti, tall, tittelOgH1 } from './enheter.mjs';
+import { ENHETER, beskrivelseMedSvar, kortSvarSetning, allePar, enheterFor, enhetsKort, kortSetning, konverter, ordVed, parSti, tall, tittelOgH1 } from './enheter.mjs';
 import { verktoyEyebrow } from './verktoy-samle.mjs';
 import { byggLese } from './rik-sider.mjs';
 
@@ -241,10 +241,10 @@ export function sideForPar(fra, til) {
   ];
   return {
     title,
-    description: beskrivelse(F, T, kortSvar),
+    description: beskrivelseMedSvar(kortSvarSetning('da', fra, til), beskrivelse(F, T, kortSvar), kortSvar),
     eyebrow: verktoyEyebrow('da', 'Enhedsomregner'),
     h1,
-    lead: `${stor(F.fl)} til ${T.fl} med tabel, formel og det, du skal være opmærksom på i en opskrift.`,
+    lead: `${kortSvarSetning('da', fra, til)} ${stor(F.fl)} til ${T.fl} med tabel, formel og det, du skal være opmærksom på i en opskrift.`,
     forst: 'Skriv en mængde, vælg enhederne, og aflæs svaret.',
     stegTittel: `Sådan regner du ${F.fl} om til ${T.fl}`,
     steg: [['Skriv mængden', `Skriv antallet af ${F.fl}.`], ['Tjek enhederne', `Sørg for, at Fra er ${F.fl}, og at Til er ${T.fl}.`], ['Aflæs svaret', `Resultatet vises, mens du skriver: ${kortSvar}.`]],

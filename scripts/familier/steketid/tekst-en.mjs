@@ -64,7 +64,7 @@ export const TEKST = {
     title: 'How long to cook a turkey breast, by weight',
     h1: 'How long does a turkey breast take to cook?',
     description: `A whole turkey breast of ${h.t('a1w')} takes ${h.t('a1t')} at ${h.t('ovn')}. A breast half of ${h.t('hw')} takes ${h.t('ht')}. Times from ${h.k('fsis-turkey')}.`,
-    lead: `A whole turkey breast of ${h.t('a1w')} takes ${h.t('a1t')} in a ${h.t('ovn')} oven, says ${h.k('fsis-turkey')}. The breast is done at ${h.t('min')}.`,
+    lead: `A whole turkey breast of ${h.t('a1w')} takes ${h.t('a1t')} in a ${h.t('ovn')} oven, says ${h.k('fsis-turkey')}. The breast is safe at ${h.t('min')}.`,
     blokker: [
       ['The FSIS times for turkey breast', tabell({
         tittel: 'Turkey breast roasting times',
@@ -89,8 +89,8 @@ export const TEKST = {
     ord: 'turkey legs',
     title: 'How long to cook turkey legs, thighs, and wings',
     h1: 'How long do turkey drumsticks, thighs, and wings take?',
-    description: `Turkey drumsticks take ${h.t('ds')}, thighs take ${h.t('ts')}, and wings take ${h.t('vs')} at ${h.t('ovn')}, says ${h.k('fsis-turkey')}. All parts are done at ${h.t('min')}.`,
-    lead: `FSIS gives times for turkey parts at ${h.t('ovn')}: drumsticks ${h.t('ds')}, thighs ${h.t('ts')}, and wings ${h.t('vs')}. Each part is done at ${h.t('min')}.`,
+    description: `Turkey drumsticks take ${h.t('ds')}, thighs take ${h.t('ts')}, and wings take ${h.t('vs')} at ${h.t('ovn')}, says ${h.k('fsis-turkey')}. All parts are safe at ${h.t('min')}.`,
+    lead: `FSIS gives times for turkey parts at ${h.t('ovn')}: drumsticks ${h.t('ds')}, thighs ${h.t('ts')}, and wings ${h.t('vs')}. Each part is safe at ${h.t('min')}.`,
     blokker: [
       ['The FSIS times for turkey parts', tabell({
         tittel: 'Turkey parts roasting times',
@@ -215,7 +215,7 @@ export const TEKST = {
     title: 'How long to cook roast beef: minutes per pound',
     h1: 'How long does it take to cook roast beef?',
     description: `A bone-in rib roast takes ${h.t('ribt')} at ${h.t('ovn')}. Round or rump roast takes ${h.t('rt')}. FSIS times for rib roast, round roast, and tenderloin.`,
-    lead: `A bone-in rib roast of ${h.t('ribw')} takes ${h.t('ribt')} at ${h.t('ovn')}, says ${h.k('fsis-beef')}. A round or rump roast takes ${h.t('rt')}. Roast beef is safe at ${h.t('min')}.`,
+    lead: `A bone-in rib roast of ${h.t('ribw')} takes ${h.t('ribt')} at ${h.t('ovn')}, says ${h.k('fsis-beef')}. A round or rump roast takes ${h.t('rt')}. Roast beef is safe at ${h.t('min')} with a rest of at least ${h.t('hvile')}.`,
     blokker: [
       ['Times from the beef page', tabell({
         tittel: 'Beef roast times, FSIS beef page',
@@ -245,7 +245,7 @@ export const TEKST = {
     title: 'How long to cook a pork roast: minutes per pound',
     h1: 'How long does it take to cook a pork roast?',
     description: `A pork loin roast takes ${h.t('lt')} at ${h.t('ovn')}, and a Boston butt takes ${h.t('bt')}. FSIS times for loin, crown roast, fresh ham, tenderloin, and ribs.`,
-    lead: `${h.k('fsis-pork')} gives ${h.t('lt')} for a loin roast of ${h.t('lw')} at ${h.t('ovn')}. A Boston butt takes ${h.t('bt')}. Pork is done at ${h.t('min')} with a rest.`,
+    lead: `${h.k('fsis-pork')} gives ${h.t('lt')} for a loin roast of ${h.t('lw')} at ${h.t('ovn')}. A Boston butt takes ${h.t('bt')}. Pork is safe at ${h.t('min')} with a rest.`,
     blokker: [
       ['Roasting times at 350°F', tabell({
         tittel: 'Pork roasting times, FSIS pork page',
@@ -279,7 +279,7 @@ export const TEKST = {
     title: 'How long to roast a whole chicken, by size',
     h1: 'How long does it take to roast a whole chicken?',
     description: `A whole broiler-fryer of ${h.t('bw')} takes ${h.t('bt')} at ${h.t('ovn')}. A roasting hen of ${h.t('hw')} takes ${h.t('ht')}. FSIS times by bird, with a thermometer rule.`,
-    lead: `A whole broiler-fryer of ${h.t('bw')} takes ${h.t('bt')} at ${h.t('ovn')}, per ${h.k('fsis-chicken')}. A bigger roasting hen takes ${h.t('ht')}. The chicken is done at ${h.t('min')}.`,
+    lead: `A whole broiler-fryer of ${h.t('bw')} takes ${h.t('bt')} at ${h.t('ovn')}, per ${h.k('fsis-chicken')}. A bigger roasting hen takes ${h.t('ht')}. The chicken is safe at ${h.t('min')}.`,
     blokker: [
       ['The FSIS chart for whole birds', tabell({
         tittel: 'Whole chicken roasting times at 350°F',
@@ -334,7 +334,7 @@ export const TEKST = {
     title: 'How long to cook chicken thighs, drumsticks, and wings',
     h1: 'How long do chicken thighs, drumsticks, and wings take?',
     description: `Chicken legs or thighs take ${h.t('lt')} at ${h.t('ovn')}, drumsticks take ${h.t('dt')}, and wings take ${h.t('vt')}. The FSIS chart, with simmering and grilling times.`,
-    lead: `${h.k('fsis-chicken')} gives roasting times at ${h.t('ovn')}: legs or thighs ${h.t('lt')}, drumsticks ${h.t('dt')}, and wings ${h.t('vt')}. Each is done at ${h.t('min')}.`,
+    lead: `${h.k('fsis-chicken')} gives roasting times at ${h.t('ovn')}: legs or thighs ${h.t('lt')}, drumsticks ${h.t('dt')}, and wings ${h.t('vt')}. Each is safe at ${h.t('min')}.`,
     blokker: [
       ['The FSIS chart', tabell({
         tittel: 'Chicken legs, drumsticks, and wings',
@@ -360,7 +360,7 @@ export const TEKST = {
     title: 'How long to cook a leg of lamb: minutes per pound',
     h1: 'How long does it take to cook a leg of lamb?',
     description: `A bone-in leg of lamb of ${h.t('aw')} takes ${h.t('at')} at ${h.t('ovn')}. Boneless takes ${h.t('ct')}. FSIS times for leg, shoulder, crown roast, and chops.`,
-    lead: `${h.k('fsis-lamb')} gives ${h.t('at')} for a bone-in leg of lamb of ${h.t('aw')} at ${h.t('ovn')}. A boneless rolled leg takes ${h.t('ct')}. Lamb is done at ${h.t('min')}.`,
+    lead: `${h.k('fsis-lamb')} gives ${h.t('at')} for a bone-in leg of lamb of ${h.t('aw')} at ${h.t('ovn')}. A boneless rolled leg takes ${h.t('ct')}. Lamb is safe at ${h.t('min')} with a rest of at least ${h.t('hvile')}.`,
     blokker: [
       ['The FSIS roasting times', tabell({
         tittel: 'Lamb roasting times at 325°F',
@@ -416,7 +416,7 @@ export const TEKST = {
     title: 'How long to cook corned beef: oven, stove, slow cooker',
     h1: 'How long does it take to cook corned beef?',
     description: `FSIS gives ${h.t('perlb')} per pound for corned beef in the oven or on the stove, and ${h.t('sakte')} in a slow cooker on low. Oven bag, microwave, and a pink-color note.`,
-    lead: `In the oven or on the stove, allow about ${h.t('perlb')} per pound. In a slow cooker, ${h.k('fsis-corned')} says ${h.t('sakte')} on low or ${h.t('sakteh')} on high. Raw corned beef is done at ${h.t('min')}.`,
+    lead: `In the oven or on the stove, allow about ${h.t('perlb')} per pound. In a slow cooker, ${h.k('fsis-corned')} says ${h.t('sakte')} on low or ${h.t('sakteh')} on high. Raw corned beef is safe at ${h.t('min')} with a rest of at least ${h.t('hvile3')}.`,
     blokker: [
       ['The methods in one table', tabell({
         tittel: 'Corned beef cooking methods',
@@ -444,7 +444,7 @@ export const TEKST = {
     title: 'How long to cook brisket, chuck roast, and short ribs',
     h1: 'How long does it take to braise a brisket or chuck roast?',
     description: `FSIS gives ${h.t('bt')} for a chuck roast or brisket of ${h.t('bw')}, braised at ${h.t('bov')}, and ${h.t('gryte')} for beef stew meat. Short ribs, and the safe temperature.`,
-    lead: `${h.k('fsis-beef')} gives ${h.t('bt')} for a chuck roast or brisket of ${h.t('bw')}, braised at ${h.t('bov')}. Beef stew meat simmers ${h.t('gryte')}. The roast is safe at ${h.t('min')}.`,
+    lead: `${h.k('fsis-beef')} gives ${h.t('bt')} for a chuck roast or brisket of ${h.t('bw')}, braised at ${h.t('bov')}. Beef stew meat simmers ${h.t('gryte')}. The roast is safe at ${h.t('min')} with a rest of at least ${h.t('hvile')}.`,
     blokker: [
       ['The FSIS times for braised beef', tabell({
         tittel: 'Braised and simmered beef',

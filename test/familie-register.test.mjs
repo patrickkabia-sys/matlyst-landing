@@ -134,7 +134,7 @@ test('registeret virker uten zod så lenge ingen familie leses, og sier fra tyde
   const mappe = mkdtempSync(join(tmpdir(), 'familie-uten-zod-'));
   try {
     mkdirSync(join(mappe, 'familier'));
-    for (const f of ['register.mjs', 'felles.mjs']) copyFileSync(new URL(`../scripts/familier/${f}`, import.meta.url), join(mappe, 'familier', f));
+    for (const f of ['register.mjs', 'felles.mjs', 'svar-forst.mjs', 'svar-snudd.mjs', 'sporsmal-regler.mjs', 'svar-omskrevet.mjs', 'svar-flytt.mjs']) copyFileSync(new URL(`../scripts/familier/${f}`, import.meta.url), join(mappe, 'familier', f));
     const kjor = (kode) => spawnSync(process.execPath, ['--input-type=module', '-e', kode], { cwd: mappe, encoding: 'utf8' });
     const tom = kjor("const r = await import('./familier/register.mjs'); console.log(JSON.stringify([r.familieGrupper([]), await r.familieSider('nb', []), r.familieAntall([]), r.familieForSti('/x/', [])]));");
     assert.equal(tom.status, 0, tom.stderr);

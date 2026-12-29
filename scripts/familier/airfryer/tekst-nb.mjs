@@ -424,7 +424,7 @@ export const TEKST = {
     h1: 'Hamburger i airfryer: tid og temperatur',
     description: `Philips oppgir ${h.t('ph-tid')} på ${h.t('ph-temp')} for hamburgere på ca. ${h.t('ph-vekt')}. Kjernetemperatur: Mattilsynet minimum ${h.t('mt-kjerne')}, MatPrat ${h.t('kjerne')}. Hva kildene sier om karbonader.`,
     lead: 'Hamburgere av kjøttdeig skal gjennomstekes. Her er tiden fra Philips og kjernetemperaturen fra MatPrat, og hva vi ikke har funnet tall for.',
-    svar: `${h.k('ph-hd920')} oppgir ${h.t('ph-tid')} på ${h.t('ph-temp')} for hamburgere på ca. ${h.t('ph-vekt')}. Mattilsynet oppgir minimum ${h.t('mt-kjerne')} i kjernen for gjennomstekt, og ${h.k('mp-burger')} skriver at ${h.t('kjerne')} er tilstrekkelig. ${SVAR_ADVARSEL}`,
+    svar: `Hamburgere av kjøttdeig skal gjennomstekes til minimum ${h.t('mt-kjerne')} i kjernen, ifølge ${h.k('mt-sommer')}. ${h.k('ph-hd920')} oppgir ${h.t('ph-tid')} på ${h.t('ph-temp')} for hamburgere på ca. ${h.t('ph-vekt')}. ${SVAR_ADVARSEL}`,
     tabell: {
       tittel: 'Tid og temperatur for hamburger', intro: 'Én kilde har tid for hamburger i airfryer. Vi har ikke funnet en kilde med tid for karbonader eller burgere av annen størrelse.',
       kolonner: ['Kilde', 'Temperatur', 'Tid', 'Mengde'],
@@ -526,7 +526,7 @@ export const TEKST = {
     h1: 'Biff i airfryer: tid og temperatur',
     description: `MatPrat stekte ${h.t('mp-vekt')} entrecôte på ${h.t('mp-temp')} i ca. ${h.t('mp-tid')}. Kjernetemperaturen fra lite stekt, ${h.t('kjerne-lite')}, til gjennomstekt, ${h.t('kjerne-gjennom')}.`,
     lead: 'MatPrat har en oppskrift på entrecôte i airfryer med tid, hviletid og kjernetemperatur for hver stekegrad. Her står alle tallene.',
-    svar: `${h.k('mp-biff')} stekte ${h.t('mp-vekt')} entrecôte på ${h.t('mp-temp')} i ca. ${h.t('mp-tid')}. Kjernetemperaturen er ${h.t('kjerne-lite')} for lite stekt og ${h.t('kjerne-gjennom')} for gjennomstekt. ${SVAR_ADVARSEL}`,
+    svar: `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver ${h.k('mt-sommer')}. Som smaksråd, ikke trygghetsgrense: ${h.k('mp-biff')} stekte ${h.t('mp-vekt')} entrecôte på ${h.t('mp-temp')} i ca. ${h.t('mp-tid')}. Kjernetemperaturen hos ${h.k('mp-biff')} er ${h.t('kjerne-lite')} for lite stekt og ${h.t('kjerne-gjennom')} for gjennomstekt. ${SVAR_ADVARSEL}`,
     tabell: {
       tittel: 'Tid og temperatur for entrecôte', intro: `Én oppskrift fra MatPrat. Tiden gjelder ${h.t('mp-vekt')} entrecôte, og tykkelsen er ikke oppgitt.`,
       kolonner: ['Hva', 'Tall'],

@@ -120,6 +120,20 @@
       "aar": 2025,
       "adresse": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-catfish/sausages-and-food-safety",
       "hentet": "2026-11-21"
+    },
+    "cab-done": {
+      "navn": "Degree of Doneness",
+      "utgiver": "Certified Angus Beef",
+      "aar": 2026,
+      "adresse": "https://www.certifiedangusbeef.com/en/cooking/degree-of-doneness",
+      "hentet": "2026-12-28"
+    },
+    "bw-grill": {
+      "navn": "Confident Cooking: Grilling Guidelines",
+      "utgiver": "Beef. It's What's For Dinner.",
+      "aar": 2017,
+      "adresse": "https://www.beefitswhatsfordinner.com/Media/BIWFD/Docs/confident_cooking_grilling_guidelines_optimized.pdf",
+      "hentet": "2026-12-28"
     }
   },
   "rader": [
@@ -881,6 +895,1075 @@
         "tip": "fsis-thermo|Because the center of food is usually cooler than the outer surface, place the tip of the thermistor in the center of the thickest part of the food.",
         "thin": "fsis-thermo|The thin probe of the thermocouple also enables it to accurately read the temperature of thin foods such as hamburger patties, pork chops and chicken breasts.",
         "liquid": "fsis-thermo|are, therefore, not appropriate for thin foods"
+      }
+    },
+    {
+      "id": "ribeye",
+      "slug": "ribeye",
+      "navn": "Ribeye",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "min": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "hvile": {
+          "verdi": 3,
+          "enhet": "minutes",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "beef": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fsis-beef",
+          "merknad": "Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        },
+        "rare": {
+          "verdi": 125,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "RARE Cool red center 125° F | 52° C"
+        },
+        "mr": {
+          "verdi": 135,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM RARE Warm red center 135° F | 57° C"
+        },
+        "med": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM Warm pink center 145° F | 63° C"
+        },
+        "well": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "WELL DONE Little or no pink 160° F | 71° C"
+        },
+        "b34kull-min": {
+          "verdi": 7,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 7 to 9 7 to 9"
+        },
+        "b34kull-maks": {
+          "verdi": 9,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 7 to 9 7 to 9"
+        },
+        "b34gass-min": {
+          "verdi": 7,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 7 to 9 7 to 9"
+        },
+        "b34gass-maks": {
+          "verdi": 9,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 7 to 9 7 to 9"
+        },
+        "b34tykk": {
+          "verdi": 0.75,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 7 to 9 7 to 9"
+        },
+        "b1kull-min": {
+          "verdi": 9,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 9 to 11 9 to 12"
+        },
+        "b1kull-maks": {
+          "verdi": 11,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 9 to 11 9 to 12"
+        },
+        "b1gass-min": {
+          "verdi": 9,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 9 to 11 9 to 12"
+        },
+        "b1gass-maks": {
+          "verdi": 12,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 9 to 11 9 to 12"
+        },
+        "b1tykk": {
+          "verdi": 1,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 9 to 11 9 to 12"
+        },
+        "b15kull-min": {
+          "verdi": 19,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 19 to 24 20 to 25"
+        },
+        "b15kull-maks": {
+          "verdi": 24,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 19 to 24 20 to 25"
+        },
+        "b15gass-min": {
+          "verdi": 20,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 19 to 24 20 to 25"
+        },
+        "b15gass-maks": {
+          "verdi": 25,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 19 to 24 20 to 25"
+        },
+        "b15tykk": {
+          "verdi": 1.5,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 19 to 24 20 to 25"
+        },
+        "u34kull-min": {
+          "verdi": 7,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 7 to 10 7 to 9"
+        },
+        "u34kull-maks": {
+          "verdi": 10,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 7 to 10 7 to 9"
+        },
+        "u34gass-min": {
+          "verdi": 7,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 7 to 10 7 to 9"
+        },
+        "u34gass-maks": {
+          "verdi": 9,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 7 to 10 7 to 9"
+        },
+        "u34tykk": {
+          "verdi": 0.75,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 7 to 10 7 to 9"
+        },
+        "u1kull-min": {
+          "verdi": 10,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 10 to 14 9 to 14"
+        },
+        "u1kull-maks": {
+          "verdi": 14,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 10 to 14 9 to 14"
+        },
+        "u1gass-min": {
+          "verdi": 9,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 10 to 14 9 to 14"
+        },
+        "u1gass-maks": {
+          "verdi": 14,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 10 to 14 9 to 14"
+        },
+        "u1tykk": {
+          "verdi": 1,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 10 to 14 9 to 14"
+        },
+        "u15kull-min": {
+          "verdi": 16,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 16 to 20 15 to 19"
+        },
+        "u15kull-maks": {
+          "verdi": 20,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 16 to 20 15 to 19"
+        },
+        "u15gass-min": {
+          "verdi": 15,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 16 to 20 15 to 19"
+        },
+        "u15gass-maks": {
+          "verdi": 19,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 16 to 20 15 to 19"
+        },
+        "u15tykk": {
+          "verdi": 1.5,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 16 to 20 15 to 19"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "notemr": {
+          "verdi": 140,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "temperature(s) reaches 140°F for"
+        },
+        "notemed": {
+          "verdi": 155,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "medium rare; 155°F for medium"
+        },
+        "stand": {
+          "verdi": 5,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "doneness. Let stand 5 minutes."
+        }
+      },
+      "tekst": {
+        "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
+        "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+      }
+    },
+    {
+      "id": "t-bone",
+      "slug": "t-bone",
+      "navn": "T-bone and porterhouse",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "min": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "hvile": {
+          "verdi": 3,
+          "enhet": "minutes",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "beef": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fsis-beef",
+          "merknad": "Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        },
+        "rare": {
+          "verdi": 125,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "RARE Cool red center 125° F | 52° C"
+        },
+        "mr": {
+          "verdi": 135,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM RARE Warm red center 135° F | 57° C"
+        },
+        "med": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM Warm pink center 145° F | 63° C"
+        },
+        "well": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "WELL DONE Little or no pink 160° F | 71° C"
+        },
+        "g34kull-min": {
+          "verdi": 8,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 8 to 11 9 to 13"
+        },
+        "g34kull-maks": {
+          "verdi": 11,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 8 to 11 9 to 13"
+        },
+        "g34gass-min": {
+          "verdi": 9,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 8 to 11 9 to 13"
+        },
+        "g34gass-maks": {
+          "verdi": 13,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 8 to 11 9 to 13"
+        },
+        "g34tykk": {
+          "verdi": 0.75,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "3/4 inch 8 to 11 9 to 13"
+        },
+        "g1kull-min": {
+          "verdi": 11,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 11 to 16 15 to 19"
+        },
+        "g1kull-maks": {
+          "verdi": 16,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 11 to 16 15 to 19"
+        },
+        "g1gass-min": {
+          "verdi": 15,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 11 to 16 15 to 19"
+        },
+        "g1gass-maks": {
+          "verdi": 19,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 11 to 16 15 to 19"
+        },
+        "g1tykk": {
+          "verdi": 1,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 11 to 16 15 to 19"
+        },
+        "g15kull-min": {
+          "verdi": 19,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 19 to 24 20 to 25"
+        },
+        "g15kull-maks": {
+          "verdi": 24,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 19 to 24 20 to 25"
+        },
+        "g15gass-min": {
+          "verdi": 20,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 19 to 24 20 to 25"
+        },
+        "g15gass-maks": {
+          "verdi": 25,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 19 to 24 20 to 25"
+        },
+        "g15tykk": {
+          "verdi": 1.5,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 19 to 24 20 to 25"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "notemr": {
+          "verdi": 140,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "temperature(s) reaches 140°F for"
+        },
+        "notemed": {
+          "verdi": 155,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "medium rare; 155°F for medium"
+        },
+        "stand": {
+          "verdi": 5,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "doneness. Let stand 5 minutes."
+        }
+      },
+      "tekst": {
+        "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
+        "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+      }
+    },
+    {
+      "id": "tomahawk",
+      "slug": "tomahawk",
+      "navn": "Tomahawk",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "min": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "hvile": {
+          "verdi": 3,
+          "enhet": "minutes",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "beef": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fsis-beef",
+          "merknad": "Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        },
+        "rare": {
+          "verdi": 125,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "RARE Cool red center 125° F | 52° C"
+        },
+        "mr": {
+          "verdi": 135,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM RARE Warm red center 135° F | 57° C"
+        },
+        "med": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM Warm pink center 145° F | 63° C"
+        },
+        "well": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "WELL DONE Little or no pink 160° F | 71° C"
+        }
+      },
+      "tekst": {
+        "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
+        "pink": "fsis-done|A consumer would not be able to determine if a roast that was pink in the center had reached the safe temperature of 145 °F without a food thermometer.",
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+      }
+    },
+    {
+      "id": "oksefilet",
+      "slug": "tenderloin",
+      "navn": "Beef tenderloin steak",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "min": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "hvile": {
+          "verdi": 3,
+          "enhet": "minutes",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "beef": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fsis-beef",
+          "merknad": "Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        },
+        "rare": {
+          "verdi": 125,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "RARE Cool red center 125° F | 52° C"
+        },
+        "mr": {
+          "verdi": 135,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM RARE Warm red center 135° F | 57° C"
+        },
+        "med": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM Warm pink center 145° F | 63° C"
+        },
+        "well": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "WELL DONE Little or no pink 160° F | 71° C"
+        },
+        "g34kull-min": {
+          "verdi": 7,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Tenderloin Steak 3/4 inch 7 to 10 7 to 10"
+        },
+        "g34kull-maks": {
+          "verdi": 10,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Tenderloin Steak 3/4 inch 7 to 10 7 to 10"
+        },
+        "g34gass-min": {
+          "verdi": 7,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Tenderloin Steak 3/4 inch 7 to 10 7 to 10"
+        },
+        "g34gass-maks": {
+          "verdi": 10,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Tenderloin Steak 3/4 inch 7 to 10 7 to 10"
+        },
+        "g34tykk": {
+          "verdi": 0.75,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "Tenderloin Steak 3/4 inch 7 to 10 7 to 10"
+        },
+        "g1kull-min": {
+          "verdi": 10,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 10 to 14 11 to 15"
+        },
+        "g1kull-maks": {
+          "verdi": 14,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 10 to 14 11 to 15"
+        },
+        "g1gass-min": {
+          "verdi": 11,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 10 to 14 11 to 15"
+        },
+        "g1gass-maks": {
+          "verdi": 15,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 10 to 14 11 to 15"
+        },
+        "g1tykk": {
+          "verdi": 1,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 10 to 14 11 to 15"
+        },
+        "g15kull-min": {
+          "verdi": 14,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 14 to 18 16 to 20"
+        },
+        "g15kull-maks": {
+          "verdi": 18,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 14 to 18 16 to 20"
+        },
+        "g15gass-min": {
+          "verdi": 16,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 14 to 18 16 to 20"
+        },
+        "g15gass-maks": {
+          "verdi": 20,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 14 to 18 16 to 20"
+        },
+        "g15tykk": {
+          "verdi": 1.5,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "1-1/2 inches ** 14 to 18 16 to 20"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "notemr": {
+          "verdi": 140,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "temperature(s) reaches 140°F for"
+        },
+        "notemed": {
+          "verdi": 155,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "medium rare; 155°F for medium"
+        },
+        "stand": {
+          "verdi": 5,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "doneness. Let stand 5 minutes."
+        }
+      },
+      "tekst": {
+        "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
+        "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+      }
+    },
+    {
+      "id": "ytrefilet",
+      "slug": "strip-steak",
+      "navn": "Strip steak",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "min": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "hvile": {
+          "verdi": 3,
+          "enhet": "minutes",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "beef": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fsis-beef",
+          "merknad": "Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        },
+        "rare": {
+          "verdi": 125,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "RARE Cool red center 125° F | 52° C"
+        },
+        "mr": {
+          "verdi": 135,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM RARE Warm red center 135° F | 57° C"
+        },
+        "med": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM Warm pink center 145° F | 63° C"
+        },
+        "well": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "WELL DONE Little or no pink 160° F | 71° C"
+        },
+        "g34kull-min": {
+          "verdi": 7,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Strip Steak, Boneless 3/4 inch 7 to 10 7 to 10"
+        },
+        "g34kull-maks": {
+          "verdi": 10,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Strip Steak, Boneless 3/4 inch 7 to 10 7 to 10"
+        },
+        "g34gass-min": {
+          "verdi": 7,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Strip Steak, Boneless 3/4 inch 7 to 10 7 to 10"
+        },
+        "g34gass-maks": {
+          "verdi": 10,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Strip Steak, Boneless 3/4 inch 7 to 10 7 to 10"
+        },
+        "g34tykk": {
+          "verdi": 0.75,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "Strip Steak, Boneless 3/4 inch 7 to 10 7 to 10"
+        },
+        "g1kull-min": {
+          "verdi": 11,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 11 to 14 11 to 15"
+        },
+        "g1kull-maks": {
+          "verdi": 14,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 11 to 14 11 to 15"
+        },
+        "g1gass-min": {
+          "verdi": 11,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 11 to 14 11 to 15"
+        },
+        "g1gass-maks": {
+          "verdi": 15,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 11 to 14 11 to 15"
+        },
+        "g1tykk": {
+          "verdi": 1,
+          "enhet": "inches",
+          "kilde": "bw-grill",
+          "merknad": "1 inch 11 to 14 11 to 15"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        }
+      },
+      "tekst": {
+        "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
+        "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+      }
+    },
+    {
+      "id": "flat-iron",
+      "slug": "flat-iron-steak",
+      "navn": "Flat iron steak",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "min": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "hvile": {
+          "verdi": 3,
+          "enhet": "minutes",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "beef": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fsis-beef",
+          "merknad": "Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        },
+        "rare": {
+          "verdi": 125,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "RARE Cool red center 125° F | 52° C"
+        },
+        "mr": {
+          "verdi": 135,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM RARE Warm red center 135° F | 57° C"
+        },
+        "med": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM Warm pink center 145° F | 63° C"
+        },
+        "well": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "WELL DONE Little or no pink 160° F | 71° C"
+        },
+        "kull-min": {
+          "verdi": 10,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Flat Iron Steak 8 oz each 10 to 14 12 to 16"
+        },
+        "kull-maks": {
+          "verdi": 14,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Flat Iron Steak 8 oz each 10 to 14 12 to 16"
+        },
+        "gass-min": {
+          "verdi": 12,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Flat Iron Steak 8 oz each 10 to 14 12 to 16"
+        },
+        "gass-maks": {
+          "verdi": 16,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Flat Iron Steak 8 oz each 10 to 14 12 to 16"
+        },
+        "oz": {
+          "verdi": 8,
+          "enhet": "ounces",
+          "kilde": "bw-grill",
+          "merknad": "Flat Iron Steak 8 oz each 10 to 14 12 to 16"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        }
+      },
+      "tekst": {
+        "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
+        "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+      }
+    },
+    {
+      "id": "flankstek",
+      "slug": "flank-steak",
+      "navn": "Flank steak",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "min": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "hvile": {
+          "verdi": 3,
+          "enhet": "minutes",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "beef": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fsis-beef",
+          "merknad": "Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        },
+        "rare": {
+          "verdi": 125,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "RARE Cool red center 125° F | 52° C"
+        },
+        "mr": {
+          "verdi": 135,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM RARE Warm red center 135° F | 57° C"
+        },
+        "med": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM Warm pink center 145° F | 63° C"
+        },
+        "well": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "WELL DONE Little or no pink 160° F | 71° C"
+        },
+        "kull-min": {
+          "verdi": 11,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Flank Steak (marinate) 1-1/2 to 2 pounds 11 to 16 16 to 21"
+        },
+        "kull-maks": {
+          "verdi": 16,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Flank Steak (marinate) 1-1/2 to 2 pounds 11 to 16 16 to 21"
+        },
+        "gass-min": {
+          "verdi": 16,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Flank Steak (marinate) 1-1/2 to 2 pounds 11 to 16 16 to 21"
+        },
+        "gass-maks": {
+          "verdi": 21,
+          "enhet": "minutes",
+          "kilde": "bw-grill",
+          "merknad": "Flank Steak (marinate) 1-1/2 to 2 pounds 11 to 16 16 to 21"
+        },
+        "lb-min": {
+          "verdi": 1.5,
+          "enhet": "pounds",
+          "kilde": "bw-grill",
+          "merknad": "Flank Steak (marinate) 1-1/2 to 2 pounds 11 to 16 16 to 21"
+        },
+        "lb-maks": {
+          "verdi": 2,
+          "enhet": "pounds",
+          "kilde": "bw-grill",
+          "merknad": "Flank Steak (marinate) 1-1/2 to 2 pounds 11 to 16 16 to 21"
+        },
+        "chartmr": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        },
+        "chartmed": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "bw-grill",
+          "merknad": "Medium Rare (145 oF) to Medium (160 oF)"
+        }
+      },
+      "tekst": {
+        "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
+        "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+      }
+    },
+    {
+      "id": "wagyu",
+      "slug": "wagyu",
+      "navn": "Wagyu",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "min": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "hvile": {
+          "verdi": 3,
+          "enhet": "minutes",
+          "kilde": "fs-chart",
+          "merknad": "Beef, bison, veal, goat, and lamb | Steaks, roasts, chops | 145°F (63°C) / Rest time: 3 minutes"
+        },
+        "beef": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "fsis-beef",
+          "merknad": "Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        },
+        "rare": {
+          "verdi": 125,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "RARE Cool red center 125° F | 52° C"
+        },
+        "mr": {
+          "verdi": 135,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM RARE Warm red center 135° F | 57° C"
+        },
+        "med": {
+          "verdi": 145,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "MEDIUM Warm pink center 145° F | 63° C"
+        },
+        "well": {
+          "verdi": 160,
+          "enhet": "°F",
+          "kilde": "cab-done",
+          "merknad": "WELL DONE Little or no pink 160° F | 71° C"
+        }
+      },
+      "tekst": {
+        "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
+        "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
+        "varies": "fsis-beef|Remember that appliances and outdoor grills can vary in heat.",
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
       }
     }
   ]

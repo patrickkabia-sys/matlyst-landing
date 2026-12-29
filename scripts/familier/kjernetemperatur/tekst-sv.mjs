@@ -4,12 +4,15 @@
 // de skiljer sig från de norska, till exempel för kyckling. Fisk saknar en svensk källa med siffra och finns därför inte med. Inga egna råd.
 // Undvik ord som laga, steg, ugn, timer, plan, vecka, meny, köp, spara, recept, hitta i h2: scripts/app-bevis.mjs kopplar dem till appkort.
 
+import { OVERSIKT_STYKKER, STYKKER } from './stykker-sv.mjs';
+
 const HOLD = '/sv/hallbarhet/';
 const FRYS = '/sv/frysa/';
 const INNER = '/sv/innertemperatur/';
 const I = (slug, text) => [`${INNER}${slug}/`, text];
 
 export const TEKST = {
+  ...STYKKER,
   kylling: (h) => ({
     ord: 'kyckling',
     title: 'Innertemperatur kyckling: hel kyckling och filé',
@@ -63,8 +66,8 @@ export const TEKST = {
     ord: 'köttfärs',
     title: 'Innertemperatur köttfärs och hamburgare',
     h1: 'Innertemperatur köttfärs och hamburgare',
-    description: `Köttfärs ska vara genomstekt, till ${h.t('fars')} innertemperatur, enligt Svenskt Kött (2024) och Livsmedelsverket (2026). Färg räcker inte som tecken.`,
-    lead: `Köttfärs ska genomstekas till ${h.t('fars')} innertemperatur, enligt ${h.k('sktemp')}. ${h.k('kottfars')} skriver samma sak och varnar för att färgen kan lura.`,
+    description: `Köttfärs är genomstekt när den har nått ${h.t('lv')}, enligt Livsmedelsverket. Färgen räcker inte som tecken.`,
+    lead: `Köttfärs är genomstekt när den har nått ${h.t('lv')}, enligt Livsmedelsverket. ${h.k('sktemp')} anger ${h.t('fars')}, och ${h.k('kottfars')} varnar för att färgen kan lura.`,
     kilder: [
       h.s('farg'),
       `Om färs i skyddande atmosfär: Livsmedelsverket (2026) anger att färgen kan se färdig ut redan vid ${h.t('map')}. ${h.s('mapkontroll')}`,
@@ -88,7 +91,7 @@ export const TEKST = {
     title: 'Innertemperatur griskött',
     h1: 'Innertemperatur griskött',
     description: `Svenskt Kött (2024) anger ${h.t('genomstekt')} för genomstekt griskött. Vid ${h.t('torrt')} blir köttet torrt och grått. Det här säger källorna.`,
-    lead: `Svenskt Kött anger ${h.t('genomstekt')} för genomstekt kött, och det gäller gris, nöt, lamm och färs. Vid ${h.t('torrt')} blir köttet torrt och grått.`,
+    lead: `För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, skriver ${h.k('lmv-grilla')}. Svenskt Kött anger ${h.t('genomstekt')} för genomstekt kött, och det gäller gris, nöt, lamm och färs. Vid ${h.t('torrt')} blir köttet torrt och grått.`,
     kilder: [
       `Om bakterier: ${h.s('yta')}`,
       h.s('helt'),
@@ -113,6 +116,8 @@ export const TEKST = {
     description: `Svenskt Kött (2024) anger för nöt och lamm: rare ${h.t('rare')}, medium rare ${h.t('mrare')}, medium ${h.t('medium')} och genomstekt ${h.t('genomstekt')}.`,
     lead: `För omalet nötkött och lamm anger ${h.k('sktemp')} fyra grader: rare ${h.t('rare')}, medium rare ${h.t('mrare')}, medium ${h.t('medium')} och genomstekt ${h.t('genomstekt')}.`,
     kilder: [
+      h.s('lmv'),
+      h.s('gravid'),
       h.s('omalet'),
       h.s('yta'),
       `Om ehec: ${h.s('ehec')}`,
@@ -129,7 +134,7 @@ export const TEKST = {
       ['Kan man äta rosastekt kött?', `${h.s('rosa')}`],
     ],
     soster: I('gris', 'Innertemperatur griskött'),
-    andre: [I('vila', 'Vila och eftervärme'), I('kottfars', 'Innertemperatur köttfärs')],
+    andre: [I('entrecote', 'Innertemperatur entrecôte'), I('t-bone', 'Innertemperatur T-bone'), I('tomahawk', 'Innertemperatur tomahawk'), I('wagyu', 'Innertemperatur wagyu'), I('vila', 'Vila och eftervärme'), I('kottfars', 'Innertemperatur köttfärs')],
   }),
 
   vila: (h) => ({
@@ -155,6 +160,7 @@ export const TEKST = {
 };
 
 const OVERSIKT = {
+  ...OVERSIKT_STYKKER,
   kylling: ['Hel kyckling, intill benet', 'hel'],
   kalkun: ['Kalkonen är klar', 'klar'],
   kjottdeig: ['Genomstekt köttfärs', 'fars'],

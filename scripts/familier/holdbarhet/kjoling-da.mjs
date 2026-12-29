@@ -162,6 +162,8 @@ export function lagMal(cfg) {
   function tillatteTall(rad, data) {
     const s = new Set();
     for (const x of Object.values(rad.tall)) s.add(tallTekst(x.verdi));
+    // Tall i radens ordrette sitater (kontrolleres mot kildesiden).
+    for (const q of Object.values(rad.tekst ?? {})) (q.split('|').slice(1).join('|').match(/\d+(?:[.,]\d+)?/gu) ?? []).forEach((n) => s.add(n));
     for (const k of Object.values(data.kilder)) kildeTall(k).forEach((n) => s.add(n));
     return s;
   }

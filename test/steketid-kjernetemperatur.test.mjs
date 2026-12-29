@@ -19,7 +19,7 @@ const ROT = fileURLToPath(new URL('..', import.meta.url));
 
 // Adresselås: endres en adresse, må den endres her med vilje (og helst med omdirigering).
 const ADRESSER = {
-  kjernetemperatur: ['kjernetemperatur/', ...['kylling', 'kalkun', 'svinefilet', 'svinestek', 'svinenakke', 'biff', 'roastbiff', 'oksefilet', 'entrecote', 'lammelar', 'lammefilet', 'kjottdeig', 'laks', 'torsk'].map((s) => `kjernetemperatur/${s}/`)],
+  kjernetemperatur: ['kjernetemperatur/', ...['kylling', 'kalkun', 'svinefilet', 'svinestek', 'svinenakke', 'biff', 'roastbiff', 'oksefilet', 'entrecote', 'lammelar', 'lammefilet', 'kjottdeig', 'laks', 'torsk', 't-bone', 'tomahawk', 'cote-de-boeuf', 'ytrefilet', 'culotte', 'flankstek', 'wagyu'].map((s) => `kjernetemperatur/${s}/`)],
   steketid: ['steketid/', ...['ribbe', 'pinnekjott', 'kalkun', 'lammelar', 'svinestek', 'roastbiff', 'hel-kylling', 'kyllingfilet', 'laks-i-ovn', 'bakt-potet', 'egg', 'poteter-og-ris'].map((s) => `steketid/${s}/`)],
 };
 const KILDEDOMENER = /^https:\/\/www\.(?:mattilsynet\.no|matprat\.no)\//u;

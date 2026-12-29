@@ -223,7 +223,7 @@ export function nav({ data, rader, sti, h, tabell, p, esc }) {
   return {
     title: 'Holdbarhet: hvor lenge holder maten i kjøleskapet?',
     h1: 'Hvor lenge holder maten seg i kjøleskapet?',
-    description: `Mattilsynet: kjøleskapet under ${forste.t('mt-kjol')}${rest ? `, restemat ${rest.t('rester')}` : ''}. Tabell over egg, kjøttdeig, kylling og kokt ris med kilde og lesedato.`,
+    description: `Mattilsynet: ${rest ? `restemat ${rest.t('rester')} i kjøleskapet under ${forste.t('mt-kjol')}` : `kjøleskapet under ${forste.t('mt-kjol')}`}. Tabell over egg, kjøttdeig, kylling og kokt ris med kilde og lesedato.`,
     lead: `Hold kjøleskapet under ${forste.t('mt-kjol')}, sier Mattilsynet.${rest ? ` Restemat, som gryterett og middagsrester, holder seg ${rest.t('rester')} i kjøleskapet, ifølge ${rest.k('mt-oppbevaring')}.` : ''} Her er hvor lenge vanlige varer holder seg i kjøleskapet, med kilde på hvert tall.`,
     rik: [
       `<h2>Dette sier Mattilsynet</h2>${p([

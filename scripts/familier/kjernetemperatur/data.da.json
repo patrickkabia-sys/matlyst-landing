@@ -22,6 +22,34 @@
       "aar": 2018,
       "adresse": "https://voresmad.dk/media/iged0rru/stegetider-2018-web.pdf",
       "hentet": "2026-11-21"
+    },
+    "mv-cote": {
+      "navn": "Cote de boeuf",
+      "utgiver": "Madens Verden",
+      "aar": 2025,
+      "adresse": "https://madensverden.dk/cote-de-boeuf/",
+      "hentet": "2026-12-28"
+    },
+    "mv-bavette": {
+      "navn": "Bavette",
+      "utgiver": "Madens Verden",
+      "aar": 2025,
+      "adresse": "https://madensverden.dk/bavette/",
+      "hentet": "2026-12-28"
+    },
+    "mv-flatiron": {
+      "navn": "Flat iron steak",
+      "utgiver": "Madens Verden",
+      "aar": 2026,
+      "adresse": "https://madensverden.dk/flat-iron-steak/",
+      "hentet": "2026-12-28"
+    },
+    "dc-flank": {
+      "navn": "Flanksteak på panden",
+      "utgiver": "Danish Crown",
+      "aar": 2026,
+      "adresse": "https://www.danishcrown.com/da-dk/opskrifter/flanksteak-paa-panden/",
+      "hentet": "2026-12-28"
     }
   },
   "rader": [
@@ -805,6 +833,305 @@
         "frikadeller": "fvst-varm|Det er vigtigt at gennemvarme hakket kød (f.eks. medisterpølse, frikadeller og andre farsprodukter)",
         "farve": "mv-kerne|Hakkebøf af oksekød | Gennemstegt | 75 °C | 75 °C | 3-5 min. | Pande: tiden afhænger især af tykkelsen | Min. 75 °C Farven alene er ikke nok",
         "lf-gennem": "lf-stegning|Hakket kød og industrielt marineret kød skal gennemsteges."
+      }
+    },
+    {
+      "id": "t-bone",
+      "slug": "t-bone",
+      "navn": "T-bone",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rod-min": {
+          "verdi": 52,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Rød | 52-54 °C"
+        },
+        "rod-maks": {
+          "verdi": 54,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Rød | 52-54 °C"
+        },
+        "mr-min": {
+          "verdi": 54,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Medium-rare | 54-57 °C"
+        },
+        "mr-maks": {
+          "verdi": 57,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Medium-rare | 54-57 °C"
+        },
+        "medium-min": {
+          "verdi": 58,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Medium | 58-62 °C"
+        },
+        "medium-maks": {
+          "verdi": 62,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Medium | 58-62 °C"
+        },
+        "gennem-min": {
+          "verdi": 68,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Gennemstegt | 68-70 °C"
+        },
+        "gennem-maks": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Gennemstegt | 68-70 °C"
+        }
+      },
+      "tekst": {
+        "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
+        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet."
+      }
+    },
+    {
+      "id": "tomahawk",
+      "slug": "tomahawk",
+      "navn": "Tomahawk",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rod-min": {
+          "verdi": 52,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Rød | 52-54 °C"
+        },
+        "rod-maks": {
+          "verdi": 54,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Rød | 52-54 °C"
+        },
+        "mr-min": {
+          "verdi": 54,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Medium-rare | 54-57 °C"
+        },
+        "mr-maks": {
+          "verdi": 57,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Medium-rare | 54-57 °C"
+        },
+        "medium-min": {
+          "verdi": 58,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Medium | 58-62 °C"
+        },
+        "medium-maks": {
+          "verdi": 62,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Medium | 58-62 °C"
+        },
+        "gennem-min": {
+          "verdi": 68,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Gennemstegt | 68-70 °C"
+        },
+        "gennem-maks": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Bøf, entrecote og ribeye | Gennemstegt | 68-70 °C"
+        }
+      },
+      "tekst": {
+        "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
+        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet."
+      }
+    },
+    {
+      "id": "cote-de-boeuf",
+      "slug": "cote-de-boeuf",
+      "navn": "Côte de boeuf",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rosa": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "mv-cote",
+          "merknad": "Kernetemperaturen skal være på cirka 55 grader, for så er bøffen rosa uden af være rød efter hviletid."
+        },
+        "ovn": {
+          "verdi": 125,
+          "enhet": "°C",
+          "kilde": "mv-cote",
+          "merknad": "ind i ovnen ved 125 grader varmluft, og her skal den have omkring 20 minutter."
+        }
+      },
+      "tekst": {
+        "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
+        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
+        "ovnen": "mv-cote|Derefter stilles panden ind i ovnen ved 125 grader varmluft, og her skal den have omkring 20 minutter.",
+        "vaegt": "mv-cote|mens jeg her har tilberedt en cotes de boeuf på 600 gram, så kan de sagtens også være helt op til 900 gram."
+      }
+    },
+    {
+      "id": "bavette",
+      "slug": "bavette",
+      "navn": "Bavette",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rod-min": {
+          "verdi": 50,
+          "enhet": "°C",
+          "kilde": "mv-bavette",
+          "merknad": "Rød | 50-52 grader"
+        },
+        "rod-maks": {
+          "verdi": 52,
+          "enhet": "°C",
+          "kilde": "mv-bavette",
+          "merknad": "Rød | 50-52 grader"
+        },
+        "mr-min": {
+          "verdi": 54,
+          "enhet": "°C",
+          "kilde": "mv-bavette",
+          "merknad": "Rosa (medium rare) | 54-56 grader"
+        },
+        "mr-maks": {
+          "verdi": 56,
+          "enhet": "°C",
+          "kilde": "mv-bavette",
+          "merknad": "Rosa (medium rare) | 54-56 grader"
+        },
+        "medium-min": {
+          "verdi": 58,
+          "enhet": "°C",
+          "kilde": "mv-bavette",
+          "merknad": "Medium | 58-60 grader"
+        },
+        "medium-maks": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mv-bavette",
+          "merknad": "Medium | 58-60 grader"
+        }
+      },
+      "tekst": {
+        "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
+        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
+        "hele": "mv-bavette|Temperaturerne gælder hele kødstykker og er vejledende stegegrader.",
+        "hvile": "mv-bavette|Lad kødet hvile i cirka 10 minutter."
+      }
+    },
+    {
+      "id": "culotte",
+      "slug": "culotte",
+      "navn": "Culotte",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "mr-min": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Oksekød | Culotte | Medium-rare | 55-57 °C"
+        },
+        "mr-maks": {
+          "verdi": 57,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Oksekød | Culotte | Medium-rare | 55-57 °C"
+        },
+        "medium-min": {
+          "verdi": 58,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Oksekød | Culotte | Medium | 58-62 °C"
+        },
+        "medium-maks": {
+          "verdi": 62,
+          "enhet": "°C",
+          "kilde": "mv-kerne",
+          "merknad": "Oksekød | Culotte | Medium | 58-62 °C"
+        }
+      },
+      "tekst": {
+        "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
+        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
+        "skaer": "mv-kerne|Skær på tværs af fibrene"
+      }
+    },
+    {
+      "id": "flankstek",
+      "slug": "flanksteak",
+      "navn": "Flanksteak",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "mr-min": {
+          "verdi": 52,
+          "enhet": "°C",
+          "kilde": "dc-flank",
+          "merknad": "sigt efter en kernetemperatur på 52-55°C for det bedste resultat."
+        },
+        "mr-maks": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "dc-flank",
+          "merknad": "sigt efter en kernetemperatur på 52-55°C for det bedste resultat."
+        }
+      },
+      "tekst": {
+        "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
+        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
+        "hvile": "dc-flank|Lad steaken hvile tildækket i 5-10 minutter efter stegning."
+      }
+    },
+    {
+      "id": "flat-iron",
+      "slug": "flat-iron-steak",
+      "navn": "Flat iron steak",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rosa": {
+          "verdi": 56,
+          "enhet": "°C",
+          "kilde": "mv-flatiron",
+          "merknad": "Kernetemperaturen i en flat iron skal være på cirka 56 grader, hvor den så er rosa uden at være rå."
+        }
+      },
+      "tekst": {
+        "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
+        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
+        "pande": "mv-flatiron|Varm en pande godt op, og steg nu dine flat iron steaks cirka 6 minutter på hver side.",
+        "hvile": "mv-flatiron|Lad bøfferne hvile 10 minutter på et skærebræt, inden de skæres ud i tynde skiver og serveres."
       }
     }
   ]

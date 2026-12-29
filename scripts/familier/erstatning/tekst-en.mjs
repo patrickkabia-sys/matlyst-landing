@@ -289,7 +289,7 @@ export const TEKST = {
     gruppe: 'Flour and thickeners', kort: 'All-purpose flour with baking powder and salt. Three sources, three amounts.', lenke: 'Self-rising flour substitute',
     tittel: 'Self-rising flour substitute: all-purpose flour, baking powder, and salt',
     h1: 'What can I use instead of self-rising flour?',
-    beskrivelse: 'Colorado State, Texas A&M, and Nebraska extension all say all-purpose flour with baking powder and salt, but they give 1 1/4, 1 1/2, and 1 1/2 teaspoons of baking powder. See all three.',
+    beskrivelse: 'Colorado State, Texas A&M, and Nebraska extension use all-purpose flour, baking powder and salt, with 1 1/4 or 1 1/2 teaspoons of baking powder.',
     ingress: 'Self-rising flour is all-purpose flour with baking powder and salt mixed in. The extension sources do not agree on how much.',
     svar: `${N.csu}: 1 cup of all-purpose flour plus ${E('csu-bp')} of baking powder and ${E('csu-salt')} of salt. ${N.tamu}: ${E('tamu-bp')} of baking powder and ${E('tamu-salt')} of salt. ${N.unl}: ${E('unl-bp')} and ${E('unl-salt')}, with ${E('unl-minus')} less flour.`,
     steg: [['Start with all-purpose flour', 'One cup for each cup of self-rising.'], ['Add baking powder and salt', 'The amounts differ by source.'], ['Whisk it together', 'So the leavening spreads evenly.']],

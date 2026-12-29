@@ -42,7 +42,8 @@ test('hvert tall har kilde hos en dansk madside eller producent, sitat, lenke og
   for (const id of FAM) {
     const d = data(id);
     for (const [k, kilde] of Object.entries(d.kilder)) {
-      assert.match(kilde.adresse, DOMENER, `${id}: ${k}`);
+      // Myndighetens utsagn om hele stykker eller parasitter står foran stekegraden; det eneste stedet en myndighet er kilde her.
+      assert.match(kilde.adresse, k === 'fvst-varm' ? /^https:\/\/www\.foedevarestyrelsen\.dk\//u : DOMENER, `${id}: ${k}`);
       assert.ok(kilde.aar >= 2017, `${id}: ${k} mangler årstal`);
     }
     for (const r of d.rader) {

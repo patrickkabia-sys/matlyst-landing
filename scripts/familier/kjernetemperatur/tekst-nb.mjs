@@ -3,17 +3,20 @@
 // Sitatet bak hvert tall og hver setning står i datafila, og scripts/familier/steketid/kildekontroll.mjs sjekker det mot kilden.
 // Der to kilder oppgir ulike tall, står begge. Vi velger ikke for leseren.
 
+import { NAV_ETT, NAV_GRADER, STYKKER } from './stykker-nb.mjs';
+
 const TERMO = 'Et steketermometer måler kjernetemperaturen, altså temperaturen midt i kjøttet.';
 const IKKE_MT = (h, id) => `Vi fant ingen egen kjernetemperatur for dette hos Mattilsynet. Tallene under er fra ${h.k(id)}.`;
 const KILDE = (h, id, navn) => `<small>Kilde: ${h.k(id)}, «${navn}».</small>`;
 
 export const TEKST = {
+  ...STYKKER,
   kylling: (h) => ({
     ord: 'kylling',
     title: 'Kjernetemperatur kylling: hel kylling og filet',
     h1: 'Kjernetemperatur kylling',
-    description: `Mattilsynet skriver at gjennomstekt betyr minst ${h.t('mt-gjennom')} i kjernen. ${h.k('mp-kylling')} oppgir ${h.t('hel-gj')} for hel kylling, og ${h.k('mp-kyllingfilet')} oppgir ${h.t('art-ferdig')} for kyllingfilet.`,
-    lead: `Mattilsynet (2023) skriver at «gjennomstekt» betyr en kjernetemperatur på minimum ${h.t('mt-gjennom')}. ${h.k('mp-kylling')} oppgir ${h.t('hel-gj')} for gjennomstekt kylling, og ${h.k('mp-kyllingfilet')} skriver at kyllingfilet er ferdig stekt på ${h.t('art-ferdig')}. Tallene er ikke like, så her står alle tre med kilde.`,
+    description: `Gjennomstekt kylling har minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}.`,
+    lead: `Gjennomstekt kylling har minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([
         h.s('mt-fjorfe'),
@@ -21,7 +24,7 @@ export const TEKST = {
         h.s('mt-grill'),
         `${h.k('mt-sommer')} definerer «gjennomstekt» som en kjernetemperatur på minimum ${h.t('mt-gjennom')}.`,
       ])],
-      ['Hel kylling og filet i tabellen', h.p([`${h.k('mp-kylling')} har en tabell over kjernetemperatur for ferdig tilberedt kylling:`]) + h.tabell({
+      ['Hel kylling og filet i tabellen', h.p([`${h.k('mp-kylling')} oppgir ${h.t('hel-gj')} for gjennomstekt kylling, og ${h.k('mp-kyllingfilet')} skriver at kyllingfilet er ferdig stekt på ${h.t('art-ferdig')}. Tallene er ikke like, så her står alle tre med kilde.`]) + h.p([`${h.k('mp-kylling')} har en tabell over kjernetemperatur for ferdig tilberedt kylling:`]) + h.tabell({
         tittel: 'Kjernetemperatur for kylling, MatPrat',
         kolonner: ['Del', 'Medium pluss', 'Gjennomstekt'],
         rader: [['Hel kylling', 'hel-pluss', 'hel-gj'], ['Kyllingfilet uten ben', 'filet-pluss', 'filet-gj']],
@@ -36,7 +39,7 @@ export const TEKST = {
       ])],
     ],
     faq: [
-      ['Hvilken temperatur skal kylling ha?', `Kildene oppgir ikke ett tall. Mattilsynet: gjennomstekt er minimum ${h.t('mt-gjennom')}. ${h.k('mp-kylling')}: gjennomstekt ${h.t('hel-gj')}, medium pluss ${h.t('hel-pluss')}. ${h.k('mp-kyllingfilet')}: ferdig stekt ${h.t('art-ferdig')}. Vi gjengir bare det kildene skriver.`],
+      ['Hvilken temperatur skal kylling ha?', `Gjennomstekt er minst ${h.t('mt-gjennom')}, ifølge ${h.k('mt-sommer')}. ${h.k('mp-kylling')} oppgir også ${h.t('hel-pluss')} for medium pluss, og ${h.k('mp-kyllingfilet')} oppgir ${h.t('art-ferdig')} for ferdig stekt filet.`],
       ['Stiger temperaturen etter at kyllingen er tatt ut?', `${h.k('mp-kyllingfilet')} skriver at temperaturen stiger ${h.t('art-stig')} under hviletiden for kyllingfilet.`],
       ['Hvor lenge skal kylling stekes?', 'Tid i ovn eller panne står på sidene om <a href="/steketid/hel-kylling/">hel kylling</a> og <a href="/steketid/kyllingfilet/">kyllingfilet</a>.'],
     ],
@@ -48,15 +51,15 @@ export const TEKST = {
     ord: 'kalkun',
     title: 'Kjernetemperatur kalkun: hel kalkun og filet',
     h1: 'Kjernetemperatur kalkun',
-    description: `Hel kalkun er ferdig på ${h.t('hel')} ifølge ${h.k('mp-kalkun')}, og kalkunfilet på ${h.t('filet')}. Mattilsynet skriver at gjennomstekt er minst ${h.t('mt-gjennom')}.`,
-    lead: `Mattilsynet (2023) skriver at gjennomstekt betyr en kjernetemperatur på minimum ${h.t('mt-gjennom')}. ${h.k('mp-kalkun')} oppgir ${h.t('hel')} for hel kalkun og ${h.t('filet')} for kalkunfilet. Tallene er ikke like, og her står begge med kilde.`,
+    description: `Fjørfekjøtt som kalkun bør gjennomstekes, og det betyr minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}. ${h.k('mp-kalkun')} oppgir ${h.t('hel')} for hel kalkun.`,
+    lead: `Fjørfekjøtt som kalkun bør gjennomstekes, og det betyr minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([
         h.s('mt-fjorfe'),
         h.s('mt-grill'),
         `${h.k('mt-sommer')} definerer «gjennomstekt» som en kjernetemperatur på minimum ${h.t('mt-gjennom')}. ${h.k('mt-rykende')} skriver at ved ${h.t('mt-dor')} dør de aller fleste bakterier.`,
       ])],
-      ['Kalkun i tabellen', h.tabell({
+      ['Kalkun i tabellen', h.p([`${h.k('mp-kalkun')} oppgir ${h.t('hel')} for hel kalkun og ${h.t('filet')} for kalkunfilet. Tallene er ikke like, og her står begge med kilde.`]) + h.tabell({
         tittel: 'Kjernetemperatur for kalkun, MatPrat',
         kolonner: ['Del', 'Kjernetemperatur ferdig tilberedt'],
         rader: [['Hel kalkun', 'hel'], ['Kalkunfilet uten skinn', 'filet'], ['Kalkunfilet med skinn', 'filet-skinn'], ['Kalkunbiff', 'biff']],
@@ -68,8 +71,8 @@ export const TEKST = {
       ['Hviletid for hel kalkun', h.p([`${h.k('mp-hel-kalkun')} skriver at kalkunen bør hvile i minst ${h.t('hvile')} før den skjæres opp.`])],
     ],
     faq: [
-      ['Hvilken kjernetemperatur har en ferdig kalkun?', `${h.k('mp-kalkun')} oppgir ${h.t('hel')} for hel kalkun. Mattilsynet (2023) skriver at gjennomstekt er minimum ${h.t('mt-gjennom')}.`],
-      ['Hva er kjernetemperaturen for kalkunfilet?', `${h.k('mp-kalkun')} oppgir ${h.t('filet')} både for filet med og uten skinn.`],
+      ['Hvilken kjernetemperatur har en ferdig kalkun?', `Fjørfekjøtt bør gjennomstekes, og gjennomstekt er minst ${h.t('mt-gjennom')}, ifølge ${h.k('mt-sommer')}. ${h.k('mp-kalkun')} oppgir ${h.t('hel')} for hel kalkun.`],
+      ['Hva er kjernetemperaturen for kalkunfilet?', `Gjennomstekt er minst ${h.t('mt-gjennom')}, ifølge ${h.k('mt-sommer')}. ${h.k('mp-kalkun')} oppgir ${h.t('filet')} for filet med og uten skinn, og det er lavere enn gjennomstekt.`],
       ['Hvor lenge skal kalkunen stekes?', 'Se <a href="/steketid/kalkun/">hvor lenge kalkunen skal stekes</a>, med kalkulator for vekt.'],
     ],
     soster: [['/steketid/kalkun/', 'Hvor lenge skal kalkunen stekes?']],
@@ -114,6 +117,7 @@ export const TEKST = {
     blokker: [
       ['Dette sier Mattilsynet', h.p([
         `${h.k('mt-sommer')} definerer «gjennomstekt» som en kjernetemperatur på minimum ${h.t('mt-gjennom')}. ${h.k('mt-rykende')} skriver at ved ${h.t('mt-dor')} dør de aller fleste bakterier.`,
+        h.s('mt-grill'),
         'Vi fant ingen egen kjernetemperatur for svinestek hos Mattilsynet.',
       ])],
       ['Svinestekene i tabellen', h.tabell({
@@ -125,7 +129,7 @@ export const TEKST = {
       ['Ribbe har ingen kjernetemperatur i tabellen', h.p([`I tabellen fra ${h.k('mp-svin')} står ribbe med mengde og steketid, men uten kjernetemperatur. Se <a href="/steketid/ribbe/">hvor lenge ribba skal stekes</a>.`])],
     ],
     faq: [
-      ['Hvilken temperatur skal svinestek ha?', `${h.k('mp-svin')} oppgir ${h.t('surret-gj')} for gjennomstekt. Medium pluss er ${h.t('surret-pluss')} for surret stek og ${h.t('kam-pluss')} for skinkestek og svinekam.`],
+      ['Hvilken temperatur skal svinestek ha?', `På hele stykker holder det at overflaten er godt stekt, og gjennomstekt betyr minst ${h.t('mt-gjennom')}, skriver ${h.k('mt-sommer')}. ${h.k('mp-svin')} oppgir ${h.t('surret-gj')} for gjennomstekt, og medium pluss ${h.t('surret-pluss')} for surret stek og ${h.t('kam-pluss')} for skinkestek og svinekam.`],
       ['Hvor lang tid tar en svinestek?', 'Se <a href="/steketid/svinestek/">hvor lenge svinesteken skal stekes</a>, med tider per stykke.'],
       ['Hva med ribbe?', `${h.k('mp-svin')} oppgir ingen kjernetemperatur for ribbe, så vi har ikke noe tall for den.`],
     ],
@@ -165,7 +169,7 @@ export const TEKST = {
     ord: 'biff',
     title: 'Kjernetemperatur biff',
     h1: 'Kjernetemperatur biff',
-    description: `${h.k('mp-storfe')} oppgir medium ${h.t('medium')} og gjennomstekt ${h.t('gj')} for biffer. På grillen er kjøttet rødt på ${h.t('rod')} og rosa på ${h.t('rosa')}. Mattilsynet om hele kjøttstykker.`,
+    description: `På hele stykker holder det at overflaten er godt stekt, skriver Mattilsynet. Medium er ${h.t('medium')} og gjennomstekt ${h.t('gj')}, ifølge ${h.k('mp-storfe')}.`,
     lead: `Mattilsynet skriver at når du steker hele kjøttstykker som biff, er det nok at overflaten blir godt stekt. ${h.k('mp-storfe')} oppgir for biffer medium ${h.t('medium')} og gjennomstekt ${h.t('gj')}.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([h.s('mt-hele'), h.s('mt-grill-biff'), h.s('mt-ham-biff')])],
@@ -181,7 +185,7 @@ export const TEKST = {
       ['Hva er forskjellen på biff og kjøttdeig?', `${h.k('mt-hamburger')} skriver at bakteriene sitter på overflaten av et helt kjøttstykke, og at kvernet kjøtt fordeler dem i hele produktet. Se <a href="/kjernetemperatur/kjottdeig/">kjernetemperatur for kjøttdeig</a>.`],
       ['Hva med oksefilet, entrecôte og roastbiff?', 'De har egne sider: <a href="/kjernetemperatur/oksefilet/">oksefilet</a>, <a href="/kjernetemperatur/entrecote/">entrecôte</a> og <a href="/kjernetemperatur/roastbiff/">roastbiff</a>.'],
     ],
-    andre: [['/kjernetemperatur/oksefilet/', 'Kjernetemperatur oksefilet'], ['/kjernetemperatur/entrecote/', 'Kjernetemperatur entrecôte']],
+    andre: [['/kjernetemperatur/t-bone/', 'Kjernetemperatur t-bone'], ['/kjernetemperatur/tomahawk/', 'Kjernetemperatur tomahawk'], ['/kjernetemperatur/ytrefilet/', 'Kjernetemperatur ytrefilet'], ['/kjernetemperatur/wagyu/', 'Kjernetemperatur wagyu'], ['/kjernetemperatur/oksefilet/', 'Kjernetemperatur oksefilet'], ['/kjernetemperatur/entrecote/', 'Kjernetemperatur entrecôte']],
   }),
 
   roastbiff: (h) => ({
@@ -189,7 +193,7 @@ export const TEKST = {
     title: 'Kjernetemperatur roastbiff',
     h1: 'Kjernetemperatur roastbiff',
     description: `${h.k('mp-storfe')} oppgir ${h.t('ferdig')} som kjernetemperatur for roastbiff. I oppskriften er snittflaten rød ved ${h.t('rod')} og rosa ved ${h.t('rosa')}.`,
-    lead: `${h.k('mp-storfe')} oppgir ${h.t('ferdig')} som kjernetemperatur for ferdig roastbiff. I oppskriften ${h.k('mp-roastbiff')} er snittflaten rød ved ${h.t('rod')} og rosa ved ${h.t('rosa')}.`,
+    lead: `${h.k('mp-storfe')} oppgir ${h.t('ferdig')} som kjernetemperatur for ferdig roastbiff. I oppskriften fra ${h.k('mp-roastbiff')} er snittflaten rød ved ${h.t('rod')} og rosa ved ${h.t('rosa')}.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([h.s('mt-hele'), 'Vi fant ingen egen kjernetemperatur for roastbiff hos Mattilsynet.'])],
       ['Roastbiff i tabellen', h.tabell({
@@ -305,16 +309,16 @@ export const TEKST = {
     ord: 'kjøttdeig',
     title: 'Kjernetemperatur kjøttdeig og hamburger',
     h1: 'Kjernetemperatur kjøttdeig og hamburger',
-    description: `Mattilsynet skriver at hamburger av kjøttdeig gjennomstekes til en kjernetemperatur over ${h.t('over')}. Ved grilling betyr gjennomstekt minimum ${h.t('mt-gjennom')}.`,
-    lead: `Mattilsynet (2022) skriver at hamburgere av innkjøpt kjøttdeig gjennomstekes til en kjernetemperatur over ${h.t('over')}. I rådene om grilling (2023) betyr gjennomstekt en kjernetemperatur på minimum ${h.t('mt-gjennom')}. Tallene er ikke like, og her står begge med kilde.`,
+    description: `Kjøttdeig bør gjennomstekes, og det betyr minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}.`,
+    lead: `Kjøttdeig bør gjennomstekes, og det betyr minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([
-        `${h.k('mt-hamburger')} skriver at hamburgere tradisjonelt gjennomstekes til en kjernetemperatur over ${h.t('over')}, og at varmebehandling til ${h.t('ok')} vil være godt nok.`,
+        `${h.k('mt-sommer')} definerer «gjennomstekt» som en kjernetemperatur på minimum ${h.t('mt-gjennom')}.`,
+        h.s('mt-grill'),
+        `For serveringssteder skriver ${h.k('mt-hamburger')} at hamburgere tradisjonelt gjennomstekes til en kjernetemperatur over ${h.t('over')}, og at varmebehandling til ${h.t('ok')} vil være godt nok.`,
         h.s('mt-ham-kvern'),
         h.s('mt-ham-gjennom'),
         h.s('mt-ham-utsatte'),
-        `${h.k('mt-sommer')} definerer «gjennomstekt» som en kjernetemperatur på minimum ${h.t('mt-gjennom')}.`,
-        h.s('mt-grill'),
       ])],
       ['Hamburger er ikke biff', h.p([h.s('mt-ham-biff'), 'Se <a href="/kjernetemperatur/biff/">kjernetemperatur for biff</a>.'])],
       ['Hamburger på grillen', h.p([`${h.k('mp-grill')} skriver at rå hamburgere og sliders grilles ${h.t('grill')} på hver side på sterk varme. Tabellen oppgir ingen kjernetemperatur for hamburger, så tallene over er fra Mattilsynet.`])],
@@ -325,7 +329,7 @@ export const TEKST = {
       })],
     ],
     faq: [
-      ['Hvilken temperatur skal kjøttdeig ha?', `Mattilsynet oppgir to tall: en kjernetemperatur over ${h.t('over')} for hamburgere (2022) og minimum ${h.t('mt-gjennom')} for gjennomstekt ved grilling (2023).`],
+      ['Hvilken temperatur skal kjøttdeig ha?', `Kjøttdeig bør gjennomstekes, det vil si minst ${h.t('mt-gjennom')} i kjernen, ifølge ${h.k('mt-sommer')}.`],
       ['Kan man spise medium stekt hamburger?', h.s('mt-ham-utsatte')],
       ['Hvorfor må kjøttdeig gjennomstekes?', `${h.k('mt-hamburger')} skriver at bakteriene fordeles i hele produktet når kjøttet kvernes.`],
     ],
@@ -336,10 +340,10 @@ export const TEKST = {
     ord: 'laks',
     title: 'Kjernetemperatur laks',
     h1: 'Kjernetemperatur laks',
-    description: `${h.k('mp-fisk')} oppgir ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha rå kjerne. I en laksoppskrift står ${h.t('glaze')}.`,
-    lead: `I tabellen for fisk og skalldyr oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} som kjernetemperatur, eller lavere om du vil ha en rå kjerne. ${h.k('mp-ingefarglaze')} oppgir ${h.t('glaze')} i en laksoppskrift. Tallene er ikke like, og her står begge.`,
+    description: `Villfisk som skal spises rå, skal dypfryses i minst ett døgn, ifølge ${h.k('mt-sushi')}. Smaksråd fra ${h.k('mp-fisk')}: ca. ${h.t('fisk')}.`,
+    lead: `Villfisk som skal spises rå, skal dypfryses i minst ett døgn. Norsk oppdrettslaks og aure til sushi trenger ikke fryses først, ifølge ${h.k('mt-sushi')}. Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}.`,
     blokker: [
-      ['Dette sier Mattilsynet', h.p([IKKE_MT(h, 'mp-fisk')])],
+      ['Dette sier Mattilsynet', h.p([h.s('vill'), h.s('oppdrett'), h.s('parasitt'), 'Kravet til dem som selger fisk:', h.s('krav'), h.s('frys'), `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
       ['Tabellen for fisk', h.tabell({
         tittel: 'Kjernetemperatur for fisk i ovn, MatPrat',
         kolonner: ['Rett', 'Ovn', 'Tid', 'Kjernetemperatur'],
@@ -349,9 +353,9 @@ export const TEKST = {
       ['Slik ser du at laksen er ferdig', h.p([h.s('laks-rosa'), h.s('fisk-ferdig'), `${h.k('mp-fisk-kjokken')} skriver også at kjernetemperaturen er ca. ${h.t('kjokken')} for fisk, og noe lavere for enkelte fiskeslag.`])],
     ],
     faq: [
-      ['Hvilken temperatur skal laks ha?', `${h.k('mp-fisk')} oppgir ca. ${h.t('fisk')} eller lavere for rå kjerne. ${h.k('mp-ingefarglaze')} oppgir ${h.t('glaze')} i en laksoppskrift.`],
+      ['Hvilken temperatur skal laks ha?', `Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Smaksrådet fra ${h.k('mp-fisk')} for fisk i ovn er ca. ${h.t('fisk')}.`],
       ['Hvor lenge skal laks stekes i ovn?', 'Se <a href="/steketid/laks-i-ovn/">hvor lenge laks skal stå i ovnen</a>.'],
-      ['Hva sier Mattilsynet om laks?', 'Vi fant ingen kjernetemperatur for laks hos Mattilsynet.'],
+      ['Må rå laks fryses?', `Villfisk som skal spises rå, skal dypfryses i minst ett døgn. Norsk oppdrettslaks og aure til sushi trenger ikke fryses først, ifølge ${h.k('mt-sushi')}.`],
     ],
     soster: [['/steketid/laks-i-ovn/', 'Hvor lenge skal laks stå i ovnen?']],
     andre: [['/kjernetemperatur/torsk/', 'Kjernetemperatur torsk']],
@@ -361,10 +365,10 @@ export const TEKST = {
     ord: 'torsk',
     title: 'Kjernetemperatur torsk',
     h1: 'Kjernetemperatur torsk',
-    description: `${h.k('mp-fisk')} oppgir ca. ${h.t('fisk')} for fisk i ovn, og ${h.t('kokt')} trekketid for kokt fisk i skiver. Torskefilet i ovn tar ${h.t('opp-tid')} ved ${h.t('opp-ovn')} i en oppskrift.`,
-    lead: `Vi fant ingen egen kjernetemperatur for torsk. I tabellen for fisk og skalldyr oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn, eller lavere om du vil ha en rå kjerne. Den kokte fisken har tid i stedet for temperatur: trekketid ${h.t('kokt')}.`,
+    description: `Villfisk som skal spises rå, skal dypfryses i minst ett døgn, ifølge ${h.k('mt-sushi')}. Kokt torsk i skiver trekker ${h.t('kokt')}.`,
+    lead: `Villfisk som skal spises rå, skal dypfryses i minst ett døgn, ifølge ${h.k('mt-sushi')}. Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn. Kokt fisk i skiver trekker ${h.t('kokt')}.`,
     blokker: [
-      ['Dette sier Mattilsynet', h.p([IKKE_MT(h, 'mp-fisk')])],
+      ['Dette sier Mattilsynet', h.p([h.s('vill'), h.s('parasitt'), 'Kravet til dem som selger fisk:', h.s('krav'), h.s('frys'), `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
       ['Fisk og kokt fisk i tabellen', h.tabell({
         tittel: 'Kjernetemperatur og tid for fisk, MatPrat',
         kolonner: ['Rett', 'Tall'],
@@ -373,7 +377,7 @@ export const TEKST = {
       ['Torskefilet i fatet', h.p([`Oppskriften ${h.k('mp-torsk')} setter fisken midt i ovnen på ${h.t('opp-ovn')} i ${h.t('opp-tid')}, avhengig av tykkelsen på stykkene.`, h.s('fisk-ferdig')])],
     ],
     faq: [
-      ['Hvilken kjernetemperatur har torsk?', `Vi fant ingen egen temperatur for torsk. For fisk i ovn oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')}, eller lavere om du vil ha en rå kjerne.`],
+      ['Hvilken kjernetemperatur har torsk?', `Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Smaksrådet fra ${h.k('mp-fisk')} for fisk i ovn er ca. ${h.t('fisk')}.`],
       ['Hvor lenge trekker kokt torsk?', `Ifølge ${h.k('mp-fisk')} trekker fisk i skiver ${h.t('kokt')}. Stykker tykkere enn ${h.t('kokt-tykk')} trekker ${h.t('kokt-lenge')}.`],
     ],
     andre: [['/kjernetemperatur/laks/', 'Kjernetemperatur laks']],
@@ -399,6 +403,7 @@ export function nav({ data, rader, sti, h, tabell, p, esc, k }) {
     ['entrecote', 'hel-lite', 'hel-medium', 'hel-pluss', 'hel-gj', 'mp-storfe'],
     ['lammelar', 'surret-lite', 'surret-medium', 'surret-pluss', 'surret-gj', 'mp-lam'],
     ['lammefilet', 'ytre-lite', 'ytre-medium', 'ytre-pluss', 'ytre-gj', 'mp-lam'],
+    ...NAV_GRADER,
   ].map(([id, ...c]) => t1(id, ...c));
   const ett = (id, felt, hva, kilde, ca = false) => [lenke(id), { html: hH(id).t(felt, { ca }) }, { tekst: hva }, { html: hH(id).k(kilde) }];
   const rader2 = [
@@ -407,13 +412,14 @@ export function nav({ data, rader, sti, h, tabell, p, esc, k }) {
     ett('kjottdeig', 'over', 'Hamburger gjennomstekes til, over', 'mt-hamburger'),
     ett('laks', 'fisk', 'Fisk i ovn, tabellen for fisk', 'mp-fisk', true),
     ett('torsk', 'fisk', 'Fisk i ovn, tabellen for fisk', 'mp-fisk', true),
+    ...NAV_ETT.map((x) => ett(...x)),
   ];
   const mtH = hH('kjottdeig');
   return {
     title: 'Kjernetemperatur: tabell for kjøtt og fisk',
-    description: `Kjernetemperatur for kylling, kalkun, svin, storfe, lam, kjøttdeig og fisk i én tabell. Mattilsynet først, så MatPrat med årstall. ${rader.length} råvarer, alle tall med kilde.`,
+    description: `Gjennomstekt betyr minst ${mtH.t('mt-gjennom')} i kjernen, ifølge Mattilsynet. Kjernetemperatur for kylling, kalkun, svin, storfe, lam, kjøttdeig og fisk i én tabell.`,
     h1: 'Kjernetemperatur: tabell for kjøtt og fisk',
-    lead: `Her er kjernetemperaturen for kjøtt og fisk, samlet fra Mattilsynet og MatPrat. Mattilsynet skriver at «gjennomstekt» betyr minimum ${mtH.t('mt-gjennom')} (${mtH.kp('mt-sommer')}). Stekegradene under er fra MatPrat, med årstall. Der kildene oppgir ulike tall, står begge på varesiden.`,
+    lead: `Gjennomstekt betyr minst ${mtH.t('mt-gjennom')} i kjernen, ifølge ${mtH.k('mt-sommer')}. Her er kjernetemperaturen for kjøtt og fisk, samlet fra Mattilsynet og MatPrat. Stekegradene under er fra MatPrat, med årstall. Der kildene oppgir ulike tall, står begge på varesiden.`,
     rik: [
       '<h2>Mattilsynets tall</h2>',
       p([

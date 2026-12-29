@@ -1,6 +1,6 @@
 // Enhetsomvandlare på svenska: en sida per enhetspar (ml till dl, cup till ml, °F till °C osv.) plus en hubbsida.
 // Samma motor och samma kalkylator (site.js) som de engelska sidorna; texten är skriven för svenska recept och svenska hushållsmått.
-import { ENHETER, allePar, enheterFor, enhetsKort, kortSetning, konverter, ordVed, parSti, tall, tittelOgH1 } from './enheter.mjs';
+import { ENHETER, beskrivelseMedSvar, kortSvarSetning, allePar, enheterFor, enhetsKort, kortSetning, konverter, ordVed, parSti, tall, tittelOgH1 } from './enheter.mjs';
 import { verktoyEyebrow } from './verktoy-samle.mjs';
 import { byggLese } from './rik-sider.mjs';
 
@@ -262,10 +262,10 @@ export function sideForPar(fra, til) {
   ];
   return {
     title,
-    description: beskrivningFor(F, T, kortSvar),
+    description: beskrivelseMedSvar(kortSvarSetning('sv', fra, til), beskrivningFor(F, T, kortSvar), kortSvar),
     eyebrow: verktoyEyebrow('sv', 'Enhetsomvandlare'),
     h1,
-    lead: `${stor(F.fl)} till ${T.fl}, med tabell, formel och det du bör se upp med i ett recept.`,
+    lead: `${kortSvarSetning('sv', fra, til)} ${stor(F.fl)} till ${T.fl}, med tabell, formel och det du bör se upp med i ett recept.`,
     forst: 'Skriv en mängd, välj enheter och läs av svaret.',
     stegTittel: `Så räknar du om ${F.fl} till ${T.fl}`,
     steg: [['Ange mängden', `Skriv antalet ${F.fl}.`], ['Kontrollera enheterna', `Se till att Från är ${F.fl} och Till är ${T.fl}.`], ['Läs av svaret', `Resultatet visas medan du skriver: ${kortSvar}.`]],

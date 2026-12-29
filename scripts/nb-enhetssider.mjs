@@ -1,7 +1,7 @@
 // Enhetsomregnere på norsk (bokmål): én side per enhetspar (ml til dl, cups til ml, °F til °C osv.) pluss en hub.
 // Samme struktur som den engelske (en-enhetssider.mjs), men skrevet for norske kjøkken: dl, ss, ts og krm er førsteklasses enheter.
 // Statisk tekst bruker desimalkomma og mellomrom som tusenskille; kalkulatoren (site.js) tar seg av tallene i nettleseren.
-import { ENHETER, allePar, enheterFor, enhetsKort, kortSetning, konverter, ordVed, parSti, tall, tittelOgH1 } from './enheter.mjs';
+import { ENHETER, beskrivelseMedSvar, kortSvarSetning, allePar, enheterFor, enhetsKort, kortSetning, konverter, ordVed, parSti, tall, tittelOgH1 } from './enheter.mjs';
 import { verktoyEyebrow } from './verktoy-samle.mjs';
 import { byggLese, byggRik } from './rik-sider.mjs';
 
@@ -257,10 +257,10 @@ export function sideForPar(fra, til) {
   const description = descKand.find((d) => d.length >= 100 && d.length <= 160) ?? descKand[2];
   return {
     title,
-    description,
+    description: beskrivelseMedSvar(kortSvarSetning('nb', fra, til), description, kortSvar),
     eyebrow: verktoyEyebrow('nb', 'Enhetsomregner'),
     h1,
-    lead: `${stor(F.fl)} til ${T.fl}, med tabell, formel og tips til hva du bør passe på i en oppskrift.`,
+    lead: `${kortSvarSetning('nb', fra, til)} ${stor(F.fl)} til ${T.fl}, med tabell, formel og tips til hva du bør passe på i en oppskrift.`,
     forst: 'Skriv inn en mengde, velg enhetene og les av svaret.',
     stegTittel: `Slik regner du om ${F.fl} til ${T.fl}`,
     steg: [['Skriv inn mengden', `Skriv inn antall ${F.fl}.`], ['Sjekk enhetene', `Kontroller at Fra er ${F.fl} og Til er ${T.fl}.`], ['Les av svaret', `Svaret vises mens du skriver: ${kortSvar}.`]],

@@ -155,6 +155,55 @@
       "aar": 2014,
       "adresse": "https://www.matprat.no/oppskrifter/gjester/helstekt-and/",
       "hentet": "2026-11-21"
+    },
+    "mp-tomahawk": {
+      "navn": "Tomahawk med grillet søtpotet",
+      "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
+      "aar": 2018,
+      "adresse": "https://www.matprat.no/oppskrifter/kos/tomahawk-med-grillet-sotpotet/",
+      "hentet": "2026-12-28"
+    },
+    "mp-cote": {
+      "navn": "Côte de boeuf",
+      "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
+      "aar": 2022,
+      "adresse": "https://www.matprat.no/oppskrifter/gjester/cote-de-boeuf/",
+      "hentet": "2026-12-28"
+    },
+    "mp-culotte": {
+      "navn": "Culotte i ovn",
+      "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
+      "aar": 2024,
+      "adresse": "https://www.matprat.no/oppskrifter/gjester/culotte-i-ovn/",
+      "hentet": "2026-12-28"
+    },
+    "mp-flank": {
+      "navn": "Flank steak fajitas",
+      "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
+      "aar": 2024,
+      "adresse": "https://www.matprat.no/oppskrifter/gjester/flank-steak-fajitas/",
+      "hentet": "2026-12-28"
+    },
+    "mp-wagyu": {
+      "navn": "Wagyu, verdens beste biff",
+      "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
+      "aar": 2024,
+      "adresse": "https://www.matprat.no/artikler/tema/wagyu---verdens-beste-biff/",
+      "hentet": "2026-12-28"
+    },
+    "mt-parasitt": {
+      "navn": "Krav som gjelder parasitter for fiskerivarer som skal spises rå eller nesten rå",
+      "utgiver": "Mattilsynet",
+      "aar": 2025,
+      "adresse": "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/fisk-og-sjomat/krav-som-gjelder-parasitter-for-fiskerivarer-som-skal-spises-ra-eller-nesten-ra",
+      "hentet": "2026-12-28"
+    },
+    "mt-sushi": {
+      "navn": "Slik lagar du sushi som er trygg å ete",
+      "utgiver": "Mattilsynet",
+      "aar": 2023,
+      "adresse": "https://www.mattilsynet.no/mat-og-drikke/forbrukere/slik-lager-du-sushi-som-er-trygg-a-spise",
+      "hentet": "2026-12-28"
     }
   },
   "rader": [
@@ -475,7 +524,7 @@
       "navn": "Svinestek",
       "status": "kontrollert",
       "kontrollert": "2026-11-21",
-      "oppdatert": "2026-11-21",
+      "oppdatert": "2026-12-28",
       "tall": {
         "mt-gjennom": {
           "verdi": 75,
@@ -551,7 +600,8 @@
         }
       },
       "tekst": {
-        "svin-ferdig": "mp-svinestek|Stikk et steketermometer inn i den tykkeste delen av steken."
+        "svin-ferdig": "mp-svinestek|Stikk et steketermometer inn i den tykkeste delen av steken.",
+        "mt-grill": "mt-sommer|Ved steiking av heile kjøttstykke som biff og kotelettar er det nok at overflatene blir godt steikte, fordi det er her bakteriane finst på kjøttet."
       }
     },
     {
@@ -1206,7 +1256,7 @@
       "navn": "Laks",
       "status": "kontrollert",
       "kontrollert": "2026-11-21",
-      "oppdatert": "2026-11-21",
+      "oppdatert": "2026-12-28",
       "tall": {
         "fisk": {
           "verdi": 60,
@@ -1255,11 +1305,22 @@
           "enhet": "°C",
           "kilde": "mp-fisk-kjokken",
           "merknad": "Kjernetemperaturen er ca. 60 °C og noe lavere for enkelte fiskeslag, og om du vil at fisken ikke skal være helt gjennomstekt."
+        },
+        "parasitt": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mt-parasitt",
+          "merknad": "Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter."
         }
       },
       "tekst": {
         "laks-rosa": "mp-fisk-kjokken|Laksekjøttet skal være blekrosa, eventuelt med en liten rå kjerne hvis du ønsker det.",
-        "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press."
+        "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press.",
+        "parasitt": "mt-parasitt|Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter.",
+        "frys": "mt-parasitt|For å drepe parasittene, skal temperaturen senkes i alle deler av fisken: -20 °C i minst 24 timer, eller -35 °C i minst 15 timer.",
+        "oppdrett": "mt-sushi|Norsk oppdrettslaks og aure som blir brukt til sushi, treng ikkje frysast først, då undersøkingar viser at slik oppdrettsfisk ikkje inneheld levande parasittar.",
+        "krav": "mt-parasitt|Fiskerivaren skal enten frysebehandles eller behandles på annen måte som dreper parasitter.",
+        "vill": "mt-sushi|I tillegg til å fjerne synlege kveis, skal ein djupfryse villfisk som skal etast rå i minst eitt døgn."
       }
     },
     {
@@ -1268,7 +1329,7 @@
       "navn": "Torsk",
       "status": "kontrollert",
       "kontrollert": "2026-11-21",
-      "oppdatert": "2026-11-21",
+      "oppdatert": "2026-12-28",
       "tall": {
         "fisk": {
           "verdi": 60,
@@ -1317,10 +1378,20 @@
           "enhet": "°C",
           "kilde": "mp-torsk",
           "merknad": "Sett fisken midt i ovnen på 180 °C og stek i 8-12 minutter, avhengig av tykkelsen på fiskestykkene."
+        },
+        "parasitt": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mt-parasitt",
+          "merknad": "Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter."
         }
       },
       "tekst": {
-        "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press."
+        "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press.",
+        "parasitt": "mt-parasitt|Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter.",
+        "frys": "mt-parasitt|For å drepe parasittene, skal temperaturen senkes i alle deler av fisken: -20 °C i minst 24 timer, eller -35 °C i minst 15 timer.",
+        "krav": "mt-parasitt|Fiskerivaren skal enten frysebehandles eller behandles på annen måte som dreper parasitter.",
+        "vill": "mt-sushi|I tillegg til å fjerne synlege kveis, skal ein djupfryse villfisk som skal etast rå i minst eitt døgn."
       }
     },
     {
@@ -1348,6 +1419,322 @@
           "kilde": "mt-sommer",
           "merknad": "Med gjennomsteikt meiner ein ein kjernetemperatur på minimum 75 grader."
         }
+      }
+    },
+    {
+      "id": "t-bone",
+      "slug": "t-bone",
+      "navn": "T-bone",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "medium": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mp-storfe",
+          "merknad": "Biffer / Indre-og ytrefilet, flatbiff, mørbrad, entrecôte (2 cm tykke) | 200 g | Stekes i panne på medium til sterk varme til kjøttsaft pipler ut på oversiden. Snu biffen og vent til det pipler, for medium stekt biff | Medium: 60 °C / Gjennomstekt: 70 °C"
+        },
+        "gj": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "mp-storfe",
+          "merknad": "Biffer / Indre-og ytrefilet, flatbiff, mørbrad, entrecôte (2 cm tykke) | 200 g | Stekes i panne på medium til sterk varme til kjøttsaft pipler ut på oversiden. Snu biffen og vent til det pipler, for medium stekt biff | Medium: 60 °C / Gjennomstekt: 70 °C"
+        },
+        "rod-min": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "mp-grill",
+          "merknad": "Kjøttet er rødt på 55-60 °C, rosa på 65 °C, og godt stekt ved 70 °C."
+        },
+        "rod-maks": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mp-grill",
+          "merknad": "Kjøttet er rødt på 55-60 °C, rosa på 65 °C, og godt stekt ved 70 °C."
+        },
+        "rosa": {
+          "verdi": 65,
+          "enhet": "°C",
+          "kilde": "mp-grill",
+          "merknad": "Kjøttet er rødt på 55-60 °C, rosa på 65 °C, og godt stekt ved 70 °C."
+        },
+        "godt": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "mp-grill",
+          "merknad": "Kjøttet er rødt på 55-60 °C, rosa på 65 °C, og godt stekt ved 70 °C."
+        },
+        "side": {
+          "verdi": 4,
+          "enhet": "minutter",
+          "kilde": "mp-storfe",
+          "merknad": "T-benstek / Filetkam | 300 g | Brunes raskt på sterk varme, etterstekes på lavere varme. 4 minutter på hver side."
+        }
+      },
+      "tekst": {
+        "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
+        "mt-grill": "mt-sommer|Ved steiking av heile kjøttstykke som biff og kotelettar er det nok at overflatene blir godt steikte, fordi det er her bakteriane finst på kjøttet.",
+        "stek": "mp-storfe|T-benstek / Filetkam | 300 g | Brunes raskt på sterk varme, etterstekes på lavere varme. 4 minutter på hver side."
+      }
+    },
+    {
+      "id": "tomahawk",
+      "slug": "tomahawk",
+      "navn": "Tomahawk",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "lite": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "mp-tomahawk",
+          "merknad": "Lite stekt: 55 °C, medium: 60 °C, medium pluss: 65 °C og gjennomstekt: 70 °C"
+        },
+        "medium": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mp-tomahawk",
+          "merknad": "Lite stekt: 55 °C, medium: 60 °C, medium pluss: 65 °C og gjennomstekt: 70 °C"
+        },
+        "pluss": {
+          "verdi": 65,
+          "enhet": "°C",
+          "kilde": "mp-tomahawk",
+          "merknad": "Lite stekt: 55 °C, medium: 60 °C, medium pluss: 65 °C og gjennomstekt: 70 °C"
+        },
+        "gj": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "mp-tomahawk",
+          "merknad": "Lite stekt: 55 °C, medium: 60 °C, medium pluss: 65 °C og gjennomstekt: 70 °C"
+        }
+      },
+      "tekst": {
+        "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
+        "indirekte": "mp-tomahawk|Grill kjøttet på direkte varme til du får en fin stekeskorpe på begge sider. Er tomahawk'en ekstra tykk kan du gjerne også brune biffen på siden.",
+        "stiger": "mp-tomahawk|Husk at kjøttet vil stige 1-3 °C under hviling, så ta det med i beregningen."
+      }
+    },
+    {
+      "id": "cote-de-boeuf",
+      "slug": "cote-de-boeuf",
+      "navn": "Côte de boeuf",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "lite": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "mp-cote",
+          "merknad": "Lite stekt: 55 °C, medium: 60 °C, medium pluss: 65 °C og gjennomstekt: 70 °C"
+        },
+        "medium": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mp-cote",
+          "merknad": "Lite stekt: 55 °C, medium: 60 °C, medium pluss: 65 °C og gjennomstekt: 70 °C"
+        },
+        "pluss": {
+          "verdi": 65,
+          "enhet": "°C",
+          "kilde": "mp-cote",
+          "merknad": "Lite stekt: 55 °C, medium: 60 °C, medium pluss: 65 °C og gjennomstekt: 70 °C"
+        },
+        "gj": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "mp-cote",
+          "merknad": "Lite stekt: 55 °C, medium: 60 °C, medium pluss: 65 °C og gjennomstekt: 70 °C"
+        },
+        "ovn": {
+          "verdi": 125,
+          "enhet": "°C",
+          "kilde": "mp-cote",
+          "merknad": "sett formen i ovn på 125 °C og stek i ca. 15 minutter, eller til ønsket kjernetemperatur."
+        },
+        "hvile-min": {
+          "verdi": 10,
+          "enhet": "minutter",
+          "kilde": "mp-cote",
+          "merknad": "La kjøttet hvile i 10-15 minutter før du skjærer det"
+        },
+        "hvile-maks": {
+          "verdi": 15,
+          "enhet": "minutter",
+          "kilde": "mp-cote",
+          "merknad": "La kjøttet hvile i 10-15 minutter før du skjærer det"
+        }
+      },
+      "tekst": {
+        "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
+        "porsjon": "mp-cote|En Côte de Boeuf kan variere i størrelse, men beregn 2-3 porsjoner per stykke.",
+        "ovnsett": "mp-cote|Stikk et steketermometer i den tykkeste delen av kjøttet, og sett formen i ovn på 125 °C og stek i ca. 15 minutter, eller til ønsket kjernetemperatur."
+      }
+    },
+    {
+      "id": "ytrefilet",
+      "slug": "ytrefilet",
+      "navn": "Ytrefilet",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "medium": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mp-storfe",
+          "merknad": "Biffer / Indre-og ytrefilet, flatbiff, mørbrad, entrecôte (2 cm tykke) | 200 g | Stekes i panne på medium til sterk varme til kjøttsaft pipler ut på oversiden. Snu biffen og vent til det pipler, for medium stekt biff | Medium: 60 °C / Gjennomstekt: 70 °C"
+        },
+        "gj": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "mp-storfe",
+          "merknad": "Biffer / Indre-og ytrefilet, flatbiff, mørbrad, entrecôte (2 cm tykke) | 200 g | Stekes i panne på medium til sterk varme til kjøttsaft pipler ut på oversiden. Snu biffen og vent til det pipler, for medium stekt biff | Medium: 60 °C / Gjennomstekt: 70 °C"
+        },
+        "rosa": {
+          "verdi": 65,
+          "enhet": "°C",
+          "kilde": "mp-grill",
+          "merknad": "Kjøttet er rødt på 55-60 °C, rosa på 65 °C, og godt stekt ved 70 °C."
+        },
+        "godt": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "mp-grill",
+          "merknad": "Kjøttet er rødt på 55-60 °C, rosa på 65 °C, og godt stekt ved 70 °C."
+        },
+        "filet-lite": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "mp-storfe",
+          "merknad": "Filet / Indrefilet og ytrefilet | 200 g | Brunes raskt i panne. Stekes i ovnen på 125 °C | Lite stekt: 55 °C / Medium: 60 °C / Medium pluss: 65 °C / Gjennomstekt: 70 °C"
+        },
+        "filet-medium": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mp-storfe",
+          "merknad": "Filet / Indrefilet og ytrefilet | 200 g | Brunes raskt i panne. Stekes i ovnen på 125 °C | Lite stekt: 55 °C / Medium: 60 °C / Medium pluss: 65 °C / Gjennomstekt: 70 °C"
+        },
+        "filet-pluss": {
+          "verdi": 65,
+          "enhet": "°C",
+          "kilde": "mp-storfe",
+          "merknad": "Filet / Indrefilet og ytrefilet | 200 g | Brunes raskt i panne. Stekes i ovnen på 125 °C | Lite stekt: 55 °C / Medium: 60 °C / Medium pluss: 65 °C / Gjennomstekt: 70 °C"
+        },
+        "filet-gj": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "mp-storfe",
+          "merknad": "Filet / Indrefilet og ytrefilet | 200 g | Brunes raskt i panne. Stekes i ovnen på 125 °C | Lite stekt: 55 °C / Medium: 60 °C / Medium pluss: 65 °C / Gjennomstekt: 70 °C"
+        }
+      },
+      "tekst": {
+        "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
+        "hel": "mp-grill|Flytt kjøttet til indirekte varme og la kjøttet ettersteke under lokk i 30-35 minutter til ønsket kjernetemperatur."
+      }
+    },
+    {
+      "id": "culotte",
+      "slug": "culotte",
+      "navn": "Culotte",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "ovn": {
+          "verdi": 125,
+          "enhet": "°C",
+          "kilde": "mp-culotte",
+          "merknad": "stek ved 125 °C i ovn til kjøttet har en kjernetemperatur på 56 °C."
+        },
+        "ferdig": {
+          "verdi": 56,
+          "enhet": "°C",
+          "kilde": "mp-culotte",
+          "merknad": "stek ved 125 °C i ovn til kjøttet har en kjernetemperatur på 56 °C."
+        },
+        "hvile": {
+          "verdi": 20,
+          "enhet": "minutter",
+          "kilde": "mp-culotte",
+          "merknad": "la hvile i minst 20 minutter."
+        }
+      },
+      "tekst": {
+        "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
+        "ovnsteg": "mp-culotte|Legg kjøttet med fettlokket opp på en rist, og stek ved 125 °C i ovn til kjøttet har en kjernetemperatur på 56 °C.",
+        "fibre": "mp-culotte|Skjær i tynne skiver på tvers av fibrene."
+      }
+    },
+    {
+      "id": "flankstek",
+      "slug": "flankstek",
+      "navn": "Flankstek",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "rosa-min": {
+          "verdi": 55,
+          "enhet": "°C",
+          "kilde": "mp-flank",
+          "merknad": "for medium rosa bør det ligge mellom 55 og 60 °C."
+        },
+        "rosa-maks": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mp-flank",
+          "merknad": "for medium rosa bør det ligge mellom 55 og 60 °C."
+        },
+        "side-min": {
+          "verdi": 2,
+          "enhet": "minutter",
+          "kilde": "mp-flank",
+          "merknad": "Stek det i en varm panne med litt olje og smør på middels høy varme i 2–3 minutter på hver side."
+        },
+        "side-maks": {
+          "verdi": 3,
+          "enhet": "minutter",
+          "kilde": "mp-flank",
+          "merknad": "Stek det i en varm panne med litt olje og smør på middels høy varme i 2–3 minutter på hver side."
+        }
+      },
+      "tekst": {
+        "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
+        "panne": "mp-flank|Stek det i en varm panne med litt olje og smør på middels høy varme",
+        "hvile": "mp-flank|La kjøttet hvile i 10 minutter før du skjærer det i skiver på tvers av fibrene."
+      }
+    },
+    {
+      "id": "wagyu",
+      "slug": "wagyu",
+      "navn": "Wagyu",
+      "status": "kontrollert",
+      "kontrollert": "2026-12-28",
+      "oppdatert": "2026-12-28",
+      "tall": {
+        "medium": {
+          "verdi": 60,
+          "enhet": "°C",
+          "kilde": "mp-storfe",
+          "merknad": "Biffer / Indre-og ytrefilet, flatbiff, mørbrad, entrecôte (2 cm tykke) | 200 g | Stekes i panne på medium til sterk varme til kjøttsaft pipler ut på oversiden. Snu biffen og vent til det pipler, for medium stekt biff | Medium: 60 °C / Gjennomstekt: 70 °C"
+        },
+        "gj": {
+          "verdi": 70,
+          "enhet": "°C",
+          "kilde": "mp-storfe",
+          "merknad": "Biffer / Indre-og ytrefilet, flatbiff, mørbrad, entrecôte (2 cm tykke) | 200 g | Stekes i panne på medium til sterk varme til kjøttsaft pipler ut på oversiden. Snu biffen og vent til det pipler, for medium stekt biff | Medium: 60 °C / Gjennomstekt: 70 °C"
+        }
+      },
+      "tekst": {
+        "mt-hele": "mt-rykende|Når du steker hele kjøttstykker som biff og koteletter, er det nok at overflatene blir godt stekte",
+        "tykk": "mp-wagyu|Tykkelsen på stykkene som skal tilberedes bør være 1 ½ - 2 cm",
+        "hva": "mp-wagyu|Dette er storfekjøtt særklasse, med en fettmarmorering så pen at det nesten er hvitt",
+        "tid": "mp-wagyu|Steketiden er kort, 1 ½ - 2 minutter på hver side holder.",
+        "panne": "mp-wagyu|På grunn av fettinnholdet i kjøttet er det ikke nødvendig med fett i pannen."
       }
     }
   ]

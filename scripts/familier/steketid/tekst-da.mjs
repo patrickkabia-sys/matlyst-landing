@@ -171,7 +171,7 @@ export const TEKST = {
     title: 'Hvor længe skal roastbeef have i ovnen? Kernetemperatur og tid',
     h1: 'Hvor længe skal roastbeef have i ovnen?',
     description: `Roastbeef steges ved ${h.t('ovn')} til kernetemperaturen er nået: ${h.t('medium')} til medium, skriver Madens Verden. Se tallene og hviletiden.`,
-    lead: `Madens Verden giver ingen fast tid for roastbeef i ovnen, men siger ${h.t('ovn')} til kernetemperaturen er nået. Medium er ${h.t('medium')}.`,
+    lead: `Hele kødstykker har normalt kun bakterier på overfladen, skriver ${h.k('fvst-varm')}. Som smagsråd er medium ${h.t('medium')}, ifølge ${h.k('mv-kerne')}, som ikke giver nogen fast tid i ovnen, men siger ${h.t('ovn')} til kernetemperaturen er nået.`,
     kilder: [
       `${h.k('mv-kerne')} skriver om roastbeef ved ${h.t('ovn')}: rød ${h.t('roed')}, medium ${h.t('medium')}, gennemstegt ${h.t('gennem')}. Roastbeef tages ud ved ${h.t('tagaf')} til medium og hviler ${h.t('hvile')}.`,
       `${h.k('lf-stegning')} anbefaler ${h.t('lf')} ved servering.`,
