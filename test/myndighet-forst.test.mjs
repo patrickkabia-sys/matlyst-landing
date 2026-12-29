@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { setninger, lavesteGrad } from '../scripts/familier/svar-forst.mjs';
-import { KILDE_FOR } from '../scripts/familier/myndighet.mjs';
+import { KILDE_FOR, foran } from '../scripts/familier/myndighet.mjs';
 
 const les = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&nbsp;|\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
 const fil = (sti) => readFileSync(`${sti}index.html`, 'utf8');
@@ -310,4 +310,17 @@ test('rådet om nedsatt immunforsvar på samlesiden står under Mattilsynets tal
   const h = main(fil('kjernetemperatur/'));
   const del = h.split(/(?=<h2\b)/u).find((x) => les(x).includes('immunforsvar') && x.startsWith('<h2'));
   assert.match(del, /^<h2[^>]*>Mattilsynets tall/u);
+});
+
+// Overflateregelen står før rådet til gravide, ellers leses den som et unntak fra rådet.
+test('svenske stykksider: overflatesetningen står før rådet til gravide i kortsvaret', () => {
+  const stykker = alle.filter((s) => /^sv\/innertemperatur\/[^/]+\/$/u.test(s) && foran(s)?.grader === true);
+  assert.equal(stykker.length, 11, stykker.join(', '));
+  for (const sti of stykker) {
+    const k = kortsvar(fil(sti));
+    const yta = k.indexOf('ytan blir ordentligt tillagad');
+    const gravida = k.indexOf('Gravida och personer');
+    assert.ok(yta >= 0 && gravida >= 0, `${sti}: mangler en av setningene`);
+    assert.ok(yta < gravida, `${sti}: rådet til gravide står før overflatesetningen`);
+  }
 });
