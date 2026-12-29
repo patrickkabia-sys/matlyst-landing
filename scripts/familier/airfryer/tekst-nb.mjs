@@ -554,7 +554,7 @@ export const TEKST = {
     app: 'Legg biffen i ukemenyen, og la handlelisten ta med tilbehøret.',
     faq: [
       ['Hvor lenge skal biff i airfryeren?', `${h.k('mp-biff')} stekte ${h.t('mp-vekt')} entrecôte på ${h.t('mp-temp')} i ca. ${h.t('mp-tid')}.`],
-      ['Hvilken kjernetemperatur har medium stekt biff?', `${h.k('mp-biff')} oppgir ${h.t('kjerne-medium')} for medium og ${h.t('kjerne-pluss')} for medium pluss. Stekegradene fra ${h.k('mp-biff')} er smaksråd, ikke trygghetsgrenser.`],
+      ['Hvilken kjernetemperatur har medium stekt biff?', `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver ${h.k('mt-sommer')}. Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver ${h.k('fhi')}. ${h.k('mp-biff')} oppgir ${h.t('kjerne-medium')} for medium og ${h.t('kjerne-pluss')} for medium pluss. Stekegradene fra ${h.k('mp-biff')} er smaksråd, ikke trygghetsgrenser.`],
       ['Hvor lenge skal biffen hvile?', `MatPrat ber deg la den hvile ${h.t('mp-hvile')}.`],
     ],
     les: [L('svinekoteletter', 'Svinekoteletter i airfryer'), L('ribbe', 'Ribbe i airfryer'), ['/kjernetemperatur/biff/', 'Kjernetemperatur for biff']],

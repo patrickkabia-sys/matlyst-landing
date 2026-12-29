@@ -281,7 +281,8 @@ function myndighetForst(side, sti) {
     const tall = lavesteGrad(bransje(opprinnelig));
     // Spørsmålssvaret leses uten resten av siden (JSON-LD): med et tall under grensen åpner myndigheten det.
     let svar = opprinnelig;
-    if (f.foranSvar && tall < (f.marked === 'sv' ? 60 : grense)) {
+    // Svensk fisk har parasittgrensen, ikke salmonellatallet.
+    if (f.foranSvar && tall < (/^Parasit/u.test(f.foranSvar) ? 60 : grense)) {
       svar = `${f.foranSvar} ${opprinnelig.replace(` ${f.foranSvar}`, '')}`;
       if (f.etterSvar) svar = `${svar} ${f.etterSvar}`;
     }
@@ -309,7 +310,7 @@ function myndighetForst(side, sti) {
   // Er kortsvaret fullt, står rådet om nedsatt immunforsvar i brødteksten.
   let rik = side.rik;
   if (f.tillegg && !kort.includes(f.tillegg) && !rik.includes(f.tillegg)) {
-    const etter = /<h2[^>]*>Dette sier Mattilsynet[^<]*<\/h2>\n?/u.exec(rik) ?? /(?=<h2[^>]*>Kilder)/u.exec(rik);
+    const etter = /<h2[^>]*>(?:Dette sier Mattilsynet|Mattilsynets tall)[^<]*<\/h2>\n?/u.exec(rik) ?? /(?=<h2[^>]*>Kilder)/u.exec(rik);
     if (!etter) throw new Error(`${sti}: fant ikke stedet for rådet om nedsatt immunforsvar`);
     const i = etter.index + etter[0].length;
     rik = `${rik.slice(0, i)}<p>${f.tillegg}</p>${rik.slice(i)}`;

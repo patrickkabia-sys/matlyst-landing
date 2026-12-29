@@ -233,7 +233,7 @@ export const TEKST = {
     faq: [
       ['Hvor lenge skal kyllingfilet stekes i panne?', `${h.k('mp-kyllingfilet')}: ${h.t('side')} på hver side, så ${h.t('etter')} under lokk.`],
       ['Hvor lenge skal kyllingfilet hvile?', `${h.k('mp-kyllingfilet')} oppgir ${h.t('hvile')}.`],
-      ['Hva er kjernetemperaturen for kyllingfilet?', `Se <a href="/kjernetemperatur/kylling/">kjernetemperatur for kylling</a>. ${h.k('mp-kyllingfilet')} oppgir ${h.t('ferdig')}, mens Mattilsynet definerer gjennomstekt som minimum ${h.t('mt-gjennom')}.`],
+      ['Hva er kjernetemperaturen for kyllingfilet?', `Se <a href="/kjernetemperatur/kylling/">kjernetemperatur for kylling</a>. ${h.k('mt-sommer')} definerer gjennomstekt som minimum ${h.t('mt-gjennom')}. ${h.k('mp-kyllingfilet')} oppgir ${h.t('ferdig')}.`],
     ],
     soster: [['/kjernetemperatur/kylling/', 'Kjernetemperatur kylling']],
     andre: [['/steketid/hel-kylling/', 'Hvor lenge skal hel kylling stekes?']],

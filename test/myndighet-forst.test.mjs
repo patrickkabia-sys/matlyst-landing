@@ -234,6 +234,8 @@ test('en myndighet som siteres med år i kortsvar eller spørsmålssvar, står i
 const svarene = (h) => [
   ...[...h.matchAll(/"acceptedAnswer":\{"@type":"Answer","text":"((?:[^"\\]|\\.)*)"/g)].map((m) => les(m[1])),
   ...[...h.matchAll(/<h2 data-sporsmal>[^<]*<\/h2>\s*<p>([\s\S]*?)<\/p>/g)].map((m) => les(m[1])),
+  // De synlige svarene: de norske står ikke alltid i JSON-LD.
+  ...[...h.matchAll(/<details[^>]*><summary>[\s\S]*?<\/summary>\s*<p>([\s\S]*?)<\/p>/g)].map((m) => les(m[1])),
 ];
 
 test('dansk svin, lam og andebryst: spørsmålssvar med grad under grensen åpner med Fødevarestyrelsen', () => {
@@ -277,4 +279,35 @@ test('ingen setning om fugl får smaksråd-merke, heller ikke på samle- og høy
   assert.equal(fuglemerket('Arla anger 65 °C för kalkon. Det är ett smakråd, inte en säkerhetsgräns.').length, 1);
   const feil = alle.flatMap((sti) => blokker(fil(sti)).flatMap(fuglemerket).map((x) => `${sti}: ${x}`));
   assert.deepEqual([...new Set(feil)], []);
+});
+
+// Et svar leses alene: myndigheten må være nevnt før bransjens tall under grensen, ikke etter det i samme setning.
+export const myndighetForstISvaret = (svar, marked) => {
+  const s = setninger(svar);
+  const grad = s.findIndex((x) => forsteUnder(x, GRENSE[marked]));
+  if (grad < 0) return true;
+  if (s.slice(0, grad).some((x) => MYNDIGHET[marked].test(x))) return true;
+  const m = MYNDIGHET[marked].exec(s[grad]);
+  return Boolean(m) && (m.index < forsteUnder(s[grad], GRENSE[marked]).ved || !BRANSJE.test(s[grad]));
+};
+
+test('spørsmålssvar med grad under grensen nevner myndigheten før bransjens tall', () => {
+  assert.equal(myndighetForstISvaret('MatPrat (2026) oppgir 68 °C, mens Mattilsynet definerer gjennomstekt som minimum 75 °C.', 'nb'), false);
+  assert.equal(myndighetForstISvaret('Svenskt Kött (2024) anger 55 °C.', 'sv'), false);
+  let sett = 0;
+  const feil = alle.flatMap((sti) => [...new Set(svarene(fil(sti)))].filter((a) => forsteUnder(a, GRENSE[sprak(sti)])).filter((a) => { sett += 1; return !myndighetForstISvaret(a, sprak(sti)); }).map((a) => `${sti}: ${a}`));
+  assert.ok(sett > 60, `${sett} svar`);
+  assert.deepEqual(feil, []);
+});
+
+test('dansk juleaften: toxoplasmatallet står før flæskestegens lavere grad i hvert avsnitt', () => {
+  const avsnitt = [...main(fil('da/juleaften/')).matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => les(m[1])).filter((t) => t.includes(`over ${TOXO_DA} °C`) && forsteUnder(t, TOXO_DA));
+  assert.ok(avsnitt.length >= 2, `${avsnitt.length}`);
+  assert.deepEqual(avsnitt.filter((t) => t.indexOf(`over ${TOXO_DA} °C`) > forsteUnder(t, TOXO_DA).ved), []);
+});
+
+test('rådet om nedsatt immunforsvar på samlesiden står under Mattilsynets tall', () => {
+  const h = main(fil('kjernetemperatur/'));
+  const del = h.split(/(?=<h2\b)/u).find((x) => les(x).includes('immunforsvar') && x.startsWith('<h2'));
+  assert.match(del, /^<h2[^>]*>Mattilsynets tall/u);
 });

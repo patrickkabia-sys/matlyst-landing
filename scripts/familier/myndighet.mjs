@@ -69,21 +69,21 @@ export const KILDE_FOR = new Map([
 
 const GRUPPER = [
   // [marked, sider, setninger, stekegrader følger, setningen som åpner et spørsmålssvar med tall under grensen, merket etter det]
-  ['nb', /^kjernetemperatur\/(biff|entrecote|culotte|flankstek|cote-de-boeuf|t-bone|tomahawk|wagyu|ytrefilet|oksefilet|roastbiff|lammelar|lammefilet|svinefilet|svinestek|svinenakke)\/$/u, NB_KJOTT, true],
-  ['nb', /^steketid\/lammelar\/$/u, NB_KJOTT, true],
+  ['nb', /^kjernetemperatur\/(biff|entrecote|culotte|flankstek|cote-de-boeuf|t-bone|tomahawk|wagyu|ytrefilet|oksefilet|roastbiff|lammelar|lammefilet|svinefilet|svinestek|svinenakke)\/$/u, NB_KJOTT, true, NB_KJOTT.join(' ')],
+  ['nb', /^steketid\/lammelar\/$/u, NB_KJOTT, true, NB_KJOTT.join(' ')],
   // Samlesidene har stekegradene i tabellen, så smaksrådsmerket står alltid.
-  ['nb', /^kjernetemperatur\/$/u, NB_KJOTT, 'alltid'],
+  ['nb', /^kjernetemperatur\/$/u, NB_KJOTT, 'alltid', NB_KJOTT.join(' ')],
   ['nb', /^airfryer\/torsk\/$/u, [NB_FISK], false],
   ['sv', /^sv\/innertemperatur\/$/u, [...SV_KJOTT, SV_KYLLING], 'alltid'],
   ['da', /^da\/(kernetemperatur|stegetid)\/$/u, [...DA_SVIN_LAM, DA_FJERKRAE], 'alltid'],
-  ['da', /^da\/stegetid\/laks-i-ovn\/$/u, [DA_FISK], false],
-  ['sv', /^sv\/innertemperatur\/(entrecote|flankstek|griskott|notkott-och-lamm|oxfile|picanha|rostbiff|ryggbiff|t-bone|tomahawk|wagyu)\/$/u, SV_KJOTT, true],
-  ['sv', /^sv\/(tillagningstid\/julskinka|airfryer\/flaskfile)\/$/u, SV_KJOTT, false],
+  ['da', /^da\/stegetid\/laks-i-ovn\/$/u, [DA_FISK], false, DA_FISK],
+  ['sv', /^sv\/innertemperatur\/(entrecote|flankstek|griskott|notkott-och-lamm|oxfile|picanha|rostbiff|ryggbiff|t-bone|tomahawk|wagyu)\/$/u, SV_KJOTT, true, SV_KJOTT.join(' ')],
+  ['sv', /^sv\/(tillagningstid\/julskinka|airfryer\/flaskfile)\/$/u, SV_KJOTT, false, SV_KJOTT.join(' ')],
   ['sv', /^sv\/(innertemperatur\/kyckling|tillagningstid\/(hel-kyckling|kycklingfile)|airfryer\/(hel-kyckling|kycklingfile|kycklingben|kycklingvingar))\/$/u, [SV_KYLLING], false],
   ['sv', /^sv\/(innertemperatur|tillagningstid)\/kalkon\/$/u, [SV_SALMONELLA], false],
   ['sv', /^sv\/tillagningstid\/lax-i-ugn\/$/u, [SV_PARASIT], false, SV_PARASIT, SV_LAX_MERKE],
   ['sv', /^sv\/airfryer\/lax\/$/u, [SV_PARASITER], false, SV_PARASITER],
-  ['da', /^da\/(kernetemperatur\/(boef|roastbeef|oksefilet|t-bone|tomahawk|cote-de-boeuf|bavette|culotte|flanksteak|flat-iron-steak|kalv)|stegetid\/roastbeef)\/$/u, DA_OKSE, true],
+  ['da', /^da\/(kernetemperatur\/(boef|roastbeef|oksefilet|t-bone|tomahawk|cote-de-boeuf|bavette|culotte|flanksteak|flat-iron-steak|kalv)|stegetid\/roastbeef)\/$/u, DA_OKSE, true, DA_OKSE.join(' ')],
   ['da', /^da\/(kernetemperatur\/(flaeskesteg|svinemoerbrad|nakkesteg|lammekoelle)|stegetid\/(flaeskesteg|svinemoerbrad|lammekoelle)|airfryer\/flaeskesteg)\/$/u, DA_SVIN_LAM, true, DA_TOXO],
   ['da', /^da\/(kernetemperatur\/kylling|stegetid\/(hel-kylling|kyllingebryst)|airfryer\/(kyllingebryst|kyllingelaar|hel-kylling))\/$/u, [DA_KYLLING], false, DA_KYLLING],
   ['da', /^da\/(kernetemperatur\/(kalkun|and)|stegetid\/(kalkun|and)|airfryer\/andebryst)\/$/u, [DA_FJERKRAE], false, DA_FJERKRAE],
@@ -99,7 +99,7 @@ export function foran(sti) {
 export function medKilder(sti, data, brukt) {
   const f = foran(sti.replace(/^\//u, ''));
   if (!f) return brukt;
-  for (const setning of [...f.setninger, f.tillegg, f.foranSvar].filter(Boolean)) {
+  for (const setning of [...f.setninger, f.tillegg, ...(f.foranSvar?.startsWith(f.setninger[0]) ? [] : [f.foranSvar])].filter(Boolean)) {
     const kilder = KILDE_FOR.get(setning);
     if (!kilder) throw new Error(`${sti}: setningen mangler kilde: ${setning}`);
     for (const valg of kilder) {
