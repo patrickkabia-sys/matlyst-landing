@@ -237,7 +237,8 @@ test('skallet tåler manglende deler og bunnhyllene er åpne uten JavaScript', a
 });
 
 test('skallet har ingen sideveis rulling, små trykkflater eller konsollfeil', async (t) => {
-  const { side, feil } = await prove(t);
+  // Menyen glir inn med translateY. Midt i bevegelsen måles en flate på 44 px til 43,99998.
+  const { side, feil } = await prove(t, { reducedMotion: 'reduce' });
   assert.equal(await side.locator('[aria-current="page"]').count(), 2);
   assert.equal(await side.locator('.under .language-switcher [aria-current]').evaluate((e) => getComputedStyle(e).color), 'rgb(233, 229, 222)');
   assert.equal(await side.locator('.under .language-switcher [aria-current]').evaluate((e) => getComputedStyle(e).boxShadow), 'none');

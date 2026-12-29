@@ -292,14 +292,21 @@ function myndighetForst(side, sti) {
   // Overflateregelen står alt først. En omskriving av den uten egne tall gjentas ikke.
   const sagt = (s) => /overflat|overflad/iu.test(s) && !/°C|grader/u.test(s) && f.setninger.some((x) => /overflat|overflad/iu.test(x));
   const rest = setninger(side.lead).map((s) => s.replace(/^På hele stykker holder det at overflaten er godt stekt, og g/u, 'G'))
-    .filter((s) => !f.setninger.includes(s) && !sagt(s));
+    .filter((s) => !f.setninger.includes(s) && !sagt(s) && !f.erstatter?.test(s));
   const merket = (grader) => {
     const egne = bransje(grader.join(' '));
     if (f.grader === 'alltid') return samlemerke(f.marked, bransjekilder(side.rik.replaceAll('&amp;', '&')));
-    return f.grader && lavesteGrad(egne) < grense ? smaksmerke(f.marked, bransjekilder(egne, f.marked === 'nb')) : null;
+    // Er setningen med kildenavnet kuttet, hentes navnet fra sidens egen ingress, så merket aldri står uten.
+    const kilder = bransjekilder(egne, f.marked === 'nb');
+    return f.grader && lavesteGrad(egne) < grense ? smaksmerke(f.marked, kilder.length ? kilder : bransjekilder(side.lead.replaceAll('&amp;', '&'), f.marked === 'nb')) : null;
   };
-  // Tillegget (nedsatt immunforsvar) står etter rådet til gravide når det er plass uten å kutte stekerådet.
-  const lead = (grader, tillegg) => [...f.setninger, tillegg, merket(grader), ...grader].filter(Boolean).join(' ');
+  // Tillegget (nedsatt immunforsvar) tas med når det er plass uten å kutte stekerådet.
+  // Tillegget står foran «Ellers», ellers leses nedsatt immunforsvar som en av de andre.
+  const lead = (grader, tillegg) => {
+    const i = f.setninger.findIndex((x) => x.startsWith('Ellers '));
+    const apning = i < 0 ? [...f.setninger, tillegg] : [...f.setninger.slice(0, i), tillegg, ...f.setninger.slice(i)];
+    return [...apning, merket(grader), ...grader].filter(Boolean).join(' ');
+  };
   // Blir det for langt, går Mattilsynets definisjon av «gjennomstekt» ut før bransjens svar med tallene.
   const definisjon = rest.findIndex((x) => /(?:slik Mattilsynet|Mattilsynet \(\d{4}\) (?:definerer|skriver at) «gjennomstekt»)/u.test(x));
   if (definisjon >= 0 && lead(rest).length > 500) rest.splice(definisjon, 1);
