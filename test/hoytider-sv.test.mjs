@@ -63,7 +63,7 @@ for (const { sti, nb, da, mod } of SIDER) {
     assert.ok(html.includes(`<link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no${sti}">`));
     assert.ok(html.includes(`<link rel="canonical" href="https://matlyst-app.no${sti}">`));
     for (const mapp of da ? ['en'] : ['da', 'en']) assert.doesNotMatch(readFileSync(join(ROOT, `sitemap-${mapp}.xml`), 'utf8'), new RegExp(sti.slice(4)));
-    assert.match(readFileSync(join(ROOT, 'sitemap-sv.xml'), 'utf8'), new RegExp(`<loc>https://matlyst-app\\.no${sti}</loc>\\s*<lastmod>2026-11-2\\d</lastmod>`, 'u'));
+    assert.match(readFileSync(join(ROOT, 'sitemap-sv.xml'), 'utf8'), new RegExp(`<loc>https://matlyst-app\\.no${sti}</loc>\\s*<lastmod>2026-1[12]-\\d\\d</lastmod>`, 'u'));
     assert.ok(readFileSync(join(ROOT, 'llms.txt'), 'utf8').includes(`(https://matlyst-app.no${sti})`));
     assert.ok(readFileSync(join(ROOT, nb.slice(1), 'index.html'), 'utf8').includes(`<link rel="alternate" hreflang="sv-SE" href="https://matlyst-app.no${sti}">`), 'den norska sidan pekar hit');
   });
@@ -100,7 +100,7 @@ for (const { sti, nb, da, mod } of SIDER) {
       assert.match(k.url, /^https:\/\/(?:www\.livsmedelsverket\.se|svensktkott\.se|svenskfagel\.se|www\.arla\.se|kund\.arla\.se)\//u, id);
       const kortet = kort.find((x) => x.id === id).innehall;
       assert.ok(kortet.includes(`href="${k.url}"`) && kortet.includes(k.dato), id);
-      assert.ok(kortet.includes(`<time datetime="${HENTET}">${HENTET_TEKST}</time>`), `${id}: hämtdatum`);
+      assert.ok(kortet.includes(`<time datetime="${k.hentet ?? HENTET}">${k.hentetTekst ?? HENTET_TEKST}</time>`), `${id}: hämtdatum`);
     }
     for (const [id, x] of Object.entries(tallSomBrukt)) {
       assert.ok(kort.find((k) => k.id === x.kilde).innehall.includes(`<li data-tall="${id}">${x.hva}: <strong>${x.vis}</strong></li>`), `${id} står inte i kortet hos ${x.kilde}`);

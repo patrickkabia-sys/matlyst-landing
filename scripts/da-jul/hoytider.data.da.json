@@ -76,6 +76,20 @@
       "navn": "Danish Crown: Flæskesteg med sprøde svær, nem opskrift i ovn",
       "url": "https://www.danishcrown.com/da-dk/opskrifter/flaeskesteg-med-sproede-svaer/",
       "dato": "opdateret 10. november 2026"
+    },
+    "fvst-gravid": {
+      "navn": "Fødevarestyrelsen: Gravid",
+      "url": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/de-officielle-kostraad/kostraad-til-dig/gravid-eller-ammende/gravid",
+      "dato": "ingen dato på siden, læst 29. december 2026",
+      "hentet": "2026-12-29",
+      "hentetTekst": "29. december 2026"
+    },
+    "fvst-toxo": {
+      "navn": "Fødevarestyrelsen: Toxoplasma gondii i fødevarer",
+      "url": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/foedevaresikkerhed/bakterier-virus-og-parasitter/parasitter-i-foedevarer/toxoplasma-gondii-i-foedevarer",
+      "dato": "ingen dato på siden, læst 29. december 2026",
+      "hentet": "2026-12-29",
+      "hentetTekst": "29. december 2026"
     }
   },
   "tall": {
@@ -393,6 +407,12 @@
         200
       ],
       "sitat": "Serveres der også hvide kartofler og meget andet tilbehør, kan 150-200 gram pr. person"
+    },
+    "toxo67": {
+      "vis": "67 °C",
+      "kilde": "fvst-toxo",
+      "hva": "temperaturen, hvor toxoplasma ødelægges ved opvarmning",
+      "sitat": "cysterne bliver ødelagt ved rygning, saltning og opvarmning til over 67 grader eller ved frysning til -20 grader i tre døgn."
     }
   },
   "tekst": {
@@ -591,6 +611,14 @@
     "and-fyld": {
       "kilde": "mv-and",
       "sitat": "Og så skal du fylde anden med svesker og æblebåde, så du får det mest saftige andekød."
+    },
+    "fvst-gravid": {
+      "kilde": "fvst-gravid",
+      "sitat": "Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød."
+    },
+    "fvst-undga": {
+      "kilde": "fvst-toxo",
+      "sitat": "Undgå at spise råt kød eller kød, der ikke er gennemstegt af svin, lam og vildt"
     }
   }
 }

@@ -56,6 +56,13 @@
       "navn": "Madens Verden: Mad pr. person, hvor meget skal du beregne?",
       "url": "https://madensverden.dk/mad-per-person-til-aftensmad/",
       "dato": "opdateret 17. oktober 2025"
+    },
+    "fvst-gravid": {
+      "navn": "Fødevarestyrelsen: Gravid",
+      "url": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/de-officielle-kostraad/kostraad-til-dig/gravid-eller-ammende/gravid",
+      "dato": "ingen dato på siden, læst 29. december 2026",
+      "hentet": "2026-12-29",
+      "hentetTekst": "29. december 2026"
     }
   },
   "tall": {
@@ -323,6 +330,10 @@
     "kr-ingredienser": {
       "kilde": "mv-krans",
       "sitat": "Jeg ælter 250 g ren rå marcipan sammen med 100 g flormelis og 30 g pasteuriseret æggehvide."
+    },
+    "fvst-gravid": {
+      "kilde": "fvst-gravid",
+      "sitat": "Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød."
     }
   }
 }

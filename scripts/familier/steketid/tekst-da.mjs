@@ -171,7 +171,7 @@ export const TEKST = {
     title: 'Hvor længe skal roastbeef have i ovnen? Kernetemperatur og tid',
     h1: 'Hvor længe skal roastbeef have i ovnen?',
     description: `Roastbeef steges ved ${h.t('ovn')} til kernetemperaturen er nået: ${h.t('medium')} til medium, skriver Madens Verden. Se tallene og hviletiden.`,
-    lead: `Hele kødstykker har normalt kun bakterier på overfladen, skriver ${h.k('fvst-varm')}. Som smagsråd er medium ${h.t('medium')}, ifølge ${h.k('mv-kerne')}, som ikke giver nogen fast tid i ovnen, men siger ${h.t('ovn')} til kernetemperaturen er nået.`,
+    lead: `Hele kødstykker har normalt kun bakterier på overfladen, skriver ${h.k('fvst-varm')}. Medium er ${h.t('medium')}, ifølge ${h.k('mv-kerne')}, som ikke giver nogen fast tid i ovnen, men siger ${h.t('ovn')} til kernetemperaturen er nået.`,
     kilder: [
       `${h.k('mv-kerne')} skriver om roastbeef ved ${h.t('ovn')}: rød ${h.t('roed')}, medium ${h.t('medium')}, gennemstegt ${h.t('gennem')}. Roastbeef tages ud ved ${h.t('tagaf')} til medium og hviler ${h.t('hvile')}.`,
       `${h.k('lf-stegning')} anbefaler ${h.t('lf')} ved servering.`,
@@ -224,7 +224,7 @@ export const TEKST = {
     title: 'Hvor længe skal svinemørbrad have i ovnen? Tid og temperatur',
     h1: 'Hvor længe skal svinemørbrad have i ovnen?',
     description: `Svinemørbrad skal have ${h.t('rosa-tid', { ca: true })} i ovnen ved ${h.t('ovn')} til rosa og ${h.t('gennem-tid', { ca: true })} til gennemstegt, skriver Madens Verden, efter brunning på panden.`,
-    lead: `${h.k('mv-kerne')} skriver, at svinemørbrad brunes på panden og derefter får ${h.t('rosa-tid', { ca: true })} ved ${h.t('ovn')} til rosa.`,
+    lead: `Som smagsråd skriver ${h.k('mv-kerne')}, at svinemørbrad brunes på panden og derefter får ${h.t('rosa-tid', { ca: true })} ved ${h.t('ovn')} til rosa.`,
     kilder: [
       `${h.k('mv-kerne')}: rosa svinemørbrad har kernetemperaturen ${h.t('rosa-kerne')}, gennemstegt ${h.t('gennem-kerne')}. Hviletiden er ${h.t('hvile')}.`,
       `${h.k('lf-stegning')} anbefaler ${h.t('lf')} for mørbrad af gris, når den serveres.`,
@@ -317,7 +317,7 @@ export const TEKST = {
     ],
     faq: [
       ['Hvor længe skal laks have i ovnen?', `${h.k('mv-lakseside')} regner med ${h.t('tid', { ca: true })} ved ${h.t('temp')} varmluft for en lakseside på ${h.t('vaegt', { ca: true })}.`],
-      ['Hvilken kernetemperatur skal laks have?', `${h.k('mv-lakseside')} nævner ${h.t('kerne', { ca: true })} i den tykkeste del, hvis man vil have laksen grundigt gennemtilberedt. Vi har ikke fundet et tal fra Fødevarestyrelsen for laks.`],
+      ['Hvilken kernetemperatur skal laks have?', `${h.k('mv-lakseside')} nævner ${h.t('kerne', { ca: true })} i den tykkeste del, hvis man vil have laksen grundigt gennemtilberedt. ${h.k('fvst-fiskevarer')} skriver i sin vejledning til virksomheder, at varmebehandling til over 60 °C i et minut dræber de fleste parasitter.`],
       ['Hvordan ved man, at laksen er færdig?', h.s('flager')],
     ],
     andre: [[AF + 'laks/', 'Laks i airfryer'], [HVOR + 'fisk/', 'Hvor meget fisk pr. person?']],

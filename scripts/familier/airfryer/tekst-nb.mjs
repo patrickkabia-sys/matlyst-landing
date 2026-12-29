@@ -156,12 +156,12 @@ export const TEKST = {
         `Lerøy lager laks og pommes frites i samme airfryer. Pommes frites får først ${h.t('lep-pommes-tid')} alene på ${h.t('lep-pommes-temp')}. Så rister du kurven, setter ned varmen til ${h.t('lep-temp')} og legger laksen inn ved siden av. Laksen får ${h.t('lep-tid', { ca: true })}. Lerøy skriver at oppskriften er laget for en stor airfryer og kan halveres hvis du har en mindre.`,
       )],
     ],
-    kjerne: KJERNE(h.p(`${h.k('mp-fisk')} oppgir ca. ${h.t('kjerne')} i kjernen for filet i ovn. Det er MatPrats tall for ferdig tilberedt filet, og de skriver at kjernetemperaturen kan være lavere om du ønsker en rå kjerne. Tidene over sier bare hvor du kan begynne å sjekke. Det er kjernetemperaturen som avgjør, ikke klokka.`)),
+    kjerne: KJERNE(h.p(`Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')} i kravene til virksomheter. ${h.k('mp-fisk')} oppgir ca. ${h.t('kjerne')} i kjernen for filet i ovn. Det er MatPrats tall for ferdig tilberedt filet, og de skriver at kjernetemperaturen kan være lavere om du ønsker en rå kjerne. Tidene over sier bare hvor du kan begynne å sjekke. Det er kjernetemperaturen som avgjør, ikke klokka.`)),
     app: 'Legg laksemiddagen i ukemenyen, så kommer varene med på handlelisten.',
     faq: [
       ['Hvor lenge skal laks i airfryeren?', `${h.k('mp-laks')} oppgir ${h.t('mp-tid')} ved ${h.t('mp-temp')}. ${h.k('le-hoisin')} oppgir ca. ${h.t('le-tid')} ved ${h.t('le-temp')}.`],
       ['Hvorfor oppgir Philips så lang tid for fisk?', `${h.k('ph-hd920')} oppgir ${h.t('ph-tid')} ved ${h.t('ph-temp')} for fiskefilet generelt. Tabellen er for hele apparatet og er ikke skrevet for laks. Philips kaller innstillingene forslag.`],
-      ['Hvilken kjernetemperatur har laks?', `${h.k('mp-fisk')} oppgir ca. ${h.t('kjerne')} for filet i ovn.`],
+      ['Hvilken kjernetemperatur har laks?', `Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')} i kravene til virksomheter. ${h.k('mp-fisk')} oppgir ca. ${h.t('kjerne')} for filet i ovn.`],
     ],
     les: [L('torsk', 'Torsk i airfryer'), L('fiskepinner', 'Fiskepinner i airfryer'), ['/kjernetemperatur/laks/', 'Kjernetemperatur for laks']],
   }),
@@ -195,7 +195,7 @@ export const TEKST = {
     faq: [
       ['Hvor lenge skal torsk i airfryeren?', `For panert torsk oppgir ${h.k('le-torsk')} ${h.t('le-tid')} ved ${h.t('le-temp')}. For ren torskefilet har vi ikke funnet en kilde.`],
       ['Kan jeg bruke tiden for fiskepinner til torskefilet?', 'Nei, det er ikke samme produkt. Fiskepinner er ferdigpanerte pakker med egne tider, og tallene for dem står på siden om fiskepinner.'],
-      ['Hvilken kjernetemperatur har torsk?', `${h.k('mp-fisk')} oppgir ca. ${h.t('kjerne')} for filet i ovn, og tabellen gjelder fisk generelt.`],
+      ['Hvilken kjernetemperatur har torsk?', `Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')} i kravene til virksomheter. ${h.k('mp-fisk')} oppgir ca. ${h.t('kjerne')} for filet i ovn, og tabellen gjelder fisk generelt.`],
     ],
     les: [L('laks', 'Laks i airfryer'), L('fiskepinner', 'Fiskepinner i airfryer'), ['/kjernetemperatur/torsk/', 'Kjernetemperatur for torsk']],
   }),
@@ -474,6 +474,7 @@ export const TEKST = {
         `Ferdige kjøttboller er allerede tilberedt, og Gilde har satt ${h.t('gi-ferdig-tid', { ca: true })} ved ${h.t('gi-ferdig-temp')}. Rå kjøttboller får høyere temperatur og litt lengre tid, ${h.t('gi-ra-tid', { ca: true })} ved ${h.t('gi-ra-temp')}.`,
       )],
       ['Kjøttdeig skal gjennomstekes', h.p(
+        `${h.k('mt-sommer')} skriver at alle rå kjøttfarseprodukter bør gjennomstekes, med minimum ${h.t('mt-kjerne')} i kjernen.`,
         `${h.k('mp-burger')} skriver at kjøttdeig, hamburgere og andre produkter av oppmalt kjøtt som tommelfingerregel skal være gjennomstekte. For hamburgere oppgir de ${h.t('kjerne')} i kjernen. MatPrat nevner ikke kjøttboller spesielt.`,
       )],
     ],
@@ -526,7 +527,7 @@ export const TEKST = {
     h1: 'Biff i airfryer: tid og temperatur',
     description: `MatPrat stekte ${h.t('mp-vekt')} entrecôte på ${h.t('mp-temp')} i ca. ${h.t('mp-tid')}. Kjernetemperaturen fra lite stekt, ${h.t('kjerne-lite')}, til gjennomstekt, ${h.t('kjerne-gjennom')}.`,
     lead: 'MatPrat har en oppskrift på entrecôte i airfryer med tid, hviletid og kjernetemperatur for hver stekegrad. Her står alle tallene.',
-    svar: `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver ${h.k('mt-sommer')}. Som smaksråd, ikke trygghetsgrense: ${h.k('mp-biff')} stekte ${h.t('mp-vekt')} entrecôte på ${h.t('mp-temp')} i ca. ${h.t('mp-tid')}. Kjernetemperaturen hos ${h.k('mp-biff')} er ${h.t('kjerne-lite')} for lite stekt og ${h.t('kjerne-gjennom')} for gjennomstekt. ${SVAR_ADVARSEL}`,
+    svar: `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver ${h.k('mt-sommer')}. Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver ${h.k('fhi')}. Som smaksråd, ikke trygghetsgrense: ${h.k('mp-biff')} stekte ${h.t('mp-vekt')} entrecôte på ${h.t('mp-temp')} i ca. ${h.t('mp-tid')}. Kjernetemperaturen hos ${h.k('mp-biff')} er ${h.t('kjerne-lite')} for lite stekt og ${h.t('kjerne-gjennom')} for gjennomstekt. ${SVAR_ADVARSEL}`,
     tabell: {
       tittel: 'Tid og temperatur for entrecôte', intro: `Én oppskrift fra MatPrat. Tiden gjelder ${h.t('mp-vekt')} entrecôte, og tykkelsen er ikke oppgitt.`,
       kolonner: ['Hva', 'Tall'],
@@ -547,12 +548,13 @@ export const TEKST = {
     kjerne: KJERNE(h.p(
       `${h.k('mp-biff')} oppgir disse kjernetemperaturene: lite stekt ${h.t('kjerne-lite')}, medium ${h.t('kjerne-medium')}, medium pluss ${h.t('kjerne-pluss')} og gjennomstekt ${h.t('kjerne-gjennom')}.`,
       `${h.k('mt-sommer')} skriver i en tekst om grilling at det ved steking av hele kjøttstykker som biff er nok at overflatene blir godt stekte, fordi bakteriene finnes der.`,
+      `Toksoplasmose kan også gi alvorlig sykdom hos personer med alvorlig svekket immunforsvar, skriver ${h.k('fhi')}.`,
       'Tiden over gjelder én entrecôte, og det er kjernetemperaturen som avgjør hvilken stekegrad du får, ikke klokka.',
     )),
     app: 'Legg biffen i ukemenyen, og la handlelisten ta med tilbehøret.',
     faq: [
       ['Hvor lenge skal biff i airfryeren?', `${h.k('mp-biff')} stekte ${h.t('mp-vekt')} entrecôte på ${h.t('mp-temp')} i ca. ${h.t('mp-tid')}.`],
-      ['Hvilken kjernetemperatur har medium stekt biff?', `MatPrat oppgir ${h.t('kjerne-medium')} for medium og ${h.t('kjerne-pluss')} for medium pluss.`],
+      ['Hvilken kjernetemperatur har medium stekt biff?', `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver ${h.k('mt-sommer')}. Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver ${h.k('fhi')}. ${h.k('mp-biff')} oppgir ${h.t('kjerne-medium')} for medium og ${h.t('kjerne-pluss')} for medium pluss. Stekegradene fra ${h.k('mp-biff')} er smaksråd, ikke trygghetsgrenser.`],
       ['Hvor lenge skal biffen hvile?', `MatPrat ber deg la den hvile ${h.t('mp-hvile')}.`],
     ],
     les: [L('svinekoteletter', 'Svinekoteletter i airfryer'), L('ribbe', 'Ribbe i airfryer'), ['/kjernetemperatur/biff/', 'Kjernetemperatur for biff']],
@@ -807,7 +809,7 @@ export function NAV({ rader, h, sti, tabell, p, esc }) {
     description: `Tid og temperatur i airfryer for kylling, laks, pommes frites, bacon og mer, med kilde og år. Omregner fra ovn, kjernetemperaturer og to kilder side om side der de er uenige.`,
     h1: 'Airfryer: tid og temperatur, og omregner fra ovn',
     lead: 'Tider og temperaturer for vanlig mat i airfryer, hentet fra navngitte kilder med år. Der kildene er uenige, står begge. Alt er veiledende.',
-    svar: `Velg råvaren i tabellen for tid og temperatur med kilde og år, eller regn om fra ovn til airfryer med omregneren under. Der kildene er uenige, står begge. Alt er veiledende, og kjernetemperaturen avgjør for kjøtt, kylling og fisk.`,
+    svar: `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver ${bi.k('mt-sommer')}. Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver ${bi.k('fhi')}. Toksoplasmose kan også gi alvorlig sykdom hos personer med alvorlig svekket immunforsvar, skriver ${bi.k('fhi')}. For hele stykker av storfe, lam og svin er stekegradene fra MatPrat smaksråd. Velg råvaren i tabellen for tid og temperatur med kilde og år, eller regn om fra ovn til airfryer med omregneren under. Der kildene er uenige, står begge. Alt er veiledende, og kjernetemperaturen avgjør for kjøtt, kylling og fisk.`,
     seksjoner: [
       ['Omregner: temperatur og tid', `${p('Skriv inn temperaturen og tiden fra ovnsoppskriften, så får du et tall å begynne med i airfryeren.')}${kalkulator(ovn)}`],
       ['Tid og temperatur for vanlig mat', `${p('Hver rad viser én kilde. Trykk på matvaren for å se alle kildene vi har brukt, med hva de gjelder. Tallene er veiledende, og de varierer med airfryer, mengde og tykkelse.')}${tabell('Tid og temperatur for vanlig mat', ['Matvare', 'Kilde', 'Temperatur', 'Tid'], hurtig)}`],

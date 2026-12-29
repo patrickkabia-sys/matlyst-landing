@@ -5,6 +5,7 @@
 // Her står bare det som ikke finnes i karusellen: adresse, sidetittel og CTA-bilde.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { appCta } from './app-cta.mjs';
+import { KJERNE_KILDE, KJERNE_KILDER, medMyndighet } from './blogg-kjernetemp.mjs';
 import { FORFATTERLINJE, forfatterPerson, harForfatter } from './forfatter.mjs';
 
 const base = 'https://matlyst-app.no';
@@ -41,8 +42,8 @@ export const BLOGGTEMAER = {
   },
   kjernetemp: {
     nb: ['kjernetemperatur', 'Kjernetemperatur for kylling, svin, lam og storfe', 'Kylling er ferdig på 75 grader, sier Mattilsynet. Se tabellen for svin, lam, storfe og fisk, fra rødt til gjennomstekt, og hvor mye kjøttet stiger i hvile.'],
-    sv: ['innertemperatur', 'Innertemperatur för kött, kyckling och fisk'],
-    da: ['kernetemperatur', 'Kernetemperatur for lam, oksekød, svin og kylling', 'Lam er medium ved 60 til 65 grader og gennemstegt ved 75, siger MatPrat. Her er kernetemperaturerne for lam, oksekød, svin, kylling og fisk.'],
+    sv: ['innertemperatur', 'Innertemperatur för kött, kyckling och fisk', 'Livsmedelsverkets råd för helt kött, köttfärs, kyckling och fisk. Svenskt Kötts stekgrader för nöt och lamm är smakråd.'],
+    da: ['kernetemperatur', 'Kernetemperatur for lam, oksekød, svin og kylling', 'Fødevarestyrelsen fraråder kød af svin, lam og vildt, der ikke er gennemstegt. Her er kernetemperaturerne for lam, oksekød, svin, kylling og fisk.'],
     en: ['safe-internal-temperatures', 'Safe internal temperatures for meat, chicken, and fish'],
   },
   egg: {
@@ -171,7 +172,7 @@ const KILDE = {
   'ph-hd920': { navn: 'Philips: Brukerhåndbok for Essential Airfryer', url: 'https://dam.versuni.com/m/59b7caa0caaf68e4/original/User-Manual-Philips-Essential-Airfryer.pdf', dato: '2021' },
 };
 // tema → språk → kilde-id → [hva, tall] (tall tomt når kilden står bak et råd uten tall).
-const KARUSELL_KILDER = {
+const KARUSELL_KILDER_BASIS = {
   rester: {
     nb: {
       'mt-oppbevaring': [['restemat i kjøleskapet', '2 til 4 dager'], ['kjøleskapet', 'under 4 °C'], ['kjøle ned fra 60 til 10 °C', 'innen 2 timer']],
@@ -271,13 +272,21 @@ const KILDETEKST = {
   sv: { tittel: 'Källor och siffror', intro: 'Varje siffra i tabellerna finns här, med källa, adress och datum. Mattilsynet är den norska myndigheten för livsmedelssäkerhet, och MatPrat är Opplysningskontoret for egg og kjøtt, den norska ägg- och köttbranschens informationskontor. Vi har öppnat och läst varje sida den 21 november 2026. Tiderna är ungefärliga.', adresse: 'Webbadress', dato: 'Datum på källan', hentet: 'Hämtad', tall: 'Det vi använder', mnd: ['januari', 'februari', 'mars', 'april', 'maj', 'juni', 'juli', 'augusti', 'september', 'oktober', 'november', 'december'], punktum: '' },
   da: { tittel: 'Kilder og tal', intro: 'Hvert tal i tabellerne står her med kilde, adresse og dato. Mattilsynet er den norske fødevaremyndighed, og MatPrat er Opplysningskontoret for egg og kjøtt, den norske æg- og kødbranches oplysningskontor. Vi har åbnet og læst hver side den 21. november 2026. Tiderne er vejledende.', adresse: 'Webadresse', dato: 'Dato på kilden', hentet: 'Hentet', tall: 'Det, vi bruger', mnd: ['januar', 'februar', 'marts', 'april', 'maj', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'december'], punktum: '.' },
 };
+Object.assign(KILDE, KJERNE_KILDE);
+// Kjernetemperatur: nb får FHI etter Mattilsynet, sv og da har bare egne kilder.
+const fhi = [['rådet til gravide: fullstendig gjennomstekt kjøtt', '']];
+const KARUSELL_KILDER = { ...KARUSELL_KILDER_BASIS, kjernetemp: { nb: medFhi(KARUSELL_KILDER_BASIS.kjernetemp.nb), ...KJERNE_KILDER } };
+function medFhi(kilder) {
+  const [forst, ...resten] = Object.entries(kilder);
+  return Object.fromEntries([forst, ['fhi', fhi], ...resten]);
+}
 const AAR_ETIKETT = { nb: 'Årstall på kilden', sv: 'Årtal på källan', da: 'Årstal på kilden' };
 // Tema som ikke bruker standardinnledningen (Mattilsynet og MatPrat, tidene veiledende).
 const KILDEINTRO = {
   kjernetemp: {
     nb: 'Hvert tall i tabellene står her, med kilde, adresse og årstall. Mattilsynet er den norske myndigheten for mattrygghet, og MatPrat er Opplysningskontoret for egg og kjøtt. Vi har åpnet og lest hver side 21. november 2026. Tallene er veiledende.',
-    sv: 'Varje siffra i tabellerna finns här, med källa, adress och årtal. Mattilsynet är den norska myndigheten för livsmedelssäkerhet, och MatPrat är Opplysningskontoret for egg og kjøtt, den norska ägg- och köttbranschens informationskontor. Vi har öppnat och läst varje sida den 21 november 2026. Siffrorna är vägledande.',
-    da: 'Hvert tal i tabellerne står her med kilde, adresse og årstal. Mattilsynet er den norske fødevaremyndighed, og MatPrat er Opplysningskontoret for egg og kjøtt, den norske æg- og kødbranches oplysningskontor. Vi har åbnet og læst hver side den 21. november 2026. Tallene er vejledende.',
+    sv: 'Varje siffra i tabellerna finns här, med källa, adress och årtal. Livsmedelsverket är den svenska myndigheten för livsmedel och anges först. Svenskt Kött och Svensk Fågel är branschorganisationer, och Svenskt Kötts stekgrader för nöt och lamm är smakråd.',
+    da: 'Hvert tal i tabellerne står her med kilde, adresse og årstal. Fødevarestyrelsen er den danske myndighed for fødevaresikkerhed og nævnes først. Madens Verden er en dansk madside, og for hele stykker af okse, svin og lam er stegegraderne fra Madens Verden smagsråd.',
   },
   koketid: {
     nb: 'Hvert tall i tabellene står her, med kilde, adresse og årstall. MatPrat er Opplysningskontoret for egg og kjøtt. Vi har åpnet og lest hver side 21. november 2026. Tidene er veiledende.',
@@ -312,7 +321,7 @@ function kilderSeksjon(lang, tema) {
   const kort = Object.entries(kilder).map(([id, tall]) => {
     const k = KILDE[id];
     const liste = tall.map(([hva, vis]) => `<li>${hva}${vis ? `: <strong>${vis}</strong>` : ''}</li>`).join('');
-    return `<div class="scenario" id="kilde-${id}"><h3>${k.navn}</h3><dl><dt>${t.adresse}</dt><dd><a href="${k.url}" rel="noopener">${k.url}</a></dd><dt>${/^\d{4}$/u.test(k.dato) ? AAR_ETIKETT[lang] : t.dato}</dt><dd><time datetime="${k.dato}">${datoTekst(lang, k.dato)}</time></dd><dt>${t.hentet}</dt><dd><time datetime="${KILDER_HENTET}">${datoTekst(lang, KILDER_HENTET)}</time></dd><dt>${t.tall}</dt><dd><ul>${liste}</ul></dd></dl></div>`;
+    return `<div class="scenario" id="kilde-${id}"><h3>${k.navn}</h3><dl><dt>${t.adresse}</dt><dd><a href="${k.url}" rel="noopener">${k.url}</a></dd><dt>${/^\d{4}$/u.test(k.dato) ? AAR_ETIKETT[lang] : t.dato}</dt><dd><time datetime="${k.dato}">${datoTekst(lang, k.dato)}</time></dd><dt>${t.hentet}</dt><dd><time datetime="${k.hentet ?? KILDER_HENTET}">${datoTekst(lang, k.hentet ?? KILDER_HENTET)}</time></dd><dt>${t.tall}</dt><dd><ul>${liste}</ul></dd></dl></div>`;
   }).join('');
   return `<section class="prose locale-prose"><h2 id="kilder">${t.tittel}</h2><p>${KILDEINTRO[tema]?.[lang] ?? t.intro}</p>${lenke}${kort}</section>\n`;
 }
@@ -365,7 +374,7 @@ export function bloggArtikler(lang) {
     .filter(([tema, sprak]) => sprak[lang] && data[tema])
     .map(([tema, sprak]) => {
       const [slug, title, meta] = sprak[lang];
-      const k = data[tema];
+      const k = tema === 'kjernetemp' ? medMyndighet(lang, data[tema]) : data[tema];
       return { tema, lang, path: `${BLOGGROT[lang]}${slug}/`, title, description: meta ?? beskrivelse(k.ingress), karusell: k };
     });
 }
@@ -414,6 +423,10 @@ export function bloggGrupper(rot = REPO_ROT) {
 function bilde(lang, tema, fil) {
   return `/images/blogg/${lang}/${tema}/${fil}`;
 }
+// Artikler uten karusellbilder (kjernetemperatur på sv og da) bruker det felles delebildet.
+const forsidebilde = (a) => (a.karusell.bilder.length ? bilde(a.lang, a.tema, a.karusell.bilder[0]) : '/images/og.jpg');
+// Kortene i bloggoversikten er 4:5. Artikler uten karusellbilder får et matbilde uten tall, så og.jpg slipper å bli beskåret.
+const kortbilde = (a) => (a.karusell.bilder.length ? forsidebilde(a) : '/images/forside/mat/laks.webp');
 
 export function artikkelSchema(a) {
   const t = TEKST[a.lang];
@@ -425,7 +438,7 @@ export function artikkelSchema(a) {
     ],
   }, {
     '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description,
-    image: [`${base}${bilde(a.lang, a.tema, a.karusell.bilder[0])}`], inLanguage: SPRAKKODE[a.lang],
+    image: [`${base}${forsidebilde(a)}`], inLanguage: SPRAKKODE[a.lang],
     datePublished: PUBLISERT, dateModified: PUBLISERT, mainEntityOfPage: `${base}${a.path}`,
     ...(karusellKilder(a.lang, a.tema) ? { citation: Object.keys(karusellKilder(a.lang, a.tema)).map((id) => ({ '@type': 'WebPage', name: KILDE[id].navn, url: KILDE[id].url })) } : {}),
     author: medForfatter(a) ? forfatterPerson() : { '@type': 'Organization', name: 'Matlyst', url: base }, publisher: { '@type': 'Organization', name: 'Matlyst', url: base },
@@ -449,9 +462,9 @@ export function artikkelMain(a, knapper) {
   const flere = bloggArtikler(a.lang).filter((b) => b.tema !== a.tema)
     .map((b) => `<li><a href="${b.path}">${b.title}</a></li>`).join('');
   return `<main id="hovedinnhold"><article class="blogg-artikkel"><header class="locale-page-hero"><p class="eyebrow"><a href="${BLOGGROT[a.lang]}">${t.blogg}</a> · ${etikett}</p><h1 class="disp">${a.title}</h1><p class="lead">${ingress}</p>${medForfatter(a) ? FORFATTERLINJE : ''}</header>
-${kanoniskBoks(a)}<figure class="blogg-forside"><img src="${bilde(a.lang, a.tema, bilder[0])}" width="800" height="1000" decoding="async" alt="${ren(forside.tittel)} ${ren(forside.under)}"></figure>
+${kanoniskBoks(a)}${bilder.length ? `<figure class="blogg-forside"><img src="${bilde(a.lang, a.tema, bilder[0])}" width="800" height="1000" decoding="async" alt="${ren(forside.tittel)} ${ren(forside.under)}"></figure>` : ''}
 <section class="prose locale-prose">${tabeller}</section>
-${kilderSeksjon(a.lang, a.tema)}<section class="blogg-galleri" aria-label="${t.galleri}"><h2>${t.galleri}</h2><div class="blogg-galleri-rad" tabindex="0">${galleri}</div></section>
+${kilderSeksjon(a.lang, a.tema)}${galleri ? `<section class="blogg-galleri" aria-label="${t.galleri}"><h2>${t.galleri}</h2><div class="blogg-galleri-rad" tabindex="0">${galleri}</div></section>` : ''}
 ${cta}
 <div class="blogg-flere" role="navigation" aria-label="${t.flere}"><h2>${t.flere}</h2><ul>${flere}</ul></div></article></main>`;
 }
@@ -519,7 +532,7 @@ ${relaterte ? `<div class="blogg-flere" role="navigation" aria-label="${esc(auto
 export function indeksMain(lang, rot = REPO_ROT) {
   const t = TEKST[lang];
   const manuelleKort = (MANUELLE_BLOGGKORT[lang] ?? []).map((a) => `<li><a href="${a.path}"><img src="${a.image}" width="${a.width}" height="${a.height}" loading="lazy" decoding="async" alt=""><span>${a.title}</span></a></li>`).join('');
-  const kort = manuelleKort + bloggArtikler(lang).map((a) => `<li><a href="${a.path}"><img src="${bilde(lang, a.tema, a.karusell.bilder[0])}" width="800" height="1000" loading="lazy" decoding="async" alt=""><span>${a.title}</span></a></li>`).join('');
+  const kort = manuelleKort + bloggArtikler(lang).map((a) => `<li><a href="${a.path}"><img src="${kortbilde(a)}" width="800" height="1000" loading="lazy" decoding="async" alt=""><span>${a.title}</span></a></li>`).join('');
   const autoTekst = autoSprakfil(lang).autoBlogg;
   const autoKort = autoArtikler(lang, rot)
     .map((a) => `<li><a href="${a.path}"><span>${esc(a.title)}</span></a></li>`).join('');

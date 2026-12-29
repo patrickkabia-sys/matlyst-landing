@@ -7,49 +7,63 @@
       "utgiver": "Fødevarestyrelsen",
       "aar": 2026,
       "adresse": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/god-koekkenhygiejne/fem-raad-til-god-koekkenhygiejne/varm-mad-ordentligt-op",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mv-kerne": {
       "navn": "Kernetemperatur og stegetid på alt kød",
       "utgiver": "Madens Verden",
       "aar": 2026,
       "adresse": "https://madensverden.dk/kernetemperatur-og-stegetid-paa-alt-koed/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "lf-stegning": {
       "navn": "Stegetider: stegning i ovn og på pande",
       "utgiver": "Landbrug & Fødevarer (voresmad.dk)",
       "aar": 2018,
       "adresse": "https://voresmad.dk/media/iged0rru/stegetider-2018-web.pdf",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mv-cote": {
       "navn": "Cote de boeuf",
       "utgiver": "Madens Verden",
       "aar": 2025,
       "adresse": "https://madensverden.dk/cote-de-boeuf/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "mv-bavette": {
       "navn": "Bavette",
       "utgiver": "Madens Verden",
       "aar": 2025,
       "adresse": "https://madensverden.dk/bavette/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "mv-flatiron": {
       "navn": "Flat iron steak",
       "utgiver": "Madens Verden",
       "aar": 2026,
       "adresse": "https://madensverden.dk/flat-iron-steak/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "dc-flank": {
       "navn": "Flanksteak på panden",
       "utgiver": "Danish Crown",
       "aar": 2026,
       "adresse": "https://www.danishcrown.com/da-dk/opskrifter/flanksteak-paa-panden/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
+    },
+    "fvst-graviditet": {
+      "navn": "Gravid",
+      "utgiver": "Fødevarestyrelsen",
+      "aar": 2026,
+      "adresse": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/de-officielle-kostraad/kostraad-til-dig/gravid-eller-ammende/gravid",
+      "hentet": "2026-12-29"
+    },
+    "fvst-toxoplasma": {
+      "navn": "Toxoplasma gondii i fødevarer",
+      "utgiver": "Fødevarestyrelsen",
+      "aar": 2026,
+      "adresse": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/foedevaresikkerhed/bakterier-virus-og-parasitter/parasitter-i-foedevarer/toxoplasma-gondii-i-foedevarer",
+      "hentet": "2026-12-29"
     }
   },
   "rader": [
@@ -58,7 +72,7 @@
       "slug": "kylling",
       "navn": "Kylling",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "min75": {
@@ -128,7 +142,7 @@
       "slug": "kalkun",
       "navn": "Kalkun",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "min75": {
@@ -164,7 +178,8 @@
       },
       "tekst": {
         "flere": "mv-kerne|Ved en hel kylling, kalkun eller and bør du kontrollere temperaturen flere steder.",
-        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle."
+        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
+        "fvst-fjerkrae": "fvst-varm|Fisk og fjerkræ bør også være helt gennemstegt."
       }
     },
     {
@@ -172,7 +187,7 @@
       "slug": "and",
       "navn": "And",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "min75": {
@@ -209,7 +224,8 @@
       "tekst": {
         "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
         "forsigtig": "mv-kerne|Andebryst | Gennemstegt | 75 °C | 72-73 °C | 8-10 min. | Steg på skindsiden; færdiggør i ovn | Min. 75 °C Dansk forsigtighedsanbefaling",
-        "inderlaar": "mv-kerne|Hel and | Gennemstegt | 75 °C | 72-73 °C | 20-30 min. | Ovn 150-175 °C: ca. 45-60 min. pr. kg | Min. 75 °C Mål i inderlåret"
+        "inderlaar": "mv-kerne|Hel and | Gennemstegt | 75 °C | 72-73 °C | 20-30 min. | Ovn 150-175 °C: ca. 45-60 min. pr. kg | Min. 75 °C Mål i inderlåret",
+        "fvst-fjerkrae": "fvst-varm|Fisk og fjerkræ bør også være helt gennemstegt."
       }
     },
     {
@@ -217,7 +233,7 @@
       "slug": "svinemoerbrad",
       "navn": "Svinemørbrad",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "stig-min": {
@@ -271,7 +287,12 @@
       },
       "tekst": {
         "hel": "mv-kerne|Svinemørbrad | Rosa | 63-65 °C | 60-62 °C | 8-10 min. | Brun på pande; ovn 175 °C: ca. 15-25 min. | Kun hel udskæring",
-        "lf-note": "lf-stegning|Hele stykker af både okse-, kalve- og grisekød må gerne være røde/rosa i midten."
+        "lf-note": "lf-stegning|Hele stykker af både okse-, kalve- og grisekød må gerne være røde/rosa i midten.",
+        "fvst-undga": "fvst-toxoplasma|Undgå at spise råt kød eller kød, der ikke er gennemstegt af svin, lam og vildt",
+        "fvst-toxo": "fvst-toxoplasma|cysterne bliver ødelagt ved rygning, saltning og opvarmning til over 67 grader eller ved frysning til -20 grader i tre døgn.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges.",
+        "fvst-hele": "fvst-varm|Derfor behøver stege som f.eks. roastbeef og svinekam ikke at blive gennemstegt."
       }
     },
     {
@@ -279,7 +300,7 @@
       "slug": "flaeskesteg",
       "navn": "Flæskesteg og svinekam",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "stig-min": {
@@ -333,7 +354,12 @@
       },
       "tekst": {
         "hel": "mv-kerne|Flæskesteg | Gennemstegt | 65-68 °C | 62-65 °C | 15-20 min. | Ovn 180-200 °C: ca. 60-75 min. pr. kg | Sprøde svær styres også af overvarme",
-        "lf-termo": "lf-stegning|Sæt et stegetermometer i stegen, så spidsen af spydet sidder i centrum af stegen."
+        "lf-termo": "lf-stegning|Sæt et stegetermometer i stegen, så spidsen af spydet sidder i centrum af stegen.",
+        "fvst-undga": "fvst-toxoplasma|Undgå at spise råt kød eller kød, der ikke er gennemstegt af svin, lam og vildt",
+        "fvst-toxo": "fvst-toxoplasma|cysterne bliver ødelagt ved rygning, saltning og opvarmning til over 67 grader eller ved frysning til -20 grader i tre døgn.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges.",
+        "fvst-hele": "fvst-varm|Derfor behøver stege som f.eks. roastbeef og svinekam ikke at blive gennemstegt."
       }
     },
     {
@@ -341,7 +367,7 @@
       "slug": "nakkesteg",
       "navn": "Nakkesteg",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "stig-min": {
@@ -377,7 +403,12 @@
       },
       "tekst": {
         "lf-fedt": "lf-stegning|Mere fedtrige og bindevævsrige udskæringer som fx tykkam, bryst, bov og skank tåler lang stegetid og højere ovntemperatur.",
-        "mv-sigt": "mv-kerne|Nakkefilet og nakkekam | Mørt/langtid | 88-93 °C | 88-91 °C | 20-30 min. | Ovn 125-150 °C: typisk 4-7 timer | Til skærefast, mørt kød: sigt mod nedre del"
+        "mv-sigt": "mv-kerne|Nakkefilet og nakkekam | Mørt/langtid | 88-93 °C | 88-91 °C | 20-30 min. | Ovn 125-150 °C: typisk 4-7 timer | Til skærefast, mørt kød: sigt mod nedre del",
+        "fvst-undga": "fvst-toxoplasma|Undgå at spise råt kød eller kød, der ikke er gennemstegt af svin, lam og vildt",
+        "fvst-toxo": "fvst-toxoplasma|cysterne bliver ødelagt ved rygning, saltning og opvarmning til over 67 grader eller ved frysning til -20 grader i tre døgn.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges.",
+        "fvst-hele": "fvst-varm|Derfor behøver stege som f.eks. roastbeef og svinekam ikke at blive gennemstegt."
       }
     },
     {
@@ -385,7 +416,7 @@
       "slug": "boef",
       "navn": "Bøf og entrecote",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "stig-min": {
@@ -451,7 +482,9 @@
       },
       "tekst": {
         "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
-        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle."
+        "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     },
     {
@@ -459,7 +492,7 @@
       "slug": "roastbeef",
       "navn": "Roastbeef",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "stig-min": {
@@ -530,7 +563,9 @@
         }
       },
       "tekst": {
-        "hvile-mv": "mv-kerne|En større steg stiger typisk 2-4 grader under hviletiden."
+        "hvile-mv": "mv-kerne|En større steg stiger typisk 2-4 grader under hviletiden.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     },
     {
@@ -538,7 +573,7 @@
       "slug": "oksefilet",
       "navn": "Oksefilet",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "stig-min": {
@@ -627,7 +662,9 @@
         }
       },
       "tekst": {
-        "lf-tor": "lf-stegning|Magert kød som fx filet eller mørbrad bør ikke steges for længe, så bliver det tørt og trevlet."
+        "lf-tor": "lf-stegning|Magert kød som fx filet eller mørbrad bør ikke steges for længe, så bliver det tørt og trevlet.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     },
     {
@@ -635,7 +672,7 @@
       "slug": "lammekoelle",
       "navn": "Lammekølle",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "stig-min": {
@@ -701,7 +738,11 @@
       },
       "tekst": {
         "hele": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
-        "kulinarisk": "mv-kerne|Temperaturer markeret som \"kulinarisk\" er ønskede stegegrader for hele kødstykker og er ikke en generel sikkerhedsgrænse for alle råvarer eller risikogrupper."
+        "kulinarisk": "mv-kerne|Temperaturer markeret som \"kulinarisk\" er ønskede stegegrader for hele kødstykker og er ikke en generel sikkerhedsgrænse for alle råvarer eller risikogrupper.",
+        "fvst-undga": "fvst-toxoplasma|Undgå at spise råt kød eller kød, der ikke er gennemstegt af svin, lam og vildt",
+        "fvst-toxo": "fvst-toxoplasma|cysterne bliver ødelagt ved rygning, saltning og opvarmning til over 67 grader eller ved frysning til -20 grader i tre døgn.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     },
     {
@@ -709,7 +750,7 @@
       "slug": "kalv",
       "navn": "Kalv",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "stig-min": {
@@ -762,7 +803,9 @@
         }
       },
       "tekst": {
-        "lf-hele": "lf-stegning|Hele stykker af både okse-, kalve- og grisekød må gerne være røde/rosa i midten."
+        "lf-hele": "lf-stegning|Hele stykker af både okse-, kalve- og grisekød må gerne være røde/rosa i midten.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     },
     {
@@ -770,7 +813,7 @@
       "slug": "hakket-koed",
       "navn": "Hakket kød",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "min75": {
@@ -840,7 +883,7 @@
       "slug": "t-bone",
       "navn": "T-bone",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rod-min": {
@@ -895,7 +938,9 @@
       "tekst": {
         "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
         "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
-        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet."
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     },
     {
@@ -903,7 +948,7 @@
       "slug": "tomahawk",
       "navn": "Tomahawk",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rod-min": {
@@ -958,7 +1003,9 @@
       "tekst": {
         "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
         "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
-        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet."
+        "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     },
     {
@@ -966,7 +1013,7 @@
       "slug": "cote-de-boeuf",
       "navn": "Côte de boeuf",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rosa": {
@@ -987,7 +1034,9 @@
         "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
         "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
         "ovnen": "mv-cote|Derefter stilles panden ind i ovnen ved 125 grader varmluft, og her skal den have omkring 20 minutter.",
-        "vaegt": "mv-cote|mens jeg her har tilberedt en cotes de boeuf på 600 gram, så kan de sagtens også være helt op til 900 gram."
+        "vaegt": "mv-cote|mens jeg her har tilberedt en cotes de boeuf på 600 gram, så kan de sagtens også være helt op til 900 gram.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     },
     {
@@ -995,7 +1044,7 @@
       "slug": "bavette",
       "navn": "Bavette",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rod-min": {
@@ -1040,7 +1089,9 @@
         "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
         "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
         "hele": "mv-bavette|Temperaturerne gælder hele kødstykker og er vejledende stegegrader.",
-        "hvile": "mv-bavette|Lad kødet hvile i cirka 10 minutter."
+        "hvile": "mv-bavette|Lad kødet hvile i cirka 10 minutter.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     },
     {
@@ -1048,7 +1099,7 @@
       "slug": "culotte",
       "navn": "Culotte",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "mr-min": {
@@ -1080,7 +1131,9 @@
         "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
         "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
         "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
-        "skaer": "mv-kerne|Skær på tværs af fibrene"
+        "skaer": "mv-kerne|Skær på tværs af fibrene",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     },
     {
@@ -1088,7 +1141,7 @@
       "slug": "flanksteak",
       "navn": "Flanksteak",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "mr-min": {
@@ -1108,7 +1161,9 @@
         "hel": "mv-kerne|De lavere temperaturer for eksempelvis oksekød og lammekød gælder hele kødstykker og viser den ønskede stegegrad.",
         "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
         "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
-        "hvile": "dc-flank|Lad steaken hvile tildækket i 5-10 minutter efter stegning."
+        "hvile": "dc-flank|Lad steaken hvile tildækket i 5-10 minutter efter stegning.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     },
     {
@@ -1116,7 +1171,7 @@
       "slug": "flat-iron-steak",
       "navn": "Flat iron steak",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rosa": {
@@ -1131,7 +1186,9 @@
         "tykkeste": "mv-kerne|Brug altid et stegetermometer, og mål temperaturen i den tykkeste del af kødet uden at ramme en knogle.",
         "fvst": "fvst-varm|Normalt har hele kødstykker kun bakterier på overfladen af kødet og ikke inde i kødet.",
         "pande": "mv-flatiron|Varm en pande godt op, og steg nu dine flat iron steaks cirka 6 minutter på hver side.",
-        "hvile": "mv-flatiron|Lad bøfferne hvile 10 minutter på et skærebræt, inden de skæres ud i tynde skiver og serveres."
+        "hvile": "mv-flatiron|Lad bøfferne hvile 10 minutter på et skærebræt, inden de skæres ud i tynde skiver og serveres.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød.",
+        "mv-immun": "mv-kerne|Ved graviditet, svækket immunforsvar, høj alder eller mad til små børn bør gennemstegt kød vælges."
       }
     }
   ]

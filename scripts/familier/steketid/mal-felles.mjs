@@ -4,6 +4,7 @@
 // så kildelista på siden er nøyaktig de kildene siden bruker. Setninger fra kilden hentes med s(id) (radens `tekst`, «kildeId|sitat»).
 // Tallvakten (test/hjelp/familievakt.mjs) feller et tall som ikke står i datafila. Sitatene kontrolleres av kildekontroll.mjs.
 import { publiserbare } from '../felles.mjs';
+import { medKilder } from '../myndighet.mjs';
 import { artikkel, brodsmuler, elementliste } from '../skjema.mjs';
 import { forfatterPerson } from '../../forfatter.mjs';
 import { kalkSkjelett } from '../../kalk-kort.mjs';
@@ -125,7 +126,7 @@ export function lagMal(cfg) {
       cfg.app,
       `<div class="related"><h2>Les også</h2><ul>${lenker.map(([href, t]) => `<li><a href="${href}">${esc(t)}</a></li>`).join('')}</ul></div>`,
     ];
-    const kilder = kildeliste(data, h.brukt);
+    const kilder = kildeliste(data, medKilder(sti(rad), data, h.brukt));
     const adresse = sti(rad);
     const kildeObjekter = [...h.brukt].map((id) => data.kilder[id]);
     return {
@@ -146,7 +147,7 @@ export function lagMal(cfg) {
     const publisert = rader.map((r) => r.oppdatert).sort().at(-1);
     return {
       title: s.title, description: s.description, eyebrow: esc(cfg.eyebrowNavn), h1: s.h1, lead: s.lead,
-      ...SKJELETT, rik: [s.rik, cfg.navEkstra ?? '', cfg.app, kildeliste(data, brukt)].join('\n'),
+      ...SKJELETT, rik: [s.rik, cfg.navEkstra ?? '', cfg.app, kildeliste(data, medKilder(cfg.rot, data, brukt))].join('\n'),
       faqTittel: s.faqTittel, faq: s.faq, publisert,
       schemas: [
         brodsmule(),

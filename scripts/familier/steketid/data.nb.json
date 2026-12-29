@@ -7,196 +7,210 @@
       "utgiver": "Mattilsynet",
       "aar": 2023,
       "adresse": "https://www.mattilsynet.no/mat-og-drikke/forbrukere/mat-i-sommervarmen",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mt-rykende": {
       "navn": "Varm mat skal være rykende varm",
       "utgiver": "Mattilsynet",
       "aar": 2022,
       "adresse": "https://www.mattilsynet.no/mat-og-drikke/matservering/mathandtering-hygiene/varm-mat-skal-vaere-rykende-varm",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
+    },
+    "fhi": {
+      "navn": "Toksoplasmose, håndbok for helsepersonell",
+      "utgiver": "FHI",
+      "aar": 2026,
+      "adresse": "https://fhi.no/sm/smittevernhandboka/sykdommer-a-a/toksoplasmose/",
+      "hentet": "2026-12-29"
     },
     "mp-storfe": {
       "navn": "Steke- og koketips for storfekjøtt",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-storfekjott/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-svin": {
       "navn": "Steke- og koketips for svin",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2025,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-svinekjott/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-lam": {
       "navn": "Steke- og koketips for lammekjøtt",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2020,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-lammekjott/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-kylling": {
       "navn": "Steke- og koketips for kylling",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-kylling/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-kalkun": {
       "navn": "Steke- og koketips for kalkun",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2025,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-kalkun/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-fisk": {
       "navn": "Steke- og koketips for fisk og skalldyr",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2026,
       "adresse": "https://www.matprat.no/artikler/steke--og-koketips/steke--og-koketips-for-fisk-og-skalldyr/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-grill": {
       "navn": "Grilltider, metoder og temperaturer",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2018,
       "adresse": "https://www.matprat.no/artikler/tema/grilltider-metoder-og-temperaturer/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-ribbe": {
       "navn": "Slik steker du ribbe",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2025,
       "adresse": "https://www.matprat.no/artikler/tilberedning/slik-steker-du-ribbe/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-hel-kalkun": {
       "navn": "Slik steker du hel kalkun",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2025,
       "adresse": "https://www.matprat.no/artikler/tilberedning/slik-steker-du-hel-kalkun/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-kalkun-pose": {
       "navn": "Saftig kalkun i stekepose",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2022,
       "adresse": "https://www.matprat.no/artikler/tilberedning/saftig-kalkun-i-stekepose/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-kyllingfilet": {
       "navn": "Hvordan steke saftig kyllingfilet",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2026,
       "adresse": "https://www.matprat.no/artikler/tilberedning/slik-steker-du-kyllingfilet/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-pinnekjott": {
       "navn": "Utvanning og damping av pinnekjøtt",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/artikler/tilberedning/utvanning-og-damping-av-pinnekjott/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-lammelar-lang": {
       "navn": "Langtidsstekt lammelår",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2019,
       "adresse": "https://www.matprat.no/artikler/tilberedning/langtidsstekt-lammelar/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-lammestek": {
       "navn": "Slik steker du lammestek",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/artikler/tilberedning/slik-steker-du-lammestek/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-svinestek": {
       "navn": "Surret svinestek (Oppdelingsguiden)",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2025,
       "adresse": "https://www.matprat.no/oppdelingsguiden/svin/svinebog/surret-svinestek/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-roastbiff": {
       "navn": "Perfekt stekt roastbiff",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/oppskrifter/tradisjon/roastbiff/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-fisk-kjokken": {
       "navn": "Fisk og skalldyr: På kjøkkenet",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/artikler/ravarer/fisk-og-skalldyr-pa-kjokkenet/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-ingefarglaze": {
       "navn": "Ovnsbakt laksefilet med ingefærglaze",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2016,
       "adresse": "https://www.matprat.no/oppskrifter/rask/laks-med-ingefarglaze/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-bakt-potet": {
       "navn": "Bakt potet",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/oppskrifter/gjester/bakt-potet/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-potet-olje": {
       "navn": "Bakt potet med olje",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2017,
       "adresse": "https://www.matprat.no/oppskrifter/kos/bakt-potet-med-olje/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-saltbakt": {
       "navn": "Saltbakte poteter",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/oppskrifter/gjester/saltbakte-poteter/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-hasselback": {
       "navn": "Hasselbackpoteter",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/oppskrifter/gjester/hasselbackpoteter/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-egg": {
       "navn": "Hvordan koke egg",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2026,
       "adresse": "https://www.matprat.no/artikler/tilberedning/slik-koker-du-egg/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-poteter": {
       "navn": "Hvordan koke poteter",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2019,
       "adresse": "https://www.matprat.no/oppskrifter/tradisjon/hvordan-koke-poteter/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-ris": {
       "navn": "Hvordan koke ris",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2020,
       "adresse": "https://www.matprat.no/oppskrifter/tradisjon/hvordan-koke-ris/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "mp-and": {
       "navn": "Helstekt and",
       "utgiver": "MatPrat (Opplysningskontoret for egg og kjøtt)",
       "aar": 2014,
       "adresse": "https://www.matprat.no/oppskrifter/gjester/helstekt-and/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
+    },
+    "mt-parasitt": {
+      "navn": "Krav som gjelder parasitter for fiskerivarer som skal spises rå eller nesten rå",
+      "utgiver": "Mattilsynet",
+      "aar": 2025,
+      "adresse": "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/fisk-og-sjomat/krav-som-gjelder-parasitter-for-fiskerivarer-som-skal-spises-ra-eller-nesten-ra",
+      "hentet": "2026-12-29"
     }
   },
   "rader": [
@@ -205,7 +219,7 @@
       "slug": "ribbe",
       "navn": "Ribbe",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "damp-ovn": {
@@ -305,7 +319,7 @@
       "slug": "pinnekjott",
       "navn": "Pinnekjøtt",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "utvann": {
@@ -398,7 +412,7 @@
       "slug": "kalkun",
       "navn": "Kalkun",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "ovn": {
@@ -515,7 +529,7 @@
       "slug": "lammelar",
       "navn": "Lammelår",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "ovn": {
@@ -689,7 +703,8 @@
       },
       "tekst": {
         "lamb-term": "mp-lammestek|Stikk termometeret på skrå inn i steken, slik at det sitter midt i den tykkeste delen av låret.",
-        "lamb-varier": "mp-lammelar-lang|Det kan være litt vanskelig å anslå en helt eksakt tilberedningstid, da steketiden varierer med kjøttstykkets tykkelse, temperatur på kjøttet og om ovnen faktisk gir den temperaturen du stiller den inn på."
+        "lamb-varier": "mp-lammelar-lang|Det kan være litt vanskelig å anslå en helt eksakt tilberedningstid, da steketiden varierer med kjøttstykkets tykkelse, temperatur på kjøttet og om ovnen faktisk gir den temperaturen du stiller den inn på.",
+        "fhi-toxo": "fhi|alt kjøtt skal være fullstendig gjennomstekt eller gjennomkokt"
       }
     },
     {
@@ -697,7 +712,7 @@
       "slug": "svinestek",
       "navn": "Svinestek",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "kg": {
@@ -794,7 +809,7 @@
       "slug": "roastbiff",
       "navn": "Roastbiff",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "kg": {
@@ -838,7 +853,7 @@
       "slug": "hel-kylling",
       "navn": "Hel kylling",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "g": {
@@ -948,7 +963,7 @@
       "slug": "kyllingfilet",
       "navn": "Kyllingfilet",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "liten-min": {
@@ -1059,7 +1074,7 @@
       "slug": "laks-i-ovn",
       "navn": "Laks i ovn",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "ovn": {
@@ -1155,7 +1170,8 @@
       },
       "tekst": {
         "laks-rosa": "mp-fisk-kjokken|Laksekjøttet skal være blekrosa, eventuelt med en liten rå kjerne hvis du ønsker det.",
-        "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press."
+        "fisk-ferdig": "mp-fisk-kjokken|Den er ferdig når fiskekjøttet blir fast og får en matt farge. Muskelskivene blir mer synlig, og fisken flaker seg ved et lett press.",
+        "mt-virksomhet": "mt-parasitt|Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter."
       }
     },
     {
@@ -1163,7 +1179,7 @@
       "slug": "bakt-potet",
       "navn": "Bakt potet",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "ovn": {
@@ -1232,7 +1248,7 @@
       "slug": "egg",
       "navn": "Egg",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "blot-min": {
@@ -1295,7 +1311,7 @@
       "slug": "poteter-og-ris",
       "navn": "Poteter og ris",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "potet-min": {

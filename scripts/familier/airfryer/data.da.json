@@ -99,6 +99,27 @@
       "aar": 2026,
       "adresse": "https://www.danishcrown.com/da-dk/opskrifter/flaeskesteg-i-airfryer/",
       "hentet": "2026-11-21"
+    },
+    "fvst-toxoplasma": {
+      "navn": "Toxoplasma gondii i fødevarer",
+      "utgiver": "Fødevarestyrelsen",
+      "aar": 2026,
+      "adresse": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/foedevaresikkerhed/bakterier-virus-og-parasitter/parasitter-i-foedevarer/toxoplasma-gondii-i-foedevarer",
+      "hentet": "2026-12-29"
+    },
+    "fvst-graviditet": {
+      "navn": "Gravid",
+      "utgiver": "Fødevarestyrelsen",
+      "aar": 2026,
+      "adresse": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/de-officielle-kostraad/kostraad-til-dig/gravid-eller-ammende/gravid",
+      "hentet": "2026-12-29"
+    },
+    "fvst-varm": {
+      "navn": "Varm mad ordentligt op i private hjem",
+      "utgiver": "Fødevarestyrelsen",
+      "aar": 2026,
+      "adresse": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/god-koekkenhygiejne/fem-raad-til-god-koekkenhygiejne/varm-mad-ordentligt-op",
+      "hentet": "2026-12-29"
     }
   },
   "rader": [
@@ -434,7 +455,8 @@
       },
       "tekst": {
         "store": "mv-bryst|Er det meget store stykker kyllingebryst forlænges tiden med nogle minutter, men pas på med ikke at stege kyllingekødet fuldstændig tørt.",
-        "tider": "mv-kerne|Tiden afhænger af størrelse og model"
+        "tider": "mv-kerne|Tiden afhænger af størrelse og model",
+        "fvst-kylling": "fvst-varm|Både kylling og hakkebøf bør være gennemstegt, så du er sikker på, at eventuelle bakterier er dræbt."
       }
     },
     {
@@ -515,7 +537,8 @@
       "tekst": {
         "marin": "mv-laar|Honning og ketchup indeholder sukker, som hurtigt kan blive mørkt ved høj varme.",
         "knogle": "mv-laar|Mål i den tykkeste del af kødet, men sørg for, at termometerets spids ikke rører knoglen.",
-        "lag": "mv-laar|Den varme luft skal kunne cirkulere omkring kyllingelårene."
+        "lag": "mv-laar|Den varme luft skal kunne cirkulere omkring kyllingelårene.",
+        "fvst-kylling": "fvst-varm|Både kylling og hakkebøf bør være gennemstegt, så du er sikker på, at eventuelle bakterier er dræbt."
       }
     },
     {
@@ -598,7 +621,8 @@
         "vejl": "mv-hel|Tiden er vejledende, fordi airfryere varierer i størrelse og effekt.",
         "termo": "mv-hel|Lad derfor kernetemperaturen afgøre, hvornår den er færdig.",
         "stor": "arla-hel|Hvis kyllingen er for stor til at være i airfryeren, kan du med fordel skære lårene delvis fri, så kyllingen kan bredes ud.",
-        "maal": "mv-kerne|Mål i bryst og inderlår"
+        "maal": "mv-kerne|Mål i bryst og inderlår",
+        "fvst-kylling": "fvst-varm|Både kylling og hakkebøf bør være gennemstegt, så du er sikker på, at eventuelle bakterier er dræbt."
       }
     },
     {
@@ -903,7 +927,8 @@
       "tekst": {
         "rids": "mv-and|Skær kun gennem skind og fedt.",
         "forsigtig": "mv-kerne|Dansk forsigtighedsanbefaling",
-        "rosa": "mv-and|Jeg tager almindelige hele andebryster ud ved cirka 68 grader, når jeg ønsker kødet let rosa."
+        "rosa": "mv-and|Jeg tager almindelige hele andebryster ud ved cirka 68 grader, når jeg ønsker kødet let rosa.",
+        "fvst-fjerkrae": "fvst-varm|Fisk og fjerkræ bør også være helt gennemstegt."
       }
     },
     {
@@ -972,7 +997,10 @@
       "tekst": {
         "termo": "dc-flaesk|Brug altid termometeret som guide, da tykkelsen også kan påvirke tiden.",
         "vand": "dc-flaesk|Hæld vand i bunden af airfryeren og læg stegen i airfryer-kurven herover.",
-        "rids": "dc-flaesk|Sørg for at sværen er ridset helt igennem, men pas på ikke at skære ned i kødet."
+        "rids": "dc-flaesk|Sørg for at sværen er ridset helt igennem, men pas på ikke at skære ned i kødet.",
+        "fvst-undga": "fvst-toxoplasma|Undgå at spise råt kød eller kød, der ikke er gennemstegt af svin, lam og vildt",
+        "fvst-toxo": "fvst-toxoplasma|cysterne bliver ødelagt ved rygning, saltning og opvarmning til over 67 grader eller ved frysning til -20 grader i tre døgn.",
+        "fvst-gravid": "fvst-graviditet|Du skal derfor gennemstege kødet og undgå at spise råt eller ikke-gennemstegt kød."
       }
     }
   ]

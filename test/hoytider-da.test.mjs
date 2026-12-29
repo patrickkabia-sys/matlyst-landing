@@ -104,7 +104,7 @@ for (const { sti, nb, sv, mod, marked = JUL, middag = false } of SIDER) {
       assert.match(k.url, /^https:\/\/(?:www\.)?(?:foedevarestyrelsen\.dk|taenk\.dk|madensverden\.dk|arla\.dk|danishcrown\.com\/da-dk)\//u, id);
       const kortet = kort.find((x) => x.id === id).innhold;
       assert.ok(kortet.includes(`href="${k.url}"`) && kortet.includes(k.dato), id);
-      assert.ok(kortet.includes(`<time datetime="${HENTET}">${HENTET_TEKST}</time>`), `${id}: lesedato`);
+      assert.ok(kortet.includes(`<time datetime="${k.hentet ?? HENTET}">${k.hentetTekst ?? HENTET_TEKST}</time>`), `${id}: lesedato`);
     }
     for (const [id, x] of Object.entries(tallSomBrukt)) {
       assert.ok(kort.find((k) => k.id === x.kilde).innhold.includes(`<li data-tall="${id}">${x.hva}: <strong>${x.vis}</strong></li>`), `${id} står ikke i kortet til ${x.kilde}`);

@@ -62,7 +62,7 @@ export function lagMarked(sprak = 'nb', egen = {}) {
       const k = DATA.kilder[id];
       const mine = [...bruktTall].filter((x) => tall(x).kilde === id);
       const tallHtml = mine.length ? `<ul>${mine.map((x) => `<li data-tall="${x}">${tall(x).hva}: <strong>${tall(x).vis}</strong></li>`).join('')}</ul>` : T.ingenTall;
-      return `<div class="scenario" id="kilde-${id}"><h3>${k.navn}</h3><dl><dt>${T.adresse}</dt><dd><a href="${k.url}" rel="noopener">${k.url}</a></dd><dt>${T.datoKilde}</dt><dd>${k.dato}</dd><dt>${T.hentet}</dt><dd><time datetime="${HENTET}">${HENTET_TEKST}</time></dd><dt>${T.tallVi}</dt><dd>${tallHtml}</dd></dl></div>`;
+      return `<div class="scenario" id="kilde-${id}"><h3>${k.navn}</h3><dl><dt>${T.adresse}</dt><dd><a href="${k.url}" rel="noopener">${k.url}</a></dd><dt>${T.datoKilde}</dt><dd>${k.dato}</dd><dt>${T.hentet}</dt><dd><time datetime="${k.hentet ?? HENTET}">${k.hentetTekst ?? HENTET_TEKST}</time></dd><dt>${T.tallVi}</dt><dd>${tallHtml}</dd></dl></div>`;
     }).join('');
     return { t, rad, tall, mp, mt, henv, tekst, brukt, kilderListe };
   }

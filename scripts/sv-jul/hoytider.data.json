@@ -81,6 +81,13 @@
       "navn": "Arla: Kalkon i ugn",
       "url": "https://www.arla.se/recept/kalkon-i-ugn/",
       "dato": "senast uppdaterad 20 augusti 2026"
+    },
+    "lv-salmonella": {
+      "navn": "Livsmedelsverket: Salmonella",
+      "url": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/bakterier/salmonella/",
+      "dato": "ingen dato på siden, läst 29 december 2026",
+      "hentet": "2026-12-29",
+      "hentetTekst": "29 december 2026"
     }
   },
   "tall": {
@@ -281,6 +288,18 @@
       "kilde": "sf-jul",
       "hva": "steketid efter starten i Svensk Fågels recept",
       "sitat": "stek vidare i cirka 2-2 1/2 timme"
+    },
+    "lv-salm-70": {
+      "vis": "ca 70 grader",
+      "kilde": "lv-salmonella",
+      "hva": "temperaturen där salmonella dör nästan direkt",
+      "sitat": "Salmonella dör nästan direkt vid ca 70 grader. Vid lägre temperaturer, till exempel 65 grader tar det något längre tid."
+    },
+    "lv-salm-65": {
+      "vis": "65 grader",
+      "kilde": "lv-salmonella",
+      "hva": "exempel på lägre temperatur där det tar något längre tid",
+      "sitat": "Salmonella dör nästan direkt vid ca 70 grader. Vid lägre temperaturer, till exempel 65 grader tar det något längre tid."
     }
   },
   "tekst": {

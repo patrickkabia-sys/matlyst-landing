@@ -10,7 +10,6 @@ const KOLONNER = ['Udskæring og stegegrad', 'Kernetemperatur'];
 const MV_INTRO = (h) => `${h.k('mv-kerne')} har en tabel over kernetemperaturer. Her står rækkerne for denne vare:`;
 const INGEN_FVST = (h, navn, ...ider) => `Vi fandt ingen kernetemperatur for ${navn} hos Fødevarestyrelsen. Tallene her er fra ${ider.map((i) => h.k(i)).join(' og ')}.`;
 const MAAL = (h) => `Om at måle skriver ${h.k('mv-kerne')}: ${h.s('tykkeste', { med: false })}`;
-const HELE = 'Tallene for hele kødstykker viser den ønskede stegegrad, ikke en sikkerhedsgrænse for alle.';
 
 import { OVERSIKT_STYKKER, STYKKER } from './stykker-da.mjs';
 
@@ -88,10 +87,9 @@ export const TEKST = {
     description: `Svinemørbrad er rosa ved ${h.t('rosa')} og gennemstegt ved ${h.t('gennem')}, skriver ${h.k('mv-kerne')}. Landbrug & Fødevarer skriver ${h.t('lf')}.`,
     lead: `${h.k('mv-kerne')} skriver ${h.t('rosa')} for rosa svinemørbrad og ${h.t('gennem')} for gennemstegt. ${h.k('lf-stegning')} skriver ${h.t('lf')} for mørbrad fra gris. Tallene er ikke ens, og her står begge.`,
     kilder: [
-      INGEN_FVST(h, 'svinemørbrad', 'mv-kerne', 'lf-stegning'),
-      `Landbrug & Fødevarer skriver: ${h.s('lf-note', { med: false })}`,
-      `Madens Verden skriver, at svinemørbrad kun kan serveres rosa som hel udskæring. ${HELE}`,
+      `Fødevarestyrelsen skriver to ting. Om toxoplasma: ${h.s('fvst-undga')}. Om bakterier på hele kødstykker: ${h.s('fvst-hele')}. Vi sætter den strengeste først. Gravide skal gennemstege kødet.`,
       `Kernetemperaturen stiger ofte ${h.t('stig')}, mens kødet hviler, skriver Madens Verden.`,
+      `Som smagsråd skriver Madens Verden, at svinemørbrad kun kan serveres rosa, når den er en hel udskæring.`,
     ],
     tabell: {
       tittel: 'Kernetemperatur i tal', kilde: 'mv-kerne', intro: 'To danske kilder oplyser kernetemperatur for svinemørbrad:', kolonner: ['Kilde og stegegrad', 'Kernetemperatur'],
@@ -99,7 +97,7 @@ export const TEKST = {
     },
     faq: [
       ['Hvilken kernetemperatur skal svinemørbrad have?', `${h.k('mv-kerne')} skriver ${h.t('rosa')} for rosa og ${h.t('gennem')} for gennemstegt. ${h.k('lf-stegning')} skriver ${h.t('lf')}.`],
-      ['Må svinemørbrad være rosa?', `${h.k('lf-stegning')} skriver: ${h.s('lf-note', { med: false })}`],
+      ['Må svinemørbrad være rosa?', `Fødevarestyrelsen skriver to ting. Om toxoplasma: ${h.s('fvst-undga')}. Om bakterier på hele kødstykker: ${h.s('fvst-hele')}. Vi sætter den strengeste først. Gravide skal gennemstege kødet.`],
     ],
     andre: [K('flaeskesteg', 'Kernetemperatur flæskesteg og svinekam'), K('nakkesteg', 'Kernetemperatur nakkesteg')],
   }),
@@ -109,19 +107,21 @@ export const TEKST = {
     title: 'Kernetemperatur flæskesteg og svinekam',
     h1: 'Kernetemperatur flæskesteg',
     description: `Flæskesteg står med ${h.t('flaesk')} hos ${h.k('mv-kerne')} og ${h.t('lf-flaesk')} hos Landbrug & Fødevarer. Svinekam og kamsteg er rosa ved ${h.t('kam')}.`,
-    lead: `${h.k('mv-kerne')} skriver ${h.t('flaesk')} for gennemstegt flæskesteg og ${h.t('kam')} for rosa svinekam og kamsteg. ${h.k('lf-stegning')} skriver ${h.t('lf-flaesk')} for flæskesteg og ${h.t('lf-ribben')} for ribbensteg.`,
+    lead: `${h.k('mv-kerne')} kalder flæskesteg gennemstegt ved ${h.t('flaesk')}. Den nederste del ligger under de 67 °C. Madens Verden skriver ${h.t('kam')} for rosa svinekam og kamsteg. ${h.k('lf-stegning')} skriver ${h.t('lf-flaesk')} for flæskesteg og ${h.t('lf-ribben')} for ribbensteg.`,
     kilder: [
-      INGEN_FVST(h, 'flæskesteg', 'mv-kerne', 'lf-stegning'),
+      `Fødevarestyrelsen skriver to ting. Om toxoplasma: ${h.s('fvst-undga')}. Om bakterier på hele kødstykker: ${h.s('fvst-hele')}. Vi sætter den strengeste først. Gravide skal gennemstege kødet.`,
       `Om termometeret skriver Landbrug & Fødevarer: ${h.s('lf-termo', { med: false })}`,
-      `Madens Verden skriver, at det er hele udskæringer, der kan være rosa, og at de sprøde svær også styres af overvarme. ${HELE}`,
+      `Som smagsråd skriver Madens Verden, at kun hele udskæringer kan være rosa.`,
+      `Madens Verden skriver, at de sprøde svær også styres af overvarme.`,
       `Kernetemperaturen stiger ofte ${h.t('stig')}, mens kødet hviler, skriver Madens Verden.`,
     ],
     tabell: {
       tittel: 'Kernetemperatur i tal', kilde: 'mv-kerne', intro: 'To danske kilder oplyser kernetemperatur for svinesteg:', kolonner: ['Kilde og udskæring', 'Kernetemperatur'],
-      rader: [['Madens Verden, svinekam og kamsteg, rosa', 'kam'], ['Madens Verden, flæskesteg, gennemstegt', 'flaesk'], ['Landbrug & Fødevarer, flæskesteg', 'lf-flaesk'], ['Landbrug & Fødevarer, ribbensteg', 'lf-ribben']],
+      rader: [['Madens Verden, svinekam og kamsteg, rosa', 'kam'], ['Madens Verden, flæskesteg, kaldt gennemstegt', 'flaesk'], ['Landbrug & Fødevarer, flæskesteg', 'lf-flaesk'], ['Landbrug & Fødevarer, ribbensteg', 'lf-ribben']],
     },
     faq: [
-      ['Hvilken kernetemperatur skal flæskesteg have?', `${h.k('mv-kerne')} skriver ${h.t('flaesk')}, og ${h.k('lf-stegning')} skriver ${h.t('lf-flaesk')}.`],
+      ['Skal svinekød være gennemstegt?', `Fødevarestyrelsen skriver to ting. Om toxoplasma: ${h.s('fvst-undga')}. Om bakterier på hele kødstykker: ${h.s('fvst-hele')}. Vi sætter den strengeste først. Gravide skal gennemstege kødet.`],
+      ['Hvilken kernetemperatur skal flæskesteg have?', `${h.k('mv-kerne')} kalder flæskesteg gennemstegt ved ${h.t('flaesk')}. Den nederste del ligger under de 67 °C. ${h.k('lf-stegning')} skriver ${h.t('lf-flaesk')}.`],
       ['Hvilken kernetemperatur skal ribbensteg have?', `${h.k('lf-stegning')} skriver ${h.t('lf-ribben')} for ribbensteg.`],
     ],
     andre: [K('svinemoerbrad', 'Kernetemperatur svinemørbrad'), K('nakkesteg', 'Kernetemperatur nakkesteg'), ['/da/juleaften/', 'Juleaften: tidsplan, mængder og stegetid']],
@@ -134,7 +134,7 @@ export const TEKST = {
     description: `Nakkesteg står med ${h.t('lf-nakke')} hos Landbrug & Fødevarer, og nakkefilet og nakkekam med ${h.t('nakkefilet')} hos ${h.k('mv-kerne')}.`,
     lead: `${h.k('lf-stegning')} skriver ${h.t('lf-nakke')} for nakkesteg. ${h.k('mv-kerne')} skriver ${h.t('nakkefilet')} for nakkefilet og nakkekam, når kødet skal være mørt efter lang tid. De to kilder har forskellige tal, og vi viser begge.`,
     kilder: [
-      INGEN_FVST(h, 'nakkesteg', 'mv-kerne', 'lf-stegning'),
+      `Fødevarestyrelsen skriver to ting. Om toxoplasma: ${h.s('fvst-undga')}. Om bakterier på hele kødstykker: ${h.s('fvst-hele')}. Vi sætter den strengeste først. Gravide skal gennemstege kødet.`,
       `Landbrug & Fødevarer skriver: ${h.s('lf-fedt', { med: false })}`,
       `Madens Verden skriver, at man for skærefast, mørt kød skal sigte mod den nedre del af intervallet.`,
       `Kernetemperaturen stiger ofte ${h.t('stig')}, mens kødet hviler, skriver Madens Verden.`,
@@ -144,6 +144,7 @@ export const TEKST = {
       rader: [['Landbrug & Fødevarer, nakkesteg', 'lf-nakke'], ['Madens Verden, nakkefilet og nakkekam, mørt efter lang tid', 'nakkefilet']],
     },
     faq: [
+      ['Skal svinekød være gennemstegt?', `Fødevarestyrelsen skriver to ting. Om toxoplasma: ${h.s('fvst-undga')}. Om bakterier på hele kødstykker: ${h.s('fvst-hele')}. Vi sætter den strengeste først. Gravide skal gennemstege kødet.`],
       ['Hvilken kernetemperatur skal nakkesteg have?', `${h.k('lf-stegning')} skriver ${h.t('lf-nakke')}, og ${h.k('mv-kerne')} skriver ${h.t('nakkefilet')} for nakkefilet og nakkekam.`],
       ['Hvorfor er tallet højere end for svinemørbrad?', `${h.k('lf-stegning')} skriver: ${h.s('lf-fedt', { med: false })}`],
     ],
@@ -225,7 +226,6 @@ export const TEKST = {
     description: `Lammekølle er rosa ved ${h.t('rosa')} og medium ved ${h.t('medium')}, skriver ${h.k('mv-kerne')}. Lammeskank og lammebov står med ${h.t('skank')}.`,
     lead: `${h.k('mv-kerne')} skriver ${h.t('rosa')} for rosa lammekølle og ${h.t('medium')} for medium. Lammekrone og lammeculotte står med ${h.t('krone')}, og lammeskank og lammebov med ${h.t('skank')} hos ${h.k('mv-kerne')}.`,
     kilder: [
-      INGEN_FVST(h, 'lam', 'mv-kerne'),
       `Madens Verden skriver: ${h.s('hele', { med: false })}`,
       `Madens Verden skriver: ${h.s('kulinarisk', { med: false })}`,
       `Kernetemperaturen stiger ofte ${h.t('stig')}, mens kødet hviler, skriver Madens Verden.`,
@@ -249,7 +249,6 @@ export const TEKST = {
     lead: `${h.k('mv-kerne')} skriver ${h.t('filet')} for kalvefilet og kalvemørbrad, og ${h.t('steg')} for medium kalvesteg. ${h.k('lf-stegning')} skriver ${h.t('lf')} for kalvefilet. De to kilder har forskellige tal, og vi viser begge.`,
     kilder: [
       INGEN_FVST(h, 'kalv', 'mv-kerne', 'lf-stegning'),
-      `Landbrug & Fødevarer skriver: ${h.s('lf-hele', { med: false })}`,
       `Kernetemperaturen stiger ofte ${h.t('stig')}, mens kødet hviler, skriver Madens Verden.`,
     ],
     tabell: {
@@ -297,7 +296,7 @@ const OVERSIKT = {
   kalkun: [['Kalkun, gennemstegt', 'hel']],
   and: [['And, gennemstegt', 'hel']],
   svinefilet: [['Svinemørbrad, rosa', 'rosa'], ['Svinemørbrad, gennemstegt', 'gennem']],
-  svinestek: [['Flæskesteg, gennemstegt', 'flaesk'], ['Svinekam og kamsteg, rosa', 'kam']],
+  svinestek: [['Madens Verden, flæskesteg, kaldt gennemstegt', 'flaesk'], ['Svinekam og kamsteg, rosa', 'kam']],
   svinenakke: [['Nakkesteg, Landbrug & Fødevarer', 'lf-nakke']],
   biff: [['Bøf og entrecote, medium', 'medium'], ['Bøf og entrecote, gennemstegt', 'gennem']],
   roastbiff: [['Roastbeef, medium', 'medium']],
@@ -326,7 +325,7 @@ export function nav({ rader, sti, h, p, esc }) {
         `${kylling.k('mv-kerne')} skriver: ${kylling.s('maal', { med: false })}`,
       ])}`,
       `<h2>Tal for alle udskæringer</h2><p>Vælg en vare for alle tal, kilderne bag dem og de andre sider. Kilden står i sidste kolonne.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Kernetemperatur"><table class="sprik"><thead><tr><th scope="col">Vare og stegegrad</th><th scope="col">Kernetemperatur</th><th scope="col">Kilde</th></tr></thead><tbody>${radene}</tbody></table></div>`,
-      '<h2>Varer der ikke er med</h2><p>Vi skriver kun et tal, når vi selv har fundet det hos en kilde og set det på siden. Fisk som laks og torsk mangler, fordi vi ikke fandt en dansk kilde med en kernetemperatur for dem.</p>',
+      '<h2>Varer der ikke er med</h2><p>Vi skriver kun et tal, når vi selv har fundet det hos en kilde og set det på siden. Fisk har ingen egen side her. Se <a href="/da/stegetid/laks-i-ovn/">laks i ovn</a>.</p>',
       '<div class="related"><h2>Læs også</h2><ul><li><a href="/da/blog/kernetemperatur/">Kernetemperatur for lam, okse, svin, kylling og fisk</a></li><li><a href="/da/holdbarhed/">Hvor længe kan mad holde sig i køleskabet?</a></li></ul></div>',
     ].join('\n'),
     faqTittel: 'Spørgsmål om kernetemperatur',

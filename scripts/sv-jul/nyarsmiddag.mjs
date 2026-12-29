@@ -16,6 +16,8 @@ const lv = henv('Livsmedelsverket', 'Livsmedelsverket');
 
 export const GAESTER = [4, 6, 8, 10, 12, 16];
 export const VIKTER = [4, 5];
+// Livsmedelsverkets salmonellasetning står foran kalkontemperaturen 65 till 67 °C.
+const salmonella = () => `Salmonella dör nästan direkt vid ${t('lv-salm-70')}, och vid lägre temperaturer, till exempel ${t('lv-salm-65')}, tar det något längre tid, skriver ${lv('lv-salmonella')}.`;
 const r = { benfritt: rad('middag-benfritt'), ben: rad('middag-ben'), lax: rad('lax-forratt'), pot: rad('potatis') };
 export const kottRad = (n) => [String(n), `${kg(n * r.benfritt.g[0])} till ${kg(n * r.benfritt.g[1])}`, kg(n * r.ben.g)];
 export const tillbehorRad = (n) => [String(n), kg(n * r.lax.g), kg(n * r.pot.g)];
@@ -48,7 +50,7 @@ const tidsrader = [
   ['Nyårsafton, torsdag 31 december', ul(
     `Sätt in kalkonen nederst i ugnen i ${t('kalkon-start')}. Sänk sedan värmen till ${t('kalkon-temp')}, och räkna med ${t('kalkon-kilo')}, enligt ${sf('sf-jul')}. Receptet låter den steka vidare i ${t('kalkon-tid')} efter starten.`,
     `Ska maten stå på bordet kl. 18.00 och kalkonen väger fyra kilo, ska den in i ugnen ${kl(inIUgn(4))}. Det har vi räknat ut själva efter Svensk Fågels regel: middagstid minus vilotid minus steketid, där steketiden är starten plus tiden per kilo. För en kalkon på fem kilo ger samma uträkning ${kl(inIUgn(5))}. Receptet anger ingen tid för fem kilo.`,
-    `Täck med aluminiumfolie om skinnet börjar få mycket färg.${tekst('sf-folie')} Ta ut kalkonen vid ${t('kalkon-ut')}, och låt den vila i minst ${t('kalkon-vila')} innan du skär den.`,
+    `Täck med aluminiumfolie om skinnet börjar få mycket färg.${tekst('sf-folie')} ${salmonella()} ${sf('sf-jul')} tar ut kalkonen vid ${t('kalkon-ut')} och låter den vila i minst ${t('kalkon-vila')}. Den är klar vid ${t('kalkon-klar')}.`,
     `Inkråmet från kalkonen kan användas till sås eller buljong, enligt ${sf('sf-jul')}.${tekst('sf-inkrav')} Vill du värma köttet efter vilan, kan det värmas försiktigt under folie i ugnen vid ${t('kalkon-temp')} före serveringen.${tekst('sf-varma')}`,
     `${arla('arla-planering')} föreslår att du skålar in det nya året med krutonger med friterad grönkål och löjrom.${tekst('arla-nyar-31')}`,
     `När maten står framme: ${lv('lv-kylvaror')} säger att kylvaror inte ska stå framme längre än ${t('framme')}.`)],
@@ -71,7 +73,7 @@ const steking = p(`${sf('sf-jul')} räknar med ${t('kalkon-start')} nederst i ug
   + tabell(['Vikt', 'Efter starten', 'Totalt med start', 'In i ugnen för middag kl. 18.00, med vila'], VIKTER.map(stekRad))
   + p('Se också <a href="/sv/tillagningstid/kalkon/">tillagningstid för kalkon</a>, där flera källor står sida vid sida.');
 
-const kjerne = p(`Här är källorna inte helt överens, så vi visar alla. Livsmedelsverkets sidor som vi använder på den här sidan, om kyla, tining och rester, anger ingen innertemperatur för kalkon. Den här delen bygger därför på Svensk Fågel och Arla.`)
+const kjerne = p(`Här är källorna inte helt överens, så vi visar alla. ${salmonella()} Temperaturerna för själva kalkonen kommer från ${sf('sf-jul')} och ${arla('arla-kalkon')}.`)
   + ul(
     `${sf('sf-jul')} säger att kalkonen är klar när saften från lårköttet är genomskinlig och innertemperaturen har nått ${t('kalkon-klar')}.${tekst('sf-saft')} Du kan ta ut den redan vid ${t('kalkon-ut')}, enligt samma recept.`,
     `${sf('sf-hellberg')} skriver i Christian Hellbergs recept att temperaturen ska vara ${t('kalkon-hellberg')} inne vid lårbenet.`,
@@ -113,7 +115,7 @@ const avsnitt = () => [
 export const FAQ = [
   ['Hur stor kalkon behöver jag till nyårsmiddagen?', `${sf('sf-jul')} räknar i sitt recept med en tinad kalkon på ${t('kalkon-recept')} till ${t('kalkon-portioner')}. Det är receptets eget exempel, inte en regel.`],
   ['Hur länge ska kalkonen stekas?', `${sf('sf-jul')} säger ${t('kalkon-start')} nederst i ugnen, sedan ${t('kalkon-temp')} varmluft och ${t('kalkon-kilo')}.`],
-  ['Vilken innertemperatur ska kalkonen ha?', `${sf('sf-jul')} säger ${t('kalkon-klar')} och att du kan ta ut den vid ${t('kalkon-ut')}. ${arla('arla-kalkon')} skriver ${t('kalkon-arla')} intill lårbenet. Källorna är inte lika, så läs båda på sidan.`],
+  ['Vilken innertemperatur ska kalkonen ha?', `${salmonella()} ${sf('sf-jul')} säger ${t('kalkon-klar')} och att du kan ta ut den vid ${t('kalkon-ut')}. ${arla('arla-kalkon')} skriver ${t('kalkon-arla')} intill lårbenet. Källorna är inte lika, så läs båda på sidan.`],
   ['Hur länge ska kalkonen vila?', `${sf('sf-jul')} säger att kalkonen behöver vila i minst ${t('kalkon-vila')} innan den kan skäras.`],
   ['Hur tinar jag kalkonen?', `${lv('lv-frysa')} säger att du kan tina maten i kylskåp eller i ett kallt vattenbad, och förvara upptinad mat kallt. Källorna vi läste anger ingen tid för en hel kalkon.`],
   ['Hur mycket kött per person till nyårsmiddagen?', `${sk('sk-servera')} räknar ${t('middag-benfritt')} benfritt kött per person vid en middag, och ${t('middag-ben')} per portion för kött med ben.`],

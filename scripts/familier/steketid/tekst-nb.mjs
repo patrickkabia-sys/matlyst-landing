@@ -233,7 +233,7 @@ export const TEKST = {
     faq: [
       ['Hvor lenge skal kyllingfilet stekes i panne?', `${h.k('mp-kyllingfilet')}: ${h.t('side')} på hver side, så ${h.t('etter')} under lokk.`],
       ['Hvor lenge skal kyllingfilet hvile?', `${h.k('mp-kyllingfilet')} oppgir ${h.t('hvile')}.`],
-      ['Hva er kjernetemperaturen for kyllingfilet?', `Se <a href="/kjernetemperatur/kylling/">kjernetemperatur for kylling</a>. ${h.k('mp-kyllingfilet')} oppgir ${h.t('ferdig')}, mens Mattilsynet definerer gjennomstekt som minimum ${h.t('mt-gjennom')}.`],
+      ['Hva er kjernetemperaturen for kyllingfilet?', `Se <a href="/kjernetemperatur/kylling/">kjernetemperatur for kylling</a>. ${h.k('mt-sommer')} definerer gjennomstekt som minimum ${h.t('mt-gjennom')}. ${h.k('mp-kyllingfilet')} oppgir ${h.t('ferdig')}.`],
     ],
     soster: [['/kjernetemperatur/kylling/', 'Kjernetemperatur kylling']],
     andre: [['/steketid/hel-kylling/', 'Hvor lenge skal hel kylling stekes?']],
@@ -259,7 +259,7 @@ export const TEKST = {
         ],
       }) + h.p([`Porsjonen er ${h.t('tab-pp')} i tabellen for fisk. ${KILDE(h, 'mp-fisk', 'Steke- og koketips for fisk og skalldyr')}`])],
       ['Slik ser du at fisken er ferdig', h.p([h.s('fisk-ferdig'), h.s('laks-rosa')])],
-      ['Kjernetemperaturen', h.p([`Tabellen for fisk oppgir ca. ${h.t('tab-kjerne')}, eller lavere om du vil ha en rå kjerne. Se <a href="/kjernetemperatur/laks/">kjernetemperatur for laks</a>.`])],
+      ['Kjernetemperaturen', h.p([`Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')} i kravene til virksomheter.`, `Tabellen for fisk oppgir ca. ${h.t('tab-kjerne')}, eller lavere om du vil ha en rå kjerne. Se <a href="/kjernetemperatur/laks/">kjernetemperatur for laks</a>.`])],
     ],
     faq: [
       ['Hvor lenge skal laks stå i ovnen?', `Fiskefilet bakes ca. ${h.t('tid')} ved ${h.t('ovn')}, avhengig av tykkelsen, ifølge ${h.k('mp-fisk-kjokken')}.`],

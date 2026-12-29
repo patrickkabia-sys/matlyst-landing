@@ -57,6 +57,8 @@ test('hvert tall og hver sitert setning i datafila har kilde hos Mattilsynet ell
   for (const id of FAM) {
     const d = data(id);
     for (const [k, kilde] of Object.entries(d.kilder)) {
+      // FHI er bare kilde for rådet til gravide.
+      if (k === 'fhi') { assert.match(kilde.adresse, /^https:\/\/fhi\.no\//u); continue; }
       assert.match(kilde.adresse, KILDEDOMENER, `${id}: ${k}`);
       assert.ok(kilde.utgiver === 'Mattilsynet' || kilde.utgiver.startsWith('MatPrat'), `${id}: ${k}`);
     }

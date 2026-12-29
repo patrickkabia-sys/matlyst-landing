@@ -7,126 +7,147 @@
       "utgiver": "Livsmedelsverket",
       "aar": 2026,
       "adresse": "https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "campy": {
       "navn": "Campylobacter",
       "utgiver": "Livsmedelsverket",
       "aar": 2026,
       "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/bakterier/campylobacter/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "skhantera": {
       "navn": "Hantera kött",
       "utgiver": "Svenskt Kött",
       "aar": 2023,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/hantera-kott/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "sktemp": {
       "navn": "Temperaturer, tider och tips när du ska tillaga kött",
       "utgiver": "Svenskt Kött",
       "aar": 2024,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/laga-kott/temperaturer/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "skhygien": {
       "navn": "Hygien vid hantering av kött",
       "utgiver": "Svenskt Kött",
       "aar": 2023,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/laga-kott/hygien/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "skgrilla": {
       "navn": "Grilla kött",
       "utgiver": "Svenskt Kött",
       "aar": 2023,
       "adresse": "https://svensktkott.se/om-kott/kopa-laga-och-forvara/laga-kott/grilla/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "sfsakra": {
       "navn": "Säkra kycklingtips",
       "utgiver": "Svensk Fågel",
       "aar": 2024,
       "adresse": "https://svenskfagel.se/halsa-och-recept/sakra-kycklingstips/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "sfdelar": {
       "navn": "Kycklingens delar och lär dig stycka kyckling",
       "utgiver": "Svensk Fågel",
       "aar": 2025,
       "adresse": "https://svenskfagel.se/fakta-om-fagel/kycklingens-delar-och-lar-dig-stycka-kyckling/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "sfjul": {
       "navn": "Julrecept på Svensk Fågel",
       "utgiver": "Svensk Fågel",
       "aar": 2024,
       "adresse": "https://svenskfagel.se/recept/julrecept-pa-svensk-fagel/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "sfhellberg": {
       "navn": "Christian Hellbergs helstekta kalkon med vitlöksrubb",
       "utgiver": "Svensk Fågel",
       "aar": 2024,
       "adresse": "https://svenskfagel.se/recept/christian-hellbergs-helstekta-kalkon-med-vitloksrubb/",
-      "hentet": "2026-11-21"
+      "hentet": "2026-12-29"
     },
     "sk-entrecote": {
       "navn": "Entrecôte av nöt",
       "utgiver": "Svenskt Kött",
       "aar": 2023,
       "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/entrecote/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "sk-tomahawk": {
       "navn": "Tomahawk",
       "utgiver": "Svenskt Kött",
       "aar": 2023,
       "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/tomahawk/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "sk-ryggbiff": {
       "navn": "Biff av nöt",
       "utgiver": "Svenskt Kött",
       "aar": 2024,
       "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/biff/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "sk-oxfile": {
       "navn": "Oxfilé",
       "utgiver": "Svenskt Kött",
       "aar": 2023,
       "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/oxfile/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "sk-rostbiff": {
       "navn": "Rostbiff",
       "utgiver": "Svenskt Kött",
       "aar": 2024,
       "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/rostbiff/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "sk-picanha": {
       "navn": "Rostlock med kappa (picanha)",
       "utgiver": "Svenskt Kött",
       "aar": 2023,
       "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/rostlock-med-kappa/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "sk-flankstek": {
       "navn": "Flankstek",
       "utgiver": "Svenskt Kött",
       "aar": 2024,
       "adresse": "https://svensktkott.se/om-kott/styckdetaljer/not/flankstek/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
     },
     "lmv-grilla": {
       "navn": "Grilla säkert",
       "utgiver": "Livsmedelsverket",
       "aar": 2026,
       "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/tillagning-forvaring-hallbarhet/tillagning/grilla-sakert/",
-      "hentet": "2026-12-28"
+      "hentet": "2026-12-29"
+    },
+    "lmv-toxoplasma": {
+      "navn": "Toxoplasma",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/parasiter/toxoplasma/",
+      "hentet": "2026-12-29"
+    },
+    "lmv-salmonellasida": {
+      "navn": "Salmonella",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/bakterier/salmonella/",
+      "hentet": "2026-12-29"
+    },
+    "lmv-pseudoterranova": {
+      "navn": "Pseudoterranova",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/parasiter/Pseudoterranova/",
+      "hentet": "2026-12-29"
     }
   },
   "rader": [
@@ -135,7 +156,7 @@
       "slug": "kyckling",
       "navn": "Kyckling",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "lag": {
@@ -185,7 +206,7 @@
       "slug": "kalkon",
       "navn": "Kalkon",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "klar": {
@@ -225,7 +246,8 @@
         "vila": "sfjul|Kalkonen behöver vila i minst 30 minuter innan den kan trancheras.",
         "lar": "sfhellberg|När kalkonen är klar så skall temperaturen vara 70 grader inne vid lårbenet.",
         "folie": "sfjul|Täck med aluminiumfolie om skinnet börjar få mycket färg.",
-        "varm": "sfjul|Om man vill kan köttet sedan värmas försiktigt under folie i 150 grader i ugnen inför servering"
+        "varm": "sfjul|Om man vill kan köttet sedan värmas försiktigt under folie i 150 grader i ugnen inför servering",
+        "lmv-salmonella": "lmv-salmonellasida|Salmonella dör nästan direkt vid ca 70 grader. Vid lägre temperaturer, till exempel 65 grader tar det något längre tid."
       }
     },
     {
@@ -233,7 +255,7 @@
       "slug": "kottfars",
       "navn": "Köttfärs och hamburgare",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "fars": {
@@ -269,7 +291,7 @@
       "slug": "griskott",
       "navn": "Griskött",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "genomstekt": {
@@ -303,7 +325,9 @@
         "helt": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "trikin": "skhygien|Samtliga grisar som slaktas i Sverige kontrolleras avseende förekomst av trikiner.",
         "vila": "sktemp|Tänk på att alltid låta köttet vila i cirka 10 minuter innan du serverar eller skär upp det.",
-        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet."
+        "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -311,7 +335,7 @@
       "slug": "notkott-och-lamm",
       "navn": "Nötkött och lamm",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "rare": {
@@ -361,7 +385,10 @@
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
         "sida": "sktemp|Stick in termometern från sidan i skivat kött som ligger i stekpannan eller på grillen.",
-        "rumsvarmt": "sktemp|Det blir bättre resultat vid stekning i panna om köttet är rumsvarmt när det läggs i pannan."
+        "rumsvarmt": "sktemp|Det blir bättre resultat vid stekning i panna om köttet är rumsvarmt när det läggs i pannan.",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "fiskparasit": "lmv-pseudoterranova|Pseudoterranova decipiens dör om fisken hettas upp till en kärntemperatur på 55-60 °C i en minut.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -369,7 +396,7 @@
       "slug": "vila",
       "navn": "Vila och eftervärme",
       "status": "kontrollert",
-      "kontrollert": "2026-11-21",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-11-21",
       "tall": {
         "sma-min": {
@@ -431,7 +458,8 @@
         "saft": "skhantera|Att låta steken vila har flera fördelar jämfört med om man skivar det direkt; mer köttsaft stannar kvar i köttet, det går lättare att skära köttet i tunna, snygga skivor och färgen på köttet (särskilt nötkött) bevaras bättre.",
         "stiger": "skhantera|Under tiden köttet vilar stiger innertemperaturen någon eller några grader.",
         "folie": "skhantera|Är man utomhus och grillar kan man täcka köttet med en bit aluminiumfolie när man tagit det från grillen för att bevara mer av värmen, men det behövs egentligen inte inne i köket.",
-        "kalkon": "sfjul|Ta gärna ut den vid en innertemperatur på 65-67 grader, eftersom köttet fortsätter att tillagas under vilotiden."
+        "kalkon": "sfjul|Ta gärna ut den vid en innertemperatur på 65-67 grader, eftersom köttet fortsätter att tillagas under vilotiden.",
+        "lmv-salmonella": "lmv-salmonellasida|Salmonella dör nästan direkt vid ca 70 grader. Vid lägre temperaturer, till exempel 65 grader tar det något längre tid."
       }
     },
     {
@@ -439,7 +467,7 @@
       "slug": "entrecote",
       "navn": "Entrecôte",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rare-min": {
@@ -487,7 +515,9 @@
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
         "port": "sk-entrecote|Beräkna 125 gram per person för klassiska kötträtter med rikligt med tillbehör",
-        "ben": "sk-entrecote|Entrecôte med ben är en saftig detalj som tillagas hel i ugnen eller på låg värme på grillen."
+        "ben": "sk-entrecote|Entrecôte med ben är en saftig detalj som tillagas hel i ugnen eller på låg värme på grillen.",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -495,7 +525,7 @@
       "slug": "tomahawk",
       "navn": "Tomahawk",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rare-min": {
@@ -543,7 +573,9 @@
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
         "butik": "sk-tomahawk|I butik hittar man tomahawk i hel bit eller som skiva med ben.",
-        "grill": "sk-tomahawk|Grilla gör man på indirekt värme till önskad innertemperatur."
+        "grill": "sk-tomahawk|Grilla gör man på indirekt värme till önskad innertemperatur.",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -551,7 +583,7 @@
       "slug": "t-bone",
       "navn": "T-bone",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rare-min": {
@@ -610,7 +642,9 @@
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
-        "lista": "sk-ryggbiff|Biff med ben av nöt Biffrad med kappa Prime Rib/Biffstek med ben T-bensstek"
+        "lista": "sk-ryggbiff|Biff med ben av nöt Biffrad med kappa Prime Rib/Biffstek med ben T-bensstek",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -618,7 +652,7 @@
       "slug": "ryggbiff",
       "navn": "Ryggbiff",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rare-min": {
@@ -678,7 +712,9 @@
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
         "hel": "sk-ryggbiff|Tänk på att innertemperaturen stiger cirka 5° efter tillagningen. Så vill du ha ett rosa kött bör tillagningen avbrytas vid ca 60°C.",
-        "port": "sk-ryggbiff|En normalportion biff som serveras med rikliga tillbehör bör vara på cirka 125 gram per person"
+        "port": "sk-ryggbiff|En normalportion biff som serveras med rikliga tillbehör bör vara på cirka 125 gram per person",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -686,7 +722,7 @@
       "slug": "oxfile",
       "navn": "Oxfilé",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rare-min": {
@@ -745,7 +781,9 @@
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
-        "smak": "sk-oxfile|Hur en perfekt bit oxfilé ska vara stekt är i hög grad en smaksak."
+        "smak": "sk-oxfile|Hur en perfekt bit oxfilé ska vara stekt är i hög grad en smaksak.",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -753,7 +791,7 @@
       "slug": "rostbiff",
       "navn": "Rostbiff",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rare-min": {
@@ -829,7 +867,9 @@
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
-        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben."
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -837,7 +877,7 @@
       "slug": "picanha",
       "navn": "Picanha",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rosa-min": {
@@ -877,7 +917,9 @@
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
-        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben."
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -885,7 +927,7 @@
       "slug": "flankstek",
       "navn": "Flankstek",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rare-min": {
@@ -933,7 +975,9 @@
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
         "snabb": "sk-flankstek|Eftersom flanksteken är platt och mör passar snabb tillagning allra bäst.",
-        "marinad": "sk-flankstek|Marinera gärna flanksteken i någon syrligt så som citrusfrukter eller yoghurt."
+        "marinad": "sk-flankstek|Marinera gärna flanksteken i någon syrligt så som citrusfrukter eller yoghurt.",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -941,7 +985,7 @@
       "slug": "wagyu",
       "navn": "Wagyu",
       "status": "kontrollert",
-      "kontrollert": "2026-12-28",
+      "kontrollert": "2026-12-29",
       "oppdatert": "2026-12-28",
       "tall": {
         "rare": {
@@ -987,7 +1031,9 @@
         "yta": "skhygien|När man steker eller grillar helt kött blir temperaturen tillräckligt hög på ytan även om man avbryter tillagningen när biffen är rosa i mitten.",
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
-        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben."
+        "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     }
   ]

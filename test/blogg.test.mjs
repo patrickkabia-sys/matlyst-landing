@@ -79,6 +79,11 @@ const KILDE_URLER = {
   koketid: ['https://www.matprat.no/artikler/tilberedning/slik-koker-du-egg/', 'https://www.matprat.no/oppskrifter/tradisjon/hvordan-koke-poteter/', 'https://www.matprat.no/oppskrifter/tradisjon/hvordan-koke-ris/'],
   airfryer: ['https://www.mattilsynet.no/mat-og-drikke/forbrukere/mat-i-sommervarmen', 'https://www.arla.dk/opskrifter/leksikon/viden/airfryer/', 'https://dam.versuni.com/m/59b7caa0caaf68e4/original/User-Manual-Philips-Essential-Airfryer.pdf'],
 };
+// Kjernetemperatur på sv og da: landets egen myndighet først, lokale smaksråd etter.
+const EGNE_URLER = {
+  sv: ['https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/parasiter/toxoplasma/', 'https://svensktkott.se/om-kott/kopa-laga-och-forvara/laga-kott/temperaturer/', 'https://svenskfagel.se/halsa-och-recept/sakra-kycklingstips/'],
+  da: ['https://www.foedevarestyrelsen.dk/kost-og-foedevarer/foedevaresikkerhed/bakterier-virus-og-parasitter/parasitter-i-foedevarer/toxoplasma-gondii-i-foedevarer', 'https://madensverden.dk/kernetemperatur-og-stegetid-paa-alt-koed/'],
+};
 for (const [tema, forbudt] of Object.entries(GAMLE_TALL_2)) {
   for (const lang of tema === 'koketid' ? ['nb'] : ['nb', 'sv', 'da']) {
     test(`${lang}/${tema}: tallene står i kildene, ingen gamle tall uten kilde`, () => {
@@ -92,7 +97,7 @@ for (const [tema, forbudt] of Object.entries(GAMLE_TALL_2)) {
       const start = html.indexOf('<h2 id="kilder">');
       assert.ok(start > -1, `${a.path}: mangler kildeseksjonen`);
       const kilder = html.slice(start, html.indexOf('</section>', start));
-      for (const url of KILDE_URLER[tema]) assert.ok(kilder.includes(`href="${url}"`), `${a.path}: mangler lenke til ${url}`);
+      for (const url of (tema === 'kjernetemp' && EGNE_URLER[lang]) || KILDE_URLER[tema]) assert.ok(kilder.includes(`href="${url}"`), `${a.path}: mangler lenke til ${url}`);
       if (kilder.includes('mattilsynet.no') && kilder.includes('matprat.no')) assert.ok(kilder.indexOf('mattilsynet.no') < kilder.indexOf('matprat.no'), `${a.path}: Mattilsynet skal stå før MatPrat`);
       assert.match(html, /"citation":\[/u, `${a.path}: Article-schema mangler citation`);
     });
