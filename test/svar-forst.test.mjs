@@ -93,7 +93,10 @@ test('spørsmålene står synlig som underoverskrift med svaret rett under, ette
       // Et svar som gjentar ingressen ordrett, får egen ordlyd eller tas bort.
       const svar = lead.includes(a) ? OMSKREVET[sti] : a;
       // Stekegrader under grensen får et merke etter seg (test/kortsvar-trygghet.test.mjs).
-      if (svar) assert.ok(html.replace(MERKE_I_TEKST, '').includes(`<h2 data-sporsmal>${q}</h2>\n<p>${svar}</p>`), `${sti}: ${q}`);
+      // På mattrygghetssidene kan myndighetens setning stå foran (myndighet.mjs).
+      const myndighet = foran(sti)?.foranSvar;
+      const uten = myndighet ? html.replaceAll(`<p>${myndighet} `, '<p>') : html;
+      if (svar) assert.ok(uten.replace(MERKE_I_TEKST, '').includes(`<h2 data-sporsmal>${q}</h2>\n<p>${svar}</p>`), `${sti}: ${q}`);
     }
   }
 });
