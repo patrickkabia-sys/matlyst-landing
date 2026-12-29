@@ -90,7 +90,7 @@ export const STYKKER = {
     lead: `På hele stykker holder det at overflaten er godt stekt, skriver Mattilsynet. Hel culotte stekes ved ${h.t('ovn')} til kjernetemperaturen er ${h.t('ferdig')} og hviler i minst ${h.t('hvile')}. Det er fra én oppskrift hos ${h.k('mp-culotte')}.`,
     blokker: [
       ['Dette sier Mattilsynet', HELE(h, 'Culotte')],
-      ['Hvor varm skal en culotte være?', h.p([h.s('ovnsteg'), 'Tallet er fra én oppskrift og er et smaksråd.', kilde(h, 'mp-culotte', 'Culotte i ovn')])],
+      ['Hvor varm skal en culotte være?', h.p([h.s('ovnsteg'), `Tallet er fra én oppskrift hos ${h.k('mp-culotte')} og er et smaksråd.`, kilde(h, 'mp-culotte', 'Culotte i ovn')])],
       ['Hvile og skjæring', h.p([`Kilden lar culotten hvile i minst ${h.t('hvile')}.`, h.s('fibre')])],
     ],
     faq: [
@@ -108,7 +108,7 @@ export const STYKKER = {
     lead: `Overflaten på hele kjøttstykker må bli godt stekt, skriver Mattilsynet. Medium rosa flankstek bør ligge mellom ${h.n('rosa-min')} og ${h.t('rosa-maks')}, etter én oppskrift hos ${h.k('mp-flank')}.`,
     blokker: [
       ['Dette sier Mattilsynet', HELE(h, 'Flankstek')],
-      ['Hvor varm skal flankstek være?', h.p([`Oppskriften hos ${h.k('mp-flank')} oppgir ${h.t('rosa')} for medium rosa. Det er et smaksråd.`, kilde(h, 'mp-flank', 'Flank steak fajitas')])],
+      ['Hvor varm skal flankstek være?', h.p([`Oppskriften hos ${h.k('mp-flank')} oppgir ${h.t('rosa')} for medium rosa. Tallet fra ${h.k('mp-flank')} er et smaksråd.`, kilde(h, 'mp-flank', 'Flank steak fajitas')])],
       ['Hvor lenge i panna?', h.p([`Oppskriften steker flankstek i ${h.t('side')} på hver side, i to runder på hver side.`, h.s('panne'), h.s('hvile')])],
     ],
     faq: [

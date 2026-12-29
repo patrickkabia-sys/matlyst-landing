@@ -4,7 +4,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { FAMILIER } from '../scripts/familier/register.mjs';
-import { SPORSMAL, MERKER } from '../scripts/familier/svar-forst.mjs';
+import { SPORSMAL } from '../scripts/familier/svar-forst.mjs';
+import { MERKE_I_TEKST } from '../scripts/familier/myndighet.mjs';
 import { OMSKREVET } from '../scripts/familier/svar-omskrevet.mjs';
 
 const les = (s) => s.replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&nbsp;|\u00a0/g, ' ');
@@ -65,7 +66,7 @@ export function mangler(sti, svar) {
 
 test('håndskrevne svar mangler ingen minutt- eller gradtall fra kildesetningen', () => {
   const feil = [];
-  const vist = (sti) => [...readFileSync(`${sti}index.html`, 'utf8').matchAll(/<h2 data-sporsmal>[^<]*<\/h2>\n<p>([^<]*)<\/p>/g)].map((m) => MERKER.reduce((t, merke) => t.replace(` ${merke}`, ''), les(m[1])));
+  const vist = (sti) => [...readFileSync(`${sti}index.html`, 'utf8').matchAll(/<h2 data-sporsmal>[^<]*<\/h2>\n<p>([^<]*)<\/p>/g)].map((m) => les(m[1]).replace(MERKE_I_TEKST, ''));
   const haand = new Set([...Object.values(OMSKREVET), ...Object.values(SPORSMAL).flatMap((l) => l.map(([, a]) => a))]);
   for (const sti of RADER.keys()) {
     let svar;

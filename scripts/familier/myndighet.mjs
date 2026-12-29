@@ -5,7 +5,25 @@
 const NB_GRAVIDE = 'Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver FHI (2026).';
 const SV_GRAVIDA = 'Gravida och personer med kraftigt nedsatt immunförsvar kan minska risken för toxoplasma genom att hetta upp helt kött till minst 60 till 65 °C, enligt Livsmedelsverket (2026).';
 const DA_GRAVIDE = 'Gravide skal gennemstege kødet.';
-export const SMAK = Object.freeze({ nb: 'Stekegradene er smaksråd.', sv: 'Stekgraderna är smakråd.', da: 'Stegegraderne er smagsråd.' });
+// Smaksrådsmerket navngir alltid bransjekilden i samme setning, så det aldri kan leses om myndighetens råd foran.
+const MERKE = {
+  nb: { tekst: (k) => `Stekegradene fra ${k} er smaksråd, ikke trygghetsgrenser.`, og: ' og ' },
+  sv: { tekst: (k) => `Stekgraderna från ${k} är smakråd, inte säkerhetsgränser.`, og: ' och ' },
+  da: { tekst: (k) => `Stegegraderne fra ${k} er smagsråd, ikke sikkerhedsgrænser.`, og: ' og ' },
+};
+const BRANSJE = /MatPrat|Gilde|Svenskt Kött|Svensk Fågel|Arla|Madens Verden|Landbrug & Fødevarer|Danish Crown/gu;
+// Norsk skriver årstallet etter kilden (MatPrat (2014)), som ellers på de norske sidene.
+export const bransjekilder = (tekst, medAar = false) => [...new Set(tekst.match(BRANSJE) ?? [])]
+  .map((k) => (medAar && new RegExp(`${k} \\(\\d{4}\\)`, 'u').exec(tekst)?.[0]) || k);
+export function smaksmerke(marked, kilder) {
+  if (!kilder.length) throw new Error('Smaksråd uten navngitt bransjekilde');
+  const m = MERKE[marked];
+  return m.tekst([kilder.slice(0, -1).join(', '), kilder.at(-1)].filter(Boolean).join(m.og));
+}
+/** Merket i ferdig tekst, for testene som sammenligner svar uten merket. */
+export const MERKE_I_TEKST = / (?:Stekegradene fra [^.]+? er smaksråd, ikke trygghetsgrenser|Stekgraderna från [^.]+? är smakråd, inte säkerhetsgränser|Stegegraderne fra [^.]+? er smagsråd, ikke sikkerhedsgrænser)\./gu;
+// Myndighetens sitater og setninger teller ikke når det avgjøres om svaret har en stekegrad fra bransjen.
+export const MYNDIGHET = /Mattilsynet|FHI|Livsmedelsverket|Fødevarestyrelsen/u;
 
 const NB_KJOTT = ['Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver Mattilsynet (2023).', NB_GRAVIDE];
 const SV_KJOTT = [SV_GRAVIDA];

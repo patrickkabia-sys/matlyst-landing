@@ -156,7 +156,7 @@ export const TEKST = {
     },
     faq: [
       ['Hur länge ska lax vara i airfryer?', `${h.k('alax')} anger cirka ${h.t('tid')} vid ${h.t('temp')}.`],
-      ['Vilken innertemperatur ska lax ha?', `${h.k('alax')} anger att termometern ska visa mellan ${h.t('klar')}. Det är ett smakråd, ingen säkerhetsgräns.`],
+      ['Vilken innertemperatur ska lax ha?', `${h.k('alax')} anger att termometern ska visa mellan ${h.t('klar')}. Arlas temperatur är ett smakråd, ingen säkerhetsgräns.`],
       ['Kan man tillaga fryst lax i airfryer?', `${h.s('fryst')}`],
     ],
     soster: [`${T}lax-i-ugn/`, 'Lax i ugn: tid och temperatur'],

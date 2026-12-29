@@ -42,7 +42,7 @@ export const BLOGGTEMAER = {
   },
   kjernetemp: {
     nb: ['kjernetemperatur', 'Kjernetemperatur for kylling, svin, lam og storfe', 'Kylling er ferdig på 75 grader, sier Mattilsynet. Se tabellen for svin, lam, storfe og fisk, fra rødt til gjennomstekt, og hvor mye kjøttet stiger i hvile.'],
-    sv: ['innertemperatur', 'Innertemperatur för kött, kyckling och fisk', 'Livsmedelsverkets råd för helt kött, köttfärs, kyckling och fisk. Stekgraderna för nöt, lamm och gris är smakråd.'],
+    sv: ['innertemperatur', 'Innertemperatur för kött, kyckling och fisk', 'Livsmedelsverkets råd för helt kött, köttfärs, kyckling och fisk. Svenskt Kötts stekgrader för nöt, lamm och gris är smakråd.'],
     da: ['kernetemperatur', 'Kernetemperatur for lam, oksekød, svin og kylling', 'Fødevarestyrelsen fraråder kød af svin, lam og vildt, der ikke er gennemstegt. Her er kernetemperaturerne for lam, oksekød, svin, kylling og fisk.'],
     en: ['safe-internal-temperatures', 'Safe internal temperatures for meat, chicken, and fish'],
   },
@@ -285,8 +285,8 @@ const AAR_ETIKETT = { nb: 'Årstall på kilden', sv: 'Årtal på källan', da: '
 const KILDEINTRO = {
   kjernetemp: {
     nb: 'Hvert tall i tabellene står her, med kilde, adresse og årstall. Mattilsynet er den norske myndigheten for mattrygghet, og MatPrat er Opplysningskontoret for egg og kjøtt. Vi har åpnet og lest hver side 21. november 2026. Tallene er veiledende.',
-    sv: 'Varje siffra i tabellerna finns här, med källa, adress och årtal. Livsmedelsverket är den svenska myndigheten för livsmedel och anges först. Svenskt Kött och Svensk Fågel är branschorganisationer, och deras stekgrader är smakråd.',
-    da: 'Hvert tal i tabellerne står her med kilde, adresse og årstal. Fødevarestyrelsen er den danske myndighed for fødevaresikkerhed og nævnes først. Madens Verden er en dansk madside, og sidens stegegrader er smagsråd.',
+    sv: 'Varje siffra i tabellerna finns här, med källa, adress och årtal. Livsmedelsverket är den svenska myndigheten för livsmedel och anges först. Svenskt Kött och Svensk Fågel är branschorganisationer, och stekgraderna från Svenskt Kött och Svensk Fågel är smakråd.',
+    da: 'Hvert tal i tabellerne står her med kilde, adresse og årstal. Fødevarestyrelsen er den danske myndighed for fødevaresikkerhed og nævnes først. Madens Verden er en dansk madside, og stegegraderne fra Madens Verden er smagsråd.',
   },
   koketid: {
     nb: 'Hvert tall i tabellene står her, med kilde, adresse og årstall. MatPrat er Opplysningskontoret for egg og kjøtt. Vi har åpnet og lest hver side 21. november 2026. Tidene er veiledende.',

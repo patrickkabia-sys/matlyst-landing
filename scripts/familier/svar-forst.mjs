@@ -8,7 +8,7 @@ import { SNUDD } from './svar-snudd.mjs';
 import { regelSporsmal } from './sporsmal-regler.mjs';
 import { OMSKREVET } from './svar-omskrevet.mjs';
 import { FLYTT } from './svar-flytt.mjs';
-import { foran, SMAK } from './myndighet.mjs';
+import { foran, smaksmerke, bransjekilder, MYNDIGHET } from './myndighet.mjs';
 
 const flytt = (tekst) => Object.entries(FLYTT).reduce((t, [fra, til]) => t.replace(fra, til), tekst);
 /** Kilden sist: samme bytte i ingress, beskrivelse, skjema og spørsmålssvar. */
@@ -243,27 +243,31 @@ export function svarForst(side, sti, kontekst) {
  * risikogruppene, og stekegradene etter er merket som smaksråd (setningene står i myndighet.mjs).
  * Blir kortsvaret over 500 tegn, kuttes stekerådet bakfra, aldri myndighetens del.
  */
-const GRENSE = Object.freeze({
-  nb: { grense: 75, merke: 'Det er et smaksråd, ikke en trygghetsgrense.' },
-  sv: { grense: 70, merke: 'Det är ett smakråd, inte en säkerhetsgräns.' },
-  da: { grense: 75, merke: 'Det er et smagsråd, ikke en sikkerhedsgrænse.' },
-});
-export const MERKER = Object.freeze(Object.values(GRENSE).map((g) => g.merke));
+const GRENSE = Object.freeze({ nb: 75, sv: 70, da: 75 });
 const ALT_MERKET = /smaksråd|smakråd|smagsråd|trygghetsgrense|säkerhetsgräns|sikkerhedsgrænse/iu;
 // Tall under 30 °C er ikke stekegrader (temperaturen stiger 1 til 3 °C under hvile).
-const lavesteGrad = (t) => Math.min(...[...t.matchAll(/(\d+)(?:\s*(?:-|–|til|till)\s*\d+)?\s*°C/gu)].map((m) => Number(m[1])).filter((n) => n >= 30));
+export const lavesteGrad = (t) => Math.min(...[...t.replaceAll('º', '°').matchAll(/(\d+)(?:\s*(?:-|–|til|till)\s*\d+)?\s*°C/gu)].map((m) => Number(m[1])).filter((n) => n >= 30));
 
 function myndighetForst(side, sti) {
   const f = foran(sti);
   if (!f) return side;
-  const m = GRENSE[f.marked];
+  const grense = GRENSE[f.marked];
+  // Bransjens del av en tekst: uten myndighetens sitater og setninger.
+  const bransje = (t) => setninger(t.replace(/[”»][^”»«]*[”«]\s*\((?:Mattilsynet|FHI|Livsmedelsverket|Fødevarestyrelsen), \d{4}\)/gu, ' ')).filter((s) => !MYNDIGHET.test(s)).join(' ');
   // Spørsmålssvarene med en stekegrad under grensen merkes som smaksråd, slik kortsvaret er.
-  const merk = (svar) => (f.grader && lavesteGrad(svar) < m.grense && !ALT_MERKET.test(svar) ? `${svar} ${m.merke}` : svar);
+  const merk = (svar) => {
+    const egen = bransje(svar);
+    return f.grader && lavesteGrad(egen) < grense && !ALT_MERKET.test(svar) ? `${svar} ${smaksmerke(f.marked, bransjekilder(egen, f.marked === 'nb'))}` : svar;
+  };
   // Overflateregelen står alt først. En omskriving av den uten egne tall gjentas ikke.
   const sagt = (s) => /overflat|overflad/iu.test(s) && !/°C|grader/u.test(s) && f.setninger.some((x) => /overflat|overflad/iu.test(x));
   const rest = setninger(side.lead).map((s) => s.replace(/^På hele stykker holder det at overflaten er godt stekt, og g/u, 'G'))
     .filter((s) => !f.setninger.includes(s) && !sagt(s));
-  const lead = (grader) => [...f.setninger, ...(f.grader === 'alltid' || (f.grader && lavesteGrad(grader.join(' ')) < m.grense) ? [SMAK[f.marked]] : []), ...grader].join(' ');
+  const lead = (grader) => {
+    const egne = bransje(grader.join(' '));
+    const kilder = f.grader === 'alltid' ? bransjekilder(side.rik.replaceAll('&amp;', '&')) : (f.grader && lavesteGrad(egne) < grense ? bransjekilder(egne, f.marked === 'nb') : null);
+    return [...f.setninger, ...(kilder ? [smaksmerke(f.marked, kilder)] : []), ...grader].join(' ');
+  };
   while (rest.length && lead(rest).length > 500) rest.pop();
   return {
     ...side,

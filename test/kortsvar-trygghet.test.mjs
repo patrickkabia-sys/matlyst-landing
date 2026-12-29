@@ -50,7 +50,9 @@ test('spørsmålssvar med en stekegrad under grensen er merket som smaksråd', (
       const h = readFileSync(`${sti}index.html`, 'utf8');
       const svar = [...h.matchAll(/<h2 data-sporsmal>[^<]*<\/h2>\n<p>([\s\S]*?)<\/p>|<summary>[\s\S]*?<\/summary><p>([\s\S]*?)<\/p>/g)].map((m) => les(m[1] ?? m[2]));
       for (const a of svar) {
-        const under = [...a.matchAll(/(\d+)(?:\s*(?:-|–|til|till)\s*\d+)?\s*°C/gu)].some((m) => Number(m[1]) >= 30 && Number(m[1]) < grense);
+        // Myndighetens egne tall er ikke smaksråd: bare bransjens del av svaret teller.
+        const bransje = a.replace(/[”»][^”»«]*[”«]\s*\((?:Mattilsynet|FHI|Livsmedelsverket|Fødevarestyrelsen), \d{4}\)/gu, ' ').split(/(?<=[.!?:])\s+/u).filter((s) => !/Mattilsynet|FHI|Livsmedelsverket|Fødevarestyrelsen/u.test(s)).join(' ').replaceAll('º', '°');
+        const under = [...bransje.matchAll(/(\d+)(?:\s*(?:-|–|til|till)\s*\d+)?\s*°C/gu)].some((m) => Number(m[1]) >= 30 && Number(m[1]) < grense);
         if (under && !/smaksråd|smakråd|smagsråd|trygghetsgrense|säkerhetsgräns|sikkerhedsgrænse/iu.test(a)) feil.push(`${sti}: ${a}`);
       }
     }

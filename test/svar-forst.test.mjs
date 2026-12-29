@@ -2,7 +2,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
-import { setninger, SPORSMAL, SVAR, MERKER } from '../scripts/familier/svar-forst.mjs';
+import { setninger, SPORSMAL, SVAR } from '../scripts/familier/svar-forst.mjs';
+import { MERKE_I_TEKST } from '../scripts/familier/myndighet.mjs';
 import { OMSKREVET } from '../scripts/familier/svar-omskrevet.mjs';
 import { FLYTT } from '../scripts/familier/svar-flytt.mjs';
 import { foran } from '../scripts/familier/myndighet.mjs';
@@ -89,8 +90,7 @@ test('spørsmålene står synlig som underoverskrift med svaret rett under, ette
       // Et svar som gjentar ingressen ordrett, får egen ordlyd eller tas bort.
       const svar = lead.includes(a) ? OMSKREVET[sti] : a;
       // Stekegrader under grensen får et merke etter seg (test/kortsvar-trygghet.test.mjs).
-      const merker = ['', ...MERKER.map((m) => ` ${m}`)];
-      if (svar) assert.ok(merker.some((x) => html.includes(`<h2 data-sporsmal>${q}</h2>\n<p>${svar}${x}</p>`)), `${sti}: ${q}`);
+      if (svar) assert.ok(html.replace(MERKE_I_TEKST, '').includes(`<h2 data-sporsmal>${q}</h2>\n<p>${svar}</p>`), `${sti}: ${q}`);
     }
   }
 });

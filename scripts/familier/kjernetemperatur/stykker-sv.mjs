@@ -4,7 +4,7 @@ const INNER = '/sv/innertemperatur/';
 const I = (slug, text) => [`${INNER}${slug}/`, text];
 const YTA = (h) => [h.s('lmv'), h.s('omalet'), h.s('yta')];
 const YTAN = (h) => `För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, skriver ${h.k('lmv-grilla')}.`;
-const SMAK = 'Stekgraden handlar om hur du vill ha köttet och är ingen säkerhetsgräns.';
+const SMAK = (h, kilde) => `Stekgraderna från ${h.k(kilde)} handlar om hur du vill ha köttet och är inga säkerhetsgränser.`;
 const MAT = (h) => [`Om termometern: ${h.s('tjockaste')}`, h.s('digital')];
 const GRAD = [['Rare', 'rare'], ['Medium', 'medium'], ['Well done', 'well']];
 const grader = (h) => `rare ${h.t('rare')}, medium ${h.t('medium')} och well done ${h.t('well')}`;
@@ -19,7 +19,7 @@ const egen = ({ ord, h1, spm, kilde, rader = GRAD, ledd, ekstra, faq, lenker, gr
   description: `Svenskt Kött anger för ${ord}: ${gradTekst(h)}.`,
   lead: `För ${ord} anger ${h.k(kilde)} ${gradTekst(h)}.${ledd ? ` ${ledd(h)}` : ''} ${YTAN(h)}`,
   kilder: [...YTA(h), ...ekstra(h), ...MAT(h)],
-  tabell: { tittel: spm, kilde, intro: `${h.k(kilde)} anger de här innertemperaturerna för ${ord}. ${SMAK}`, kolonner: ['Stekgrad', 'Innertemperatur'], rader },
+  tabell: { tittel: spm, kilde, intro: `${h.k(kilde)} anger de här innertemperaturerna för ${ord}. ${SMAK(h, kilde)}`, kolonner: ['Stekgrad', 'Innertemperatur'], rader },
   faq: faq(h),
   andre: [...andre(...lenker), ...FLER],
 });
@@ -34,7 +34,7 @@ const allmen = ({ ord, h1, spm, description, lead, ekstra, faq, lenker }) => (h)
   kilder: [...YTA(h), ...ekstra(h), ...MAT(h)],
   tabell: {
     tittel: spm, kilde: 'sktemp', kolonner: ['Stekgrad', 'Innertemperatur'],
-    intro: `Talen nedan gäller omalet nötkött enligt ${h.k('sktemp')}. Källan nämner inte ${ord} i tabellen. ${SMAK}`,
+    intro: `Talen nedan gäller omalet nötkött enligt ${h.k('sktemp')}. Källan nämner inte ${ord} i tabellen. ${SMAK(h, 'sktemp')}`,
     rader: h.rad.tall['mrare-min'] ? [['Rare', 'rare'], ['Medium rare', 'mrare'], ['Medium', 'medium'], ['Genomstekt', 'genomstekt']] : [['Rare', 'rare'], ['Medium', 'medium'], ['Genomstekt', 'genomstekt']],
   },
   faq: faq(h),

@@ -10,7 +10,6 @@ const KOLONNER = ['Udskæring og stegegrad', 'Kernetemperatur'];
 const MV_INTRO = (h) => `${h.k('mv-kerne')} har en tabel over kernetemperaturer. Her står rækkerne for denne vare:`;
 const INGEN_FVST = (h, navn, ...ider) => `Vi fandt ingen kernetemperatur for ${navn} hos Fødevarestyrelsen. Tallene her er fra ${ider.map((i) => h.k(i)).join(' og ')}.`;
 const MAAL = (h) => `Om at måle skriver ${h.k('mv-kerne')}: ${h.s('tykkeste', { med: false })}`;
-const HELE = 'Tallene for hele kødstykker viser den ønskede stegegrad, ikke en sikkerhedsgrænse for alle.';
 
 import { OVERSIKT_STYKKER, STYKKER } from './stykker-da.mjs';
 

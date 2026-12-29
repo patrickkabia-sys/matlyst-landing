@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { setninger } from '../scripts/familier/svar-forst.mjs';
+import { setninger, lavesteGrad } from '../scripts/familier/svar-forst.mjs';
 
 const les = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&nbsp;|\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
 const fil = (sti) => readFileSync(`${sti}index.html`, 'utf8');
@@ -72,4 +72,27 @@ test('foreldede påstander om manglende tall er borte', () => {
   assert.doesNotMatch(fil('sv/innertemperatur/'), /För fisk har vi inte hittat någon siffra/u);
   assert.doesNotMatch(fil('da/stegetid/laks-i-ovn/'), /ikke fundet et tal fra Fødevarestyrelsen/u);
   for (const s of ['flaeskesteg', 'svinemoerbrad', 'nakkesteg', 'lammekoelle']) assert.doesNotMatch(fil(`da/kernetemperatur/${s}/`), /Vi fandt ingen kernetemperatur/u, s);
+});
+
+// Et smaksråd-merke uten navngitt bransjekilde i samme setning kan leses som at det gjelder myndighetens råd foran.
+const MERKEORD = /smaksråd|smakråd|smagsråd|trygghetsgrense|säkerhetsgräns|sikkerhedsgrænse/iu;
+const BRANSJE = /MatPrat|Gilde|Svenskt Kött|Svensk Fågel|Arla|Madens Verden|Landbrug & Fødevarer|Danish Crown/u;
+// Sitert ordrett fra bransjekilden, og kilden står rett foran i samme avsnitt.
+const SITAT = /»Temperaturer markeret som "kulinarisk"/u;
+const blokker = (h) => {
+  const main = (h.match(/<main\b[\s\S]*?<\/main>/)?.[0] ?? '').replace(/<script[\s\S]*?<\/script>/g, '').replace(/<\/(?:p|h\d|li|tr|td|th|div|summary|details|dt|dd|section)>/g, '¶');
+  const json = [...h.matchAll(/"(?:text|description)":"((?:[^"\\]|\\.)*)"/g)].map((m) => m[1]);
+  return [...main.split('¶'), ...json, h.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? ''].map(les).filter((t) => MERKEORD.test(t));
+};
+export const utenKilde = (tekst) => setninger(tekst).filter((s) => MERKEORD.test(s) && !BRANSJE.test(s) && !SITAT.test(s));
+
+test('smaksrådsmerket navngir bransjekilden i samme setning', () => {
+  assert.equal(utenKilde('Till gravida skriver Livsmedelsverket: ”Hetta upp till minst 60 - 65 ºC.” (Livsmedelsverket, 2026) Det är ett smakråd, inte en säkerhetsgräns.').length, 1);
+  assert.equal(utenKilde('Stekgraderna från Svenskt Kött är smakråd.').length, 0);
+  const feil = alle.flatMap((sti) => blokker(fil(sti)).flatMap(utenKilde).map((s) => `${sti}: ${s}`));
+  assert.deepEqual([...new Set(feil)], []);
+});
+
+test('graden leses også når kilden skriver ºC', () => {
+  assert.equal(lavesteGrad('Hetta upp helt kött till minst 60 - 65 ºC.'), 60);
 });

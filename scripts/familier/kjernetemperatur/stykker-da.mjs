@@ -3,7 +3,7 @@
 const ROT = '/da/kernetemperatur/';
 const K = (slug, tekst) => [`${ROT}${slug}/`, tekst];
 const SIKKER = (h) => [h.s('fvst'), h.s('hel')];
-const SMAK = 'Stegegraden handler om, hvordan du vil have kødet. Sikkerheden gælder overfladen, se ovenfor.';
+const SMAK = (h, kilde) => `Stegegraderne fra ${h.k(kilde)} handler om, hvordan du vil have kødet, og er ingen sikkerhedsgrænser.`;
 const KOL = ['Stegegrad', 'Kernetemperatur'];
 const BOF = [['Rød', 'rod'], ['Medium-rare', 'mr'], ['Medium', 'medium'], ['Gennemstegt', 'gennem']];
 const andre = (lenker) => [...lenker.map(([slug, tekst]) => K(slug, tekst)), K('boef', 'Kernetemperatur bøf og entrecote')];
@@ -15,7 +15,7 @@ const side = ({ ord, h1, spm, description, lead, ekstra, kilde, intro, rader, fa
   description: description(h),
   lead: `Hele kødstykker har normalt kun bakterier på overfladen, skriver ${h.k('fvst-varm')}. ${lead(h)}`,
   kilder: [...SIKKER(h), ...ekstra(h), `Om termometeret: ${h.s('tykkeste')}`],
-  tabell: { tittel: spm, kilde, intro: `${intro(h)} ${SMAK}`, kolonner: KOL, rader },
+  tabell: { tittel: spm, kilde, intro: `${intro(h)} ${SMAK(h, kilde)}`, kolonner: KOL, rader },
   faq: faq(h),
   andre: andre(lenker),
 });
