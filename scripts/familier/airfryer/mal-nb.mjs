@@ -3,6 +3,7 @@
 // scripts/familier/airfryer/kildekontroll.mjs sjekker at sitatene fortsatt står hos kilden. Tidene er veiledende og merkes slik på hver side.
 // Regler (Patrick 20.11.2026): kilde med lenke og årstall for hvert tall, to kilder som spriker vises side om side, og ingen egne råd om mattrygghet.
 import { publiserbare } from '../felles.mjs';
+import { medKilder } from '../myndighet.mjs';
 import { artikkel, brodsmuler, elementliste } from '../skjema.mjs';
 import { forfatterPerson } from '../../forfatter.mjs';
 import { byggRik } from '../../rik-sider.mjs';
@@ -99,6 +100,7 @@ export function sideForRad(rad, data, rader) {
     ...(s.kjerne ? [s.kjerne] : []),
     ...APP(s.app),
   ];
+  medKilder(sti(rad), data, h.brukt);
   const rik = byggRik({ lang: 'nb', svarTekst: s.svar, seksjoner: [...seksjoner, kildeAvsnitt(h.brukt)] }).html;
   const kildeObjekter = [...h.brukt].map((id) => data.kilder[id]);
   return {
@@ -118,7 +120,7 @@ export function navSide(data, rader) {
   const h = (rad) => hjelpere(rad, data, brukt);
   const s = NAV({ data, rader, h, sti, tabell, p, esc, norskDato });
   const publisert = rader.map((r) => r.oppdatert).sort().at(-1);
-  const kildeAvsnitt = ['Kilder', `${p(s.kilderTekst)}${kildeliste(data, brukt)}`];
+  const kildeAvsnitt = ['Kilder', `${p(s.kilderTekst)}${kildeliste(data, medKilder(ROT, data, brukt))}`];
   const rik = byggRik({ lang: 'nb', svarTekst: s.svar, seksjoner: [...s.seksjoner, ...(s.app ? APP(s.app) : []), kildeAvsnitt] }).html;
   const navn = (r) => TEKST[r.id](hjelpere(r, data)).h1;
   const alle = `<div class="related"><h2>Alle sidene om airfryer</h2><ul>${rader.map((r) => `<li><a href="${sti(r)}">${esc(navn(r))}</a></li>`).join('')}</ul></div>`;

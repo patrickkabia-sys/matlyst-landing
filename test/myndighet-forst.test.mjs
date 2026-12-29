@@ -4,6 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { setninger, lavesteGrad } from '../scripts/familier/svar-forst.mjs';
+import { KILDE_FOR } from '../scripts/familier/myndighet.mjs';
 
 const les = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&nbsp;|\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
 const fil = (sti) => readFileSync(`${sti}index.html`, 'utf8');
@@ -113,7 +114,7 @@ test('svinefilet og svinenakke: MatPrats tall står i kortsvaret, etter myndighe
 test('svensk kalkon under salmonellatallet: Livsmedelsverkets setning står foran', () => {
   const kalkon = alle.filter((s) => s.startsWith('sv/') && /kalkon/iu.test(hoved(fil(s))) && grader(hoved(fil(s))).some((g) => g.tall === SALMONELLA_LAVERE));
   assert.ok(kalkon.length >= 4, `fant ${kalkon}`);
-  const setning = new RegExp(`Salmonella dör nästan direkt vid ca ${SALMONELLA} grader, och vid lägre temperaturer, till exempel ${SALMONELLA_LAVERE} grader, tar det något längre tid, skriver Livsmedelsverket`, 'u');
+  const setning = new RegExp(`Salmonella dör nästan direkt vid ca ${SALMONELLA} (?:grader|°C), och vid lägre temperaturer, till exempel ${SALMONELLA_LAVERE} grader, tar det något längre tid, skriver Livsmedelsverket`, 'u');
   const feil = kalkon.filter((s) => {
     const t = hoved(fil(s));
     const m = setning.exec(t);
@@ -126,7 +127,7 @@ test('svensk kalkon under salmonellatallet: Livsmedelsverkets setning står fora
 test('svensk og dansk fugl og fisk: myndighetens råd først i kortsvaret', () => {
   const krav = RADER.filter((r) => r.marked !== 'nb').flatMap((r) => r.sitater.flatMap(([kilde, s]) => {
     if (r.marked === 'sv' && /kyckling/u.test(r.slug) && /[Gg]enomstek alltid|alltid genomstek/u.test(s)) return [[r.sti, /^Genomstek alltid kyckling, skriver Livsmedelsverket \(\d{4}\)/u]];
-    if (r.marked === 'sv' && kilde === 'lmv-salmonellasida' && /kalkon/u.test(r.slug) && !r.sti.includes('airfryer')) return [[r.sti, new RegExp(`^Salmonella dör nästan direkt vid cirka ${SALMONELLA} grader, skriver Livsmedelsverket`, 'u')]];
+    if (r.marked === 'sv' && kilde === 'lmv-salmonellasida' && /kalkon/u.test(r.slug) && !r.sti.includes('airfryer')) return [[r.sti, new RegExp(`^Salmonella dör nästan direkt vid cirka ${SALMONELLA} °C, skriver Livsmedelsverket`, 'u')]];
     if (r.marked === 'sv' && kilde === 'lmv-pseudoterranova' && FISK.test(r.slug)) return [[r.sti, new RegExp(`^[^.]*${tallene(s).join('-')} °C i en minut, skriver Livsmedelsverket`, 'u')]];
     if (r.marked === 'da' && kilde === 'fvst-varm' && /(kylling|kalkun|^and|andebryst|laks)/u.test(r.slug)) return [[r.sti, /^(Kylling|Fjerkræ|Fisk) bør være (helt )?gennemstegt, skriver Fødevarestyrelsen \(\d{4}\)/u]];
     return [];
@@ -192,4 +193,88 @@ test('fjørfe og kvernet kjøtt kalles aldri smaksråd', () => {
 
 test('graden leses også når kilden skriver ºC', () => {
   assert.equal(lavesteGrad('Hetta upp helt kött till minst 60 - 65 ºC.'), 60);
+});
+
+// Kildene: appen leser kildelista, så en setning som navngir en myndighet må ha kilden der.
+const ADRESSER = new Map();
+for (const marked of Object.keys(ROT)) for (const familie of Object.keys(ROT[marked])) {
+  for (const [id, k] of Object.entries(JSON.parse(readFileSync(`scripts/familier/${familie}/data.${marked}.json`, 'utf8')).kilder)) {
+    ADRESSER.set(id, (ADRESSER.get(id) ?? new Set()).add(k.adresse));
+  }
+}
+const jsonTekster = (h) => [...h.matchAll(/"(?:text|description)":"((?:[^"\\]|\\.)*)"/g)].map((m) => les(m[1]));
+const kildelenker = (h) => [...(h.match(/<ol class="kilder"[\s\S]*?<\/ol>/g) ?? []).join(' ').matchAll(/href="([^"]+)"/g)].map((m) => m[1].replaceAll('&amp;', '&'));
+const familiesider = alle.filter((s) => Object.values(ROT).some((f) => Object.values(f).some((rot) => s.startsWith(rot))));
+
+test('myndighetens setning har kilden sin i sidens kildeliste', () => {
+  let brukt = 0;
+  const feil = familiesider.flatMap((sti) => {
+    const h = fil(sti);
+    const tekster = [hoved(h), ...jsonTekster(h)].join(' ');
+    const lenker = kildelenker(h);
+    return [...KILDE_FOR].filter(([setning]) => tekster.includes(setning)).flatMap(([setning, kilder]) => {
+      brukt += 1;
+      return kilder.filter((valg) => !valg.some((id) => [...(ADRESSER.get(id) ?? [])].some((a) => lenker.includes(a)))).map((valg) => `${sti}: ${valg[0]} mangler for «${setning.slice(0, 50)}»`);
+    });
+  });
+  assert.ok(brukt > 60, `${brukt} bruk`);
+  assert.deepEqual(feil, []);
+});
+
+test('en myndighet som siteres med år i kortsvar eller spørsmålssvar, står i kildelista', () => {
+  const DOMENE = { Mattilsynet: 'mattilsynet.no', FHI: 'fhi.no', Livsmedelsverket: 'livsmedelsverket.se', Fødevarestyrelsen: 'foedevarestyrelsen.dk' };
+  const feil = familiesider.flatMap((sti) => {
+    const h = fil(sti);
+    const tekst = [kortsvar(h), ...jsonTekster(h)].join(' ');
+    return Object.entries(DOMENE).filter(([navn, domene]) => new RegExp(`${navn}(?: \\(|, )\\d{4}`, 'u').test(tekst) && !kildelenker(h).some((l) => l.includes(domene))).map(([navn]) => `${sti}: ${navn}`);
+  });
+  assert.deepEqual(feil, []);
+});
+
+const svarene = (h) => [
+  ...[...h.matchAll(/"acceptedAnswer":\{"@type":"Answer","text":"((?:[^"\\]|\\.)*)"/g)].map((m) => les(m[1])),
+  ...[...h.matchAll(/<h2 data-sporsmal>[^<]*<\/h2>\s*<p>([\s\S]*?)<\/p>/g)].map((m) => les(m[1])),
+];
+
+test('dansk svin, lam og andebryst: spørsmålssvar med grad under grensen åpner med Fødevarestyrelsen', () => {
+  const svin = HELE.filter((r) => r.marked === 'da' && r.sitater.some(([k, s]) => k === 'fvst-toxoplasma' && s.includes(`${TOXO_DA} grader`)));
+  const sidene = [...svin.map((r) => [r.sti, `Toxoplasma ødelægges ved over ${TOXO_DA} °C, skriver Fødevarestyrelsen`]), ['da/airfryer/andebryst/', 'Fjerkræ bør være helt gennemstegt, skriver Fødevarestyrelsen']];
+  let sett = 0;
+  const feil = sidene.flatMap(([sti, start]) => svarene(fil(sti)).filter((a) => forsteUnder(a, GRENSE.da)).filter((a) => { sett += 1; return !a.startsWith(start) && !a.startsWith('Fødevarestyrelsen'); }).map((a) => `${sti}: ${a}`));
+  assert.ok(sett >= 10, `${sett} svar`);
+  assert.deepEqual(feil, []);
+  assert.match(svarene(fil('da/juleaften/')).find((a) => a.includes(`over ${TOXO_DA} °C`)), /^Fødevarestyrelsen \(\d{4}\)/u);
+});
+
+test('svensk laks: svar med grad under parasittgrensen har Livsmedelsverket først og smakråd-merke', () => {
+  const PARASITT = Number(/(\d+)-\d+ °C/u.exec(sitat('sv', 'lmv-pseudoterranova', /Pseudoterranova/u))[1]);
+  for (const sti of ['sv/tillagningstid/lax-i-ugn/', 'sv/airfryer/lax/']) {
+    const lave = svarene(fil(sti)).filter((a) => forsteUnder(a, PARASITT));
+    assert.ok(lave.length, sti);
+    for (const a of lave) {
+      assert.match(a, /^Parasite[^.]*, skriver Livsmedelsverket \(\d{4}\)/u, sti);
+      assert.match(a, /smakråd/u, sti);
+    }
+    assert.match(main(fil(sti)).replace(/<section class="faq">[\s\S]*$/u, ''), /smakråd/u, `${sti}: merket ved tabellen`);
+  }
+});
+
+test('norske sider: rådet om nedsatt immunforsvar og parasittsetningen står på siden', () => {
+  const gravid = familiesider.filter((s) => sprak(s) === 'nb' && RISIKO.nb(kortsvar(fil(s))));
+  assert.ok(gravid.length >= 17, `${gravid.length}`);
+  assert.deepEqual(gravid.filter((s) => !/immunforsvar[^.]*FHI \(\d{4}\)|[Ii]mmunsupprimerte/u.test(hoved(fil(s)))), []);
+  assert.match(hoved(fil('steketid/laks-i-ovn/')), /dreper de fleste parasitter, skriver Mattilsynet \(\d{4}\)/u);
+});
+
+// Et merke rett etter en setning om fugl leses som at tallet for fuglen er smaksråd.
+const FUGL_ORD = /kylling|kyckling|kalkun|kalkon|fjerkræ|andebryst/iu;
+const fuglemerket = (blokk) => {
+  const s = setninger(blokk);
+  return s.filter((x, i) => MERKEORD.test(x) && !AVGRENSET.test(x) && (FUGL_ORD.test(x.replaceAll('Svensk Fågel', '')) || FUGL_ORD.test((s[i - 1] ?? '').replaceAll('Svensk Fågel', ''))));
+};
+
+test('ingen setning om fugl får smaksråd-merke, heller ikke på samle- og høytidssider', () => {
+  assert.equal(fuglemerket('Arla anger 65 °C för kalkon. Det är ett smakråd, inte en säkerhetsgräns.').length, 1);
+  const feil = alle.flatMap((sti) => blokker(fil(sti)).flatMap(fuglemerket).map((x) => `${sti}: ${x}`));
+  assert.deepEqual([...new Set(feil)], []);
 });

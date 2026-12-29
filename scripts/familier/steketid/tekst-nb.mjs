@@ -259,7 +259,7 @@ export const TEKST = {
         ],
       }) + h.p([`Porsjonen er ${h.t('tab-pp')} i tabellen for fisk. ${KILDE(h, 'mp-fisk', 'Steke- og koketips for fisk og skalldyr')}`])],
       ['Slik ser du at fisken er ferdig', h.p([h.s('fisk-ferdig'), h.s('laks-rosa')])],
-      ['Kjernetemperaturen', h.p([`Tabellen for fisk oppgir ca. ${h.t('tab-kjerne')}, eller lavere om du vil ha en rå kjerne. Se <a href="/kjernetemperatur/laks/">kjernetemperatur for laks</a>.`])],
+      ['Kjernetemperaturen', h.p([`Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')} i kravene til virksomheter.`, `Tabellen for fisk oppgir ca. ${h.t('tab-kjerne')}, eller lavere om du vil ha en rå kjerne. Se <a href="/kjernetemperatur/laks/">kjernetemperatur for laks</a>.`])],
     ],
     faq: [
       ['Hvor lenge skal laks stå i ovnen?', `Fiskefilet bakes ca. ${h.t('tid')} ved ${h.t('ovn')}, avhengig av tykkelsen, ifølge ${h.k('mp-fisk-kjokken')}.`],

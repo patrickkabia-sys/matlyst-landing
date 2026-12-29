@@ -7,7 +7,7 @@ const SV_GRAVIDA = 'Gravida och personer med kraftigt nedsatt immunförsvar kan 
 const DA_GRAVIDE = 'Gravide skal gennemstege kødet.';
 const NB_IMMUN = 'Toksoplasmose kan også gi alvorlig sykdom hos personer med alvorlig svekket immunforsvar, skriver FHI (2026).';
 const SV_KYLLING = 'Genomstek alltid kyckling, skriver Livsmedelsverket (2026).';
-const SV_SALMONELLA = 'Salmonella dör nästan direkt vid cirka 70 grader, skriver Livsmedelsverket (2026).';
+const SV_SALMONELLA = 'Salmonella dör nästan direkt vid cirka 70 °C, skriver Livsmedelsverket (2026).';
 const DA_FJERKRAE = 'Fjerkræ bør være helt gennemstegt, skriver Fødevarestyrelsen (2026).';
 const NB_FISK = 'Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter, skriver Mattilsynet (2025) i kravene til virksomheter.';
 // Smaksrådsmerket navngir alltid bransjekilden i samme setning, så det aldri kan leses om myndighetens råd foran.
@@ -47,34 +47,68 @@ export const MYNDIGHET = /Mattilsynet|FHI|Livsmedelsverket|Fødevarestyrelsen/u;
 const NB_KJOTT = ['Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver Mattilsynet (2023).', NB_GRAVIDE];
 const SV_KJOTT = [SV_GRAVIDA];
 const DA_OKSE = ['Hele kødstykker har normalt kun bakterier på overfladen, skriver Fødevarestyrelsen (2026).', DA_GRAVIDE];
-const DA_SVIN_LAM = ['Fødevarestyrelsen (2026) skriver, at man bør undgå kød af svin, lam og vildt, der ikke er gennemstegt.', 'Parasitten toxoplasma ødelægges ved over 67 °C, og gravide skal gennemstege kødet.'];
+const DA_SVIN_LAM = ['Fødevarestyrelsen (2026) skriver, at man bør undgå kød af svin, lam og vildt, der ikke er gennemstegt.', 'Toxoplasma ødelægges ved over 67 °C, skriver Fødevarestyrelsen (2026), og gravide skal gennemstege kødet.'];
+
+const SV_PARASIT = 'Parasiten Pseudoterranova dör om fisken hettas upp till 55-60 °C i en minut, skriver Livsmedelsverket (2026).';
+const SV_PARASITER = 'Parasiterna anisakis och Pseudoterranova dör om fisken hettas upp till 55-60 °C i en minut, skriver Livsmedelsverket (2026).';
+const DA_FISK = 'Fisk bør være helt gennemstegt, skriver Fødevarestyrelsen (2026).';
+const DA_KYLLING = 'Kylling bør være gennemstegt, skriver Fødevarestyrelsen (2026).';
+const DA_TOXO = 'Toxoplasma ødelægges ved over 67 °C, skriver Fødevarestyrelsen (2026).';
+const SV_LAX_MERKE = 'Temperaturerna från Findus och Arla är smakråd, inga säkerhetsgränser.';
+
+// Hver setning har kilden sin, og kilden står i sidens kildeliste når setningen brukes (appen leser samme liste).
+// En indre liste er alternative id-er for samme kilde i ulike datafiler.
+export const KILDE_FOR = new Map([
+  [NB_KJOTT[0], [['mt-sommer']]], [NB_GRAVIDE, [['fhi']]], [NB_IMMUN, [['fhi']]], [NB_FISK, [['mt-parasitt']]],
+  [SV_GRAVIDA, [['lmv-toxoplasma']]], [SV_KYLLING, [['lmv-campylobacter', 'campy']]], [SV_SALMONELLA, [['lmv-salmonellasida']]],
+  [SV_PARASIT, [['lmv-pseudoterranova']]], [SV_PARASITER, [['lmv-anisakis'], ['lmv-pseudoterranova']]],
+  [DA_OKSE[0], [['fvst-varm']]], [DA_GRAVIDE, [['fvst-graviditet']]],
+  [DA_SVIN_LAM[0], [['fvst-toxoplasma']]], [DA_SVIN_LAM[1], [['fvst-toxoplasma'], ['fvst-graviditet']]], [DA_TOXO, [['fvst-toxoplasma']]],
+  [DA_FJERKRAE, [['fvst-varm']]], [DA_KYLLING, [['fvst-varm']]], [DA_FISK, [['fvst-varm']]],
+]);
 
 const GRUPPER = [
-  // [marked, sider, setninger, stekegrader følger]
+  // [marked, sider, setninger, stekegrader følger, setningen som åpner et spørsmålssvar med tall under grensen, merket etter det]
   ['nb', /^kjernetemperatur\/(biff|entrecote|culotte|flankstek|cote-de-boeuf|t-bone|tomahawk|wagyu|ytrefilet|oksefilet|roastbiff|lammelar|lammefilet|svinefilet|svinestek|svinenakke)\/$/u, NB_KJOTT, true],
   ['nb', /^steketid\/lammelar\/$/u, NB_KJOTT, true],
   // Samlesidene har stekegradene i tabellen, så smaksrådsmerket står alltid.
   ['nb', /^kjernetemperatur\/$/u, NB_KJOTT, 'alltid'],
-  ['nb', /^airfryer\/(laks|torsk)\/$/u, [NB_FISK], false],
+  ['nb', /^airfryer\/torsk\/$/u, [NB_FISK], false],
   ['sv', /^sv\/innertemperatur\/$/u, [...SV_KJOTT, SV_KYLLING], 'alltid'],
   ['da', /^da\/(kernetemperatur|stegetid)\/$/u, [...DA_SVIN_LAM, DA_FJERKRAE], 'alltid'],
-  ['da', /^da\/stegetid\/laks-i-ovn\/$/u, ['Fisk bør være helt gennemstegt, skriver Fødevarestyrelsen (2026).'], false],
+  ['da', /^da\/stegetid\/laks-i-ovn\/$/u, [DA_FISK], false],
   ['sv', /^sv\/innertemperatur\/(entrecote|flankstek|griskott|notkott-och-lamm|oxfile|picanha|rostbiff|ryggbiff|t-bone|tomahawk|wagyu)\/$/u, SV_KJOTT, true],
   ['sv', /^sv\/(tillagningstid\/julskinka|airfryer\/flaskfile)\/$/u, SV_KJOTT, false],
   ['sv', /^sv\/(innertemperatur\/kyckling|tillagningstid\/(hel-kyckling|kycklingfile)|airfryer\/(hel-kyckling|kycklingfile|kycklingben|kycklingvingar))\/$/u, [SV_KYLLING], false],
   ['sv', /^sv\/(innertemperatur|tillagningstid)\/kalkon\/$/u, [SV_SALMONELLA], false],
-  ['sv', /^sv\/tillagningstid\/lax-i-ugn\/$/u, ['Parasiten Pseudoterranova dör om fisken hettas upp till 55-60 °C i en minut, skriver Livsmedelsverket (2026).'], false],
-  ['sv', /^sv\/airfryer\/lax\/$/u, ['Parasiterna anisakis och Pseudoterranova dör om fisken hettas upp till 55-60 °C i en minut, skriver Livsmedelsverket (2026).'], false],
+  ['sv', /^sv\/tillagningstid\/lax-i-ugn\/$/u, [SV_PARASIT], false, SV_PARASIT, SV_LAX_MERKE],
+  ['sv', /^sv\/airfryer\/lax\/$/u, [SV_PARASITER], false, SV_PARASITER],
   ['da', /^da\/(kernetemperatur\/(boef|roastbeef|oksefilet|t-bone|tomahawk|cote-de-boeuf|bavette|culotte|flanksteak|flat-iron-steak|kalv)|stegetid\/roastbeef)\/$/u, DA_OKSE, true],
-  ['da', /^da\/(kernetemperatur\/(flaeskesteg|svinemoerbrad|nakkesteg|lammekoelle)|stegetid\/(flaeskesteg|svinemoerbrad|lammekoelle)|airfryer\/flaeskesteg)\/$/u, DA_SVIN_LAM, true],
-  ['da', /^da\/(kernetemperatur\/kylling|stegetid\/(hel-kylling|kyllingebryst)|airfryer\/(kyllingebryst|kyllingelaar|hel-kylling))\/$/u, ['Kylling bør være gennemstegt, skriver Fødevarestyrelsen (2026).'], false],
-  ['da', /^da\/(kernetemperatur\/(kalkun|and)|stegetid\/(kalkun|and)|airfryer\/andebryst)\/$/u, ['Fjerkræ bør være helt gennemstegt, skriver Fødevarestyrelsen (2026).'], false],
+  ['da', /^da\/(kernetemperatur\/(flaeskesteg|svinemoerbrad|nakkesteg|lammekoelle)|stegetid\/(flaeskesteg|svinemoerbrad|lammekoelle)|airfryer\/flaeskesteg)\/$/u, DA_SVIN_LAM, true, DA_TOXO],
+  ['da', /^da\/(kernetemperatur\/kylling|stegetid\/(hel-kylling|kyllingebryst)|airfryer\/(kyllingebryst|kyllingelaar|hel-kylling))\/$/u, [DA_KYLLING], false, DA_KYLLING],
+  ['da', /^da\/(kernetemperatur\/(kalkun|and)|stegetid\/(kalkun|and)|airfryer\/andebryst)\/$/u, [DA_FJERKRAE], false, DA_FJERKRAE],
 ];
 
 /** Setningene siden skal åpne med, eller null. `grader` sier om stekegradene etter dem skal merkes som smaksråd. */
 export function foran(sti) {
   const g = GRUPPER.find(([, re]) => re.test(sti));
-  return g ? { marked: g[0], setninger: g[2], grader: g[3], tillegg: g[2].includes(NB_GRAVIDE) ? NB_IMMUN : null } : null;
+  return g ? { marked: g[0], setninger: g[2], grader: g[3], foranSvar: g[4] ?? null, etterSvar: g[5] ?? null, tillegg: g[2].includes(NB_GRAVIDE) ? NB_IMMUN : null } : null;
+}
+
+/** Noterer kildene bak setningene siden får, før malen skriver kildelista. */
+export function medKilder(sti, data, brukt) {
+  const f = foran(sti.replace(/^\//u, ''));
+  if (!f) return brukt;
+  for (const setning of [...f.setninger, f.tillegg, f.foranSvar].filter(Boolean)) {
+    const kilder = KILDE_FOR.get(setning);
+    if (!kilder) throw new Error(`${sti}: setningen mangler kilde: ${setning}`);
+    for (const valg of kilder) {
+      const id = valg.find((x) => brukt.has(x)) ?? valg.find((x) => data.kilder[x]);
+      if (!id) throw new Error(`${sti}: datafila mangler kilden ${valg[0]}`);
+      brukt.add(id);
+    }
+  }
+  return brukt;
 }
 
 // Radens sitat-id → innledningen foran sitatet på siden.

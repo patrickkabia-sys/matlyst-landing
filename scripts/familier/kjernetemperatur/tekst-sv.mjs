@@ -47,7 +47,7 @@ export const TEKST = {
     lead: `Enligt ${h.k('sfjul')} är kalkonen klar när saften från lårköttet är genomskinlig och innertemperaturen har nått ${h.t('klar')}.`,
     kilder: [
       h.s('klar'),
-      `Salmonella dör nästan direkt vid ca 70 grader, och vid lägre temperaturer, till exempel 65 grader, tar det något längre tid, skriver ${h.k('lmv-salmonellasida')}. ${h.s('ut')}`,
+      `Salmonella dör nästan direkt vid ca 70 °C, och vid lägre temperaturer, till exempel 65 grader, tar det något längre tid, skriver ${h.k('lmv-salmonellasida')}. ${h.s('ut')}`,
       h.s('vila'),
       `I ett annat recept från Svensk Fågel (2024): ${h.s('lar')}`,
       h.s('folie'),
@@ -147,12 +147,12 @@ export const TEKST = {
       h.s('stiger'),
       h.s('saft'),
       h.s('folie'),
-      `Om kalkon: Salmonella dör nästan direkt vid ca 70 grader, och vid lägre temperaturer, till exempel 65 grader, tar det något längre tid, skriver ${h.k('lmv-salmonellasida')}. ${h.s('kalkon')}`,
+      `Om kalkon: Salmonella dör nästan direkt vid ca 70 °C, och vid lägre temperaturer, till exempel 65 grader, tar det något längre tid, skriver ${h.k('lmv-salmonellasida')}. ${h.s('kalkon')}`,
     ],
     tabell: { tittel: 'Siffrorna i källorna', kilde: 'skhantera', intro: `${h.k('skhantera')} och ${h.k('sfjul')} anger de här siffrorna:`, kolonner: ['Vad', 'Siffra'], rader: [['Dra av på mindre bitar, grader', 'sma'], ['Dra av på större bitar, grader', 'stora'], ['Vila för skivor och mindre bitar', 'vilasma'], ['Vila för stora bitar, som stek och rostbiff', 'vilastora'], ['Vila för hel kalkon, minst', 'kalkon']] },
     faq: [
       ['Hur länge ska en stek vila?', `${h.k('skhantera')} anger ${h.t('vilastora')} för hela stora bitar.`],
-      ['Hur länge ska kalkon vila?', `Salmonella dör nästan direkt vid ca 70 grader, och vid lägre temperaturer, till exempel 65 grader, tar det något längre tid, skriver ${h.k('lmv-salmonellasida')}. ${h.s('kalkon')}`],
+      ['Hur länge ska kalkon vila?', `Salmonella dör nästan direkt vid ca 70 °C, och vid lägre temperaturer, till exempel 65 grader, tar det något längre tid, skriver ${h.k('lmv-salmonellasida')}. ${h.s('kalkon')}`],
     ],
     soster: I('notkott-och-lamm', 'Innertemperatur nötkött och lamm'),
     andre: [I('kalkon', 'Innertemperatur kalkon'), I('gris', 'Innertemperatur griskött')],

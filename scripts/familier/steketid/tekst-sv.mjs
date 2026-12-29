@@ -29,7 +29,7 @@ export const TEKST = {
         ['Christian Hellberg hos Svensk Fågel (2024)', { tekst: `${h.t('h-start')} i cirka ${h.t('h-start-tid')}` }, 'h-temp', 'h-kilo', 'h-klar'],
         ['Arla (2026)', 'a-temp', 'a-sank', null, 'a-klar'],
       ],
-      etter: [`Salmonella dör nästan direkt vid ca 70 grader, och vid lägre temperaturer, till exempel 65 grader, tar det något längre tid, skriver ${h.k('lmv-salmonellasida')}.`, `${h.k('sfjul')} föreslår att kalkonen tas ut vid ${h.t('sf-ut')} innertemperatur, och att den vilar minst ${h.t('sf-vila')} innan den delas.`],
+      etter: [`Salmonella dör nästan direkt vid ca 70 °C, och vid lägre temperaturer, till exempel 65 grader, tar det något längre tid, skriver ${h.k('lmv-salmonellasida')}.`, `${h.k('sfjul')} föreslår att kalkonen tas ut vid ${h.t('sf-ut')} innertemperatur, och att den vilar minst ${h.t('sf-vila')} innan den delas.`],
     },
     faq: [
       ['Hur länge ska kalkonen vara i ugnen?', `${h.k('sfjul')} räknar med ${h.t('sf-kilo')} vid ${h.t('sf-temp')}, ${h.k('sfhellberg')} med ${h.t('h-kilo')} vid ${h.t('h-temp')}. Använd termometer.`],
@@ -272,6 +272,7 @@ export const TEKST = {
         ['Arla (2026), laxsida', { tekst: 'Hel laxsida' }, 'ls-temp', { tekst: `cirka ${h.t('ls-tid')}` }, 'ls-klar'],
         ['Arla (2026), recept med lax', { tekst: 'Laxbitar i form' }, 'l-temp', { tekst: `cirka ${h.t('l-tid')}` }, null],
       ],
+      etter: ['Temperaturerna från Findus och Arla är smakråd, inga säkerhetsgränser.'],
     },
     faq: [
       ['Hur länge ska lax vara i ugnen?', `${h.k('findus')} anger ${h.t('f-tid')} vid ${h.t('f-temp')} för laxfilé. ${h.k('arlalaxsida')} anger cirka ${h.t('ls-tid')} vid ${h.t('ls-temp')} för en laxsida.`],

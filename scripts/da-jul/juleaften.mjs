@@ -129,7 +129,7 @@ const avsnitt = () => [
 
 export const FAQ = [
   ['Hvor længe skal en and på tre kilo have i ovnen?', `${mv('mv-and')} regner ${t('and-3kg')} ved ${t('and-temp')}. Kernetemperaturen på ${t('and-kerne')} afgør, hvornår anden er færdig, ikke tiden.`],
-  ['Hvor længe skal en flæskesteg på halvanden kilo have i ovnen?', `${mv('mv-flaesk')} steger den i ${t('fl-tid')} ved ${t('fl-temp')} og tager den ud ved ${t('fl-kerne')} i kernen. Lad den hvile ${t('fl-hvile')}. Det er et smagsråd fra ${mv('mv-flaesk')}. ${fvst('fvst-toxo')} skriver, at toxoplasma ødelægges ved over ${t('toxo67')}.`],
+  ['Hvor længe skal en flæskesteg på halvanden kilo have i ovnen?', `${fvst('fvst-toxo')} skriver, at toxoplasma ødelægges ved over ${t('toxo67')}. ${mv('mv-flaesk')} steger den i ${t('fl-tid')} ved ${t('fl-temp')} og tager den ud ved ${t('fl-kerne')} i kernen. Lad den hvile ${t('fl-hvile')}. Det er et smagsråd fra ${mv('mv-flaesk')}.`],
   ['Hvor meget flæskesteg pr. person til juleaften?', `${dc('dc-flaesk')} regner ${t('fl-dc')} rå flæskesteg pr. voksen til juleaften. ${arla('arla-flaesk')} regner ${t('fl-arla')} og ${mv('mv-flaesk')} regner ${t('fl-mv-min')}.`],
   ['Hvornår skal anden ud af fryseren?', `${mv('mv-opto-and')} regner ${t('opto-3')} i køleskab for en and på tre til tre og en halv kilo. ${fvst('fvst-opto')} skriver, at frosne madvarer bør tøs op i køleskabet.`],
   ['Hvilken kernetemperatur skal anden have?', `${fvst('fvst-varm')} skriver, at fjerkræ bør være helt gennemstegt. ${mv('mv-and')} går efter ${t('and-kerne')}, målt i den tykkeste del af brystet og inderst i låret.`],

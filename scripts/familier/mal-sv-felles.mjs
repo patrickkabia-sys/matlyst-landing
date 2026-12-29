@@ -4,7 +4,7 @@
 // Prosaen i tekst-sv.mjs skriver aldri et tall selv: den henter dem med t(felt), og t() og s() noterer kilden,
 // så kildelista på siden er nøyaktig de kildene siden bruker. Sitatene kontrolleres av holdbarhet/kildekontroll.mjs.
 // Forfatterlinje: ingen (Organization, som /sv/verktyg/dl-till-gram/). Se test/familier-sv.test.mjs.
-import { myndighetsAvsnitt } from './myndighet.mjs';
+import { medKilder, myndighetsAvsnitt } from './myndighet.mjs';
 import { publiserbare } from './felles.mjs';
 import { artikkel, brodsmuler, elementliste } from './skjema.mjs';
 
@@ -120,7 +120,7 @@ export function lagMal(cfg) {
     const adresse = sti(rad);
     return {
       title: s.title, description: s.description, eyebrow: eyebrowVare, h1: s.h1, lead: s.lead,
-      ...SKJELETT, rik: [...rik, kildeliste(data, h.brukt)].join('\n'),
+      ...SKJELETT, rik: [...rik, kildeliste(data, medKilder(sti(rad), data, h.brukt))].join('\n'),
       faqTittel: s.faqTittel ?? `Frågor om ${s.ord ?? rad.navn.toLowerCase()}`, faq: s.faq,
       publisert: rad.oppdatert,
       schemas: [
@@ -137,7 +137,7 @@ export function lagMal(cfg) {
     const publisert = rader.map((r) => r.oppdatert).sort().at(-1);
     return {
       title: s.title, description: s.description, eyebrow: esc(cfg.eyebrowNavn), h1: s.h1, lead: s.lead,
-      ...SKJELETT, rik: [s.rik, APP, kildeliste(data, brukt)].join('\n'),
+      ...SKJELETT, rik: [s.rik, APP, kildeliste(data, medKilder(cfg.rot, data, brukt))].join('\n'),
       faqTittel: s.faqTittel, faq: s.faq, publisert,
       schemas: [
         brodsmule(),
