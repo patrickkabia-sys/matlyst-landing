@@ -42,7 +42,7 @@ export const BLOGGTEMAER = {
   },
   kjernetemp: {
     nb: ['kjernetemperatur', 'Kjernetemperatur for kylling, svin, lam og storfe', 'Kylling er ferdig på 75 grader, sier Mattilsynet. Se tabellen for svin, lam, storfe og fisk, fra rødt til gjennomstekt, og hvor mye kjøttet stiger i hvile.'],
-    sv: ['innertemperatur', 'Innertemperatur för kött, kyckling och fisk', 'Livsmedelsverkets råd för helt kött, köttfärs, kyckling och fisk. Svenskt Kötts stekgrader för nöt, lamm och gris är smakråd.'],
+    sv: ['innertemperatur', 'Innertemperatur för kött, kyckling och fisk', 'Livsmedelsverkets råd för helt kött, köttfärs, kyckling och fisk. Svenskt Kötts stekgrader för nöt och lamm är smakråd.'],
     da: ['kernetemperatur', 'Kernetemperatur for lam, oksekød, svin og kylling', 'Fødevarestyrelsen fraråder kød af svin, lam og vildt, der ikke er gennemstegt. Her er kernetemperaturerne for lam, oksekød, svin, kylling og fisk.'],
     en: ['safe-internal-temperatures', 'Safe internal temperatures for meat, chicken, and fish'],
   },
@@ -285,8 +285,8 @@ const AAR_ETIKETT = { nb: 'Årstall på kilden', sv: 'Årtal på källan', da: '
 const KILDEINTRO = {
   kjernetemp: {
     nb: 'Hvert tall i tabellene står her, med kilde, adresse og årstall. Mattilsynet er den norske myndigheten for mattrygghet, og MatPrat er Opplysningskontoret for egg og kjøtt. Vi har åpnet og lest hver side 21. november 2026. Tallene er veiledende.',
-    sv: 'Varje siffra i tabellerna finns här, med källa, adress och årtal. Livsmedelsverket är den svenska myndigheten för livsmedel och anges först. Svenskt Kött och Svensk Fågel är branschorganisationer, och stekgraderna från Svenskt Kött och Svensk Fågel är smakråd.',
-    da: 'Hvert tal i tabellerne står her med kilde, adresse og årstal. Fødevarestyrelsen er den danske myndighed for fødevaresikkerhed og nævnes først. Madens Verden er en dansk madside, og stegegraderne fra Madens Verden er smagsråd.',
+    sv: 'Varje siffra i tabellerna finns här, med källa, adress och årtal. Livsmedelsverket är den svenska myndigheten för livsmedel och anges först. Svenskt Kött och Svensk Fågel är branschorganisationer, och Svenskt Kötts stekgrader för nöt och lamm är smakråd.',
+    da: 'Hvert tal i tabellerne står her med kilde, adresse og årstal. Fødevarestyrelsen er den danske myndighed for fødevaresikkerhed og nævnes først. Madens Verden er en dansk madside, og for hele stykker af okse, svin og lam er stegegraderne fra Madens Verden smagsråd.',
   },
   koketid: {
     nb: 'Hvert tall i tabellene står her, med kilde, adresse og årstall. MatPrat er Opplysningskontoret for egg og kjøtt. Vi har åpnet og lest hver side 21. november 2026. Tidene er veiledende.',
@@ -425,6 +425,8 @@ function bilde(lang, tema, fil) {
 }
 // Artikler uten karusellbilder (kjernetemperatur på sv og da) bruker det felles delebildet.
 const forsidebilde = (a) => (a.karusell.bilder.length ? bilde(a.lang, a.tema, a.karusell.bilder[0]) : '/images/og.jpg');
+// Kortene i bloggoversikten er 4:5. Artikler uten karusellbilder får et matbilde uten tall, så og.jpg slipper å bli beskåret.
+const kortbilde = (a) => (a.karusell.bilder.length ? forsidebilde(a) : '/images/forside/mat/laks.webp');
 
 export function artikkelSchema(a) {
   const t = TEKST[a.lang];
@@ -530,7 +532,7 @@ ${relaterte ? `<div class="blogg-flere" role="navigation" aria-label="${esc(auto
 export function indeksMain(lang, rot = REPO_ROT) {
   const t = TEKST[lang];
   const manuelleKort = (MANUELLE_BLOGGKORT[lang] ?? []).map((a) => `<li><a href="${a.path}"><img src="${a.image}" width="${a.width}" height="${a.height}" loading="lazy" decoding="async" alt=""><span>${a.title}</span></a></li>`).join('');
-  const kort = manuelleKort + bloggArtikler(lang).map((a) => `<li><a href="${a.path}"><img src="${forsidebilde(a)}" width="800" height="1000" loading="lazy" decoding="async" alt=""><span>${a.title}</span></a></li>`).join('');
+  const kort = manuelleKort + bloggArtikler(lang).map((a) => `<li><a href="${a.path}"><img src="${kortbilde(a)}" width="800" height="1000" loading="lazy" decoding="async" alt=""><span>${a.title}</span></a></li>`).join('');
   const autoTekst = autoSprakfil(lang).autoBlogg;
   const autoKort = autoArtikler(lang, rot)
     .map((a) => `<li><a href="${a.path}"><span>${esc(a.title)}</span></a></li>`).join('');

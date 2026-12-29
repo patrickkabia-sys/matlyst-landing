@@ -341,7 +341,7 @@ export const TEKST = {
     title: 'Kjernetemperatur laks',
     h1: 'Kjernetemperatur laks',
     description: `Villfisk som skal spises rå, skal dypfryses i minst ett døgn, ifølge ${h.k('mt-sushi')}. Smaksråd fra ${h.k('mp-fisk')}: ca. ${h.t('fisk')}.`,
-    lead: `Villfisk som skal spises rå, skal dypfryses i minst ett døgn. Norsk oppdrettslaks og aure til sushi trenger ikke fryses først, ifølge ${h.k('mt-sushi')}. Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}.`,
+    lead: `Villfisk som skal spises rå, skal dypfryses i minst ett døgn. Norsk oppdrettslaks og aure til sushi trenger ikke fryses først, ifølge ${h.k('mt-sushi')}. Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')} i kravene til virksomheter.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([h.s('vill'), h.s('oppdrett'), h.s('parasitt'), 'Kravet til dem som selger fisk:', h.s('krav'), h.s('frys'), `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
       ['Tabellen for fisk', h.tabell({
@@ -353,7 +353,7 @@ export const TEKST = {
       ['Slik ser du at laksen er ferdig', h.p([h.s('laks-rosa'), h.s('fisk-ferdig'), `${h.k('mp-fisk-kjokken')} skriver også at kjernetemperaturen er ca. ${h.t('kjokken')} for fisk, og noe lavere for enkelte fiskeslag.`])],
     ],
     faq: [
-      ['Hvilken temperatur skal laks ha?', `Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Smaksrådet fra ${h.k('mp-fisk')} for fisk i ovn er ca. ${h.t('fisk')}.`],
+      ['Hvilken temperatur skal laks ha?', `Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')} i kravene til virksomheter. Smaksrådet fra ${h.k('mp-fisk')} for fisk i ovn er ca. ${h.t('fisk')}.`],
       ['Hvor lenge skal laks stekes i ovn?', 'Se <a href="/steketid/laks-i-ovn/">hvor lenge laks skal stå i ovnen</a>.'],
       ['Må rå laks fryses?', `Villfisk som skal spises rå, skal dypfryses i minst ett døgn. Norsk oppdrettslaks og aure til sushi trenger ikke fryses først, ifølge ${h.k('mt-sushi')}.`],
     ],
@@ -366,7 +366,7 @@ export const TEKST = {
     title: 'Kjernetemperatur torsk',
     h1: 'Kjernetemperatur torsk',
     description: `Villfisk som skal spises rå, skal dypfryses i minst ett døgn, ifølge ${h.k('mt-sushi')}. Kokt torsk i skiver trekker ${h.t('kokt')}.`,
-    lead: `Villfisk som skal spises rå, skal dypfryses i minst ett døgn, ifølge ${h.k('mt-sushi')}. Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn. Kokt fisk i skiver trekker ${h.t('kokt')}.`,
+    lead: `Villfisk som skal spises rå, skal dypfryses i minst ett døgn, ifølge ${h.k('mt-sushi')}. Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')} i kravene til virksomheter. Som smaksråd oppgir ${h.k('mp-fisk')} ca. ${h.t('fisk')} for fisk i ovn. Kokt fisk i skiver trekker ${h.t('kokt')}.`,
     blokker: [
       ['Dette sier Mattilsynet', h.p([h.s('vill'), h.s('parasitt'), 'Kravet til dem som selger fisk:', h.s('krav'), h.s('frys'), `Tallene fra ${h.k('mp-fisk')} under er smaksråd.`])],
       ['Fisk og kokt fisk i tabellen', h.tabell({
@@ -377,7 +377,7 @@ export const TEKST = {
       ['Torskefilet i fatet', h.p([`Oppskriften ${h.k('mp-torsk')} setter fisken midt i ovnen på ${h.t('opp-ovn')} i ${h.t('opp-tid')}, avhengig av tykkelsen på stykkene.`, h.s('fisk-ferdig')])],
     ],
     faq: [
-      ['Hvilken kjernetemperatur har torsk?', `Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')}. Smaksrådet fra ${h.k('mp-fisk')} for fisk i ovn er ca. ${h.t('fisk')}.`],
+      ['Hvilken kjernetemperatur har torsk?', `Varmebehandling til en kjernetemperatur på over ${h.t('parasitt')} i ett minutt dreper de fleste parasitter, ifølge ${h.k('mt-parasitt')} i kravene til virksomheter. Smaksrådet fra ${h.k('mp-fisk')} for fisk i ovn er ca. ${h.t('fisk')}.`],
       ['Hvor lenge trekker kokt torsk?', `Ifølge ${h.k('mp-fisk')} trekker fisk i skiver ${h.t('kokt')}. Stykker tykkere enn ${h.t('kokt-tykk')} trekker ${h.t('kokt-lenge')}.`],
     ],
     andre: [['/kjernetemperatur/laks/', 'Kjernetemperatur laks']],

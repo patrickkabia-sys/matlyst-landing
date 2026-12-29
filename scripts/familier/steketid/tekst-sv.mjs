@@ -29,7 +29,7 @@ export const TEKST = {
         ['Christian Hellberg hos Svensk Fågel (2024)', { tekst: `${h.t('h-start')} i cirka ${h.t('h-start-tid')}` }, 'h-temp', 'h-kilo', 'h-klar'],
         ['Arla (2026)', 'a-temp', 'a-sank', null, 'a-klar'],
       ],
-      etter: [`${h.k('sfjul')} föreslår att kalkonen tas ut vid ${h.t('sf-ut')} innertemperatur, och att den vilar minst ${h.t('sf-vila')} innan den delas.`],
+      etter: [`Salmonella dör nästan direkt vid ca 70 grader, och vid lägre temperaturer, till exempel 65 grader, tar det något längre tid, skriver ${h.k('lmv-salmonellasida')}.`, `${h.k('sfjul')} föreslår att kalkonen tas ut vid ${h.t('sf-ut')} innertemperatur, och att den vilar minst ${h.t('sf-vila')} innan den delas.`],
     },
     faq: [
       ['Hur länge ska kalkonen vara i ugnen?', `${h.k('sfjul')} räknar med ${h.t('sf-kilo')} vid ${h.t('sf-temp')}, ${h.k('sfhellberg')} med ${h.t('h-kilo')} vid ${h.t('h-temp')}. Använd termometer.`],

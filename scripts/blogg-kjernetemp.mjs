@@ -20,13 +20,13 @@ export const KJERNE_KILDE = {
 // kilde-id → [hva, tall], i samme form som KARUSELL_KILDER i blogg.mjs. Myndigheten først.
 export const KJERNE_KILDER = {
   sv: {
-    'sv-toxo': [['helt kött, rådet till gravida och personer med kraftigt nedsatt immunförsvar', 'minst 60 till 65 °C']],
+    'sv-toxo': [['helt kött, rådet till gravida och personer med kraftigt nedsatt immunförsvar', 'minst 60-65 °C']],
     'sv-grilla': [['för kött i skivor eller bit räcker det att ytan blir ordentligt tillagad', '']],
     'sv-fars': [['köttfärs', '70 °C']],
     'sv-campy': [['genomstek alltid kyckling', '']],
     'sv-salmonella': [['salmonella dör nästan direkt', 'cirka 70 °C']],
-    'sv-fisk': [['fisk, parasiten Pseudoterranova', '55 till 60 °C i en minut']],
-    'sv-sktemp': [['nöt och lamm, rare', '55 °C'], ['nöt och lamm, medium rare', '58 till 60 °C'], ['nöt och lamm, medium', '60 till 65 °C'], ['nöt, lamm, gris och färs, genomstekt', '70 °C']],
+    'sv-fisk': [['fisk, parasiten Pseudoterranova', '55-60 °C i en minut']],
+    'sv-sktemp': [['nöt och lamm, rare', '55 °C'], ['nöt och lamm, medium rare', '58 till 60 °C'], ['nöt och lamm, medium', '60-65 °C'], ['nöt, lamm, gris och färs, genomstekt', '70 °C']],
     'sv-sfsakra': [['kycklingfilé', '70 °C'], ['hel kyckling, intill benet', '80 °C']],
     'sv-skhantera': [['temperaturen stiger medan köttet vilar', 'någon eller några grader']],
   },
@@ -34,31 +34,32 @@ export const KJERNE_KILDER = {
     'da-toxo': [['undgå kød af svin, lam og vildt, der ikke er gennemstegt', ''], ['toxoplasma ødelægges ved', 'over 67 °C']],
     'da-gravid': [['gravide skal gennemstege kødet', '']],
     'da-varm': [['hakkebøf', 'mindst 75 °C'], ['fisk og fjerkræ bør være helt gennemstegt', '']],
-    'da-fisk': [['fisk, de fleste parasitter dræbes', 'over 60 °C i et minut']],
+    'da-fisk': [['parasitter i fisk, fra vejledningen til virksomheder', 'over 60 °C i et minut']],
     'da-mv': [['bøf, rød', '52 til 54 °C'], ['bøf, medium', '58 til 62 °C'], ['bøf, gennemstegt', '68 til 70 °C'], ['lammekølle, rosa', '58 til 62 °C'], ['lammekølle, medium', '63 til 66 °C'], ['svinemørbrad, rosa', '63 til 65 °C'], ['svinemørbrad, gennemstegt', '68 til 70 °C'], ['kylling', '75 °C'], ['temperaturen stiger under hvile', '2 til 4 °C']],
   },
 };
 
-const tabell = (tittel, rader, notis) => ({ type: 'tabell', tittel, rader: rader.map(([a, b]) => [a, b.replace(/\d+(?: til{1,2} \d+)?/u, '<b>$&</b>')]), ...(notis ? { notis } : {}) });
+const tabell = (tittel, rader, notis) => ({ type: 'tabell', tittel, rader: rader.map(([a, b]) => [a, b.replace(/\d+(?:(?: til{1,2} |-)\d+)?/u, '<b>$&</b>')]), ...(notis ? { notis } : {}) });
 const EGEN = {
   sv: {
-    ingress: 'Gravida och personer med kraftigt nedsatt immunförsvar kan minska risken för toxoplasma genom att hetta upp helt kött till minst 60 till 65 °C, enligt Livsmedelsverket (2026). Genomstek alltid kyckling, skriver Livsmedelsverket (2026). Stekgraderna från Svenskt Kött och Svensk Fågel är smakråd.',
+    ingress: 'Gravida och personer med kraftigt nedsatt immunförsvar kan minska risken för toxoplasma genom att hetta upp helt kött till minst 60-65 °C, enligt Livsmedelsverket (2026). Genomstek alltid kyckling, skriver Livsmedelsverket (2026). Svenskt Kötts stekgrader för nöt och lamm är smakråd.',
     sider: [
-      tabell('Livsmedelsverkets råd', [['helt kött, för gravida och personer med kraftigt nedsatt immunförsvar', 'minst 60 till 65 °C'], ['köttfärs', '70 °C'], ['salmonella dör nästan direkt', 'cirka 70 °C'], ['fisk, parasiten Pseudoterranova', '55 till 60 °C i en minut']]),
-      tabell('Nöt och lamm, smakråd från Svenskt Kött', [['rare', '55 °C'], ['medium rare', '58 till 60 °C'], ['medium', '60 till 65 °C'], ['genomstekt', '70 °C']], 'Siffrorna kommer från Svenskt Kött (2024). Temperaturen stiger någon eller några grader medan köttet vilar, skriver Svenskt Kött (2023).'),
+      tabell('Livsmedelsverkets råd', [['helt kött, för gravida och personer med kraftigt nedsatt immunförsvar', 'minst 60-65 °C'], ['köttfärs', '70 °C'], ['salmonella dör nästan direkt', 'cirka 70 °C'], ['fisk, parasiten Pseudoterranova', '55-60 °C i en minut']]),
+      tabell('Nöt och lamm, smakråd från Svenskt Kött', [['rare', '55 °C'], ['medium rare', '58 till 60 °C'], ['medium', '60-65 °C'], ['genomstekt', '70 °C']], 'Siffrorna kommer från Svenskt Kött (2024). Temperaturen stiger någon eller några grader medan köttet vilar, skriver Svenskt Kött (2023).'),
       tabell('Gris och kyckling', [['griskött, genomstekt', '70 °C'], ['kycklingfilé', '70 °C'], ['hel kyckling, intill benet', '80 °C']], 'Griskött enligt Svenskt Kött (2024), kyckling enligt Svensk Fågel (2024).'),
     ],
   },
   da: {
-    ingress: 'Fødevarestyrelsen (2026) skriver, at man bør undgå kød af svin, lam og vildt, der ikke er gennemstegt. Parasitten toxoplasma ødelægges ved over 67 °C, og gravide skal gennemstege kødet. Fjerkræ bør være helt gennemstegt, skriver Fødevarestyrelsen (2026). Stegegraderne fra Madens Verden er smagsråd.',
+    ingress: 'Fødevarestyrelsen (2026) skriver, at man bør undgå kød af svin, lam og vildt, der ikke er gennemstegt. Parasitten toxoplasma ødelægges ved over 67 °C, og gravide skal gennemstege kødet. Fjerkræ bør være helt gennemstegt, skriver Fødevarestyrelsen (2026). For hele stykker af okse, svin og lam er stegegraderne fra Madens Verden smagsråd.',
     sider: [
-      tabell('Fødevarestyrelsens råd', [['svin, lam og vildt', 'gennemstegt'], ['toxoplasma ødelægges ved', 'over 67 °C'], ['hakkebøf', 'mindst 75 °C'], ['fjerkræ', 'helt gennemstegt'], ['fisk, de fleste parasitter dræbes', 'over 60 °C i et minut']]),
+      tabell('Fødevarestyrelsens råd', [['svin, lam og vildt', 'gennemstegt'], ['toxoplasma ødelægges ved', 'over 67 °C'], ['hakkebøf', 'mindst 75 °C'], ['fjerkræ', 'helt gennemstegt'], ['fisk', 'helt gennemstegt'], ['parasitter i fisk, fra vejledningen til virksomheder', 'over 60 °C i et minut']]),
       tabell('Okse og lam, smagsråd fra Madens Verden', [['bøf, rød', '52 til 54 °C'], ['bøf, medium', '58 til 62 °C'], ['bøf, gennemstegt', '68 til 70 °C'], ['lammekølle, rosa', '58 til 62 °C'], ['lammekølle, medium', '63 til 66 °C']], 'Tallene kommer fra Madens Verden (2026) og gælder hele kødstykker.'),
-      tabell('Svin og kylling, smagsråd fra Madens Verden', [['svinemørbrad, rosa', '63 til 65 °C'], ['svinemørbrad, gennemstegt', '68 til 70 °C'], ['kylling', '75 °C']], 'Tallene kommer fra Madens Verden (2026). Temperaturen stiger ofte 2 til 4 grader, mens kødet hviler.'),
+      tabell('Svin, smagsråd fra Madens Verden', [['svinemørbrad, rosa', '63 til 65 °C'], ['svinemørbrad, gennemstegt', '68 til 70 °C']], 'Tallene kommer fra Madens Verden (2026). Temperaturen stiger ofte 2 til 4 grader, mens kødet hviler.'),
+      tabell('Kylling ifølge Madens Verden (2026)', [['kylling', '75 °C']]),
     ],
   },
 };
-const NB_RAAD = 'Ved hele kjøttstykker som biff er det nok at overflatene blir godt stekt, skriver Mattilsynet (2023). Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver FHI (2026). Stekegradene fra MatPrat er smaksråd.';
+const NB_RAAD = 'Ved hele kjøttstykker som biff er det nok at overflatene blir godt stekt, skriver Mattilsynet (2023). Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver FHI (2026). For hele stykker av storfe, lam og svin er stekegradene fra MatPrat smaksråd.';
 
 /** Karusellinnholdet slik kjernetemperaturartikkelen skal vise det. */
 export function medMyndighet(lang, k) {

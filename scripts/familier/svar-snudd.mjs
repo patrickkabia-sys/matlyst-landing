@@ -38,7 +38,7 @@ export const SNUDD = {
   'da/hvor-meget-pr-person/risalamande/': 'Regn 200 g færdig risalamande pr. person, også til børn, siger Danish Crown (2026).',
   'da/kernetemperatur/and/': 'And bør som andet fjerkræ gennemsteges til mindst 75 °C, skriver Madens Verden (2026).',
   'da/kernetemperatur/boef/': 'Rød bøf har 52-54 °C, medium-rare 54-57 °C, medium 58-62 °C og gennemstegt 68-70 °C, skriver Madens Verden (2026).',
-  'da/kernetemperatur/flaeskesteg/': 'Gennemstegt flæskesteg har 65-68 °C, og rosa svinekam og kamsteg 63-65 °C, skriver Madens Verden (2026).',
+  'da/kernetemperatur/flaeskesteg/': 'Madens Verden (2026) kalder flæskesteg gennemstegt ved 65-68 °C.',
   'da/kernetemperatur/kalkun/': 'Kalkun er fjerkræ og bør gennemsteges til mindst 75 °C, skriver Madens Verden (2026).',
   'da/kernetemperatur/kalv/': 'Kalvefilet og kalvemørbrad har 58-62 °C og medium kalvesteg 60-64 °C, skriver Madens Verden (2026).',
   'da/kernetemperatur/kylling/': 'Kylling bør gennemsteges til en kernetemperatur på mindst 75 °C, skriver Madens Verden (2026) om fjerkræ.',
@@ -53,7 +53,7 @@ export const SNUDD = {
   'da/stegetid/kalkun/': 'Kalkun får cirka 45 min. pr. kg ved 160 °C, og der er tabel for forskellige vægte, ifølge Madens Verden (2024).',
   'da/stegetid/laks-i-ovn/': 'En lakseside på cirka 800 g får cirka 20 minutter ved 200 °C varmluft, ifølge Madens Verden (2025).',
   'da/stegetid/lammekoelle/': 'Lammekølle får ved 150-175 °C cirka 45-60 min. pr. kg til rosa og cirka 55-70 min. pr. kg til medium, ifølge Madens Verden (2026).',
-  'da/stegetid/svinemoerbrad/': 'Svinemørbrad brunes på panden og får derefter cirka 15-25 minutter ved 175 °C til rosa, skriver Madens Verden (2026).',
+  'da/stegetid/svinemoerbrad/': 'Som smagsråd skriver Madens Verden (2026), at svinemørbrad brunes på panden og derefter får cirka 15-25 minutter ved 175 °C til rosa.',
 
   'en/air-fryer/burgers/': 'Burgers get three very different air fryer settings in the three sources, from very hot to fairly low.',
   'en/air-fryer/chicken-breast/': 'Chicken breast air fryer times differ between the sources.',

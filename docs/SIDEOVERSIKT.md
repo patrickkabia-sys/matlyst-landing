@@ -43,7 +43,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | julemiddag | Julemiddag: plan, mengder og handleliste | guide-lang | `/julemiddag/` (1) |  |  |  | forfatter.mjs, nb-jul/julemiddag.mjs, nb-rike-sider.mjs |  | 2026-11-21 |
 | mealime-alternative | Mealime-alternativ: slik tar du oppskriftene med deg | guide-lang | `/mealime-alternativ/` (1) | `/sv/mealime-alternativ/` (1) | `/da/mealime-alternativ/` (1) | `/en/mealime-alternative/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
 | nytaarsmiddag | Nytårsmiddag: torsk, oksemørbrad og tidsplan | guide-lang |  |  | `/da/nytaarsmiddag/` (1) |  | da-rike-sider.mjs |  | 2026-12-29 |
-| nyttarsmiddag | Nyttårsmiddag: kalkun, tider og mengder | guide-lang | `/nyttarsmiddag/` (1) | `/sv/nyarsmiddag/` (1) |  |  | forfatter.mjs, nb-jul/nyttarsmiddag.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-12-27 |
+| nyttarsmiddag | Nyttårsmiddag: kalkun, tider og mengder | guide-lang | `/nyttarsmiddag/` (1) | `/sv/nyarsmiddag/` (1) |  |  | forfatter.mjs, nb-jul/nyttarsmiddag.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-12-29 |
 | oda | Handleliste til Oda: fra oppskrift til handlekurv | guide-lang | `/oda/` (1) |  |  |  | nb-rike-sider.mjs |  | 2026-12-15 |
 | om | Om Matlyst: hvem som lager appen | guide-lang | `/om/` (1) | `/sv/om/` (1) | `/da/om/` (1) | `/en/about/` (1) | da-rike-sider.mjs, en-rike-sider.mjs, nb-rike-sider.mjs, sv-rike-sider.mjs |  | 2026-11-21 |
 | bytt-fra-paprika | Flytt oppskrifter fra Paprika til Matlyst | guide-kort | `/bytt-fra-paprika/` (1) | `/sv/byt-fran-paprika/` (1) | `/da/skift-fra-paprika/` (1) | `/en/import-recipes-from-paprika/` (1) | import-guider-lokale.mjs |  | 2026-11-21 |
@@ -336,7 +336,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **sv** (1)
 
-- https://matlyst-app.no/sv/nyarsmiddag/ (2026-11-21)
+- https://matlyst-app.no/sv/nyarsmiddag/ (2026-12-29)
 
 ### oda
 
@@ -752,18 +752,18 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/airfryer/frossen-mat/ (2026-12-28)
 - https://matlyst-app.no/airfryer/gronnsaker/ (2026-12-28)
 - https://matlyst-app.no/airfryer/hamburger/ (2026-12-28)
-- https://matlyst-app.no/airfryer/kjottboller/ (2026-12-28)
+- https://matlyst-app.no/airfryer/kjottboller/ (2026-12-29)
 - https://matlyst-app.no/airfryer/kyllingfilet/ (2026-12-28)
 - https://matlyst-app.no/airfryer/kyllinglar/ (2026-12-28)
 - https://matlyst-app.no/airfryer/kyllingvinger/ (2026-12-28)
-- https://matlyst-app.no/airfryer/laks/ (2026-12-28)
+- https://matlyst-app.no/airfryer/laks/ (2026-12-29)
 - https://matlyst-app.no/airfryer/ovn-til-airfryer/ (2026-12-28)
 - https://matlyst-app.no/airfryer/polser/ (2026-12-28)
 - https://matlyst-app.no/airfryer/pommes-frites/ (2026-12-28)
 - https://matlyst-app.no/airfryer/potetbater/ (2026-12-28)
 - https://matlyst-app.no/airfryer/ribbe/ (2026-12-28)
 - https://matlyst-app.no/airfryer/svinekoteletter/ (2026-12-28)
-- https://matlyst-app.no/airfryer/torsk/ (2026-12-28)
+- https://matlyst-app.no/airfryer/torsk/ (2026-12-29)
 
 **sv** (17)
 

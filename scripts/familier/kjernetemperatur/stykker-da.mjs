@@ -3,7 +3,7 @@
 const ROT = '/da/kernetemperatur/';
 const K = (slug, tekst) => [`${ROT}${slug}/`, tekst];
 const SIKKER = (h) => [h.s('fvst'), h.s('hel')];
-const SMAK = (h, kilde) => `Stegegraderne fra ${h.k(kilde)} handler om, hvordan du vil have kødet, og er ingen sikkerhedsgrænser.`;
+const SMAK = (h, kilde) => `Stegegraderne fra ${h.k(kilde)} handler om, hvordan du vil have kødet, og er ikke sikkerhedsgrænser.`;
 const KOL = ['Stegegrad', 'Kernetemperatur'];
 const BOF = [['Rød', 'rod'], ['Medium-rare', 'mr'], ['Medium', 'medium'], ['Gennemstegt', 'gennem']];
 const andre = (lenker) => [...lenker.map(([slug, tekst]) => K(slug, tekst)), K('boef', 'Kernetemperatur bøf og entrecote')];

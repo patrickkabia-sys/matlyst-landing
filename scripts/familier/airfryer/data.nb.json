@@ -232,6 +232,13 @@
       "aar": 2026,
       "adresse": "https://www.arla.dk/opskrifter/leksikon/viden/airfryer/",
       "hentet": "2026-11-21"
+    },
+    "mt-parasitt": {
+      "navn": "Krav som gjelder parasitter for fiskerivarer som skal spises rå eller nesten rå",
+      "utgiver": "Mattilsynet",
+      "aar": 2025,
+      "adresse": "https://www.mattilsynet.no/mat-og-drikke/matproduksjon/fisk-og-sjomat/krav-som-gjelder-parasitter-for-fiskerivarer-som-skal-spises-ra-eller-nesten-ra",
+      "hentet": "2026-12-29"
     }
   },
   "rader": [
@@ -1050,7 +1057,8 @@
       },
       "tekst": {
         "ph-hd920: forslag": "Vær oppmerksom på at disse innstillingene er forslag. Vi kan ikke garantere at innstillingene vil være de beste for maten din, ettersom ingredienser varierer når det gjelder opprinnelse, størrelse, form og merke.",
-        "le-pommes: halvere": "Tilberedningen er basert på bruken av en stor airfryer. Oppskriften kan fint halveres dersom du har en mindre airfryer."
+        "le-pommes: halvere": "Tilberedningen er basert på bruken av en stor airfryer. Oppskriften kan fint halveres dersom du har en mindre airfryer.",
+        "mt-parasitt": "Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter."
       }
     },
     {
@@ -1131,7 +1139,8 @@
       "tekst": {
         "le-tips: smor-olje": "Når du lager magrere fisk, som torsk og hyse, kan det være smart å tilsette litt smør eller olje. Da får du god smak, og et saftig resultat.",
         "le-tips: bakeark": "Når du lager feit fisk, som for eksempel laks eller ørret, kan det være lurt å legge et bakeark over fisken, slik at fettet fra fisken ikke spruter opp i varmeelementene.",
-        "ph-hd920: forslag": "Vær oppmerksom på at disse innstillingene er forslag. Vi kan ikke garantere at innstillingene vil være de beste for maten din, ettersom ingredienser varierer når det gjelder opprinnelse, størrelse, form og merke."
+        "ph-hd920: forslag": "Vær oppmerksom på at disse innstillingene er forslag. Vi kan ikke garantere at innstillingene vil være de beste for maten din, ettersom ingredienser varierer når det gjelder opprinnelse, størrelse, form og merke.",
+        "mt-parasitt": "Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter."
       }
     },
     {

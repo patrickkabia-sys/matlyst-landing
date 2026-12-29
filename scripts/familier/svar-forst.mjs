@@ -8,7 +8,7 @@ import { SNUDD } from './svar-snudd.mjs';
 import { regelSporsmal } from './sporsmal-regler.mjs';
 import { OMSKREVET } from './svar-omskrevet.mjs';
 import { FLYTT } from './svar-flytt.mjs';
-import { foran, smaksmerke, bransjekilder, MYNDIGHET } from './myndighet.mjs';
+import { foran, smaksmerke, samlemerke, bransjekilder, MYNDIGHET } from './myndighet.mjs';
 
 const flytt = (tekst) => Object.entries(FLYTT).reduce((t, [fra, til]) => t.replace(fra, til), tekst);
 /** Kilden sist: samme bytte i ingress, beskrivelse, skjema og spørsmålssvar. */
@@ -244,9 +244,31 @@ export function svarForst(side, sti, kontekst) {
  * Blir kortsvaret over 500 tegn, kuttes stekerådet bakfra, aldri myndighetens del.
  */
 const GRENSE = Object.freeze({ nb: 75, sv: 70, da: 75 });
+// Fugl og kjøttdeig får aldri smaksråd-merke: der er tallene fra bransjen ikke et valg av stekegrad.
+const FUGL_FARS = /kylling|kyckling|kalkun|kalkon|fjerkræ|\bfugl|\bfågel\b(?!\s*\()|\band(?:en|ebryst)\b|hakke|köttfärs|kjøttdeig/iu;
 const ALT_MERKET = /smaksråd|smakråd|smagsråd|trygghetsgrense|säkerhetsgräns|sikkerhedsgrænse/iu;
 // Tall under 30 °C er ikke stekegrader (temperaturen stiger 1 til 3 °C under hvile).
 export const lavesteGrad = (t) => Math.min(...[...t.replaceAll('º', '°').matchAll(/(\d+)(?:\s*(?:-|–|til|till)\s*\d+)?\s*°C/gu)].map((m) => Number(m[1])).filter((n) => n >= 30));
+
+const DA_BESKRIVELSE = {
+  'da/kernetemperatur/flaeskesteg/': 'Undgå svinekød, der ikke er gennemstegt, skriver Fødevarestyrelsen. Se også smagsråd fra Madens Verden og Landbrug & Fødevarer.',
+  'da/kernetemperatur/svinemoerbrad/': 'Undgå svinekød, der ikke er gennemstegt, skriver Fødevarestyrelsen. Se smagsråd for svinemørbrad fra Madens Verden og Landbrug & Fødevarer.',
+  'da/kernetemperatur/nakkesteg/': 'Undgå svinekød, der ikke er gennemstegt, skriver Fødevarestyrelsen. Se smagsråd for nakkesteg fra Madens Verden og Landbrug & Fødevarer.',
+  'da/kernetemperatur/lammekoelle/': 'Undgå lammekød, der ikke er gennemstegt, skriver Fødevarestyrelsen. Se også stegegraderne fra Madens Verden, som er smagsråd.',
+};
+/** Metabeskrivelse uten tall: bransjens stekegrader kalles smaksråd, og myndighetens råd nevnes. */
+function utenTall(side, sti, marked) {
+  if (DA_BESKRIVELSE[sti]) return DA_BESKRIVELSE[sti];
+  const kilder = bransjekilder(`${side.description} ${side.lead}`.replaceAll('&amp;', '&'), marked === 'nb');
+  const emne = side.h1.endsWith('?') ? `${side.h1} ` : `${side.h1}: `;
+  const fra = kilder.slice(0, 2).join({ nb: ' og ', sv: ' och ', da: ' og ' }[marked]);
+  const ut = {
+    nb: `${emne}stekegradene fra ${fra} er smaksråd. Her står også Mattilsynets og FHIs råd.`,
+    sv: `${emne}stekgraderna från ${fra} är smakråd. Här står också Livsmedelsverkets råd till gravida.`,
+    da: `${emne}stegegraderne fra ${fra} er smagsråd. Her står også Fødevarestyrelsens råd.`,
+  }[marked];
+  return side.h1.endsWith('?') ? ut.replace(/\? s/u, '? S') : ut;
+}
 
 function myndighetForst(side, sti) {
   const f = foran(sti);
@@ -257,23 +279,29 @@ function myndighetForst(side, sti) {
   // Spørsmålssvarene med en stekegrad under grensen merkes som smaksråd, slik kortsvaret er.
   const merk = (svar) => {
     const egen = bransje(svar);
-    return f.grader && lavesteGrad(egen) < grense && !ALT_MERKET.test(svar) ? `${svar} ${smaksmerke(f.marked, bransjekilder(egen, f.marked === 'nb'))}` : svar;
+    return f.grader && lavesteGrad(egen) < grense && !ALT_MERKET.test(svar) && !FUGL_FARS.test(egen.replaceAll('Svensk Fågel', '')) ? `${svar} ${smaksmerke(f.marked, bransjekilder(egen, f.marked === 'nb'))}` : svar;
   };
   // Overflateregelen står alt først. En omskriving av den uten egne tall gjentas ikke.
   const sagt = (s) => /overflat|overflad/iu.test(s) && !/°C|grader/u.test(s) && f.setninger.some((x) => /overflat|overflad/iu.test(x));
   const rest = setninger(side.lead).map((s) => s.replace(/^På hele stykker holder det at overflaten er godt stekt, og g/u, 'G'))
     .filter((s) => !f.setninger.includes(s) && !sagt(s));
-  const lead = (grader) => {
+  const merket = (grader) => {
     const egne = bransje(grader.join(' '));
-    const kilder = f.grader === 'alltid' ? bransjekilder(side.rik.replaceAll('&amp;', '&')) : (f.grader && lavesteGrad(egne) < grense ? bransjekilder(egne, f.marked === 'nb') : null);
-    return [...f.setninger, ...(kilder ? [smaksmerke(f.marked, kilder)] : []), ...grader].join(' ');
+    if (f.grader === 'alltid') return samlemerke(f.marked, bransjekilder(side.rik.replaceAll('&amp;', '&')));
+    return f.grader && lavesteGrad(egne) < grense ? smaksmerke(f.marked, bransjekilder(egne, f.marked === 'nb')) : null;
   };
+  // Tillegget (nedsatt immunforsvar) står etter rådet til gravide når det er plass uten å kutte stekerådet.
+  const lead = (grader, tillegg) => [...f.setninger, tillegg, merket(grader), ...grader].filter(Boolean).join(' ');
   while (rest.length && lead(rest).length > 500) rest.pop();
+  const kort = f.tillegg && lead(rest, f.tillegg).length <= 500 ? lead(rest, f.tillegg) : lead(rest);
+  // Metabeskrivelsen vises uten siden rundt. Har den en stekegrad under grensen, byttes den ut med en uten tall.
+  const description = f.grader && lavesteGrad(bransje(side.description)) < grense ? utenTall(side, sti, f.marked) : side.description;
   return {
     ...side,
-    lead: lead(rest),
+    lead: kort,
+    description,
     faq: side.faq?.map(([q, a]) => [q, merk(a)]),
-    schemas: side.schemas.map((s) => (s?.['@type'] === 'FAQPage'
+    schemas: side.schemas.map((s) => (typeof s === 'object' && s.description === side.description ? { ...s, description } : s)).map((s) => (s?.['@type'] === 'FAQPage'
       ? { ...s, mainEntity: s.mainEntity.map((e) => ({ ...e, acceptedAnswer: { ...e.acceptedAnswer, text: merk(e.acceptedAnswer.text) } })) }
       : s)),
     rik: side.rik.replace(/(<h2 data-sporsmal>[^<]*<\/h2>\n<p>)([^<]*)(<\/p>)/gu, (_, a, svar, b) => `${a}${merk(svar)}${b}`),

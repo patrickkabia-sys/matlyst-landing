@@ -407,6 +407,12 @@
         200
       ],
       "sitat": "Serveres der også hvide kartofler og meget andet tilbehør, kan 150-200 gram pr. person"
+    },
+    "toxo67": {
+      "vis": "67 °C",
+      "kilde": "fvst-toxo",
+      "hva": "temperaturen, hvor toxoplasma ødelægges ved opvarmning",
+      "sitat": "cysterne bliver ødelagt ved rygning, saltning og opvarmning til over 67 grader eller ved frysning til -20 grader i tre døgn."
     }
   },
   "tekst": {

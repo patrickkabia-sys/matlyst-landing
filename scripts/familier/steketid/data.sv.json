@@ -134,6 +134,13 @@
       "aar": 2026,
       "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/bakterier/campylobacter/",
       "hentet": "2026-12-29"
+    },
+    "lmv-salmonellasida": {
+      "navn": "Salmonella",
+      "utgiver": "Livsmedelsverket",
+      "aar": 2026,
+      "adresse": "https://www.livsmedelsverket.se/livsmedel-och-innehall/bakterier-virus-parasiter-och-mogelsvampar1/bakterier/salmonella/",
+      "hentet": "2026-12-29"
     }
   },
   "rader": [
@@ -245,7 +252,7 @@
       "tekst": {
         "folie": "sfjul|Täck med aluminiumfolie om skinnet börjar få mycket färg.",
         "osa": "sfjul|Ös var 45:e minut med skyn som bildas i pannan",
-        "lmv-kyckling": "lmv-campylobacter|Genomstek alltid kyckling"
+        "lmv-salmonella": "lmv-salmonellasida|Salmonella dör nästan direkt vid ca 70 grader. Vid lägre temperaturer, till exempel 65 grader tar det något längre tid."
       }
     },
     {

@@ -2,10 +2,10 @@
 // Gäller källan nötkött i allmänhet och inte just detaljen, står det i texten. Stekgraderna är kvalitetsråd, inte säkerhetsråd.
 const INNER = '/sv/innertemperatur/';
 const I = (slug, text) => [`${INNER}${slug}/`, text];
-const YTA = (h) => [h.s('lmv'), h.s('omalet'), h.s('yta')];
+const YTA = (h) => [h.s('lmv'), h.s('omalet')];
 const YTAN = (h) => `För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, skriver ${h.k('lmv-grilla')}.`;
 const SMAK = (h, kilde) => `Stekgraderna från ${h.k(kilde)} handlar om hur du vill ha köttet och är inga säkerhetsgränser.`;
-const MAT = (h) => [`Om termometern: ${h.s('tjockaste')}`, h.s('digital')];
+const MAT = (h) => [`Om termometern: ${h.s('tjockaste')}`];
 const GRAD = [['Rare', 'rare'], ['Medium', 'medium'], ['Well done', 'well']];
 const grader = (h) => `rare ${h.t('rare')}, medium ${h.t('medium')} och well done ${h.t('well')}`;
 const andre = (...x) => x.map(([slug, text]) => I(slug, text));

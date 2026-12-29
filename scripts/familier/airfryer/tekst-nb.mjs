@@ -161,7 +161,7 @@ export const TEKST = {
     faq: [
       ['Hvor lenge skal laks i airfryeren?', `${h.k('mp-laks')} oppgir ${h.t('mp-tid')} ved ${h.t('mp-temp')}. ${h.k('le-hoisin')} oppgir ca. ${h.t('le-tid')} ved ${h.t('le-temp')}.`],
       ['Hvorfor oppgir Philips så lang tid for fisk?', `${h.k('ph-hd920')} oppgir ${h.t('ph-tid')} ved ${h.t('ph-temp')} for fiskefilet generelt. Tabellen er for hele apparatet og er ikke skrevet for laks. Philips kaller innstillingene forslag.`],
-      ['Hvilken kjernetemperatur har laks?', `${h.k('mp-fisk')} oppgir ca. ${h.t('kjerne')} for filet i ovn.`],
+      ['Hvilken kjernetemperatur har laks?', `Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')} i kravene til virksomheter. ${h.k('mp-fisk')} oppgir ca. ${h.t('kjerne')} for filet i ovn.`],
     ],
     les: [L('torsk', 'Torsk i airfryer'), L('fiskepinner', 'Fiskepinner i airfryer'), ['/kjernetemperatur/laks/', 'Kjernetemperatur for laks']],
   }),
@@ -195,7 +195,7 @@ export const TEKST = {
     faq: [
       ['Hvor lenge skal torsk i airfryeren?', `For panert torsk oppgir ${h.k('le-torsk')} ${h.t('le-tid')} ved ${h.t('le-temp')}. For ren torskefilet har vi ikke funnet en kilde.`],
       ['Kan jeg bruke tiden for fiskepinner til torskefilet?', 'Nei, det er ikke samme produkt. Fiskepinner er ferdigpanerte pakker med egne tider, og tallene for dem står på siden om fiskepinner.'],
-      ['Hvilken kjernetemperatur har torsk?', `${h.k('mp-fisk')} oppgir ca. ${h.t('kjerne')} for filet i ovn, og tabellen gjelder fisk generelt.`],
+      ['Hvilken kjernetemperatur har torsk?', `Varmebehandling til en kjernetemperatur på over 60 °C i ett minutt dreper de fleste parasitter, skriver ${h.k('mt-parasitt')} i kravene til virksomheter. ${h.k('mp-fisk')} oppgir ca. ${h.t('kjerne')} for filet i ovn, og tabellen gjelder fisk generelt.`],
     ],
     les: [L('laks', 'Laks i airfryer'), L('fiskepinner', 'Fiskepinner i airfryer'), ['/kjernetemperatur/torsk/', 'Kjernetemperatur for torsk']],
   }),
@@ -474,6 +474,7 @@ export const TEKST = {
         `Ferdige kjøttboller er allerede tilberedt, og Gilde har satt ${h.t('gi-ferdig-tid', { ca: true })} ved ${h.t('gi-ferdig-temp')}. Rå kjøttboller får høyere temperatur og litt lengre tid, ${h.t('gi-ra-tid', { ca: true })} ved ${h.t('gi-ra-temp')}.`,
       )],
       ['Kjøttdeig skal gjennomstekes', h.p(
+        `${h.k('mt-sommer')} skriver at alle rå kjøttfarseprodukter bør gjennomstekes, med minimum ${h.t('mt-kjerne')} i kjernen.`,
         `${h.k('mp-burger')} skriver at kjøttdeig, hamburgere og andre produkter av oppmalt kjøtt som tommelfingerregel skal være gjennomstekte. For hamburgere oppgir de ${h.t('kjerne')} i kjernen. MatPrat nevner ikke kjøttboller spesielt.`,
       )],
     ],
@@ -807,7 +808,7 @@ export function NAV({ rader, h, sti, tabell, p, esc }) {
     description: `Tid og temperatur i airfryer for kylling, laks, pommes frites, bacon og mer, med kilde og år. Omregner fra ovn, kjernetemperaturer og to kilder side om side der de er uenige.`,
     h1: 'Airfryer: tid og temperatur, og omregner fra ovn',
     lead: 'Tider og temperaturer for vanlig mat i airfryer, hentet fra navngitte kilder med år. Der kildene er uenige, står begge. Alt er veiledende.',
-    svar: `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver ${bi.k('mt-sommer')}. Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver ${bi.k('fhi')}. Stekegradene fra MatPrat er smaksråd. Velg råvaren i tabellen for tid og temperatur med kilde og år, eller regn om fra ovn til airfryer med omregneren under. Der kildene er uenige, står begge. Alt er veiledende, og kjernetemperaturen avgjør for kjøtt, kylling og fisk.`,
+    svar: `Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver ${bi.k('mt-sommer')}. Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver ${bi.k('fhi')}. For hele stykker av storfe, lam og svin er stekegradene fra MatPrat smaksråd. Velg råvaren i tabellen for tid og temperatur med kilde og år, eller regn om fra ovn til airfryer med omregneren under. Der kildene er uenige, står begge. Alt er veiledende, og kjernetemperaturen avgjør for kjøtt, kylling og fisk.`,
     seksjoner: [
       ['Omregner: temperatur og tid', `${p('Skriv inn temperaturen og tiden fra ovnsoppskriften, så får du et tall å begynne med i airfryeren.')}${kalkulator(ovn)}`],
       ['Tid og temperatur for vanlig mat', `${p('Hver rad viser én kilde. Trykk på matvaren for å se alle kildene vi har brukt, med hva de gjelder. Tallene er veiledende, og de varierer med airfryer, mengde og tykkelse.')}${tabell('Tid og temperatur for vanlig mat', ['Matvare', 'Kilde', 'Temperatur', 'Tid'], hurtig)}`],

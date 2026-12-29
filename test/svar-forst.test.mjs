@@ -24,8 +24,11 @@ test('svaret står først i ingressen og i meta description, og og:description e
     const { lead, desc, og } = side(sti);
     // På mattrygghetssidene står myndighetens setning foran svaret, og svaret kan kuttes om kortsvaret blir for langt (myndighet.mjs).
     const myndighetForst = foran(sti);
-    if (svar && !(myndighetForst ? lead.startsWith(myndighetForst.setninger[0]) : lead.startsWith(svar))) feil.push(`${sti} ingress: ${lead.slice(0, 90)}`);
-    if (svar && !desc.startsWith(setninger(svar)[0])) feil.push(`${sti} beskrivelse: ${desc}`);
+    // Med myndigheten foran skal svaret fortsatt stå i kortsvaret.
+    if (svar && !(myndighetForst ? lead.startsWith(myndighetForst.setninger[0]) && (lead.includes(svar) || /overflat|overflad/iu.test(svar)) : lead.startsWith(svar))) feil.push(`${sti} ingress: ${lead.slice(0, 90)}`);
+    // Beskrivelser med stekegrad under myndighetens tall byttes ut med en uten tall som navngir myndigheten.
+    const utenTall = myndighetForst?.grader && /Mattilsynet|Livsmedelsverket|Fødevarestyrelsen/u.test(desc) && !/°C/u.test(desc);
+    if (svar && !utenTall && !desc.startsWith(setninger(svar)[0])) feil.push(`${sti} beskrivelse: ${desc}`);
     if (og !== desc) feil.push(`${sti} og: ${og}`);
     if (desc.length > 165) feil.push(`${sti} er ${desc.length} tegn`);
   }

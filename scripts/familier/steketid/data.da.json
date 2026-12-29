@@ -1124,7 +1124,8 @@
         "flager": "mv-lakseside|Den er færdig, når kødet let kan deles i flager med en gaffel.",
         "taer": "mv-lakseside|Det vigtigste er ikke at give laksen unødigt lang tid.",
         "tykt": "mv-lakseside|Derfor afhænger stegetiden ikke kun af vægten, men også af tykkelsen på fisken.",
-        "fvst-parasit": "fvst-fiskevarer|Varmebehandling til en kernetemperatur på over 60 °C i et minut dræber de fleste parasitter."
+        "fvst-parasit": "fvst-fiskevarer|Varmebehandling til en kernetemperatur på over 60 °C i et minut dræber de fleste parasitter.",
+        "fvst-fisk-hel": "fvst-varm|Fisk og fjerkræ bør også være helt gennemstegt."
       }
     }
   ]

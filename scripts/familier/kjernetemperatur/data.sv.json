@@ -247,7 +247,7 @@
         "lar": "sfhellberg|När kalkonen är klar så skall temperaturen vara 70 grader inne vid lårbenet.",
         "folie": "sfjul|Täck med aluminiumfolie om skinnet börjar få mycket färg.",
         "varm": "sfjul|Om man vill kan köttet sedan värmas försiktigt under folie i 150 grader i ugnen inför servering",
-        "lmv-salmonella": "lmv-salmonellasida|Salmonella dör nästan direkt vid ca 70 grader."
+        "lmv-salmonella": "lmv-salmonellasida|Salmonella dör nästan direkt vid ca 70 grader. Vid lägre temperaturer, till exempel 65 grader tar det något längre tid."
       }
     },
     {
@@ -326,7 +326,8 @@
         "trikin": "skhygien|Samtliga grisar som slaktas i Sverige kontrolleras avseende förekomst av trikiner.",
         "vila": "sktemp|Tänk på att alltid låta köttet vila i cirka 10 minuter innan du serverar eller skär upp det.",
         "lmv": "lmv-grilla|För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, eftersom bakterier finns på ytan av köttet.",
-        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -386,7 +387,8 @@
         "sida": "sktemp|Stick in termometern från sidan i skivat kött som ligger i stekpannan eller på grillen.",
         "rumsvarmt": "sktemp|Det blir bättre resultat vid stekning i panna om köttet är rumsvarmt när det läggs i pannan.",
         "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
-        "lmv-parasit": "lmv-pseudoterranova|Pseudoterranova decipiens dör om fisken hettas upp till en kärntemperatur på 55-60 °C i en minut."
+        "fiskparasit": "lmv-pseudoterranova|Pseudoterranova decipiens dör om fisken hettas upp till en kärntemperatur på 55-60 °C i en minut.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -456,7 +458,8 @@
         "saft": "skhantera|Att låta steken vila har flera fördelar jämfört med om man skivar det direkt; mer köttsaft stannar kvar i köttet, det går lättare att skära köttet i tunna, snygga skivor och färgen på köttet (särskilt nötkött) bevaras bättre.",
         "stiger": "skhantera|Under tiden köttet vilar stiger innertemperaturen någon eller några grader.",
         "folie": "skhantera|Är man utomhus och grillar kan man täcka köttet med en bit aluminiumfolie när man tagit det från grillen för att bevara mer av värmen, men det behövs egentligen inte inne i köket.",
-        "kalkon": "sfjul|Ta gärna ut den vid en innertemperatur på 65-67 grader, eftersom köttet fortsätter att tillagas under vilotiden."
+        "kalkon": "sfjul|Ta gärna ut den vid en innertemperatur på 65-67 grader, eftersom köttet fortsätter att tillagas under vilotiden.",
+        "lmv-salmonella": "lmv-salmonellasida|Salmonella dör nästan direkt vid ca 70 grader. Vid lägre temperaturer, till exempel 65 grader tar det något längre tid."
       }
     },
     {
@@ -513,7 +516,8 @@
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
         "port": "sk-entrecote|Beräkna 125 gram per person för klassiska kötträtter med rikligt med tillbehör",
         "ben": "sk-entrecote|Entrecôte med ben är en saftig detalj som tillagas hel i ugnen eller på låg värme på grillen.",
-        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -570,7 +574,8 @@
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
         "butik": "sk-tomahawk|I butik hittar man tomahawk i hel bit eller som skiva med ben.",
         "grill": "sk-tomahawk|Grilla gör man på indirekt värme till önskad innertemperatur.",
-        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -638,7 +643,8 @@
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
         "lista": "sk-ryggbiff|Biff med ben av nöt Biffrad med kappa Prime Rib/Biffstek med ben T-bensstek",
-        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -707,7 +713,8 @@
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
         "hel": "sk-ryggbiff|Tänk på att innertemperaturen stiger cirka 5° efter tillagningen. Så vill du ha ett rosa kött bör tillagningen avbrytas vid ca 60°C.",
         "port": "sk-ryggbiff|En normalportion biff som serveras med rikliga tillbehör bör vara på cirka 125 gram per person",
-        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -775,7 +782,8 @@
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
         "smak": "sk-oxfile|Hur en perfekt bit oxfilé ska vara stekt är i hög grad en smaksak.",
-        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -860,7 +868,8 @@
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
-        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -909,7 +918,8 @@
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
-        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -966,7 +976,8 @@
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
         "snabb": "sk-flankstek|Eftersom flanksteken är platt och mör passar snabb tillagning allra bäst.",
         "marinad": "sk-flankstek|Marinera gärna flanksteken i någon syrligt så som citrusfrukter eller yoghurt.",
-        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     },
     {
@@ -1021,7 +1032,8 @@
         "omalet": "sktemp|Omalet, helt kött kan ha bakterier på ytan men dessa dör vid tillagningen.",
         "digital": "skgrilla|Kolla innertemperaturen med en digital stektermometer som tål hettan från grillen.",
         "tjockaste": "sktemp|I större köttbitar, till exempel en stek som tillagas i ugnen eller i en gryta på spisen sticker man in termometern i den tjockaste delen av köttet, se till att spetsen inte stöter emot något ben.",
-        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod."
+        "lmv-toxo": "lmv-toxoplasma|Hetta upp helt kött från lamm, gris, nöt och vilt till minst 60 - 65 ºC tills det är rosa (medium) och utan inslag av blod.",
+        "lmv-frys": "lmv-toxoplasma|Om du vill äta en lättstekt, blodigare köttbit som är upphettad till under 60 ºC, kan du frysa in den minst tre dygn innan tillagning."
       }
     }
   ]
