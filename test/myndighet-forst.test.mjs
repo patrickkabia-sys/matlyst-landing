@@ -106,6 +106,10 @@ test('dansk svin og lam: toxoplasmatallet fra Fødevarestyrelsen står i kortsva
   assert.deepEqual(svin.filter((r) => forsteUnder(kortsvar(fil(r.sti)), GRENSE.da) && !kortsvar(fil(r.sti)).includes(`over ${TOXO_DA} °C`)).map((r) => r.sti), []);
 });
 
+test('svinefilet og svinenakke: MatPrats tall står i kortsvaret, etter myndigheten', () => {
+  for (const sti of ['kjernetemperatur/svinefilet/', 'kjernetemperatur/svinenakke/']) assert.match(kortsvar(fil(sti)), /FHI \(\d{4}\).*oppgir MatPrat \(\d{4}\)[^.]*gjennomstekt \d+ °C/u, sti);
+});
+
 test('svensk kalkon under salmonellatallet: Livsmedelsverkets setning står foran', () => {
   const kalkon = alle.filter((s) => s.startsWith('sv/') && /kalkon/iu.test(hoved(fil(s))) && grader(hoved(fil(s))).some((g) => g.tall === SALMONELLA_LAVERE));
   assert.ok(kalkon.length >= 4, `fant ${kalkon}`);

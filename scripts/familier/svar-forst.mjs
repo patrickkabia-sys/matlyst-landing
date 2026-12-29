@@ -292,6 +292,9 @@ function myndighetForst(side, sti) {
   };
   // Tillegget (nedsatt immunforsvar) står etter rådet til gravide når det er plass uten å kutte stekerådet.
   const lead = (grader, tillegg) => [...f.setninger, tillegg, merket(grader), ...grader].filter(Boolean).join(' ');
+  // Blir det for langt, går Mattilsynets definisjon av «gjennomstekt» ut før bransjens svar med tallene.
+  const definisjon = rest.findIndex((x) => /(?:slik Mattilsynet|Mattilsynet \(\d{4}\) (?:definerer|skriver at) «gjennomstekt»)/u.test(x));
+  if (definisjon >= 0 && lead(rest).length > 500) rest.splice(definisjon, 1);
   while (rest.length && lead(rest).length > 500) rest.pop();
   const kort = f.tillegg && lead(rest, f.tillegg).length <= 500 ? lead(rest, f.tillegg) : lead(rest);
   // Metabeskrivelsen vises uten siden rundt. Har den en stekegrad under grensen, byttes den ut med en uten tall.
