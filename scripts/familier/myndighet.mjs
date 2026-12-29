@@ -4,6 +4,8 @@
 
 const NB_GRAVIDE = 'Gravide bør spise kjøttet fullstendig gjennomstekt på grunn av toksoplasmose, skriver FHI (2026).';
 const SV_GRAVIDA = 'Gravida och personer med kraftigt nedsatt immunförsvar kan minska risken för toxoplasma genom att hetta upp helt kött till minst 60-65 °C, enligt Livsmedelsverket (2026).';
+// Gäller kött i skivor eller bit. Står i kortsvaret på varje styckdetaljsida, så den aldrig kan kuttas bort av längdgränsen.
+const SV_YTA = 'För kött i skivor eller bit räcker det att ytan blir ordentligt tillagad, skriver Livsmedelsverket (2026).';
 const DA_GRAVIDE = 'Gravide skal gennemstege kødet.';
 const NB_IMMUN = 'Toksoplasmose kan også gi alvorlig sykdom hos personer med alvorlig svekket immunforsvar, skriver FHI (2026).';
 const SV_KYLLING = 'Genomstek alltid kyckling, skriver Livsmedelsverket (2026).';
@@ -46,6 +48,7 @@ export const MYNDIGHET = /Mattilsynet|FHI|Livsmedelsverket|Fødevarestyrelsen/u;
 
 const NB_KJOTT = ['Ved hele kjøttstykker som biff og koteletter er det nok at overflatene blir godt stekt, skriver Mattilsynet (2023).', NB_GRAVIDE];
 const SV_KJOTT = [SV_GRAVIDA];
+const SV_STYCKEN = [SV_YTA, SV_GRAVIDA];
 const DA_OKSE = ['Hele kødstykker har normalt kun bakterier på overfladen, skriver Fødevarestyrelsen (2026).', DA_GRAVIDE];
 const DA_SVIN_LAM = ['Fødevarestyrelsen (2026) skriver, at man bør undgå kød af svin, lam og vildt, der ikke er gennemstegt.', 'Toxoplasma ødelægges ved over 67 °C, skriver Fødevarestyrelsen (2026), og gravide skal gennemstege kødet.'];
 
@@ -60,7 +63,7 @@ const SV_LAX_MERKE = 'Temperaturerna från Findus och Arla är smakråd, inga s�
 // En indre liste er alternative id-er for samme kilde i ulike datafiler.
 export const KILDE_FOR = new Map([
   [NB_KJOTT[0], [['mt-sommer']]], [NB_GRAVIDE, [['fhi']]], [NB_IMMUN, [['fhi']]], [NB_FISK, [['mt-parasitt']]],
-  [SV_GRAVIDA, [['lmv-toxoplasma']]], [SV_KYLLING, [['lmv-campylobacter', 'campy']]], [SV_SALMONELLA, [['lmv-salmonellasida']]],
+  [SV_GRAVIDA, [['lmv-toxoplasma']]], [SV_YTA, [['lmv-grilla']]], [SV_KYLLING, [['lmv-campylobacter', 'campy']]], [SV_SALMONELLA, [['lmv-salmonellasida']]],
   [SV_PARASIT, [['lmv-pseudoterranova']]], [SV_PARASITER, [['lmv-anisakis'], ['lmv-pseudoterranova']]],
   [DA_OKSE[0], [['fvst-varm']]], [DA_GRAVIDE, [['fvst-graviditet']]],
   [DA_SVIN_LAM[0], [['fvst-toxoplasma']]], [DA_SVIN_LAM[1], [['fvst-toxoplasma'], ['fvst-graviditet']]], [DA_TOXO, [['fvst-toxoplasma']]],
@@ -77,7 +80,7 @@ const GRUPPER = [
   ['sv', /^sv\/innertemperatur\/$/u, [...SV_KJOTT, SV_KYLLING], 'alltid'],
   ['da', /^da\/(kernetemperatur|stegetid)\/$/u, [...DA_SVIN_LAM, DA_FJERKRAE], 'alltid'],
   ['da', /^da\/stegetid\/laks-i-ovn\/$/u, [DA_FISK], false, DA_FISK],
-  ['sv', /^sv\/innertemperatur\/(entrecote|flankstek|griskott|notkott-och-lamm|oxfile|picanha|rostbiff|ryggbiff|t-bone|tomahawk|wagyu)\/$/u, SV_KJOTT, true, SV_KJOTT.join(' ')],
+  ['sv', /^sv\/innertemperatur\/(entrecote|flankstek|griskott|notkott-och-lamm|oxfile|picanha|rostbiff|ryggbiff|t-bone|tomahawk|wagyu)\/$/u, SV_STYCKEN, true, SV_GRAVIDA],
   ['sv', /^sv\/(tillagningstid\/julskinka|airfryer\/flaskfile)\/$/u, SV_KJOTT, false, SV_KJOTT.join(' ')],
   ['sv', /^sv\/(innertemperatur\/kyckling|tillagningstid\/(hel-kyckling|kycklingfile)|airfryer\/(hel-kyckling|kycklingfile|kycklingben|kycklingvingar))\/$/u, [SV_KYLLING], false],
   ['sv', /^sv\/(innertemperatur|tillagningstid)\/kalkon\/$/u, [SV_SALMONELLA], false],
