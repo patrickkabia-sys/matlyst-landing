@@ -2120,11 +2120,11 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/flank-steak/": {
-  "hash": "0b5ae46c61ee68d4",
+  "hash": "18a7c3464118848b",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/flat-iron-steak/": {
-  "hash": "30332ca74ac56c42",
+  "hash": "783d63ba17805626",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/ground-beef/": {
@@ -2156,7 +2156,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/ribeye/": {
-  "hash": "983db52a2beb9ee8",
+  "hash": "ecf25ec0c2a31ca1",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/roast-beef/": {
@@ -2176,15 +2176,15 @@
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/strip-steak/": {
-  "hash": "f4d143cd52910a89",
+  "hash": "cc7040cbfc098689",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/t-bone/": {
-  "hash": "d5a90daa50c1621b",
+  "hash": "5b628d2d08a157be",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/tenderloin/": {
-  "hash": "56196eedd2bed7df",
+  "hash": "9752254d341a642f",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/thermometer/": {
@@ -2192,7 +2192,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/tomahawk/": {
-  "hash": "e505e7c75f97857b",
+  "hash": "27f5cb8916f9c6bf",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/turkey/": {
@@ -2200,7 +2200,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/wagyu/": {
-  "hash": "ea67beabc5ffebdc",
+  "hash": "ebbca6d21d2fa3e3",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/koket/": {
