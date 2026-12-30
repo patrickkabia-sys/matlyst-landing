@@ -75,7 +75,7 @@ Sidene skrives av `generer-norske-importguider.mjs` (norsk), `generer-lokalsider
 | familie:kjernetemperatur | Kjernetemperatur: tabell for kjøtt og fisk | guide-lang | `/kjernetemperatur/` (22) | `/sv/innertemperatur/` (16) | `/da/kernetemperatur/` (20) | `/en/internal-temperature/` (24) | scripts/familier/kjernetemperatur/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/kjernetemperatur/data.da.json, scripts/familier/kjernetemperatur/data.en.json, scripts/familier/kjernetemperatur/data.nb.json, scripts/familier/kjernetemperatur/data.sv.json | 2026-12-30 |
 | familie:mengde-per-person | Hvor mye mat per person? Kalkulator og tabell | guide-lang | `/mengde-per-person/` (24) | `/sv/hur-mycket-per-person/` (18) | `/da/hvor-meget-pr-person/` (18) | `/en/how-much-per-person/` (16) | scripts/familier/mengde-per-person/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/mengde-per-person/data.da.json, scripts/familier/mengde-per-person/data.en.json, scripts/familier/mengde-per-person/data.nb.json, scripts/familier/mengde-per-person/data.sv.json | 2026-12-28 |
 | familie:rester | Hva kan jeg lage med det jeg har? | guide-lang | `/hva-kan-jeg-lage/` (16) | `/sv/recept-pa-ingredienser/` (14) | `/da/opskrifter-ud-fra-ingredienser/` (15) | `/en/recipes-by-ingredients/` (13) | scripts/familier/rester/ (mal-da.mjs, mal-en.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/rester/data.da.json, scripts/familier/rester/data.en.json, scripts/familier/rester/data.nb.json, scripts/familier/rester/data.sv.json | 2026-12-28 |
-| familie:steketid | Steketid: hvor lenge skal maten stekes? | guide-lang | `/steketid/` (13) | `/sv/tillagningstid/` (12) | `/da/stegetid/` (12) | `/en/cooking-times/` (16) | scripts/familier/steketid/ (mal-da.mjs, mal-en.mjs, mal-felles-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/steketid/data.da.json, scripts/familier/steketid/data.en.json, scripts/familier/steketid/data.nb.json, scripts/familier/steketid/data.sv.json | 2026-12-29 |
+| familie:steketid | Steketid: hvor lenge skal maten stekes? | guide-lang | `/steketid/` (13) | `/sv/tillagningstid/` (12) | `/da/stegetid/` (12) | `/en/cooking-times/` (16) | scripts/familier/steketid/ (mal-da.mjs, mal-en.mjs, mal-felles-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/steketid/data.da.json, scripts/familier/steketid/data.en.json, scripts/familier/steketid/data.nb.json, scripts/familier/steketid/data.sv.json | 2026-12-30 |
 | familie:ukemeny | Ukemenyer: sju middager med handleliste | guide-lang | `/ukemenyer/` (11) | `/sv/veckomenyer/` (11) | `/da/madplaner/` (11) | `/en/weekly-meal-plans/` (11) | scripts/familier/ukemeny/ (mal-da.mjs, mal-en.mjs, mal-felles.mjs, mal-nb.mjs, mal-sv.mjs) | scripts/familier/ukemeny/data.da.json, scripts/familier/ukemeny/data.en.json, scripts/familier/ukemeny/data.nb.json, scripts/familier/ukemeny/data.sv.json | 2026-12-16 |
 | omregner:lengde | Enhetsomregnere for lengde | omregner | `/verktoy/` (6) | `/sv/verktyg/` (6) | `/da/vaerktoejer/` (6) | `/en/tools/` (6) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-28 |
 | omregner:nav | Omregnernes samlesider og enhetsomregneren | omregner | `/verktoy/` (2) | `/sv/verktyg/` (2) | `/da/vaerktoejer/` (2) | `/en/tools/` (2) | enheter.mjs (enhetene), nb-/sv-/da-/en-enhetssider.mjs (tekst) |  | 2026-12-16 |
@@ -1180,7 +1180,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **nb** (22)
 
-- https://matlyst-app.no/kjernetemperatur/ (2026-12-29)
+- https://matlyst-app.no/kjernetemperatur/ (2026-12-30)
 - https://matlyst-app.no/kjernetemperatur/biff/ (2026-12-29)
 - https://matlyst-app.no/kjernetemperatur/cote-de-boeuf/ (2026-12-29)
 - https://matlyst-app.no/kjernetemperatur/culotte/ (2026-12-29)
@@ -1210,8 +1210,8 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/sv/innertemperatur/flankstek/ (2026-12-29)
 - https://matlyst-app.no/sv/innertemperatur/griskott/ (2026-12-29)
 - https://matlyst-app.no/sv/innertemperatur/kalkon/ (2026-12-29)
-- https://matlyst-app.no/sv/innertemperatur/kottfars/ (2026-12-29)
-- https://matlyst-app.no/sv/innertemperatur/kyckling/ (2026-12-29)
+- https://matlyst-app.no/sv/innertemperatur/kottfars/ (2026-12-30)
+- https://matlyst-app.no/sv/innertemperatur/kyckling/ (2026-12-30)
 - https://matlyst-app.no/sv/innertemperatur/notkott-och-lamm/ (2026-12-29)
 - https://matlyst-app.no/sv/innertemperatur/oxfile/ (2026-12-29)
 - https://matlyst-app.no/sv/innertemperatur/picanha/ (2026-12-29)
@@ -1236,7 +1236,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 - https://matlyst-app.no/da/kernetemperatur/hakket-koed/ (2026-12-29)
 - https://matlyst-app.no/da/kernetemperatur/kalkun/ (2026-12-29)
 - https://matlyst-app.no/da/kernetemperatur/kalv/ (2026-12-29)
-- https://matlyst-app.no/da/kernetemperatur/kylling/ (2026-12-29)
+- https://matlyst-app.no/da/kernetemperatur/kylling/ (2026-12-30)
 - https://matlyst-app.no/da/kernetemperatur/lammekoelle/ (2026-12-29)
 - https://matlyst-app.no/da/kernetemperatur/nakkesteg/ (2026-12-29)
 - https://matlyst-app.no/da/kernetemperatur/oksefilet/ (2026-12-29)
@@ -1469,7 +1469,7 @@ HTML-sider som finnes, men ikke står i sitemap (noindex, tjeneste- og verifiser
 
 **da** (12)
 
-- https://matlyst-app.no/da/stegetid/ (2026-12-29)
+- https://matlyst-app.no/da/stegetid/ (2026-12-30)
 - https://matlyst-app.no/da/stegetid/aeg/ (2026-12-29)
 - https://matlyst-app.no/da/stegetid/and/ (2026-12-29)
 - https://matlyst-app.no/da/stegetid/bagt-kartoffel/ (2026-12-29)

@@ -36,9 +36,28 @@ export function smaksmerke(marked, kilder) {
 // Samlesidene har også fugl og kjøttdeig. Der sier merket uttrykkelig at det bare gjelder hele stykker.
 const HELE = {
   nb: (k) => `For hele stykker av storfe, lam og svin er stekegradene fra ${k} smaksråd, ikke trygghetsgrenser.`,
-  sv: (k) => `${k}s stekgrader för nöt och lamm är smakråd, inte säkerhetsgränser.`,
+  sv: (k) => {
+    const [, navn, aar = ''] = /^(.*?)( \(.*\))?$/u.exec(k);
+    return `${navn}s stekgrader för nöt och lamm${aar} är smakråd, inte säkerhetsgränser.`;
+  },
   da: (k) => `For hele stykker af okse, kalv, svin og lam er stegegraderne fra ${k} smagsråd, ikke sikkerhedsgrænser.`,
 };
+// Samlesidene: årstallene for hele stykker hentes fra sidens egne tabellrader, aldri skrevet for hånd.
+// Står kilden uten år i radene, hentes året fra sidens kildeliste. Flere enn to år skrives som spenn.
+const IKKE_KJOTT_RAD = /kylling|kyckling|kalkun|kalkon|andebryst|laks|torsk|kartoffel|(?<!\p{L})æg/iu;
+// «And» bare med stor forbokstav, så ordet «and» i annen tekst ikke treffer.
+const AND_RAD = /\bAnd\b/u;
+const SPENN = { nb: (a, b) => `sider fra ${a} til ${b}`, sv: (a, b) => `sidor från ${a} till ${b}`, da: (a, b) => `sider fra ${a} til ${b}` };
+export function medRadAar(marked, kilder, rik) {
+  const rader = (rik.match(/<tr>.*?<\/tr>/gsu) ?? []).filter((r) => !IKKE_KJOTT_RAD.test(r) && !AND_RAD.test(r)).join(' ');
+  const finn = (tekst, re) => [...new Set([...tekst.matchAll(new RegExp(re, 'gu'))].map((m) => m[1]))].sort();
+  return kilder.map((k) => {
+    let aar = finn(rader, `${k} \\((\\d{4})\\)`);
+    if (!aar.length) aar = finn(rik, `<li>${k}[^<]*<a [^>]*>[^<]*</a> \\((\\d{4})\\)`);
+    if (!aar.length) return k;
+    return `${k} (${aar.length > 2 ? SPENN[marked](aar[0], aar.at(-1)) : aar.join(MERKE[marked].og)})`;
+  });
+}
 // Kilder som på samlesidene bare har tall for fugl eller egg.
 const IKKE_HELE = ['Svensk Fågel', 'Arla'];
 export function samlemerke(marked, kilder) {
