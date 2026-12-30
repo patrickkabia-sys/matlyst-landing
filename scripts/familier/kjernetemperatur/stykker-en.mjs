@@ -4,7 +4,7 @@ const K = '/en/internal-temperature/';
 const kk = (slug, text) => [`${K}${slug}/`, text];
 const andre = (lenker) => [...lenker.map(([slug, text]) => kk(slug, `${text} internal temperature`)), kk('steak', 'Steak internal temperature: the safe minimum')];
 // Higher-risk groups: CDC's list and CDC's own wording for whole cuts of beef. The quotes are in data.en.json. No advice of our own.
-export const RISK = (h, cut) => `For a ${cut}, ${h.k('cdc-choices')} gives ${h.t('min')} as the safer choice for pregnant women, adults 65 and older, children under 5, and people with weakened immune systems.`;
+export const RISK = (h) => `For whole cuts of beef, ${h.k('cdc-choices')} lists ${h.t('min')}, then a ${h.n('hvile')}-minute rest, as the safer choice for pregnant women, adults 65 and older, children under 5, and people with weakened immune systems.`;
 export const RISK_BLOCK = (h, p) => ['People at higher risk', p([h.s('risk'), `For these groups, this is listed as the safer choice: ${h.s('risksafe')}`, `The riskier choice in the same table reads: ${h.s('riskraw')}`])];
 const GRADES = [['Rare', 'rare'], ['Medium rare', 'mr'], ['Medium', 'med'], ['Well done', 'well']];
 
@@ -13,7 +13,7 @@ const side = ({ noun: ord, name, spm, extra = [], faqExtra = [], grill, lenker, 
   title: `${name} internal temperature`,
   h1: `What internal temperature should a ${ord} reach?`,
   description: description ? description(h) : `${h.t('min')} and a rest of at least ${h.t('hvile')} is the federal minimum for a ${ord}. Medium rare, a taste level, is ${h.t('mr')} on the Certified Angus Beef chart.`,
-  lead: `${lead ?? `${name} is a beef steak, and`} the federal minimum for beef steaks is ${h.t('min')} with a rest of at least ${h.t('hvile')}, according to ${h.k('fs-chart')}. ${RISK(h, ord)} Taste levels from ${h.k('cab-done')}, not safety limits: ${GRADES.map(([n, x]) => `${n.toLowerCase()} ${h.t(x)}`).join(', ')}.`,
+  lead: `${lead ?? `${name} is a beef steak, and`} the federal minimum for beef steaks is ${h.t('min')} with a rest of at least ${h.t('hvile')}, according to ${h.k('fs-chart')}. ${RISK(h)} Taste levels from ${h.k('cab-done')}, not safety limits: ${GRADES.map(([n, x]) => `${n.toLowerCase()} ${h.t(x)}`).join(', ')}.`,
   blokker: [
     ['The safe minimum', p([`For a ${ord}, the instruction from FSIS reads:`, h.s('fsis'), h.s('rest')])],
     [spm, p([`These are general beef taste levels from ${h.k('cab-done')}, not safety limits. The chart does not list ${ord} separately. For a ${ord} the safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}, so a ${ord} below that is under the USDA recommendation.`])
@@ -23,7 +23,7 @@ const side = ({ noun: ord, name, spm, extra = [], faqExtra = [], grill, lenker, 
     ...extra.map(([t, f]) => [t, p(f(h))]),
   ],
   faq: [
-    [`What temperature is a medium rare ${ord}?`, `The safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}. As a taste level, ${h.t('mr')} is medium rare on the chart from ${h.k('cab-done')}, which is below that limit. ${RISK(h, ord)}`],
+    [`What temperature is a medium rare ${ord}?`, `The safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}. As a taste level, ${h.t('mr')} is medium rare on the chart from ${h.k('cab-done')}, which is below that limit. ${RISK(h)}`],
     ...faqExtra.map(([q, f]) => [q, f(h)]),
   ],
   andre: andre(lenker),
@@ -67,7 +67,7 @@ export const STYKKER = {
     description: (h) => `Flat iron steak is safe at ${h.t('min')} after a rest. Grill times are listed for steaks of ${h.t('oz')}.`,
   }),
   flankstek: side({
-    noun: 'flank steak', name: 'Flank steak', spm: 'What temperature is a medium rare flank steak?', faqExtra: [grillFaq('a flank steak')],
+    noun: 'flank steak', name: 'Flank steak', lead: 'Flank steak is beef, and', spm: 'What temperature is a medium rare flank steak?', faqExtra: [grillFaq('a flank steak')],
     grill: { intro: (h) => `${h.k('bw-grill')} lists flank steak with plate and flank cuts, marinated, at ${h.t('lb')} of meat: ${minutter(h)}.` },
     lenker: [['flat-iron-steak', 'Flat iron steak'], ['ribeye', 'Ribeye']],
     description: (h) => `Flank steak is safe at ${h.t('min')} after a rest. Grill times are listed for steaks of ${h.t('lb')}.`,

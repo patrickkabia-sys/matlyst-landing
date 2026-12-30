@@ -412,7 +412,7 @@ export const TEKST = {
 
   biff: (h, rad) => {
     // CDC's list of higher-risk groups and CDC's wording for whole cuts of beef. No advice of our own.
-    const risk = `${h.k('cdc-choices')} gives ${h.t('kjerne')} as the safer choice for pregnant women, adults 65 and older, children under 5, and people with weakened immune systems.`;
+    const risk = `For whole cuts of beef, ${h.k('cdc-choices')} lists ${h.t('kjerne')}, then a ${h.bruk('hvile')}3-minute rest, as the safer choice for pregnant women, adults 65 and older, children under 5, and people with weakened immune systems.`;
     h.bruk('risk-eldre', 'risk-barn');
     return {
     ord: 'steak',
