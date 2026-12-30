@@ -438,7 +438,7 @@ export const TEKST = {
       ['Doneness: two sources, two answers', h.p(
         `${h.k('cosori')} lists the internal temperature of steak as ${h.t('c-onske')}, depending on preference. ${h.k('fsis-chart')} lists ${h.t('kjerne')} as the minimum for steaks, chops, and roasts, with a rest of at least ${h.t('hvile')}. The two do not match, so both are shown and we do not choose.`,
         `${h.k('cdc-risk')} says: “${rad.tekst['cdc-risk:groups']}”`,
-        `For these groups, this is listed as the safer choice: “${rad.tekst['cdc-choices:safer']}” (${h.k('cdc-choices')})`,
+        `For these groups, this is listed as the safer choice: “${rad.tekst['cdc-choices:safer']}” (${h.k('cdc-choices').replace(/ \((\d{4})\)$/u, ', $1')})`,
       )],
       ['Cuts and temperatures', h.p(
         `${h.k('cosori')} runs all its steaks at ${h.t('c-strip-temp')}, and ${h.k('msu')} runs its steaks at ${h.t('m-filet-temp')}. ${h.k('cosori')} marks steaks for flipping.`,
