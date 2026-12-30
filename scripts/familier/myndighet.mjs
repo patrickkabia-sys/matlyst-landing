@@ -42,15 +42,20 @@ const HELE = {
   },
   da: (k) => `For hele stykker af okse, kalv, svin og lam er stegegraderne fra ${k} smagsråd, ikke sikkerhedsgrænser.`,
 };
-// Samlesidene: årstallene for hele stykker hentes fra sidens egne tabellrader, aldri skrevet for hånd. Flere enn to år skrives som spenn.
-const FUGL_FISK_RAD = /Kylling|Kyckling|Kalkun|Kalkon|\bAnd\b|Andebryst|Laks|Torsk/u;
+// Samlesidene: årstallene for hele stykker hentes fra sidens egne tabellrader, aldri skrevet for hånd.
+// Står kilden uten år i radene, hentes året fra sidens kildeliste. Flere enn to år skrives som spenn.
+const IKKE_KJOTT_RAD = /kylling|kyckling|kalkun|kalkon|andebryst|laks|torsk|kartoffel|(?<!\p{L})æg/iu;
+// «And» bare med stor forbokstav, så ordet «and» i annen tekst ikke treffer.
+const AND_RAD = /\bAnd\b/u;
+const SPENN = { nb: (a, b) => `sider fra ${a} til ${b}`, sv: (a, b) => `sidor från ${a} till ${b}`, da: (a, b) => `sider fra ${a} til ${b}` };
 export function medRadAar(marked, kilder, rik) {
-  const rader = (rik.match(/<tr>.*?<\/tr>/gsu) ?? []).filter((r) => !FUGL_FISK_RAD.test(r) && !r.includes('Ikke oppgitt')).join(' ');
+  const rader = (rik.match(/<tr>.*?<\/tr>/gsu) ?? []).filter((r) => !IKKE_KJOTT_RAD.test(r) && !AND_RAD.test(r)).join(' ');
+  const finn = (tekst, re) => [...new Set([...tekst.matchAll(new RegExp(re, 'gu'))].map((m) => m[1]))].sort();
   return kilder.map((k) => {
-    const aar = [...new Set([...rader.matchAll(new RegExp(`${k} \\((\\d{4})\\)`, 'gu'))].map((m) => m[1]))].sort();
+    let aar = finn(rader, `${k} \\((\\d{4})\\)`);
+    if (!aar.length) aar = finn(rik, `<li>${k}[^<]*<a [^>]*>[^<]*</a> \\((\\d{4})\\)`);
     if (!aar.length) return k;
-    const skrevet = aar.length > 2 ? `${aar[0]} ${marked === 'nb' || marked === 'da' ? 'til' : 'till'} ${aar.at(-1)}` : aar.join(MERKE[marked].og);
-    return `${k} (${skrevet})`;
+    return `${k} (${aar.length > 2 ? SPENN[marked](aar[0], aar.at(-1)) : aar.join(MERKE[marked].og)})`;
   });
 }
 // Kilder som på samlesidene bare har tall for fugl eller egg.

@@ -716,7 +716,7 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/da/stegetid/": {
-  "hash": "f5e14d7c9b126410",
+  "hash": "bbe1a505cdfed981",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/da/stegetid/aeg/": {
@@ -2120,11 +2120,11 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/flank-steak/": {
-  "hash": "dc279d2b19f55541",
+  "hash": "18a7c3464118848b",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/flat-iron-steak/": {
-  "hash": "07ece7f0e7ef2ff4",
+  "hash": "783d63ba17805626",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/ground-beef/": {
@@ -2156,7 +2156,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/ribeye/": {
-  "hash": "f12c47bc95184740",
+  "hash": "ecf25ec0c2a31ca1",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/roast-beef/": {
@@ -2176,15 +2176,15 @@
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/strip-steak/": {
-  "hash": "4804ad84c1cfd3f6",
+  "hash": "cc7040cbfc098689",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/t-bone/": {
-  "hash": "189cfcfff73fafb8",
+  "hash": "5b628d2d08a157be",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/tenderloin/": {
-  "hash": "bd43966a5c478970",
+  "hash": "9752254d341a642f",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/thermometer/": {
@@ -2192,7 +2192,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/tomahawk/": {
-  "hash": "fb5d13d5d9c0d570",
+  "hash": "27f5cb8916f9c6bf",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/turkey/": {
@@ -2200,7 +2200,7 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/wagyu/": {
-  "hash": "e2c502d51aaec6da",
+  "hash": "ebbca6d21d2fa3e3",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/koket/": {
@@ -3428,7 +3428,7 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/kjernetemperatur/": {
-  "hash": "efaa2a44746d03d3",
+  "hash": "fc0ea160a858a414",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/kjernetemperatur/biff/": {
