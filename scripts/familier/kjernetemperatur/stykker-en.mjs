@@ -2,7 +2,10 @@
 // Doneness numbers are industry guidance on how the meat turns out, not safety advice, and the text says so.
 const K = '/en/internal-temperature/';
 const kk = (slug, text) => [`${K}${slug}/`, text];
-const andre = (lenker) => [...lenker.map(([slug, text]) => kk(slug, `${text} internal temperature`)), kk('steak', 'Steak internal temperature: the safe minimum')];
+const andre = (lenker) => [...lenker.map(([slug, text]) => kk(slug, `${text} internal temperature`)), kk('steak', 'Steak temperature')];
+// Higher-risk groups: CDC's list and CDC's own wording for whole cuts of beef. The quotes are in data.en.json. No advice of our own.
+export const RISK = (h) => `For whole cuts of beef, ${h.k('cdc-choices')} lists ${h.t('min')}, then a ${h.n('hvile')}-minute rest, as the safer choice for pregnant women, adults 65 and older, children under 5, and people with weakened immune systems.`;
+export const RISK_BLOCK = (h, p) => ['People at higher risk', p([h.s('risk'), `For these groups, this is listed as the safer choice: ${h.s('risksafe')}`, `The riskier choice in the same table reads: ${h.s('riskraw')}`])];
 const GRADES = [['Rare', 'rare'], ['Medium rare', 'mr'], ['Medium', 'med'], ['Well done', 'well']];
 
 const side = ({ noun: ord, name, spm, extra = [], faqExtra = [], grill, lenker, lead, description }) => (h, { tabell, p }) => ({
@@ -12,8 +15,9 @@ const side = ({ noun: ord, name, spm, extra = [], faqExtra = [], grill, lenker, 
   description: description ? description(h) : `${h.t('min')} and a rest of at least ${h.t('hvile')} is the federal minimum for a ${ord}. Medium rare, a taste level, is ${h.t('mr')} on the Certified Angus Beef chart.`,
   lead: `${lead ?? `${name} is a beef steak, and`} the federal minimum for beef steaks is ${h.t('min')} with a rest of at least ${h.t('hvile')}, according to ${h.k('fs-chart')}. Taste levels from ${h.k('cab-done')}, not safety limits: ${GRADES.map(([n, x]) => `${n.toLowerCase()} ${h.t(x)}`).join(', ')}.`,
   blokker: [
-    ['The safe minimum', p([`For a ${ord}, the instruction from FSIS reads:`, h.s('fsis'), h.s('rest')])],
-    [spm, p([`These are general beef taste levels from ${h.k('cab-done')}, not safety limits. The chart does not list ${ord} separately. For a ${ord} the safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}, so a ${ord} below that is under the USDA recommendation.`])
+    ['People at higher risk', p([`A ${ord} is a whole cut of beef. ${RISK(h)}`])],
+    ['The safe minimum', p([`For a ${ord}, FSIS says:`, h.s('fsis'), h.s('rest')])],
+    [spm, p([`Taste levels, not safety limits. The chart does not list ${ord} separately. For a ${ord} the safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}, so a ${ord} below that is under the USDA recommendation.`])
       + tabell({ tittel: `${name} doneness, Certified Angus Beef`, kolonner: ['Doneness', 'Temperature'], rader: GRADES })
       + h.note('cab-done')],
     ...(grill ? [[`How long to grill ${ord}?`, p([grill.intro(h)]) + (grill.rader ? tabell({ tittel: `Total grill time for ${name.toLowerCase()}`, kolonner: ['Cut and thickness', 'Charcoal', 'Gas'], rader: grill.rader.map(([what, x]) => [`${what}, ${h.t(`${x}tykk`)}`, `${x}kull`, `${x}gass`]) }) : '') + p([`Total ${ord} time from medium rare, which this chart puts at ${h.t('chartmr')}, to medium at ${h.t('chartmed')}. Its ${ord} numbers differ from the Certified Angus Beef names.`, ...(h.rad.tall.notemr ? [`The chart's footnote for its 1 1/2 inch ${ord} row says to take the ${ord} off at ${h.t('notemr')} for medium rare or ${h.t('notemed')} for medium and let it stand ${h.t('stand')}. ${h.t('notemr')} is below the FSIS instruction above, which is ${h.t('min')} before removing meat from the heat.`] : [])]) + h.note('bw-grill')]] : []),
@@ -27,9 +31,9 @@ const side = ({ noun: ord, name, spm, extra = [], faqExtra = [], grill, lenker, 
 });
 
 const minutter = (h) => `over charcoal it takes ${h.t('kull')}, and on a gas grill ${h.t('gass')}`;
-const tider = (hva, del, rader) => ({ rader, intro: (h) => `${AVDELING(h, hva, del)} These are its times by thickness.` });
+const tider = (hva, del, rader) => ({ rader, intro: (h) => `${AVDELING(h, hva, del)}` });
 const AVDELING = (h, hva, del) => `In its chart of beef cuts, ${h.k('bw-grill')} places ${hva} under ${del}.`;
-const grillFaq = (ord, x = '') => [`How long does ${ord} take on the grill?`, (h) => `${h.t(`${x}kull`)} over charcoal and ${h.t(`${x}gass`)} on a gas grill${x ? ` for a piece ${h.t(`${x}tykk`)} thick` : ''}, for medium rare to medium as ${h.k('bw-grill')} defines them.`];
+const grillFaq = (ord, x = '') => [`How long does ${ord} take on the grill?`, (h) => `${h.t(`${x}kull`)} over charcoal and ${h.t(`${x}gass`)} on a gas grill${x ? ` for a piece ${h.t(`${x}tykk`)} thick` : ''}, medium rare to medium, per ${h.k('bw-grill')}.`];
 
 export const STYKKER = {
   ribeye: side({ noun: 'ribeye', name: 'Ribeye', spm: 'What temperature is a medium rare ribeye?', grill: tider('ribeye', 'the rib section, with separate rows for bone-in and boneless', [['Bone-in', 'b34'], ['Bone-in', 'b1'], ['Bone-in', 'b15'], ['Boneless', 'u34'], ['Boneless', 'u1'], ['Boneless', 'u15']]), faqExtra: [grillFaq('a boneless ribeye', 'u1'), grillFaq('a bone-in ribeye', 'b1')], lenker: [['tomahawk', 'Tomahawk'], ['strip-steak', 'Strip steak']] }),

@@ -134,6 +134,20 @@
       "aar": 2017,
       "adresse": "https://www.beefitswhatsfordinner.com/Media/BIWFD/Docs/confident_cooking_grilling_guidelines_optimized.pdf",
       "hentet": "2026-12-28"
+    },
+    "cdc-risk": {
+      "navn": "People at Increased Risk for Food Poisoning",
+      "utgiver": "CDC",
+      "aar": 2025,
+      "adresse": "https://www.cdc.gov/food-safety/risk-factors/index.html",
+      "hentet": "2026-12-30"
+    },
+    "cdc-choices": {
+      "navn": "Safer Food Choices",
+      "utgiver": "CDC",
+      "aar": 2025,
+      "adresse": "https://www.cdc.gov/food-safety/foods/safer-food-choices.html",
+      "hentet": "2026-12-30"
     }
   },
   "rader": [
@@ -390,7 +404,7 @@
       "navn": "Steak",
       "status": "kontrollert",
       "kontrollert": "2026-11-21",
-      "oppdatert": "2026-11-21",
+      "oppdatert": "2026-12-30",
       "tall": {
         "min": {
           "verdi": 145,
@@ -427,7 +441,10 @@
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
         "pink": "fsis-done|A consumer would not be able to determine if a roast that was pink in the center had reached the safe temperature of 145 °F without a food thermometer.",
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
-        "varies": "fsis-beef|Remember that appliances and outdoor grills can vary in heat."
+        "varies": "fsis-beef|Remember that appliances and outdoor grills can vary in heat.",
+        "risk": "cdc-risk|Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women.",
+        "risksafe": "cdc-choices|Whole cuts of beef, veal, lamb, and pork cooked to 145°F (then allow the meat to rest for 3 minutes before carving or eating)",
+        "riskraw": "cdc-choices|Raw or undercooked poultry or meat"
       }
     },
     {
@@ -436,7 +453,7 @@
       "navn": "Roast beef",
       "status": "kontrollert",
       "kontrollert": "2026-11-21",
-      "oppdatert": "2026-11-21",
+      "oppdatert": "2026-12-30",
       "tall": {
         "min": {
           "verdi": 145,
@@ -472,7 +489,10 @@
       "tekst": {
         "lean": "fsis-holiday|Beef and veal are leaner these days so overcooking them will dry the meat.",
         "tool": "fsis-holiday|Whatever the choice, have a food thermometer on hand to determine when the meat has reached a safe temperature.",
-        "rest": "fsis-holiday|For safety and quality, allow meat to rest for at least three minutes before carving or consuming."
+        "rest": "fsis-holiday|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
+        "risk": "cdc-risk|Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women.",
+        "risksafe": "cdc-choices|Whole cuts of beef, veal, lamb, and pork cooked to 145°F (then allow the meat to rest for 3 minutes before carving or eating)",
+        "riskraw": "cdc-choices|Raw or undercooked poultry or meat"
       }
     },
     {
@@ -903,7 +923,7 @@
       "navn": "Ribeye",
       "status": "kontrollert",
       "kontrollert": "2026-12-28",
-      "oppdatert": "2026-12-28",
+      "oppdatert": "2026-12-30",
       "tall": {
         "min": {
           "verdi": 145,
@@ -1161,7 +1181,9 @@
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source.",
+        "risk": "cdc-risk|Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women.",
+        "risksafe": "cdc-choices|Whole cuts of beef, veal, lamb, and pork cooked to 145°F (then allow the meat to rest for 3 minutes before carving or eating)"
       }
     },
     {
@@ -1170,7 +1192,7 @@
       "navn": "T-bone and porterhouse",
       "status": "kontrollert",
       "kontrollert": "2026-12-28",
-      "oppdatert": "2026-12-28",
+      "oppdatert": "2026-12-30",
       "tall": {
         "min": {
           "verdi": 145,
@@ -1338,7 +1360,9 @@
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source.",
+        "risk": "cdc-risk|Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women.",
+        "risksafe": "cdc-choices|Whole cuts of beef, veal, lamb, and pork cooked to 145°F (then allow the meat to rest for 3 minutes before carving or eating)"
       }
     },
     {
@@ -1347,7 +1371,7 @@
       "navn": "Tomahawk",
       "status": "kontrollert",
       "kontrollert": "2026-12-28",
-      "oppdatert": "2026-12-28",
+      "oppdatert": "2026-12-30",
       "tall": {
         "min": {
           "verdi": 145,
@@ -1395,7 +1419,9 @@
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "pink": "fsis-done|A consumer would not be able to determine if a roast that was pink in the center had reached the safe temperature of 145 °F without a food thermometer.",
-        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source.",
+        "risk": "cdc-risk|Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women.",
+        "risksafe": "cdc-choices|Whole cuts of beef, veal, lamb, and pork cooked to 145°F (then allow the meat to rest for 3 minutes before carving or eating)"
       }
     },
     {
@@ -1404,7 +1430,7 @@
       "navn": "Beef tenderloin steak",
       "status": "kontrollert",
       "kontrollert": "2026-12-28",
-      "oppdatert": "2026-12-28",
+      "oppdatert": "2026-12-30",
       "tall": {
         "min": {
           "verdi": 145,
@@ -1572,7 +1598,9 @@
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source.",
+        "risk": "cdc-risk|Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women.",
+        "risksafe": "cdc-choices|Whole cuts of beef, veal, lamb, and pork cooked to 145°F (then allow the meat to rest for 3 minutes before carving or eating)"
       }
     },
     {
@@ -1581,7 +1609,7 @@
       "navn": "Strip steak",
       "status": "kontrollert",
       "kontrollert": "2026-12-28",
-      "oppdatert": "2026-12-28",
+      "oppdatert": "2026-12-30",
       "tall": {
         "min": {
           "verdi": 145,
@@ -1701,7 +1729,9 @@
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source.",
+        "risk": "cdc-risk|Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women.",
+        "risksafe": "cdc-choices|Whole cuts of beef, veal, lamb, and pork cooked to 145°F (then allow the meat to rest for 3 minutes before carving or eating)"
       }
     },
     {
@@ -1710,7 +1740,7 @@
       "navn": "Flat iron steak",
       "status": "kontrollert",
       "kontrollert": "2026-12-28",
-      "oppdatert": "2026-12-28",
+      "oppdatert": "2026-12-30",
       "tall": {
         "min": {
           "verdi": 145,
@@ -1800,7 +1830,9 @@
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source.",
+        "risk": "cdc-risk|Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women.",
+        "risksafe": "cdc-choices|Whole cuts of beef, veal, lamb, and pork cooked to 145°F (then allow the meat to rest for 3 minutes before carving or eating)"
       }
     },
     {
@@ -1809,7 +1841,7 @@
       "navn": "Flank steak",
       "status": "kontrollert",
       "kontrollert": "2026-12-28",
-      "oppdatert": "2026-12-28",
+      "oppdatert": "2026-12-30",
       "tall": {
         "min": {
           "verdi": 145,
@@ -1905,7 +1937,9 @@
       "tekst": {
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
-        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source.",
+        "risk": "cdc-risk|Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women.",
+        "risksafe": "cdc-choices|Whole cuts of beef, veal, lamb, and pork cooked to 145°F (then allow the meat to rest for 3 minutes before carving or eating)"
       }
     },
     {
@@ -1914,7 +1948,7 @@
       "navn": "Wagyu",
       "status": "kontrollert",
       "kontrollert": "2026-12-28",
-      "oppdatert": "2026-12-28",
+      "oppdatert": "2026-12-30",
       "tall": {
         "min": {
           "verdi": 145,
@@ -1963,7 +1997,9 @@
         "rest": "fsis-beef|For safety and quality, allow meat to rest for at least three minutes before carving or consuming.",
         "higher": "fsis-beef|For reasons of personal preference, consumers may choose to cook meat to higher temperatures.",
         "varies": "fsis-beef|Remember that appliances and outdoor grills can vary in heat.",
-        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source."
+        "fsis": "fsis-beef|Cook all raw beef steaks and roasts to a minimum internal temperature of 145 degree F (62.8 degree C) as measured with a food thermometer before removing meat from the heat source.",
+        "risk": "cdc-risk|Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women.",
+        "risksafe": "cdc-choices|Whole cuts of beef, veal, lamb, and pork cooked to 145°F (then allow the meat to rest for 3 minutes before carving or eating)"
       }
     }
   ]

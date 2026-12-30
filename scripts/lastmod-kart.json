@@ -472,8 +472,8 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/da/kernetemperatur/": {
-  "hash": "194e4a3de79cf3c4",
-  "dato": "2026-12-29"
+  "hash": "d9099c7d74739ea8",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/da/kernetemperatur/and/": {
   "hash": "3a39e1ab5b8a342d",
@@ -700,7 +700,7 @@
   "dato": "2026-11-19"
  },
  "https://matlyst-app.no/da/privatliv/": {
-  "hash": "f2871e39d18c7cde",
+  "hash": "41815c7efec83080",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/da/skift-fra-paprika/": {
@@ -1608,8 +1608,8 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/en/air-fryer/": {
-  "hash": "e643ece62ee1aa70",
-  "dato": "2026-12-28"
+  "hash": "361ecac7dac00529",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/air-fryer/bacon/": {
   "hash": "14d092bb7e9bb586",
@@ -1672,8 +1672,8 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/air-fryer/steak/": {
-  "hash": "acebbbf9900a304c",
-  "dato": "2026-12-28"
+  "hash": "89bfe289c889c62e",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/air-fryer/vegetables/": {
   "hash": "180d211ee9159316",
@@ -2108,8 +2108,8 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/en/internal-temperature/": {
-  "hash": "058296f53d2b348d",
-  "dato": "2026-12-28"
+  "hash": "d6cee4538cf005c9",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/chicken/": {
   "hash": "8ca0bcbd7e4c2c86",
@@ -2120,12 +2120,12 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/flank-steak/": {
-  "hash": "d01c574a7514fe99",
-  "dato": "2026-12-28"
+  "hash": "18a7c3464118848b",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/flat-iron-steak/": {
-  "hash": "6a66073050ac94f1",
-  "dato": "2026-12-28"
+  "hash": "783d63ba17805626",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/ground-beef/": {
   "hash": "98201da94996663b",
@@ -2156,12 +2156,12 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/ribeye/": {
-  "hash": "48925d63f844662b",
-  "dato": "2026-12-28"
+  "hash": "ecf25ec0c2a31ca1",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/roast-beef/": {
-  "hash": "6d02c92a686aef1c",
-  "dato": "2026-12-28"
+  "hash": "e6e97a8f8409d414",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/salmon/": {
   "hash": "b4a941ff2e6ee599",
@@ -2172,36 +2172,36 @@
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/steak/": {
-  "hash": "0f2a8c77ceaa4086",
-  "dato": "2026-12-28"
+  "hash": "3e1a08c226de0b8d",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/strip-steak/": {
-  "hash": "9ee5155c4b9c88bc",
-  "dato": "2026-12-28"
+  "hash": "cc7040cbfc098689",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/t-bone/": {
-  "hash": "df7644b927423817",
-  "dato": "2026-12-28"
+  "hash": "5b628d2d08a157be",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/tenderloin/": {
-  "hash": "5204e537901f45e1",
-  "dato": "2026-12-28"
+  "hash": "9752254d341a642f",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/thermometer/": {
   "hash": "c8d96b709bbb0957",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/tomahawk/": {
-  "hash": "d2c91b260b4b7121",
-  "dato": "2026-12-28"
+  "hash": "27f5cb8916f9c6bf",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/internal-temperature/turkey/": {
   "hash": "b736db751a19c600",
   "dato": "2026-12-28"
  },
  "https://matlyst-app.no/en/internal-temperature/wagyu/": {
-  "hash": "0ae4304258ae20f2",
-  "dato": "2026-12-28"
+  "hash": "ebbca6d21d2fa3e3",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/koket/": {
   "hash": "2e21e57692a28094",
@@ -2228,7 +2228,7 @@
   "dato": "2026-11-22"
  },
  "https://matlyst-app.no/en/privacy/": {
-  "hash": "e550a46e56530ff8",
+  "hash": "9f3e34d41dc70969",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/en/recipe-book-app/": {
@@ -3644,7 +3644,7 @@
   "dato": "2026-11-21"
  },
  "https://matlyst-app.no/personvern.html": {
-  "hash": "f2bf41a1f84c7923",
+  "hash": "2e81cb86f4a4b0b9",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/skapere/": {
@@ -4064,8 +4064,8 @@
   "dato": "2026-12-16"
  },
  "https://matlyst-app.no/sv/innertemperatur/": {
-  "hash": "f66844c49954db01",
-  "dato": "2026-12-29"
+  "hash": "d6bf165fa57432bf",
+  "dato": "2026-12-30"
  },
  "https://matlyst-app.no/sv/innertemperatur/entrecote/": {
   "hash": "8f4245c645e050c0",
@@ -4128,7 +4128,7 @@
   "dato": "2026-12-29"
  },
  "https://matlyst-app.no/sv/integritet/": {
-  "hash": "5ebb1169fe8d4265",
+  "hash": "444ce3886663874b",
   "dato": "2026-12-30"
  },
  "https://matlyst-app.no/sv/julbord/": {

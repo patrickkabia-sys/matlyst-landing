@@ -317,7 +317,7 @@ export function nav({ rader, sti, h, p, esc }) {
     title: 'Kernetemperatur: tabel for kød og fjerkræ med kilder',
     h1: 'Kernetemperatur for kød og fjerkræ',
     description: 'Kernetemperatur for kylling, kalkun, svin, okse, lam, kalv og hakket kød. Tal fra Fødevarestyrelsen, Madens Verden og Landbrug & Fødevarer, med kilde på hvert tal.',
-    lead: `Kernetemperaturen er temperaturen midt i kødet. Madens Verden skriver, at fjerkræ og hakket kød bør gennemsteges til mindst ${kylling.t('min75')}. Hvert tal på siderne her står hos en navngiven kilde med årstal.`,
+    lead: `Kernetemperaturen er temperaturen midt i kødet. ${kylling.k('mv-kerne')} skriver, at fjerkræ og hakket kød bør gennemsteges til mindst ${kylling.t('min75')}. Hvert tal på siderne her står hos en navngiven kilde med årstal.`,
     rik: [
       `<h2>Det siger kilderne</h2>${p([
         `${deig.k('fvst-varm')} skriver: ${deig.s('bakterier', { med: false })} Styrelsen skriver også, at hakkebøffen er helt gennemstegt ved en kernetemperatur på minimum ${deig.t('fvst')}.`,
@@ -331,7 +331,7 @@ export function nav({ rader, sti, h, p, esc }) {
     faqTittel: 'Spørgsmål om kernetemperatur',
     faq: [
       ['Hvad er kernetemperatur?', 'Kernetemperaturen er temperaturen midt i kødet, målt med et stegetermometer. ' + `${kylling.k('mv-kerne')} skriver: ${kylling.s('maal', { med: false })}`],
-      ['Hvilken temperatur skal hakket kød og fjerkræ have?', `${kylling.k('mv-kerne')} skriver, at de bør gennemsteges til mindst ${kylling.t('min75')}.`],
+      ['Hvilken temperatur skal hakket kød og fjerkræ have?', `${deig.k('fvst-varm')} skriver, at hakkebøffen er helt gennemstegt ved en kernetemperatur på minimum ${deig.t('fvst')}, og at fjerkræ bør være helt gennemstegt. ${kylling.k('mv-kerne')} skriver mindst ${kylling.t('min75')} for fjerkræ og hakket kød.`],
     ],
   };
 }

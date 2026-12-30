@@ -16,7 +16,7 @@ const ff = (slug, text) => [`${FREEZE}${slug}/`, text];
 const MEASURE = ['thermometer', 'How to use a food thermometer'];
 const TERMO = kk(...MEASURE);
 
-import { OVERSIKT_STYKKER, STYKKER } from './stykker-en.mjs';
+import { OVERSIKT_STYKKER, RISK, RISK_BLOCK, STYKKER } from './stykker-en.mjs';
 
 export const TEKST = {
   ...STYKKER,
@@ -189,13 +189,14 @@ export const TEKST = {
     title: 'Steak internal temperature: the safe minimum',
     h1: 'What internal temperature is steak done?',
     description: `A beef steak is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov.`,
-    lead: `A beef steak is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov. ${h.k('fsis-chart')} gives the same number. The federal sources do not give temperatures for rare or medium rare.`,
+    lead: `A beef steak is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov. ${h.k('fsis-chart')} gives the same number. The federal sources do not give temperatures for rare or medium rare. ${RISK(h)}`,
     blokker: [
       ['The minimum', p([
         `${h.k('fs-chart')} lists ${h.t('min')} for steaks, roasts, and chops of beef, bison, veal, goat, and lamb, with a rest time of ${h.t('hvile')}.`,
         `${h.k('fsis-chart')} lists ${h.t('fsis')} and a rest of at least ${h.t('hvile')} for beef, pork, veal, and lamb steaks, chops, and roasts.`,
         `${h.k('fsis-beef')} words it for beef: ${h.s('rest')}`,
       ])],
+      RISK_BLOCK(h, p),
       ['Going higher is your call', p([h.s('higher'), `That is the only guidance the federal sources give on doneness beyond the minimum. Industry doneness numbers are on the pages for single cuts, such as <a href="${K}ribeye/">ribeye</a>.`])],
       ['A pink center', p([h.s('pink')])],
       ['Grills and ovens vary', p([h.s('varies')])],
@@ -207,7 +208,7 @@ export const TEKST = {
     ],
     faq: [
       ['What temperature is a steak safe at?', `${h.t('min')} with a rest of ${h.t('hvile')}, per ${h.k('fs-chart')}.`],
-      ['Is a medium rare steak safe?', `The federal sources give one minimum, ${h.t('min')}, and say consumers may choose to cook meat to higher temperatures for reasons of personal preference. They give no temperature for medium rare.`],
+      ['Is a medium rare steak safe?', `The federal sources give one minimum, ${h.t('min')}, and say consumers may choose to cook meat to higher temperatures for reasons of personal preference. They give no temperature for medium rare. ${RISK(h)}`],
       ['Do I have to let a steak rest?', `${h.k('fs-chart')} lists a rest time of ${h.t('hvile')} for steaks, roasts, and chops.`],
     ],
     soster: kk('roast-beef', 'Roast beef internal temperature'),
@@ -219,13 +220,14 @@ export const TEKST = {
     title: 'Roast beef internal temperature: the safe minimum',
     h1: 'What internal temperature is a beef roast done?',
     description: `A raw beef roast is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov. Plus oven temperature and leaner beef.`,
-    lead: `A raw beef roast is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov. ${h.k('fsis-holiday')} words it for holiday roasts and says to have a thermometer on hand.`,
+    lead: `A raw beef roast is safe at ${h.t('min')} after a rest of at least ${h.t('hvile')}, according to FoodSafety.gov. ${h.k('fsis-holiday')} words it for holiday roasts and says to have a thermometer on hand. ${RISK(h)}`,
     blokker: [
       ['The minimum for roasts', p([
         `${h.k('fs-chart')} lists ${h.t('min')} for beef steaks, roasts, and chops, with a rest time of ${h.t('hvile')}.`,
         `${h.k('fsis-holiday')} says: ${h.s('rest')}`,
         `The same page words the beef rule this way: cook all raw beef and veal steaks, roasts, and chops to a minimum internal temperature of ${h.t('holiday')}, as measured with a food thermometer, before removing the meat from the heat source.`,
       ])],
+      RISK_BLOCK(h, p),
       ['Use a thermometer on special roasts', p([h.s('tool'), h.s('lean')])],
       ['Oven temperature', p([`${h.k('fsis-holiday')} recommends ${h.t('ovn')} for roasting tender meats, to keep the meat tender and cut shrinkage. It also says USDA does not recommend an oven below ${h.t('lav')} for meat and poultry, because the food could stay in the danger zone too long.`])],
       ['The numbers in one table', tabell({

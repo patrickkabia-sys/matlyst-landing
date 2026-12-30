@@ -410,13 +410,17 @@ export const TEKST = {
     les: [L('steak', 'Steak in the air fryer'), L('burgers', 'Burgers in the air fryer')],
   }),
 
-  biff: (h) => ({
+  biff: (h, rad) => {
+    // CDC's list of higher-risk groups and CDC's wording for whole cuts of beef. No advice of our own.
+    const risk = `For whole cuts of beef, ${h.k('cdc-choices')} lists ${h.t('kjerne')}, then a ${h.bruk('hvile')}3-minute rest, as the safer choice for pregnant women, adults 65 and older, children under 5, and people with weakened immune systems.`;
+    h.bruk('risk-eldre', 'risk-barn');
+    return {
     ord: 'steak',
     title: 'Air fryer steak: time and temperature',
     h1: 'Air fryer steak: time and temperature',
     description: `${h.k('cosori')} lists a one-inch strip steak at ${h.t('c-strip-temp')} for ${h.t('c-strip-tid')}. Four sources side by side, and the USDA minimum of ${h.t('kjerne')}.`,
     lead: 'Steak times depend on the cut and on how done you want it. The sources even disagree on the doneness temperature: Cosori lists a range, and the USDA lists one number.',
-    svar: `${h.k('cosori')} lists a one-inch strip steak at ${h.t('c-strip-temp')} for ${h.t('c-strip-tid')}. ${h.k('kitchenaid')} says ${h.t('k-temp')} for ${h.t('k-tid')} for medium. ${SVAR_ADVARSEL} ${h.k('fsis-chart')} sets the safe minimum for steaks at ${h.t('kjerne')}, with a rest of at least ${h.t('hvile')}.${STARTPUNKT(h)}`,
+    svar: `${h.k('cosori')} lists a one-inch strip steak at ${h.t('c-strip-temp')} for ${h.t('c-strip-tid')}. ${h.k('kitchenaid')} says ${h.t('k-temp')} for ${h.t('k-tid')} for medium. ${SVAR_ADVARSEL} ${h.k('fsis-chart')} sets the safe minimum for steaks at ${h.t('kjerne')}, with a rest of at least ${h.t('hvile')}. ${risk}${STARTPUNKT(h)}`,
     tabell: {
       tittel: 'Steak times from four sources', intro: 'Each row is one source and one cut.', kolonner: ['Source', 'Cut', 'Temperature', 'Time'],
       rader: [
@@ -433,6 +437,8 @@ export const TEKST = {
     avsnitt: [
       ['Doneness: two sources, two answers', h.p(
         `${h.k('cosori')} lists the internal temperature of steak as ${h.t('c-onske')}, depending on preference. ${h.k('fsis-chart')} lists ${h.t('kjerne')} as the minimum for steaks, chops, and roasts, with a rest of at least ${h.t('hvile')}. The two do not match, so both are shown and we do not choose.`,
+        `${h.k('cdc-risk')} says: “${rad.tekst['cdc-risk:groups']}”`,
+        `For these groups, this is listed as the safer choice: “${rad.tekst['cdc-choices:safer']}” (${h.k('cdc-choices').replace(/ \((\d{4})\)$/u, ', $1')})`,
       )],
       ['Cuts and temperatures', h.p(
         `${h.k('cosori')} runs all its steaks at ${h.t('c-strip-temp')}, and ${h.k('msu')} runs its steaks at ${h.t('m-filet-temp')}. ${h.k('cosori')} marks steaks for flipping.`,
@@ -443,10 +449,11 @@ export const TEKST = {
     faq: [
       ['How long does steak take in the air fryer?', `For a one-inch strip, ${h.k('cosori')} says ${h.t('c-strip-tid')}. ${h.k('kitchenaid')} says ${h.t('k-tid')} for medium.`],
       ['Do I flip steak?', `${h.k('cosori')} marks all its steaks for flipping.`],
-      ['What temperature is steak done at?', `${h.k('fsis-chart')} says ${h.t('kjerne')}, with a rest. ${h.k('cosori')} lists ${h.t('c-onske')} depending on preference.`],
+      ['What temperature is steak done at?', `${h.k('fsis-chart')} says ${h.t('kjerne')}, with a rest. ${h.k('cosori')} lists ${h.t('c-onske')} depending on preference. ${risk}`],
     ],
     les: [L('pork-chops', 'Pork chops in the air fryer'), L('burgers', 'Burgers in the air fryer')],
-  }),
+  };
+  },
 
   // ---------------------------------------------------------------- vegetables and frozen
   gronnsaker: (h) => ({

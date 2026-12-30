@@ -184,9 +184,11 @@ export function nav({ data, rader, sti, h, p, esc }) {
     title: 'Innertemperatur för kött och fågel, med källor',
     h1: 'Innertemperatur för kött och fågel',
     description: 'Innertemperatur för kyckling, kalkon, köttfärs, griskött, nötkött och lamm. Siffror från Svensk Fågel, Svenskt Kött och Livsmedelsverket, med källa på varje siffra.',
-    lead: `Siffrorna på de här sidorna kommer från svenska källor. Svensk Fågel anger till exempel ${kyl.t('hel')} för hel kyckling intill benet och ${kyl.t('filet')} för filé. Hittar vi ingen siffra, skriver vi det.`,
+    lead: `Siffrorna på de här sidorna kommer från svenska källor. ${kyl.k('sfsakra')} anger till exempel ${kyl.t('hel')} för hel kyckling intill benet och ${kyl.t('filet')} för filé. Hittar vi ingen siffra, skriver vi det.`,
     rik: [
       `<h2>Det här säger källorna</h2>${p([
+        `Om kyckling: ${kyl.s('genomstek')}`,
+        `Köttfärs är genomstekt när den har nått ${fars.t('lv')}, enligt ${fars.k('kottfars')}.`,
         `${kyl.k('sfsakra')} anger ${kyl.t('hel')} intill benet för hel kyckling och ${kyl.t('filet')} för kycklingfilé och lårfilé.`,
         `${fars.k('sktemp')} anger att köttfärs ska vara genomstekt, till ${fars.t('fars')} innertemperatur.`,
       ])}`,
@@ -196,8 +198,8 @@ export function nav({ data, rader, sti, h, p, esc }) {
     ].join('\n'),
     faqTittel: 'Frågor om innertemperatur',
     faq: [
-      ['Vilken innertemperatur ska kyckling ha?', `${kyl.k('sfsakra')} anger ${kyl.t('hel')} intill benet för hel kyckling och ${kyl.t('filet')} för filé och lårfilé.`],
-      ['Vilken innertemperatur ska köttfärs ha?', `${fars.k('sktemp')} anger ${fars.t('fars')}.`],
+      ['Vilken innertemperatur ska kyckling ha?', `Genomstek alltid kyckling, skriver ${kyl.k('campy')}. ${kyl.k('sfsakra')} anger ${kyl.t('hel')} intill benet för hel kyckling och ${kyl.t('filet')} för filé och lårfilé.`],
+      ['Vilken innertemperatur ska köttfärs ha?', `Köttfärs är genomstekt när den har nått ${fars.t('lv')}, enligt ${fars.k('kottfars')}. ${fars.k('sktemp')} anger ${fars.t('fars')}.`],
     ],
   };
 }
