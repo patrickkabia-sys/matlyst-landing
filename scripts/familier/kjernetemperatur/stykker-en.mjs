@@ -8,13 +8,14 @@ export const RISK = (h) => `For whole cuts of beef, ${h.k('cdc-choices')} lists 
 export const RISK_BLOCK = (h, p) => ['People at higher risk', p([h.s('risk'), `For these groups, this is listed as the safer choice: ${h.s('risksafe')}`, `The riskier choice in the same table reads: ${h.s('riskraw')}`])];
 const GRADES = [['Rare', 'rare'], ['Medium rare', 'mr'], ['Medium', 'med'], ['Well done', 'well']];
 
-const side = ({ noun: ord, name, spm, extra = [], faqExtra = [], grill, lenker, description }) => (h, { tabell, p }) => ({
+const side = ({ noun: ord, name, spm, extra = [], faqExtra = [], grill, lenker, lead, description }) => (h, { tabell, p }) => ({
   ord,
   title: `${name} internal temperature`,
   h1: `What internal temperature should a ${ord} reach?`,
   description: description ? description(h) : `${h.t('min')} and a rest of at least ${h.t('hvile')} is the federal minimum for a ${ord}. Medium rare, a taste level, is ${h.t('mr')} on the Certified Angus Beef chart.`,
-  lead: `For a ${ord}, the federal minimum for beef steaks is ${h.t('min')} with a rest of at least ${h.t('hvile')}, according to ${h.k('fs-chart')}. ${RISK(h)} Taste levels from ${h.k('cab-done')}, not safety limits: ${GRADES.map(([n, x]) => `${n.toLowerCase()} ${h.t(x)}`).join(', ')}.`,
+  lead: `${lead ?? `${name} is a beef steak, and`} the federal minimum for beef steaks is ${h.t('min')} with a rest of at least ${h.t('hvile')}, according to ${h.k('fs-chart')}. Taste levels from ${h.k('cab-done')}, not safety limits: ${GRADES.map(([n, x]) => `${n.toLowerCase()} ${h.t(x)}`).join(', ')}.`,
   blokker: [
+    ['People at higher risk', p([`A ${ord} is a whole cut of beef. ${RISK(h)}`])],
     ['The safe minimum', p([`For a ${ord}, the instruction from FSIS reads:`, h.s('fsis'), h.s('rest')])],
     [spm, p([`These are general beef taste levels from ${h.k('cab-done')}, not safety limits. The chart does not list ${ord} separately. For a ${ord} the safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}, so a ${ord} below that is under the USDA recommendation.`])
       + tabell({ tittel: `${name} doneness, Certified Angus Beef`, kolonner: ['Doneness', 'Temperature'], rader: GRADES })
@@ -23,7 +24,7 @@ const side = ({ noun: ord, name, spm, extra = [], faqExtra = [], grill, lenker, 
     ...extra.map(([t, f]) => [t, p(f(h))]),
   ],
   faq: [
-    [`What temperature is a medium rare ${ord}?`, `The safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}. As a taste level, ${h.t('mr')} is medium rare on the chart from ${h.k('cab-done')}, which is below that limit. ${RISK(h)}`],
+    [`What temperature is a medium rare ${ord}?`, `The safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}. As a taste level, ${h.t('mr')} is medium rare on the chart from ${h.k('cab-done')}, which is below that limit. A ${ord} is a whole cut of beef. ${RISK(h)}`],
     ...faqExtra.map(([q, f]) => [q, f(h)]),
   ],
   andre: andre(lenker),
@@ -38,11 +39,11 @@ export const STYKKER = {
   ribeye: side({ noun: 'ribeye', name: 'Ribeye', spm: 'What temperature is a medium rare ribeye?', grill: tider('ribeye', 'the rib section, with separate rows for bone-in and boneless', [['Bone-in', 'b34'], ['Bone-in', 'b1'], ['Bone-in', 'b15'], ['Boneless', 'u34'], ['Boneless', 'u1'], ['Boneless', 'u15']]), faqExtra: [grillFaq('a boneless ribeye', 'u1'), grillFaq('a bone-in ribeye', 'b1')], lenker: [['tomahawk', 'Tomahawk'], ['strip-steak', 'Strip steak']] }),
   't-bone': side({
     noun: 'T-bone', name: 'T-bone and porterhouse', spm: 'When is a T-bone done?', grill: tider('porterhouse and T-bone', 'the loin, in one shared row for the two names', [['Porterhouse or T-bone', 'g34'], ['Porterhouse or T-bone', 'g1'], ['Porterhouse or T-bone', 'g15']]), faqExtra: [grillFaq('a porterhouse', 'g1')],
-    lenker: [['tenderloin', 'Tenderloin steak'], ['strip-steak', 'Strip steak']],
+    lead: 'T-bone and porterhouse are beef steaks, and', lenker: [['tenderloin', 'Tenderloin steak'], ['strip-steak', 'Strip steak']],
     description: (h) => `${h.t('min')} and a rest is the federal minimum for T-bone and porterhouse. Grill times by thickness from the beef industry chart.`,
   }),
   tomahawk: side({
-    noun: 'tomahawk', name: 'Tomahawk', spm: 'What temperature is a medium rare tomahawk?', 
+    noun: 'tomahawk', name: 'Tomahawk', spm: 'What temperature is a medium rare tomahawk?', lead: 'A tomahawk is a whole cut of beef with the bone in, and',
     extra: [
       ['Can you judge a tomahawk by its color?', (h) => [h.s('pink')]],
       ['What we did not find for tomahawk', (h) => [`We did not find a source that gives a temperature or a grill time under the name tomahawk. The beef industry chart from ${h.k('bw-grill')} has rows for bone-in ribeye, but the page we read does not say that they cover a tomahawk. Those rows are on the <a href="${K}ribeye/">ribeye page</a>.`]],
@@ -73,7 +74,7 @@ export const STYKKER = {
     description: (h) => `Flank steak is safe at ${h.t('min')} after a rest. Grill times are listed for steaks of ${h.t('lb')}.`,
   }),
   wagyu: side({
-    noun: 'wagyu steak', name: 'Wagyu steak', spm: 'What temperature is medium rare wagyu?', 
+    noun: 'wagyu steak', name: 'Wagyu steak', spm: 'What temperature is medium rare wagyu?', lead: 'Wagyu is beef, and',
     extra: [
       ['Going above the minimum', (h) => [h.s('higher'), h.s('varies')]],
       ['What we did not find for wagyu', (h) => [`Wagyu names the kind of cattle, not a single cut. We did not find a federal or industry page that gives wagyu its own doneness numbers, so this page shows the numbers for beef.`, `If your wagyu steak is a ribeye or a strip, the pages for <a href="${K}ribeye/">ribeye</a> and <a href="${K}strip-steak/">strip steak</a> list grill times by thickness. Those times are not measured for wagyu.`]],
