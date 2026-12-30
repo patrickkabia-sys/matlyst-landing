@@ -137,7 +137,7 @@ export const SNUDD = {
   'sv/hur-mycket-per-person/sallad/': 'Räkna 125 till 200 g potatissallad per person, enligt Arla.',
   'sv/hur-mycket-per-person/svin/': 'Till 4 personer räknas 600 g fläskfilé, 800 g karré med ben eller 600 g bog utan ben, enligt Svenskt Kött.',
   'sv/innertemperatur/kalkon/': 'Kalkonen är klar när saften från lårköttet är genomskinlig och innertemperaturen har nått 70 °C, enligt Svensk Fågel (2024).',
-  'sv/innertemperatur/kyckling/': 'Hel kyckling ska ha 80 °C intill benet och kycklingfilé och kycklinglårfilé 70 °C, enligt Svensk Fågel.',
+  'sv/innertemperatur/kyckling/': 'Hel kyckling ska ha 80 °C intill benet och kycklingfilé och kycklinglårfilé 70 °C, enligt Svensk Fågel (2024).',
   'sv/innertemperatur/vila/': 'Innertemperaturen stiger några grader medan köttet vilar, enligt Svenskt Kött (2023).',
   'sv/tillagningstid/flaskstek/': 'Alla fyra fläskstekarna tillagas i 150 °C, enligt Svenskt Kött.',
   'sv/tillagningstid/julskinka/': 'Julskinkan tar 45 till 75 minuter per kilo, beroende på form och storlek, enligt Svenskt Kött (2025).',

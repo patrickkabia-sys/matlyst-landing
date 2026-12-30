@@ -17,7 +17,7 @@ export const TEKST = {
     ord: 'kyckling',
     title: 'Innertemperatur kyckling: hel kyckling och filé',
     h1: 'Innertemperatur kyckling',
-    description: `Svensk Fågel (2024): ${h.t('hel')} intill benet för hel kyckling och ${h.t('filet')} för kycklingfilé och lårfilé. Så säger källan, med Livsmedelsverkets råd om genomstekning.`,
+    description: `Svensk Fågel (2024): ${h.t('hel')} intill benet för hel kyckling och ${h.t('filet')} för kycklingfilé och lårfilé. Med Livsmedelsverkets råd om genomstekning.`,
     lead: `Svensk Fågel anger ${h.t('hel')} intill benet för hel kyckling och ${h.t('filet')} för kycklingfilé och kycklinglårfilé. Alla bakterier, även campylobacter, dör vid minst ${h.t('lag')}.`,
     kilder: [
       `Om att mäta: ${h.s('termometer')}`,
@@ -31,7 +31,7 @@ export const TEKST = {
     ],
     tabell: { tittel: 'Innertemperatur enligt Svensk Fågel', kilde: 'sfdelar', intro: `${h.k('sfdelar')} anger de här temperaturerna:`, kolonner: ['Del', 'Innertemperatur'], rader: [['Hel kyckling, ben, lår och klubba', 'delar'], ['Bröstfilé och lårfilé', 'brost']], etter: [`${h.k('sfsakra')} anger att alla bakterier dör vid minst ${h.t('lag')}.`] },
     faq: [
-      ['Vilken innertemperatur ska kyckling ha?', `${h.k('sfsakra')} anger ${h.t('hel')} intill benet för hel kyckling och ${h.t('filet')} för filé och lårfilé.`],
+      ['Vilken innertemperatur ska kyckling ha?', `Genomstek alltid kyckling, skriver ${h.k('campy')}. ${h.k('sfsakra')} anger ${h.t('hel')} intill benet för hel kyckling och ${h.t('filet')} för filé och lårfilé.`],
       ['Hur ser man att kycklingen är klar?', `${h.s('rosa')}`],
       ['Ska man skölja kycklingen?', `${h.s('skolj')}`],
     ],
@@ -66,8 +66,8 @@ export const TEKST = {
     ord: 'köttfärs',
     title: 'Innertemperatur köttfärs och hamburgare',
     h1: 'Innertemperatur köttfärs och hamburgare',
-    description: `Köttfärs är genomstekt när den har nått ${h.t('lv')}, enligt Livsmedelsverket. Färgen räcker inte som tecken.`,
-    lead: `Köttfärs är genomstekt när den har nått ${h.t('lv')}, enligt Livsmedelsverket. ${h.k('sktemp')} anger ${h.t('fars')}, och ${h.k('kottfars')} varnar för att färgen kan lura.`,
+    description: `Köttfärs är genomstekt när den har nått ${h.t('lv')}, enligt ${h.k('kottfars')}. Färgen räcker inte som tecken.`,
+    lead: `Köttfärs är genomstekt när den har nått ${h.t('lv')}, enligt ${h.k('kottfars')}. ${h.k('sktemp')} anger ${h.t('fars')}, och ${h.k('kottfars')} varnar för att färgen kan lura.`,
     kilder: [
       h.s('farg'),
       `Om färs i skyddande atmosfär: Livsmedelsverket (2026) anger att färgen kan se färdig ut redan vid ${h.t('map')}. ${h.s('mapkontroll')}`,
@@ -78,7 +78,7 @@ export const TEKST = {
     ],
     tabell: { tittel: 'Siffrorna i källorna', kilde: 'sktemp', intro: `${h.k('sktemp')} och ${h.k('kottfars')} anger de här siffrorna:`, kolonner: ['Vad', 'Siffra'], rader: [['Genomstekt köttfärs', 'fars'], ['Färgen kan se färdig ut redan vid (färs i skyddande atmosfär)', 'map']] },
     faq: [
-      ['Vilken innertemperatur ska köttfärs ha?', `${h.k('sktemp')} anger ${h.t('fars')}.`],
+      ['Vilken innertemperatur ska köttfärs ha?', `Köttfärs är genomstekt när den har nått ${h.t('lv')}, enligt ${h.k('kottfars')}. ${h.k('sktemp')} anger ${h.t('fars')}.`],
       ['Räcker det att titta på färgen?', `${h.s('farg')}`],
       ['Kan man smaka på rå köttfärs?', `${h.s('smaka')}`],
     ],

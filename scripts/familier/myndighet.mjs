@@ -36,9 +36,23 @@ export function smaksmerke(marked, kilder) {
 // Samlesidene har også fugl og kjøttdeig. Der sier merket uttrykkelig at det bare gjelder hele stykker.
 const HELE = {
   nb: (k) => `For hele stykker av storfe, lam og svin er stekegradene fra ${k} smaksråd, ikke trygghetsgrenser.`,
-  sv: (k) => `${k}s stekgrader för nöt och lamm är smakråd, inte säkerhetsgränser.`,
+  sv: (k) => {
+    const [, navn, aar = ''] = /^(.*?)( \(.*\))?$/u.exec(k);
+    return `${navn}s stekgrader för nöt och lamm${aar} är smakråd, inte säkerhetsgränser.`;
+  },
   da: (k) => `For hele stykker af okse, kalv, svin og lam er stegegraderne fra ${k} smagsråd, ikke sikkerhedsgrænser.`,
 };
+// Samlesidene: årstallene for hele stykker hentes fra sidens egne tabellrader, aldri skrevet for hånd. Flere enn to år skrives som spenn.
+const FUGL_FISK_RAD = /Kylling|Kyckling|Kalkun|Kalkon|\bAnd\b|Andebryst|Laks|Torsk/u;
+export function medRadAar(marked, kilder, rik) {
+  const rader = (rik.match(/<tr>.*?<\/tr>/gsu) ?? []).filter((r) => !FUGL_FISK_RAD.test(r) && !r.includes('Ikke oppgitt')).join(' ');
+  return kilder.map((k) => {
+    const aar = [...new Set([...rader.matchAll(new RegExp(`${k} \\((\\d{4})\\)`, 'gu'))].map((m) => m[1]))].sort();
+    if (!aar.length) return k;
+    const skrevet = aar.length > 2 ? `${aar[0]} ${marked === 'nb' || marked === 'da' ? 'til' : 'till'} ${aar.at(-1)}` : aar.join(MERKE[marked].og);
+    return `${k} (${skrevet})`;
+  });
+}
 // Kilder som på samlesidene bare har tall for fugl eller egg.
 const IKKE_HELE = ['Svensk Fågel', 'Arla'];
 export function samlemerke(marked, kilder) {

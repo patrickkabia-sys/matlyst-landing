@@ -8,7 +8,7 @@ import { SNUDD } from './svar-snudd.mjs';
 import { regelSporsmal } from './sporsmal-regler.mjs';
 import { OMSKREVET } from './svar-omskrevet.mjs';
 import { FLYTT } from './svar-flytt.mjs';
-import { foran, smaksmerke, samlemerke, bransjekilder, MYNDIGHET } from './myndighet.mjs';
+import { foran, smaksmerke, samlemerke, bransjekilder, medRadAar, MYNDIGHET } from './myndighet.mjs';
 
 const flytt = (tekst) => Object.entries(FLYTT).reduce((t, [fra, til]) => t.replace(fra, til), tekst);
 /** Kilden sist: samme bytte i ingress, beskrivelse, skjema og spørsmålssvar. */
@@ -295,7 +295,10 @@ function myndighetForst(side, sti) {
     .filter((s) => !f.setninger.includes(s) && !sagt(s) && !f.erstatter?.test(s));
   const merket = (grader) => {
     const egne = bransje(grader.join(' '));
-    if (f.grader === 'alltid') return samlemerke(f.marked, bransjekilder(side.rik.replaceAll('&amp;', '&')));
+    if (f.grader === 'alltid') {
+      const rik = side.rik.replaceAll('&amp;', '&');
+      return samlemerke(f.marked, medRadAar(f.marked, bransjekilder(rik), rik));
+    }
     // Er setningen med kildenavnet kuttet, hentes navnet fra sidens egen ingress, så merket aldri står uten.
     const kilder = bransjekilder(egne, f.marked === 'nb');
     return f.grader && lavesteGrad(egne) < grense ? smaksmerke(f.marked, kilder.length ? kilder : bransjekilder(side.lead.replaceAll('&amp;', '&'), f.marked === 'nb')) : null;

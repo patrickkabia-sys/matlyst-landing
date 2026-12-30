@@ -33,7 +33,7 @@ export const TEKST = {
       rader: [['Hel kylling, gennemstegt', 'hel'], ['Kyllingebryst, gennemstegt', 'bryst'], ['Kyllingelår, gennemstegt', 'laar'], ['Kylling i airfryer, gennemstegt', 'airfryer']],
     },
     faq: [
-      ['Hvilken kernetemperatur skal kylling have?', `${h.k('mv-kerne')} skriver mindst ${h.t('min75')} for fjerkræ, og ${h.t('laar')} for kyllingelår.`],
+      ['Hvilken kernetemperatur skal kylling have?', `Fjerkræ bør være helt gennemstegt, skriver ${h.k('fvst-varm')}. ${h.k('mv-kerne')} skriver mindst ${h.t('min75')} for fjerkræ, og ${h.t('laar')} for kyllingelår.`],
       ['Hvordan kan man se, at kyllingen er færdig?', `${h.k('fvst-varm')} skriver: ${h.s('rod', { med: false })}`],
       ['Hvor længe kan kogt kylling holde sig i køleskabet?', `Vi fandt ikke et tal for kylling. Se <a href="/da/holdbarhed/rester/">hvor længe rester af kød kan holde sig</a>.`],
     ],

@@ -17,7 +17,7 @@ const side = ({ noun: ord, name, spm, extra = [], faqExtra = [], grill, lenker, 
   blokker: [
     ['People at higher risk', p([`A ${ord} is a whole cut of beef. ${RISK(h)}`])],
     ['The safe minimum', p([`For a ${ord}, FSIS says:`, h.s('fsis'), h.s('rest')])],
-    [spm, p([`Taste levels, not safety limits. The chart does not list ${ord} separately. For a ${ord} the safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}, so a ${ord} below that is under the USDA recommendation.`])
+    [spm, p([`Taste levels, not safety limits. ${h.k('cab-done')} does not list ${ord} separately. For a ${ord} the safety limit is ${h.t('min')} with a rest of at least ${h.t('hvile')}, so a ${ord} below that is under the USDA recommendation.`])
       + tabell({ tittel: `${name} doneness, Certified Angus Beef`, kolonner: ['Doneness', 'Temperature'], rader: GRADES })
       + h.note('cab-done')],
     ...(grill ? [[`How long to grill ${ord}?`, p([grill.intro(h)]) + (grill.rader ? tabell({ tittel: `Total grill time for ${name.toLowerCase()}`, kolonner: ['Cut and thickness', 'Charcoal', 'Gas'], rader: grill.rader.map(([what, x]) => [`${what}, ${h.t(`${x}tykk`)}`, `${x}kull`, `${x}gass`]) }) : '') + p([`Total ${ord} time from medium rare, which this chart puts at ${h.t('chartmr')}, to medium at ${h.t('chartmed')}. Its ${ord} numbers differ from the Certified Angus Beef names.`, ...(h.rad.tall.notemr ? [`The chart's footnote for its 1 1/2 inch ${ord} row says to take the ${ord} off at ${h.t('notemr')} for medium rare or ${h.t('notemed')} for medium and let it stand ${h.t('stand')}. ${h.t('notemr')} is below the FSIS instruction above, which is ${h.t('min')} before removing meat from the heat.`] : [])]) + h.note('bw-grill')]] : []),
