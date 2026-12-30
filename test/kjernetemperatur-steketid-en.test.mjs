@@ -20,8 +20,9 @@ const familie = (id) => FAMILIER.find((f) => f.id === id);
 const data = (id) => lesData(fileURLToPath(familie(id).mappe), 'en');
 const mal = (id) => import(new URL('mal-en.mjs', familie(id).mappe));
 const sider = async (id) => Object.entries(await familieSider('en', [familie(id)]));
+// CDC (føderal helsemyndighet) er kilden for rådet til risikogrupper på biffsidene, lagt til 30.12.2026; venter på Patricks godkjenning.
 // Certified Angus Beef og Beef. It's What's For Dinner er bransjekilder for stekegrader og grilltid på enkeltstykker Kildetypene ble satt av samordneren 28.12.2026 og venter på Patricks godkjenning.
-const DOMENER = /^https:\/\/(?:www\.foodsafety\.gov|www\.fsis\.usda\.gov|extension\.oregonstate\.edu|www\.certifiedangusbeef\.com|www\.beefitswhatsfordinner\.com)\//u;
+const DOMENER = /^https:\/\/(?:www\.foodsafety\.gov|www\.fsis\.usda\.gov|www\.cdc\.gov|extension\.oregonstate\.edu|www\.certifiedangusbeef\.com|www\.beefitswhatsfordinner\.com)\//u;
 
 test('temperaturregelen kan bli rød: Celsius først eller uten parentes feiler', () => {
   assert.deepEqual(temperaturBrudd('Roast at 325°F (163°C).'), []);

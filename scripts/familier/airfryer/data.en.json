@@ -92,6 +92,20 @@
       "aar": 2025,
       "adresse": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-catfish/hot-dogs-food-safety",
       "hentet": "2026-11-21"
+    },
+    "cdc-risk": {
+      "navn": "People at Increased Risk for Food Poisoning",
+      "utgiver": "CDC",
+      "aar": 2025,
+      "adresse": "https://www.cdc.gov/food-safety/risk-factors/index.html",
+      "hentet": "2026-12-30"
+    },
+    "cdc-choices": {
+      "navn": "Safer Food Choices",
+      "utgiver": "CDC",
+      "aar": 2025,
+      "adresse": "https://www.cdc.gov/food-safety/foods/safer-food-choices.html",
+      "hentet": "2026-12-30"
     }
   },
   "rader": [
@@ -1199,7 +1213,7 @@
       "navn": "Steak",
       "status": "kontrollert",
       "kontrollert": "2026-11-21",
-      "oppdatert": "2026-11-21",
+      "oppdatert": "2026-12-30",
       "tall": {
         "c-strip-temp": {
           "verdi": 450,
@@ -1350,6 +1364,18 @@
           "enhet": "°F",
           "kilde": "cosori",
           "merknad": "Steak (varies by preference) | 130°–145°F"
+        },
+        "risk-eldre": {
+          "verdi": 65,
+          "enhet": "years",
+          "kilde": "cdc-risk",
+          "merknad": "Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women."
+        },
+        "risk-barn": {
+          "verdi": 5,
+          "enhet": "years",
+          "kilde": "cdc-risk",
+          "merknad": "Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women."
         }
       },
       "tekst": {
@@ -1357,7 +1383,10 @@
         "msu:justere": "Note: You may need to adjust cooking times and temperatures based on the size of the food and your air fryer’s cooking suggestions.",
         "cosori:termometer": "Use an instant-read thermometer as your final check.",
         "cosori:indre": "Internal temperature is what confirms food is done and safe to serve.",
-        "fsis-chart:termometer": "Cook all food to these minimum internal temperatures, as measured with a food thermometer, before removing food from the heat source."
+        "fsis-chart:termometer": "Cook all food to these minimum internal temperatures, as measured with a food thermometer, before removing food from the heat source.",
+        "cdc-risk:groups": "Higher risk groups include people who are 65 and older, children under 5, people with weakened immune systems, and pregnant women.",
+        "cdc-choices:safer": "Whole cuts of beef, veal, lamb, and pork cooked to 145°F (then allow the meat to rest for 3 minutes before carving or eating)",
+        "cdc-choices:raw": "Raw or undercooked poultry or meat"
       }
     },
     {

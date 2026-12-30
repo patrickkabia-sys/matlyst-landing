@@ -29,7 +29,7 @@ const SLUGS = ['oven-to-air-fryer', 'chicken-breast', 'chicken-thighs', 'chicken
 const ADRESSER = ['/en/air-fryer/', ...SLUGS.map((s) => `/en/air-fryer/${s}/`)];
 // Radene der kilden gir en trygg kjernetemperatur (USDA FSIS), og feltet tallet står i.
 const MED_KJERNE = { kyllingfilet: 'kjerne', kyllinglar: 'kjerne', kyllingvinger: 'kjerne', laks: 'kjerne', shrimp: 'kjerne', hamburger: 'kjerne', svinekoteletter: 'kjerne', biff: 'kjerne', 'reheat-pizza-leftovers': 'kjerne' };
-const DOMENER = /^https:\/\/(?:www\.)?(?:cosori\.com|kitchenaid\.com|instantpot\.com|usa\.philips\.com|extension\.msstate\.edu|extension\.illinois\.edu|idahopotato\.com|fsis\.usda\.gov)\//u;
+const DOMENER = /^https:\/\/(?:www\.)?(?:cosori\.com|kitchenaid\.com|instantpot\.com|usa\.philips\.com|extension\.msstate\.edu|extension\.illinois\.edu|idahopotato\.com|fsis\.usda\.gov|cdc\.gov)\//u;
 
 /** Brudd på temperaturregelen: en °C-verdi som ikke står i parentes rett etter en °F-verdi. */
 export const temperaturBrudd = (t) => [...t.matchAll(/-?\d+\s?°C/gu)].filter((m) => !/\d°F \($/u.test(t.slice(Math.max(0, m.index - 8), m.index))).map((m) => m[0]);
